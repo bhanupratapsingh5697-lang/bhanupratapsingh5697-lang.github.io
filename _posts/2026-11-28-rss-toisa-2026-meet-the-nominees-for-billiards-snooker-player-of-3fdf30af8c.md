@@ -1,0 +1,17 @@
+---
+layout: post
+title: "TOISA 2026: Meet the nominees for Billiards/Snooker Player of the Year (Male) - The Times of India"
+date: 2026-11-28 23:07:00 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVWRvN3NRdEhjMWt5QUhJOW9nYk5QX1dkMzh5eVl6bEYtYUd3bXJDdnRqcDhCb2d5enkwU2xjR3NZRTZCWW5hVDNEQmRwTFlVOXk4MHh1YzJySHBLMGFWa0xjRHRMeGR0YWwzWmxOcWVYSEpFcXY3alV3ZkFuS19QOW1EWTltc3A3SFZNMFB6Ykd5XzFxdWJ6VVYtckFEdHNNa0JMR2NKNjFIRmFxNnhlYW16ZDU4aXJ1Ymh3UmJCNzVoZ0lvYUgwUGlhOE5xdjJIVml0aC1VMUV3NXM0eXgzbzlUd9IB6AFBVV95cUxNWGRoTndUVTZWQVpxZlJFQmdZMVJNN1oyMU50UTg2Qmp5b1RUQ255cWtrNE5jMlhVbS1ZWVlRY08zR1hKMzlSSG9MNGpNdHBmZVNQZ0hOc0NKd3hOb0FEN2tvMEFfY1UzXzBFY2Y3cWVDQXJWTFZvS3VYdnpUZTlWeWhOQjZobTNZWjBPbU1LZmJXVkpoR0ZHR2pmbXM2dzVnNFN3SnRDb2o4LTNvMGw5MnBxelM5ZXJpRFlOZklqcHFGc3Y0VXM1Tk04UFcwcjhzakZmV3VuN0FBZ0xSODh6S09RLXJsbHA1?oc=5"
+---
+
+TOISA 2026: Meet the nominees for Billiards/Snooker Player of the Year (Male) The Times of India
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPVWRvN3NRdEhjMWt5QUhJOW9nYk5QX1dkMzh5eVl6bEYtYUd3bXJDdnRqcDhCb2d5enkwU2xjR3NZRTZCWW5hVDNEQmRwTFlVOXk4MHh1YzJySHBLMGFWa0xjRHRMeGR0YWwzWmxOcWVYSEpFcXY3alV3ZkFuS19QOW1EWTltc3A3SFZNMFB6Ykd5XzFxdWJ6VVYtckFEdHNNa0JMR2NKNjFIRmFxNnhlYW16ZDU4aXJ1Ymh3UmJCNzVoZ0lvYUgwUGlhOE5xdjJIVml0aC1VMUV3NXM0eXgzbzlUd9IB6AFBVV95cUxNWGRoTndUVTZWQVpxZlJFQmdZMVJNN1oyMU50UTg2Qmp5b1RUQ255cWtrNE5jMlhVbS1ZWVlRY08zR1hKMzlSSG9MNGpNdHBmZVNQZ0hOc0NKd3hOb0FEN2tvMEFfY1UzXzBFY2Y3cWVDQXJWTFZvS3VYdnpUZTlWeWhOQjZobTNZWjBPbU1LZmJXVkpoR0ZHR2pmbXM2dzVnNFN3SnRDb2o4LTNvMGw5MnBxelM5ZXJpRFlOZklqcHFGc3Y0VXM1Tk04UFcwcjhzakZmV3VuN0FBZ0xSODh6S09RLXJsbHA1?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

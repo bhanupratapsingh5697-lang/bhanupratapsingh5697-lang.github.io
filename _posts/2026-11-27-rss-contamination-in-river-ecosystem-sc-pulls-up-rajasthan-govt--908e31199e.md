@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Contamination in river ecosystem: SC pulls up Rajasthan govt, warns of drastic action - ThePrint"
+date: 2026-11-27 16:17:27 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMiugFBVV95cUxNN3dnOTg2VlVpVERWSHpXcmtkNmhpNjdHSnBVdGhlNlBBSXBVQTFBbXlpZ1U4YUs2LWduNnhzWGVBdjZzVWI1c2dNOU9vRzJJcHNVYjBfRklhREVienVydlJYWXRPZHVNOTJ2NE1uaGNCRkNrWEw4WWxKUjZFLUZCR3hRVEM3eWpxSGdvNUNOWjk1cjM3d1lGdHlDZzM3NzVxVjBYaHV5R2pNSG1ZX21LVW5UU2ZBeWEyUGfSAb8BQVVfeXFMTjljVWF4bTNybTA2eWVpOTVZTkFzZ2dXRDFzRGJIam5JM3ZGdF9zcjlJVTRHNWpfR3B1Z3N1TEZ0ZktodTc2bjk1dUJycUZscDlsU0FDX2laWFNCRUdjQi1ObWhuRldmLUxTUnZLRVBGTVo3M0ljS2pDSmlHNVpTaEZRNWpOWkZ0LTY4WXYxQVA3UklaUjAzbXVzLWQwTnNaS1R3OTM5X1RGTlNibEpNcVY5MlpRX2UtTmxPbFhUY0k?oc=5"
+---
+
+Contamination in river ecosystem: SC pulls up Rajasthan govt, warns of drastic action ThePrint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiugFBVV95cUxNN3dnOTg2VlVpVERWSHpXcmtkNmhpNjdHSnBVdGhlNlBBSXBVQTFBbXlpZ1U4YUs2LWduNnhzWGVBdjZzVWI1c2dNOU9vRzJJcHNVYjBfRklhREVienVydlJYWXRPZHVNOTJ2NE1uaGNCRkNrWEw4WWxKUjZFLUZCR3hRVEM3eWpxSGdvNUNOWjk1cjM3d1lGdHlDZzM3NzVxVjBYaHV5R2pNSG1ZX21LVW5UU2ZBeWEyUGfSAb8BQVVfeXFMTjljVWF4bTNybTA2eWVpOTVZTkFzZ2dXRDFzRGJIam5JM3ZGdF9zcjlJVTRHNWpfR3B1Z3N1TEZ0ZktodTc2bjk1dUJycUZscDlsU0FDX2laWFNCRUdjQi1ObWhuRldmLUxTUnZLRVBGTVo3M0ljS2pDSmlHNVpTaEZRNWpOWkZ0LTY4WXYxQVA3UklaUjAzbXVzLWQwTnNaS1R3OTM5X1RGTlNibEpNcVY5MlpRX2UtTmxPbFhUY0k?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

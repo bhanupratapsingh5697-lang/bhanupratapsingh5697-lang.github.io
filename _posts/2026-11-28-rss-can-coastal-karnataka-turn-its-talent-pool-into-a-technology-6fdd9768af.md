@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Can Coastal Karnataka Turn Its Talent Pool Into a Technology Economy? - Deccan Chronicle"
+date: 2026-11-28 15:11:10 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMizwFBVV95cUxON1BkRXRGZEJ3dlVaU2RmSGwzZkQ2U1VKWnhJeTZ5VlZmRFRBakFQV0VybkNxYmgzaFRFaVMtdFFWOVBxVThGWmtQdW5nOFVNVENUX1pWaFRiaW1zZGxxZW5SUHdfcGZwdWpXX3FpbUZCRC13V2lzbEpjMWhFRU95XzVCWFU0Y1Zyc19aWHdXcXRPc2wwcEQ0dWtKZHAzOVA5TU9PWS1FTHJvLUhJV2EwTHZ5M1pvY19GRVpmV0k4SzBONnlIc1dwdkU5dW5nTkXSAdQBQVVfeXFMTXhYT254MGF5cHVKbWh2anIxem1ManE5NVJ6c1h2WEI0OWthUF9YRThURmpyUHNXd3B5aWZJbnkyRmljOG9UQnR0Zml6Y3NJemprRDlVbEVRMHdFRTNWNjVVaEpYaC1tbEFpZTJQUE1hN0NlNzdXdHpPRFpXR2NpT1RSdmNQbGZmYmYwVWctLUR6NFFtT2t6c3lBSzJhMUdjOWlGRGlJMm5ETzBNcGNrRUhSTjlva0kxb3VpTmRkUEo4blpEN3JXY19ZWE1fcWtVOGdOYzM?oc=5"
+---
+
+Can Coastal Karnataka Turn Its Talent Pool Into a Technology Economy? Deccan Chronicle
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMizwFBVV95cUxON1BkRXRGZEJ3dlVaU2RmSGwzZkQ2U1VKWnhJeTZ5VlZmRFRBakFQV0VybkNxYmgzaFRFaVMtdFFWOVBxVThGWmtQdW5nOFVNVENUX1pWaFRiaW1zZGxxZW5SUHdfcGZwdWpXX3FpbUZCRC13V2lzbEpjMWhFRU95XzVCWFU0Y1Zyc19aWHdXcXRPc2wwcEQ0dWtKZHAzOVA5TU9PWS1FTHJvLUhJV2EwTHZ5M1pvY19GRVpmV0k4SzBONnlIc1dwdkU5dW5nTkXSAdQBQVVfeXFMTXhYT254MGF5cHVKbWh2anIxem1ManE5NVJ6c1h2WEI0OWthUF9YRThURmpyUHNXd3B5aWZJbnkyRmljOG9UQnR0Zml6Y3NJemprRDlVbEVRMHdFRTNWNjVVaEpYaC1tbEFpZTJQUE1hN0NlNzdXdHpPRFpXR2NpT1RSdmNQbGZmYmYwVWctLUR6NFFtT2t6c3lBSzJhMUdjOWlGRGlJMm5ETzBNcGNrRUhSTjlva0kxb3VpTmRkUEo4blpEN3JXY19ZWE1fcWtVOGdOYzM?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

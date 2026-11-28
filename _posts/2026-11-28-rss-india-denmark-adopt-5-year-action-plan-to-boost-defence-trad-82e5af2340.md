@@ -1,0 +1,17 @@
+---
+layout: post
+title: "India, Denmark adopt 5-year action plan to boost defence, trade and technology ties - The Times of India"
+date: 2026-11-28 21:51:00 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTHRFbEdFR3pNdWs1U3E3TTdVRUlnNEdLN2lRb1RGS0QxWFNPRjZwZGtxRUNHSFJOZXBpOUhxRDFGWEhveDhHMGtrZTBxTEhaaEt0Q1FwLW52QTZ2TFpDN1ZtSlJRN29GTWRxUGQ1YjVfYzI0bmxHZ25WU1NRS1FrSG9hT0doVWktaGtKMGlmaGtmMk9YTWtxaTdlNjVnY2pCOG82WUUzb3JuOC1fbnByYzA5SUZlSzBlYTlNNVZ4SzlLS3NrQjNyYVBnemw5YW5uUC1aOXR2RWgzSjRDb2ZNMFQ1TdIB6AFBVV95cUxOeTFFMVc5YkFwSDhJTlROMWd0VlNaSVJoM0Y2aHNHTGtTSmoySm5vS0J2TmVJNEs2OU0xLVczekdDXzVVVzNnWGZHQURuOTlLdDFTSVFGM2owZWhlaGIyWEZ5YzBSbGUzMlhEYkl4X21GNU9GUTlESmxlWHBnYU82NjBqSzY0TncwcEZsUGUyci02Y25FeGJ5cVdfeG5OMUJzWGZ6WUJtb1k4VUNvOVFjYWF2d0U4Nk5LOVBNZUtUX3VkZUdiT21qZUxUOTg2YVc5TWx1NTI4X3ppSHRUQ0lSb25yVkF6Nmpt?oc=5"
+---
+
+India, Denmark adopt 5-year action plan to boost defence, trade and technology ties The Times of India
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTHRFbEdFR3pNdWs1U3E3TTdVRUlnNEdLN2lRb1RGS0QxWFNPRjZwZGtxRUNHSFJOZXBpOUhxRDFGWEhveDhHMGtrZTBxTEhaaEt0Q1FwLW52QTZ2TFpDN1ZtSlJRN29GTWRxUGQ1YjVfYzI0bmxHZ25WU1NRS1FrSG9hT0doVWktaGtKMGlmaGtmMk9YTWtxaTdlNjVnY2pCOG82WUUzb3JuOC1fbnByYzA5SUZlSzBlYTlNNVZ4SzlLS3NrQjNyYVBnemw5YW5uUC1aOXR2RWgzSjRDb2ZNMFQ1TdIB6AFBVV95cUxOeTFFMVc5YkFwSDhJTlROMWd0VlNaSVJoM0Y2aHNHTGtTSmoySm5vS0J2TmVJNEs2OU0xLVczekdDXzVVVzNnWGZHQURuOTlLdDFTSVFGM2owZWhlaGIyWEZ5YzBSbGUzMlhEYkl4X21GNU9GUTlESmxlWHBnYU82NjBqSzY0TncwcEZsUGUyci02Y25FeGJ5cVdfeG5OMUJzWGZ6WUJtb1k4VUNvOVFjYWF2d0U4Nk5LOVBNZUtUX3VkZUdiT21qZUxUOTg2YVc5TWx1NTI4X3ppSHRUQ0lSb25yVkF6Nmpt?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

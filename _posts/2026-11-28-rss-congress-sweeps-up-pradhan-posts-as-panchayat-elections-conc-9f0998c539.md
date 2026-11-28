@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Congress sweeps up-pradhan posts as panchayat elections conclude in Rajasthan - ThePrint"
+date: 2026-11-28 19:17:21 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRjhmQkZEaDVXOVlOeld0Ukt0VFNQZk5BamNOUllaVEsxMGpOcGJwa05GaFNxRURaUXA5VVRFekhmd0dMTjltN2lQcEV2dEZGYUEwNS1oUjVZTGs0N25ZbzVpUjNhZ1h3SlpZWFZUdTZqU0U3MTY0V1ZPa2RMMlFSZWtFUmliSmJqM29wX3FSUjJMajNlRkdNZzA2alVZTVZ5M0M4VHUxSUtUNU1WYmpRRmd30gG3AUFVX3lxTFA2Xzh2Y0QwX1NjN3Y2Qk5CbVJ2SHJ3dnFrVFdYSVU0RWZIc0JnQnV4bkx1LVI5MFdsNkxDeTJlU2NXODIxWlBkUVFwakVLR0gtNnFNTmVxamFsc1ZOa0F2aU9CeDQ2LVl6OHBWZDRiMHRVTWVMcC03alFlOWlRN3JGN2FPWWxZVC1nTms4X0pZeUFON1lUSjhIaWZPY3M2bDZ2VDZybmFaNkN4bUZVUTZ3MHdPd1ZYbw?oc=5"
+---
+
+Congress sweeps up-pradhan posts as panchayat elections conclude in Rajasthan ThePrint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxNRjhmQkZEaDVXOVlOeld0Ukt0VFNQZk5BamNOUllaVEsxMGpOcGJwa05GaFNxRURaUXA5VVRFekhmd0dMTjltN2lQcEV2dEZGYUEwNS1oUjVZTGs0N25ZbzVpUjNhZ1h3SlpZWFZUdTZqU0U3MTY0V1ZPa2RMMlFSZWtFUmliSmJqM29wX3FSUjJMajNlRkdNZzA2alVZTVZ5M0M4VHUxSUtUNU1WYmpRRmd30gG3AUFVX3lxTFA2Xzh2Y0QwX1NjN3Y2Qk5CbVJ2SHJ3dnFrVFdYSVU0RWZIc0JnQnV4bkx1LVI5MFdsNkxDeTJlU2NXODIxWlBkUVFwakVLR0gtNnFNTmVxamFsc1ZOa0F2aU9CeDQ2LVl6OHBWZDRiMHRVTWVMcC03alFlOWlRN3JGN2FPWWxZVC1nTms4X0pZeUFON1lUSjhIaWZPY3M2bDZ2VDZybmFaNkN4bUZVUTZ3MHdPd1ZYbw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

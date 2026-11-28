@@ -1,0 +1,17 @@
+---
+layout: post
+title: "‘Cannot be made to suffer’: Rajasthan HC backs widow's switch from CPF to OPF, cites state's ‘lapse’ – what did it say? - Livemint"
+date: 2026-11-28 23:25:27 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOd1RjRzdRQ294cHJ4ZlpVOEZ6WDJDZ2RXWGxYRzYzNVlXN1UyUC1OQVpoQnhNbkFlQmRVU09XY0xOdHZ2X3YySFlTTlF2Mlh4Slp1UHpJSFdLLThIczFoazlqR1RIUlNqdDZKMWpMejU5cTJIYXlFWXBmcUlwNnVNRTNjcjJsQ0k4WE5ya2JWd2JReWJxdWpHS184N0xjcUdzWDN1dWdaeVI0dWxJUldzaUtrSDlkVlRRdWVEeFppbmNhdDFIYXBERVduU2RseUJ4eW1Sa0ZtZWZ5czhRQmtKR0ZJaTNQVkpsak5Pc2E3WELSAfYBQVVfeXFMTk5BZUF4bFRZUGg3eGFNTDBPbEtnRlAwRkkzNWJqOW1WdWliTWJmMkdKYW9UdHVFekFNRzdjY1Nzb0M4Ti1WZkhPQ1hHNEJIb0w2bHg3c1JsOXpQVDJDclFUeE9GQWRRRElWOGl5QlU3ZkRzbEhNZkFid185M1R1aHBMcThqdl9WbUhaZUkyVVh6ZVctbkgxaXlyeFVVTEtMblpxNEZIdGEtN3MzZ2dFYjNIeC1EMV9KZXlWZ2IxeHdfREgtSzNMajlaQXloSS10MjhDaVRoRkxoWWhmVUN5N2o5Q0s3d2RUUzZpXzdnOUQyRFBsZnR3?oc=5"
+---
+
+‘Cannot be made to suffer’: Rajasthan HC backs widow's switch from CPF to OPF, cites state's ‘lapse’ – what did it say? Livemint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi8AFBVV95cUxOd1RjRzdRQ294cHJ4ZlpVOEZ6WDJDZ2RXWGxYRzYzNVlXN1UyUC1OQVpoQnhNbkFlQmRVU09XY0xOdHZ2X3YySFlTTlF2Mlh4Slp1UHpJSFdLLThIczFoazlqR1RIUlNqdDZKMWpMejU5cTJIYXlFWXBmcUlwNnVNRTNjcjJsQ0k4WE5ya2JWd2JReWJxdWpHS184N0xjcUdzWDN1dWdaeVI0dWxJUldzaUtrSDlkVlRRdWVEeFppbmNhdDFIYXBERVduU2RseUJ4eW1Sa0ZtZWZ5czhRQmtKR0ZJaTNQVkpsak5Pc2E3WELSAfYBQVVfeXFMTk5BZUF4bFRZUGg3eGFNTDBPbEtnRlAwRkkzNWJqOW1WdWliTWJmMkdKYW9UdHVFekFNRzdjY1Nzb0M4Ti1WZkhPQ1hHNEJIb0w2bHg3c1JsOXpQVDJDclFUeE9GQWRRRElWOGl5QlU3ZkRzbEhNZkFid185M1R1aHBMcThqdl9WbUhaZUkyVVh6ZVctbkgxaXlyeFVVTEtMblpxNEZIdGEtN3MzZ2dFYjNIeC1EMV9KZXlWZ2IxeHdfREgtSzNMajlaQXloSS10MjhDaVRoRkxoWWhmVUN5N2o5Q0s3d2RUUzZpXzdnOUQyRFBsZnR3?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

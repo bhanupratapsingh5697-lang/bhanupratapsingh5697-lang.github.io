@@ -1,0 +1,17 @@
+---
+layout: post
+title: "FIR Against Rajasthan BJP MLA For Threatening Muslim Sessions Judge Over Purchase of House - TheWire.in"
+date: 2026-11-28 15:16:39 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVW9kZzF5dHFDUTVFS1Bya0tHTGhfbklabDhhU0RMOXNvam5lZ3VFbDE5Smc4ZzRFVFVVMTVtTTJBVkdxcGFKQnNNVmdGZjFuT2ZMbG1TSERFMlg4VFkxYUJkUWJrZDVEeHRIYnNBc0JBQ3Y5UDhfXzZWcXRoenFGbzlra3NYbkk0dlNubENlb3pQWV9jcWV3MGFvd1h3RGZHOHZudV9jZHVkTUJ4cGh4Z1BnaXVQX3pTMzFPMEhR0gHQAUFVX3lxTE9SOHo2MEpMTllsMlJrb2dSeFYzLVdPeWlIM3FwTkFzVDZaOERsRndTTE1oSDg0ZWkzTHZCTkp2SmJ5SWRWVVMzbVlaWkd4R0NiNC1JazZUbVQ5eWxqRWdzTnR0elZYX2JLOVdNbW5ULWczVVhIRDJoRmwzY3JlWHB1UkdSb3VJVk9WMDBIRkIycXBtQ3B4VUo3cHlNQlkxSEMzdlhocXNrMkZtY1dNZkprM2hwMzAteHJEZjhPTG45TGoyNERNYURENXRfQXlnM1A?oc=5"
+---
+
+FIR Against Rajasthan BJP MLA For Threatening Muslim Sessions Judge Over Purchase of House TheWire.in
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxPVW9kZzF5dHFDUTVFS1Bya0tHTGhfbklabDhhU0RMOXNvam5lZ3VFbDE5Smc4ZzRFVFVVMTVtTTJBVkdxcGFKQnNNVmdGZjFuT2ZMbG1TSERFMlg4VFkxYUJkUWJrZDVEeHRIYnNBc0JBQ3Y5UDhfXzZWcXRoenFGbzlra3NYbkk0dlNubENlb3pQWV9jcWV3MGFvd1h3RGZHOHZudV9jZHVkTUJ4cGh4Z1BnaXVQX3pTMzFPMEhR0gHQAUFVX3lxTE9SOHo2MEpMTllsMlJrb2dSeFYzLVdPeWlIM3FwTkFzVDZaOERsRndTTE1oSDg0ZWkzTHZCTkp2SmJ5SWRWVVMzbVlaWkd4R0NiNC1JazZUbVQ5eWxqRWdzTnR0elZYX2JLOVdNbW5ULWczVVhIRDJoRmwzY3JlWHB1UkdSb3VJVk9WMDBIRkIycXBtQ3B4VUo3cHlNQlkxSEMzdlhocXNrMkZtY1dNZkprM2hwMzAteHJEZjhPTG45TGoyNERNYURENXRfQXlnM1A?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

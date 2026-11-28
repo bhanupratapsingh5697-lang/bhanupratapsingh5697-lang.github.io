@@ -1,0 +1,17 @@
+---
+layout: post
+title: "SCB Rejects NOC For Mudfort Sports Complex - Deccan Chronicle"
+date: 2026-11-28 23:42:32 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUml3RWZsXzJHNXVmaVNiSXJnRjVUMV9PWjRMbWdySWk1YU81aXpnWkQ5M1M5RXRoSzZTYkxacVdCeVBlYzNwR3d0Wjd5T0NPcTYyN3dLRWZHalNjalFuRnExVV9DcjV6bFpzZENjQW54VjUyMFVFMzdkTkY5bGhrajNSMGJmcGlqUWpRZ1REZ3JmQjFhMXpzeXRIT0htRmlqM1NEcFhkVkMtZ3ht0gGyAUFVX3lxTE9hUzBWSjBaRWx2UU5pS2c3U1VDYnJwMV96ODItZ2pSQ0hwSl9WajhwUXJrQ2RRTk1FakNyRXprNWVjd3JrS1d6Unp2eERGaWNkZ1lTRC1Oc2xnQVI1WV81M2dPS25lLWVHd1FjMGhRUDNzcTNZN2QxWTN5VHFUUGZSRGpkZmh5MWVlaVJteHY5STE0bVlxeC1kaVplc2h5a3VfU2dSN2xnMy15bDZDV1ljU1E?oc=5"
+---
+
+SCB Rejects NOC For Mudfort Sports Complex Deccan Chronicle
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxOUml3RWZsXzJHNXVmaVNiSXJnRjVUMV9PWjRMbWdySWk1YU81aXpnWkQ5M1M5RXRoSzZTYkxacVdCeVBlYzNwR3d0Wjd5T0NPcTYyN3dLRWZHalNjalFuRnExVV9DcjV6bFpzZENjQW54VjUyMFVFMzdkTkY5bGhrajNSMGJmcGlqUWpRZ1REZ3JmQjFhMXpzeXRIT0htRmlqM1NEcFhkVkMtZ3ht0gGyAUFVX3lxTE9hUzBWSjBaRWx2UU5pS2c3U1VDYnJwMV96ODItZ2pSQ0hwSl9WajhwUXJrQ2RRTk1FakNyRXprNWVjd3JrS1d6Unp2eERGaWNkZ1lTRC1Oc2xnQVI1WV81M2dPS25lLWVHd1FjMGhRUDNzcTNZN2QxWTN5VHFUUGZSRGpkZmh5MWVlaVJteHY5STE0bVlxeC1kaVplc2h5a3VfU2dSN2xnMy15bDZDV1ljU1E?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

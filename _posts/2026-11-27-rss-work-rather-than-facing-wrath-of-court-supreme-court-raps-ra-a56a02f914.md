@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Work Rather Than Facing Wrath Of Court: Supreme Court Raps Rajasthan Over Jojari-Bandi-Luni Contamination - Verdictum"
+date: 2026-11-27 18:30:29 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV2xPeDBzZlBPbnBtbTJLMEJ3bTF0SDFRaFEwRFF3YVhRRkp6UjFZVmdhaHJ5a242dEVaNkZnN3FCdVp4V3FFN2JGWEl6OGVHSWdkQTBraDh5Y0x2cVlScUdudzlNbHhXclVoVlRnNzl1YnZhXy1INlk0T1E2OHJZSVhaSGFxT0N6eUtjR0M3UjdpMmlqYUM0NVltTl9NVWRqbE5VTTR2UGZWc2wxUnJ2SVJn0gG3AUFVX3lxTE1STEpZOEtBMGdIeXZvSXRaZWd6RW1xWDJWNVNsMklMSUZhYjZEUy1YTGplQUZJa21rYm93OWNCX3Q1Sng0N1g2Z3RxMnpRWGdMUWlzREZ6MjluUDMyWmpTWDA5ZUs0OXZUMm5KLWNBTVhrbGdtSVhzbV9KS2QzU0JnVmliRmZOMXlYVTRmVkpyVk1wRm5UbzFqbTVQZGZnV2pUUUJLQ3VhMTN5VUpGUEZFVXlwWXhYdw?oc=5"
+---
+
+Work Rather Than Facing Wrath Of Court: Supreme Court Raps Rajasthan Over Jojari-Bandi-Luni Contamination Verdictum
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxOV2xPeDBzZlBPbnBtbTJLMEJ3bTF0SDFRaFEwRFF3YVhRRkp6UjFZVmdhaHJ5a242dEVaNkZnN3FCdVp4V3FFN2JGWEl6OGVHSWdkQTBraDh5Y0x2cVlScUdudzlNbHhXclVoVlRnNzl1YnZhXy1INlk0T1E2OHJZSVhaSGFxT0N6eUtjR0M3UjdpMmlqYUM0NVltTl9NVWRqbE5VTTR2UGZWc2wxUnJ2SVJn0gG3AUFVX3lxTE1STEpZOEtBMGdIeXZvSXRaZWd6RW1xWDJWNVNsMklMSUZhYjZEUy1YTGplQUZJa21rYm93OWNCX3Q1Sng0N1g2Z3RxMnpRWGdMUWlzREZ6MjluUDMyWmpTWDA5ZUs0OXZUMm5KLWNBTVhrbGdtSVhzbV9KS2QzU0JnVmliRmZOMXlYVTRmVkpyVk1wRm5UbzFqbTVQZGZnV2pUUUJLQ3VhMTN5VUpGUEZFVXlwWXhYdw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

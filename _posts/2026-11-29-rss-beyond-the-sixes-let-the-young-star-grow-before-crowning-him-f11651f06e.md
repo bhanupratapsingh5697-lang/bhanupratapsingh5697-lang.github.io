@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Beyond the sixes: Let the young star grow before crowning him - The Financial Express"
+date: 2026-11-29 01:04:57 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMirgFBVV95cUxPczZ0RE5SNlFsTXRXWmE5OXB1QUt4ZnZYWW1iZW5uTnFPZFFFR210Q1MxVGRFSU5UYmFNTVgxMERFLW1pZnRVMFY2aE95RWsyaUJYbk5xbVRWVTBkMEJheWpFaFZvcGg5aUR6amlkZFBPV0RuWkFSMnhVMU9HRGhqdVJxbVEya0NPalI0T0RzdnZ1R3QwSXlBQmxYbWQ2Q3pUWXRGU0J6LWhpdkotanfSAbQBQVVfeXFMTWpoNmlwS0daRzA2TEUyOXBuR1Rvbm05U0o3TjZBN2VuVTFtNWo1VkliUjlXZl85ZGRyNVJBMEZGamdPcjhJbkJGamZ0RGZwdDYzNUNoVHo2THJlREl2OWxVbE5WcjhlVkVwRHFaR2x3c09RdmN5RU1yWllUOGtjWWRSZ0wzSkpfRFRLMTFWQWxHT2doM28xdnpzVlBBdExNVXkzbXZJbW1LdUpEQVhlaXVwdFNS?oc=5"
+---
+
+Beyond the sixes: Let the young star grow before crowning him The Financial Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMirgFBVV95cUxPczZ0RE5SNlFsTXRXWmE5OXB1QUt4ZnZYWW1iZW5uTnFPZFFFR210Q1MxVGRFSU5UYmFNTVgxMERFLW1pZnRVMFY2aE95RWsyaUJYbk5xbVRWVTBkMEJheWpFaFZvcGg5aUR6amlkZFBPV0RuWkFSMnhVMU9HRGhqdVJxbVEya0NPalI0T0RzdnZ1R3QwSXlBQmxYbWQ2Q3pUWXRGU0J6LWhpdkotanfSAbQBQVVfeXFMTWpoNmlwS0daRzA2TEUyOXBuR1Rvbm05U0o3TjZBN2VuVTFtNWo1VkliUjlXZl85ZGRyNVJBMEZGamdPcjhJbkJGamZ0RGZwdDYzNUNoVHo2THJlREl2OWxVbE5WcjhlVkVwRHFaR2x3c09RdmN5RU1yWllUOGtjWWRSZ0wzSkpfRFRLMTFWQWxHT2doM28xdnpzVlBBdExNVXkzbXZJbW1LdUpEQVhlaXVwdFNS?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
