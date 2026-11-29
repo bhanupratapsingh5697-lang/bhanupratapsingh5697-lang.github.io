@@ -1,0 +1,17 @@
+---
+layout: post
+title: "India shines in heritage, art, innovation and sports with global recognitions - India Today - India Today"
+date: 2026-11-29 11:52:07 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOU5iX1c3TWZhX3hMRWVscUFDZkN2ZjNSdFlvaDRhZ1NUUjVyRWRJZ1RtN0stbDZudmF3Y1VtRUI5MXBocmpEMl9xcVRVbEotTlZYQkV4emFQczAyckc4QVBNdUZJRnhWNVpEWldBSGxVWHdmaGdMYjF3Q2lYTjVlLWVOSDFWMVJhMHBOeDNLTk41R0t4aV81aXRPOWZKXzhOVm0wWkxSbTR4WkFmSjdOcDJMY0lZMFg4SDhyYUh3eVrSAcYBQVVfeXFMT2tQX0RGM3NzRFpnR0pEUUR5SjB5UUlNQVYtUGdwc1hkVXFMNUhXSk1KTmlSUEtoM2xPakpEeHMtMHlwSTVHRzl1ZXVnZVczdnJUcE1nNGd4UXNPODlycWxGeEEtUmtoN1JPZHpabURqY28zTzQ3MXduVVRUaXJIY2R1SFdsSHJ4ZUVzczVIYmJMaVh5RTR0ZzQtWEwxX210b0R5TEc0SkpjenZ6WVRadHI5RWZaV0pYNC0wbHY4aWdqZlJfLWpn?oc=5"
+---
+
+India shines in heritage, art, innovation and sports with global recognitions - India Today India Today
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOU5iX1c3TWZhX3hMRWVscUFDZkN2ZjNSdFlvaDRhZ1NUUjVyRWRJZ1RtN0stbDZudmF3Y1VtRUI5MXBocmpEMl9xcVRVbEotTlZYQkV4emFQczAyckc4QVBNdUZJRnhWNVpEWldBSGxVWHdmaGdMYjF3Q2lYTjVlLWVOSDFWMVJhMHBOeDNLTk41R0t4aV81aXRPOWZKXzhOVm0wWkxSbTR4WkFmSjdOcDJMY0lZMFg4SDhyYUh3eVrSAcYBQVVfeXFMT2tQX0RGM3NzRFpnR0pEUUR5SjB5UUlNQVYtUGdwc1hkVXFMNUhXSk1KTmlSUEtoM2xPakpEeHMtMHlwSTVHRzl1ZXVnZVczdnJUcE1nNGd4UXNPODlycWxGeEEtUmtoN1JPZHpabURqY28zTzQ3MXduVVRUaXJIY2R1SFdsSHJ4ZUVzczVIYmJMaVh5RTR0ZzQtWEwxX210b0R5TEc0SkpjenZ6WVRadHI5RWZaV0pYNC0wbHY4aWdqZlJfLWpn?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

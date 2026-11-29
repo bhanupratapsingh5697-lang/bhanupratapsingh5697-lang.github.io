@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Dr Jitendra calls for judicious balance between clinical medicine, technology driven practices - Daily Excelsior"
+date: 2026-11-29 05:00:47 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQT0M5TVg3SWdsT054ZTBmbnBRXy1vRDJDcmtlYzN5YTBWd0JVRVA3ZS1oMDZlWmN1ejdFeTBfNFItVkJaYktNeG1CT1E2anYxVkNneHI1TmpNMmpxY25WVHJCMUxxZWdGTWpUalpNdWp0UlozM0tvUUl5ajRWZnZqZUFSdmtZR215NERkV1AxcEl2NXZSdm5UeFl4RVdfWGZ6N0MtM1gzdWdVUU1YT0RjOExRUUlPOEtXaE9fQktrUE9wckHSAccBQVVfeXFMTVluNjA5OE9DdDJicFAzTWh6UmRzTEYwNXZ4aU9JblpBTG1zZXp1WURTYXl0bXNtZU51MXA0UW1HOEVQMW05bkg0U2NWaC1WZU5feE04YnlIamQzenEtSG5XSmVzZXc2QWNyZTBqclV1ZXkzRWRYSE4wNFV1RWF2WXBENk8tbmtrMk5MUHEtXzFHOWk3QkpWMnduMUV5Zzh1SUJ4UG9vSkhuSVhTdVY5QkxNRWptZjNYY1BWdzFNQURXQ1R1M1lEVQ?oc=5"
+---
+
+Dr Jitendra calls for judicious balance between clinical medicine, technology driven practices Daily Excelsior
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQT0M5TVg3SWdsT054ZTBmbnBRXy1vRDJDcmtlYzN5YTBWd0JVRVA3ZS1oMDZlWmN1ejdFeTBfNFItVkJaYktNeG1CT1E2anYxVkNneHI1TmpNMmpxY25WVHJCMUxxZWdGTWpUalpNdWp0UlozM0tvUUl5ajRWZnZqZUFSdmtZR215NERkV1AxcEl2NXZSdm5UeFl4RVdfWGZ6N0MtM1gzdWdVUU1YT0RjOExRUUlPOEtXaE9fQktrUE9wckHSAccBQVVfeXFMTVluNjA5OE9DdDJicFAzTWh6UmRzTEYwNXZ4aU9JblpBTG1zZXp1WURTYXl0bXNtZU51MXA0UW1HOEVQMW05bkg0U2NWaC1WZU5feE04YnlIamQzenEtSG5XSmVzZXc2QWNyZTBqclV1ZXkzRWRYSE4wNFV1RWF2WXBENk8tbmtrMk5MUHEtXzFHOWk3QkpWMnduMUV5Zzh1SUJ4UG9vSkhuSVhTdVY5QkxNRWptZjNYY1BWdzFNQURXQ1R1M1lEVQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

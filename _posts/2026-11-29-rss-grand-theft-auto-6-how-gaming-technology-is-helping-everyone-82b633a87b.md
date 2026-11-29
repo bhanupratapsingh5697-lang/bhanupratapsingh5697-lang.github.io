@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Grand Theft Auto 6: How Gaming Technology Is Helping Everyone From Scientists To Filmmakers - TheWire.in"
+date: 2026-11-29 11:24:48 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNkdtXzNpZmNRdjhSd0dtZTBhUlJkdFNINzZKSFBoREZhS0RmVGJXTl9sM01kZVJpLVJwc09QcG80T3dZVTh4aWpTYlRlY1N0cXp2WHA3dE84UUVJMmFVMk9CaXpBZl9PYWR1VVFsYmF2Wl9sLWJZNC1oaHRPU2ZvZlRYczBCWnhBM3FXc2hQc2pCak9NQmFrNUZPODZwZjZpeFJ6aHVHbWFlYU5SenNzSWZGSFNHZzlUN3NIdm84WGg5UdIBxwFBVV95cUxQNTQxNWFOakNlOHpNY0hYZmVsbURGVWJFVGxJZzNXbGktVTA3WHU0V2Vxa1ZuOFR6NUU4V1VWUThzaEFzRUpVQldkWlNFUGFHTlBPQlpyRFBSY01TY3JIUnViVWJHVHpFaUNYZ1NXSEpkVkpoc1FaUUk0alh0QzlxUXRVbU9ScWpRY0lZTkRGNDBDeVZZY2lBa2trSlpTSVFVdWJOczlvalpEUERkWnVRMXUtZVF3MWRWUGhCdGxwd2NfT3dLVW9v?oc=5"
+---
+
+Grand Theft Auto 6: How Gaming Technology Is Helping Everyone From Scientists To Filmmakers TheWire.in
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNkdtXzNpZmNRdjhSd0dtZTBhUlJkdFNINzZKSFBoREZhS0RmVGJXTl9sM01kZVJpLVJwc09QcG80T3dZVTh4aWpTYlRlY1N0cXp2WHA3dE84UUVJMmFVMk9CaXpBZl9PYWR1VVFsYmF2Wl9sLWJZNC1oaHRPU2ZvZlRYczBCWnhBM3FXc2hQc2pCak9NQmFrNUZPODZwZjZpeFJ6aHVHbWFlYU5SenNzSWZGSFNHZzlUN3NIdm84WGg5UdIBxwFBVV95cUxQNTQxNWFOakNlOHpNY0hYZmVsbURGVWJFVGxJZzNXbGktVTA3WHU0V2Vxa1ZuOFR6NUU4V1VWUThzaEFzRUpVQldkWlNFUGFHTlBPQlpyRFBSY01TY3JIUnViVWJHVHpFaUNYZ1NXSEpkVkpoc1FaUUk0alh0QzlxUXRVbU9ScWpRY0lZTkRGNDBDeVZZY2lBa2trSlpTSVFVdWJOczlvalpEUERkWnVRMXUtZVF3MWRWUGhCdGxwd2NfT3dLVW9v?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

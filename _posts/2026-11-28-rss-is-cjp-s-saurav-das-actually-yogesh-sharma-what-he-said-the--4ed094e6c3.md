@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Is CJP’s Saurav Das actually Yogesh Sharma? What he said - The Indian Express"
+date: 2026-11-28 20:28:22 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWE5PQUl6TUI3Z3A4TzFiSF9PUk1GNnN4TEp1bS1wdjhLcjhJalJwZ2VCV0psdERaWHBYM0RNWjUxeEtIT3FfZ0tqblZiN1gtUzVfQ3oyV0tpU3piOVNlZnZOWXZyWU9DdjhhV2NZd2FwM2NfbUkwcEoybmxGd09PTmxjUEZqQ0hwMU5taGgtSFV6Z0V2bHZmcUVYbGt4dkJ3bmU0bHJKal9sclRlWkxIcEwtcDN3R2hlVHdQVDJnUmRzTjZnLWhZTmh30gHQAUFVX3lxTE5PRHRLNXl1XzA1UG80SjhqN3Y4YzlNNkR6WVVoQ1N2X1dzMnUzRXZwaGs5djBLSFFlYW1wdmRjN1lnOUJGdDFRV2lmWGZJSUEyaDlqTll3Zm1Pc3puTTZSRm5WaUNNa3N2VGZUX3AwQWpLZlc5cnBocTN6VHR3YXJLd3czSFhrd2d1VnFLYlUxWWVOYVZtR3FwMFR1WEEwbVNXQmtDVEtyeGN4bVh5Z09JSERDVnliQWNIVE9RSWZ1c0JCcmpYb0ZfZTNrNHJqaWE?oc=5"
+---
+
+Is CJP’s Saurav Das actually Yogesh Sharma? What he said The Indian Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiygFBVV95cUxQWE5PQUl6TUI3Z3A4TzFiSF9PUk1GNnN4TEp1bS1wdjhLcjhJalJwZ2VCV0psdERaWHBYM0RNWjUxeEtIT3FfZ0tqblZiN1gtUzVfQ3oyV0tpU3piOVNlZnZOWXZyWU9DdjhhV2NZd2FwM2NfbUkwcEoybmxGd09PTmxjUEZqQ0hwMU5taGgtSFV6Z0V2bHZmcUVYbGt4dkJ3bmU0bHJKal9sclRlWkxIcEwtcDN3R2hlVHdQVDJnUmRzTjZnLWhZTmh30gHQAUFVX3lxTE5PRHRLNXl1XzA1UG80SjhqN3Y4YzlNNkR6WVVoQ1N2X1dzMnUzRXZwaGs5djBLSFFlYW1wdmRjN1lnOUJGdDFRV2lmWGZJSUEyaDlqTll3Zm1Pc3puTTZSRm5WaUNNa3N2VGZUX3AwQWpLZlc5cnBocTN6VHR3YXJLd3czSFhrd2d1VnFLYlUxWWVOYVZtR3FwMFR1WEEwbVNXQmtDVEtyeGN4bVh5Z09JSERDVnliQWNIVE9RSWZ1c0JCcmpYb0ZfZTNrNHJqaWE?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

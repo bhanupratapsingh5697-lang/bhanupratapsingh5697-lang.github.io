@@ -1,0 +1,17 @@
+---
+layout: post
+title: "'Feeding off taxpayers' money': CJP's Dipke targets Centre over delimitation Bill - The Times of India"
+date: 2026-11-29 12:12:00 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNV25FZ1hCc2JJTnFmWXZPTzJXb0hVLW9Iam1lTFVDV2lLTjcxZFR4aldsbmFvSXV3akdOR0hubU9aSnQyZDFBZEFWbTZUS3lkSHBZWmhSdmRpOE9fX3BVZVFxakZkZ0lILVpFZmJfQUZvZExiSHBOclc2bTFmYU9WdGo4UnMxZ3hkTFBnVjZmNmhnM3g0dHo0aU16XzFfWEtEang0bTZSeGVlSUpzdm5TWm04SVhOdTVVZmZ3aGYtNHNWQjJWamZxODJHdHRWVEFyM0NXcF9USkxpM2FL0gHiAUFVX3lxTE02NG5HamlHUVZ1M2IzNk1QaGVHVC12d2V2Y21WOTdtS0xSaHRDZmdubVhMd1RJcHlna0RRYlhObHpDdXRMYlFvRXhCbGd1N3B6RTJlTlRXNWx4MDJ3Q0E2S290dk53YzFvdk5sWUMzT2MwTko2VWl5MzFka2NHYmVtNkJGTjhjSkt0T2l1VGVNQzBWVlRBQVhQNi1hVGFOTlRCQWljc3NCcXBRXzA1UTBRcDZtMS0wVHlhc1VBTzdvdnhzVVgzaUtXa2dNNEZ1SmppeGxHa0NlRFFINlFSR1hSb1E?oc=5"
+---
+
+'Feeding off taxpayers' money': CJP's Dipke targets Centre over delimitation Bill The Times of India
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNV25FZ1hCc2JJTnFmWXZPTzJXb0hVLW9Iam1lTFVDV2lLTjcxZFR4aldsbmFvSXV3akdOR0hubU9aSnQyZDFBZEFWbTZUS3lkSHBZWmhSdmRpOE9fX3BVZVFxakZkZ0lILVpFZmJfQUZvZExiSHBOclc2bTFmYU9WdGo4UnMxZ3hkTFBnVjZmNmhnM3g0dHo0aU16XzFfWEtEang0bTZSeGVlSUpzdm5TWm04SVhOdTVVZmZ3aGYtNHNWQjJWamZxODJHdHRWVEFyM0NXcF9USkxpM2FL0gHiAUFVX3lxTE02NG5HamlHUVZ1M2IzNk1QaGVHVC12d2V2Y21WOTdtS0xSaHRDZmdubVhMd1RJcHlna0RRYlhObHpDdXRMYlFvRXhCbGd1N3B6RTJlTlRXNWx4MDJ3Q0E2S290dk53YzFvdk5sWUMzT2MwTko2VWl5MzFka2NHYmVtNkJGTjhjSkt0T2l1VGVNQzBWVlRBQVhQNi1hVGFOTlRCQWljc3NCcXBRXzA1UTBRcDZtMS0wVHlhc1VBTzdvdnhzVVgzaUtXa2dNNEZ1SmppeGxHa0NlRFFINlFSR1hSb1E?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

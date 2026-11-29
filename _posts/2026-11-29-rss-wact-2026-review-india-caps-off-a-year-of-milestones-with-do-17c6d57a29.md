@@ -1,0 +1,17 @@
+---
+layout: post
+title: "WACT 2026 review — India caps off a year of milestones with dominant triumph and a future full of promise - Sportstar"
+date: 2026-11-29 09:39:55 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPX25rZVA1OXZkLXdVS0g4aUZiZXVFc2pmd1otbnJwMmowUVZXSm11UGxsd2NMZXNUMDF5S1VyNy1acDRaUEhvUkt5eFI1bzYzbC1TMkkxR1ZGd3JNTDd6bWVoSW13QjNRQ19vY3hDUHlFbUFGc2l4QUgxbFZocUVjMEZiZXpfN3VwZkZOMTAtaUx0RmRGLUM4dEVNYVZvY0FpeW1TeG5tYkRQcG1Nd2NabE4wRnk4RFZRQ0NQdHhSZkdzWld6ZWZLd0dienRvdHhjZEQ1OXNDdVE4VGxjbkM0bjB30gHoAUFVX3lxTE5UdjRrU3Vkdl9RSElRLVdHUlQ2UXBpSUJ1ZmhqaDc0aHZnRlI1c2xZaURTVnk2Skx0a0ttRG10R2pSWnVxUFVwc0taZ2J6MHFZdDVlejVUb25OYmZ2dkRjREZ5OGxmb3pyMkZIaFBhSVhHZXYzMHhLOU9WRGhEWXlKelVZTlFXLXBtejBDM09Ydm4zZlJQSThLNHlkYkg1b3RTOTY4dWdHdHVmX04ybUh5Ri1vOFhBRWEyODBBZEEyekJhbDE0TnByOC05UnJCbGVJOEM2NjNRTzhyUkhtSzdfSFR4WkVSTTk?oc=5"
+---
+
+WACT 2026 review — India caps off a year of milestones with dominant triumph and a future full of promise Sportstar
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPX25rZVA1OXZkLXdVS0g4aUZiZXVFc2pmd1otbnJwMmowUVZXSm11UGxsd2NMZXNUMDF5S1VyNy1acDRaUEhvUkt5eFI1bzYzbC1TMkkxR1ZGd3JNTDd6bWVoSW13QjNRQ19vY3hDUHlFbUFGc2l4QUgxbFZocUVjMEZiZXpfN3VwZkZOMTAtaUx0RmRGLUM4dEVNYVZvY0FpeW1TeG5tYkRQcG1Nd2NabE4wRnk4RFZRQ0NQdHhSZkdzWld6ZWZLd0dienRvdHhjZEQ1OXNDdVE4VGxjbkM0bjB30gHoAUFVX3lxTE5UdjRrU3Vkdl9RSElRLVdHUlQ2UXBpSUJ1ZmhqaDc0aHZnRlI1c2xZaURTVnk2Skx0a0ttRG10R2pSWnVxUFVwc0taZ2J6MHFZdDVlejVUb25OYmZ2dkRjREZ5OGxmb3pyMkZIaFBhSVhHZXYzMHhLOU9WRGhEWXlKelVZTlFXLXBtejBDM09Ydm4zZlJQSThLNHlkYkg1b3RTOTY4dWdHdHVmX04ybUh5Ri1vOFhBRWEyODBBZEEyekJhbDE0TnByOC05UnJCbGVJOEM2NjNRTzhyUkhtSzdfSFR4WkVSTTk?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

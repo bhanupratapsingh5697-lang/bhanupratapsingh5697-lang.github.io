@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Delimitation Bill puts INDIA bloc to test; Kharge reaches out to Stalin, Pawar - The Times of India"
+date: 2026-11-29 09:50:00 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWnZ0OTQ0RzR6SVNlZFlGY2RIX3R6NnBnQmxDR2hIaUhOaF80RU1HeC1LcmJaNDE4NWFuWEVrZVlkVVV3dDA1a3dYMGhuQTJfemdHSXQza0xTMHhXblRPemF6ZDNiWkJoMzNhNEl6bFJROVBxMUthNlY4ZlNsYW5ScGJPSnI2OXNET3dva3l3VFdyNzNNdzRQNnBIWERkNWNTUHAzZGRLSEVUemI5azRsdFIxcUhIUGR0Y1ZMLU5xdG5pTzYyaFN4VnJOM3B6aGhzcTBISXlTMWs5UzNk0gHiAUFVX3lxTE5xRlBxSi0zbEtFWlU2ZTR1bTVFaGNpbzh5N0tSUHozZkJ0ZGFGOGhjeThFa21aWjVvMVIybDMwYV9reVJVMGRHQlBJVTUwRS1TUi1ObXhzSUJTSE9VTWlrYXZhQk9KNVhtMmJZQ1NqbEVMMFR5am9XTnNRYmJFRmMwMmcwXzdXTlg1cEo0LTBnNnhrUkNVa3ZNZkxXaHNMN1lCRkQ2YzY3U0RRM2FiaGdDcUhucThFYVZCVXh2REJkQ3BjOTJobHFkRk5VNHgzMDltUDF6RUpXbEV1cEJPdGhpQkE?oc=5"
+---
+
+Delimitation Bill puts INDIA bloc to test; Kharge reaches out to Stalin, Pawar The Times of India
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWnZ0OTQ0RzR6SVNlZFlGY2RIX3R6NnBnQmxDR2hIaUhOaF80RU1HeC1LcmJaNDE4NWFuWEVrZVlkVVV3dDA1a3dYMGhuQTJfemdHSXQza0xTMHhXblRPemF6ZDNiWkJoMzNhNEl6bFJROVBxMUthNlY4ZlNsYW5ScGJPSnI2OXNET3dva3l3VFdyNzNNdzRQNnBIWERkNWNTUHAzZGRLSEVUemI5azRsdFIxcUhIUGR0Y1ZMLU5xdG5pTzYyaFN4VnJOM3B6aGhzcTBISXlTMWs5UzNk0gHiAUFVX3lxTE5xRlBxSi0zbEtFWlU2ZTR1bTVFaGNpbzh5N0tSUHozZkJ0ZGFGOGhjeThFa21aWjVvMVIybDMwYV9reVJVMGRHQlBJVTUwRS1TUi1ObXhzSUJTSE9VTWlrYXZhQk9KNVhtMmJZQ1NqbEVMMFR5am9XTnNRYmJFRmMwMmcwXzdXTlg1cEo0LTBnNnhrUkNVa3ZNZkxXaHNMN1lCRkQ2YzY3U0RRM2FiaGdDcUhucThFYVZCVXh2REJkQ3BjOTJobHFkRk5VNHgzMDltUDF6RUpXbEV1cEJPdGhpQkE?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

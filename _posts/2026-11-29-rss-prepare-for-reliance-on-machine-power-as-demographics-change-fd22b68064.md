@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Prepare for reliance on machine power as demographics change: Rajnath to NDA cadets - The New Indian Express"
+date: 2026-11-29 10:17:13 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMizgFBVV95cUxQX0J0VUNRLWNGMWZnN1pnalpMd3h1ejhWRHhVNTJ6RGtWS3dLMll5ZEprQy1IWDlMMjdTOWlPY0xTVEVNejl1Yjdyd2tnOUF0UjRBYWVjekdncDVHbUg5Rzh0YnNJNEN4Y3hXRkZobXVxWENVTnJ6QlN0UkpkRUwyelZZZy0wTHBzM2UtaUNkd0swLU5wU2NQQ0doaUc5MzlZcnYyMDNoRjZPOW1iSlRvT3ZPTFZ5LXBnVS04UFhIdC0temZ4OGlQYmMxalJVd9IB2wFBVV95cUxOQXZtY0IyQjFtNzNPYXAzYVprampyZnh0U3dndXJTMlJOeW9CM2F3SDV3N3pVeEItd3VHNktYc000Mm5OeEltRGxEQjV4LXBnT3I3dFgwTC1EeWthbjRSVGZEcVotTDlaY2N0bEN6S2ZGeENNVmpBVnNKTXRWSWZxMTNMNF9rREpkaE9XaWJCdE96dS1LdkpGWGxFZGlrdnI3SmxDX29yakhzWmd1eEd3cGFmTFJBVmhqUi1wMUp3OEJNMWlKSVFsOTlLZ3ZhRnE5VTM0cDViVGxPUkE?oc=5"
+---
+
+Prepare for reliance on machine power as demographics change: Rajnath to NDA cadets The New Indian Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxQX0J0VUNRLWNGMWZnN1pnalpMd3h1ejhWRHhVNTJ6RGtWS3dLMll5ZEprQy1IWDlMMjdTOWlPY0xTVEVNejl1Yjdyd2tnOUF0UjRBYWVjekdncDVHbUg5Rzh0YnNJNEN4Y3hXRkZobXVxWENVTnJ6QlN0UkpkRUwyelZZZy0wTHBzM2UtaUNkd0swLU5wU2NQQ0doaUc5MzlZcnYyMDNoRjZPOW1iSlRvT3ZPTFZ5LXBnVS04UFhIdC0temZ4OGlQYmMxalJVd9IB2wFBVV95cUxOQXZtY0IyQjFtNzNPYXAzYVprampyZnh0U3dndXJTMlJOeW9CM2F3SDV3N3pVeEItd3VHNktYc000Mm5OeEltRGxEQjV4LXBnT3I3dFgwTC1EeWthbjRSVGZEcVotTDlaY2N0bEN6S2ZGeENNVmpBVnNKTXRWSWZxMTNMNF9rREpkaE9XaWJCdE96dS1LdkpGWGxFZGlrdnI3SmxDX29yakhzWmd1eEd3cGFmTFJBVmhqUi1wMUp3OEJNMWlKSVFsOTlLZ3ZhRnE5VTM0cDViVGxPUkE?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

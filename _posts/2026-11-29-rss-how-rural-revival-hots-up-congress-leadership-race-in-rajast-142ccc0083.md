@@ -1,0 +1,17 @@
+---
+layout: post
+title: "How rural revival hots up Congress leadership race in Rajasthan - India Today"
+date: 2026-11-29 00:24:00 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTmctRVdxSEVTNUhzUTFYN1AxNE5IWlFYYkx4ajdYTlpFeW9YT2djQTdrMG9xLUZiRXlySWFPNXllN2JLcHhHQk5MMkZzdGxzaUZ1THFvakNwdDY3cVFScHhMbTBxQy1JSk9aMFFlZURKSW5pcEhBYmJxU0s1VTVMVlpRSHVkOW14LTRoTGF4Z0pMQ0N4ZURXUm81RTdsRjV1NC1SY0VvZ25HVTJxanZ6OE51eFhnYnJxeFZFNVF3UlJNUC10WlgtZmV5NUFtUXfSAdQBQVVfeXFMT0RITE1SSXNuYm1iSlpKbXV5RXdEN2tmamZrUEFtWUNSNnRTb1NkZUJMaTdEUXpXZjJwTmlVSERJT0FxSU10RlpCd2J6VWJobC1kb2NpN0ZvSkF5azg1S1lURm9GNFllc3p5MXpkUFpLb0xvbzBrX0dobGhmeWg3SVpEdlRCRWhyTmtFcXJKUGRwYUNtcW9ZYllPM183cjU2cmNQbFMxcTdEdjV4TmU5dW1iQzZKekdQbkxJcWxYQWU2SENObVpzY2R5MFNrZmZCaVBzVEU?oc=5"
+---
+
+How rural revival hots up Congress leadership race in Rajasthan India Today
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMizwFBVV95cUxQTmctRVdxSEVTNUhzUTFYN1AxNE5IWlFYYkx4ajdYTlpFeW9YT2djQTdrMG9xLUZiRXlySWFPNXllN2JLcHhHQk5MMkZzdGxzaUZ1THFvakNwdDY3cVFScHhMbTBxQy1JSk9aMFFlZURKSW5pcEhBYmJxU0s1VTVMVlpRSHVkOW14LTRoTGF4Z0pMQ0N4ZURXUm81RTdsRjV1NC1SY0VvZ25HVTJxanZ6OE51eFhnYnJxeFZFNVF3UlJNUC10WlgtZmV5NUFtUXfSAdQBQVVfeXFMT0RITE1SSXNuYm1iSlpKbXV5RXdEN2tmamZrUEFtWUNSNnRTb1NkZUJMaTdEUXpXZjJwTmlVSERJT0FxSU10RlpCd2J6VWJobC1kb2NpN0ZvSkF5azg1S1lURm9GNFllc3p5MXpkUFpLb0xvbzBrX0dobGhmeWg3SVpEdlRCRWhyTmtFcXJKUGRwYUNtcW9ZYllPM183cjU2cmNQbFMxcTdEdjV4TmU5dW1iQzZKekdQbkxJcWxYQWU2SENObVpzY2R5MFNrZmZCaVBzVEU?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

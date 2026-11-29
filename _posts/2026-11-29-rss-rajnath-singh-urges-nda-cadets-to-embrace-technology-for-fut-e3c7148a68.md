@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rajnath Singh urges NDA cadets to embrace technology for future warfare - India Today"
+date: 2026-11-29 10:27:56 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcVl2UXVDekxxQndnaktjeHNOMGNBQXFfdXBULXFLZkRUMHQ4S3N3bVdNdno1MzdRWDFEWDlydWpiVHplclRsa3AyNXF5LWZzT0FVdXkxSUFVdVNqazJldW1OV1VIZDNkVWRQZVI2cHozb0ZPR0xBckthYmU5Q0ZvN0oyQ1F2eklfelB1aWJDeGU5SndzQk5XczBMV3ZhTmlEeTZDVnRVZWM0aS0yTXhnM1RDZ3l1RG4wMmVaczFpeXhFNzJkMTl0TmdR0gHPAUFVX3lxTFA5dlB5SjR5cHVOYV9BRE9QQVBUdW1mNS1SZ1lZWGlJcEJkN1hOVkZ5MjRuTm51a1k0Z0ZUb1k3NHo4Ykt4aU1EU2w2QVlqZjJNRXRBUFBVUzRidHZtcTRIaWEwSldzWDNKVWlZUW1ybTNNb2JlTW1IM0R5R1l4WDFSQWdtNGVPS2hkQm81eXFkMkQzRzI2azRZV1g4S0Z4ODNIX0hLWUM2ajMzSERSaGQyYTZCZFFrS2tjNmk0U2U0YldTSHIzWGVrcHdEbjRHWQ?oc=5"
+---
+
+Rajnath Singh urges NDA cadets to embrace technology for future warfare India Today
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiygFBVV95cUxQcVl2UXVDekxxQndnaktjeHNOMGNBQXFfdXBULXFLZkRUMHQ4S3N3bVdNdno1MzdRWDFEWDlydWpiVHplclRsa3AyNXF5LWZzT0FVdXkxSUFVdVNqazJldW1OV1VIZDNkVWRQZVI2cHozb0ZPR0xBckthYmU5Q0ZvN0oyQ1F2eklfelB1aWJDeGU5SndzQk5XczBMV3ZhTmlEeTZDVnRVZWM0aS0yTXhnM1RDZ3l1RG4wMmVaczFpeXhFNzJkMTl0TmdR0gHPAUFVX3lxTFA5dlB5SjR5cHVOYV9BRE9QQVBUdW1mNS1SZ1lZWGlJcEJkN1hOVkZ5MjRuTm51a1k0Z0ZUb1k3NHo4Ykt4aU1EU2w2QVlqZjJNRXRBUFBVUzRidHZtcTRIaWEwSldzWDNKVWlZUW1ybTNNb2JlTW1IM0R5R1l4WDFSQWdtNGVPS2hkQm81eXFkMkQzRzI2azRZV1g4S0Z4ODNIX0hLWUM2ajMzSERSaGQyYTZCZFFrS2tjNmk0U2U0YldTSHIzWGVrcHdEbjRHWQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rajasthan panchayat elections: Congress wins 257 up-pradhan seats - The Hindu"
+date: 2026-11-29 04:48:00 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZkVNS1VQVHY1WFc2dFZzQzFzWGFac3RBZHdpZ2x6ZWVNbFJWdnA4M3diZm9ndXhaU29KdUIwek5LWDRQdGdrSHRNQUNXdExuNTc1NzlXR1p4NVVNM1lSN0VpandsRXFPVzlwRUpRdzJJeldhbWhzaHBMdjVVaWJ0dTBGRGppRlJvT2hhUnplZ2xkb29SQnZLUXZuLThBazRESFhGcF93ejFob3RiS0dsbXh4OXRNYmVvaEdPMFVhc1htUmlBU3dGNWVucmxkd9IB1AFBVV95cUxQYzFnSDE1WVFtWUM0OXpOZEZQWnhEcHpXcGtMNFF6VDhFeS14akRCVkgtc1VSaXhlVy1VdjlTS0ZVNzBhYndScW0zV0x3Q2o4clFpMFZZRDlDQmxOYUVwTnV5Q0JObXdTeFNMc3phZHJVdUtPc0lPNnNTc0hIU2VZTExBTnVFM1VyRjV6VWN0ejBXWU53SmZDN2hydTFyd0w0R1l2aWVaMllUMDQwb1dDa3ZCV0o5N05MUUlFNnJHYjEwUG12NktrcWd3SlJyVkh4NFNpdQ?oc=5"
+---
+
+Rajasthan panchayat elections: Congress wins 257 up-pradhan seats The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxNZkVNS1VQVHY1WFc2dFZzQzFzWGFac3RBZHdpZ2x6ZWVNbFJWdnA4M3diZm9ndXhaU29KdUIwek5LWDRQdGdrSHRNQUNXdExuNTc1NzlXR1p4NVVNM1lSN0VpandsRXFPVzlwRUpRdzJJeldhbWhzaHBMdjVVaWJ0dTBGRGppRlJvT2hhUnplZ2xkb29SQnZLUXZuLThBazRESFhGcF93ejFob3RiS0dsbXh4OXRNYmVvaEdPMFVhc1htUmlBU3dGNWVucmxkd9IB1AFBVV95cUxQYzFnSDE1WVFtWUM0OXpOZEZQWnhEcHpXcGtMNFF6VDhFeS14akRCVkgtc1VSaXhlVy1VdjlTS0ZVNzBhYndScW0zV0x3Q2o4clFpMFZZRDlDQmxOYUVwTnV5Q0JObXdTeFNMc3phZHJVdUtPc0lPNnNTc0hIU2VZTExBTnVFM1VyRjV6VWN0ejBXWU53SmZDN2hydTFyd0w0R1l2aWVaMllUMDQwb1dDa3ZCV0o5N05MUUlFNnJHYjEwUG12NktrcWd3SlJyVkh4NFNpdQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

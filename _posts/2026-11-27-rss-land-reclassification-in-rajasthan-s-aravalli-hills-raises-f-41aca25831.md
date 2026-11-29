@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Land reclassification in Rajasthan's Aravalli hills raises forest conservation concerns - Down To Earth"
+date: 2026-11-27 16:37:41 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcWJwLWJJR092SkQ0ZUJxZTZQeTFIQ2dNSjVxNlR4TUEwTlBsX1V1dVh2TjlpZGF5SThJblNza1Nabl9xQVRkS2ZaMzBKX2d4RHZIaUU3TlE0ZkxwdlMtNWdaOUs5Y1JKbHo0cEplbnFHc05vOXQ3T2lSMU9lY2RNU185OTI1a0pxVURYQUZPS0ZoWU1jNzl6SnAzS0doWFU4NGpnSk5IQ0d2Tl9lNmhLWVFQaFpPYlliRmtibXlONmN4NzDSAdABQVVfeXFMT2hkRnNWOWp4MjJpT29NR1dSMmZ5dGFCNDBaTTc5NnFDekFEMjV3SWg4RS1CeWFfbXAxRXFuQjhGalpKaE51U3pOVkZyc0JmLTIxXzFqZ2VsWTlPZkVzMXpXaV9zUVRNamloc01RV08xUmxyVnJoNTRiQ3B1V2VmZjhUSEFDY3B2U093bDlkQU5IMGFteWtOYU5oLVRESGh5RldJaFEtOVZlR0xuU1QxQVJ2Skk1SndHX0tGaVpwZ2d6WnFCTHh6QnIwdGxBM29xVw?oc=5"
+---
+
+Land reclassification in Rajasthan's Aravalli hills raises forest conservation concerns Down To Earth
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcWJwLWJJR092SkQ0ZUJxZTZQeTFIQ2dNSjVxNlR4TUEwTlBsX1V1dVh2TjlpZGF5SThJblNza1Nabl9xQVRkS2ZaMzBKX2d4RHZIaUU3TlE0ZkxwdlMtNWdaOUs5Y1JKbHo0cEplbnFHc05vOXQ3T2lSMU9lY2RNU185OTI1a0pxVURYQUZPS0ZoWU1jNzl6SnAzS0doWFU4NGpnSk5IQ0d2Tl9lNmhLWVFQaFpPYlliRmtibXlONmN4NzDSAdABQVVfeXFMT2hkRnNWOWp4MjJpT29NR1dSMmZ5dGFCNDBaTTc5NnFDekFEMjV3SWg4RS1CeWFfbXAxRXFuQjhGalpKaE51U3pOVkZyc0JmLTIxXzFqZ2VsWTlPZkVzMXpXaV9zUVRNamloc01RV08xUmxyVnJoNTRiQ3B1V2VmZjhUSEFDY3B2U093bDlkQU5IMGFteWtOYU5oLVRESGh5RldJaFEtOVZlR0xuU1QxQVJ2Skk1SndHX0tGaVpwZ2d6WnFCTHh6QnIwdGxBM29xVw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

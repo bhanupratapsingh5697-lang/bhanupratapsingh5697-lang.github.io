@@ -5,7 +5,7 @@ date: 2026-11-28 21:13:45 +0530
 category: "India"
 lang: "en"
 author: "Today News Desk (RSS summary)"
-image: "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e411/live/f77a3920-eb41-11f1-afdd-5502a8be8b17.jpg"
+image: "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/a2e8/live/dac3ace0-eaf5-11f1-b268-7b2a2c1eda48.jpg"
 source_name: "BBC Hindi"
 source_url: "https://www.bbc.com/hindi/articles/cr62pl7zn7npo?at_medium=RSS&at_campaign=rss"
 ---
