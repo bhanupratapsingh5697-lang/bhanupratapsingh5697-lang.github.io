@@ -1,0 +1,17 @@
+---
+layout: post
+title: "INDIA bloc’s outreach fails, Stalin says DMK has no option but to support Delimitation Bill - The Hindu"
+date: 2026-11-29 19:31:32 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQblpjZjRPQ0F1a1p6LS1aRlBBSW45aEF3Zmd4RXJDUjNWeVhxS1dFbDI5dDhWUkwzNXE0VDlibjQ3TWlXWkJMeW05MTB6VzMtMXdfamV3QU1rSERaRTJwN3hxc0VUS05hc3liQXhyV1JPYmtXbUxEVW01TWwxUWNPZFR2aENQeU5pbW1HVXR2X3F0Z3BMREZzN3VTcWRITUJya3R6aXpuakcxVTI1ZGo3d1FzR21OeURJaGstS0NhQVdNTmJrazVIb2pBYWVUMHdvbkxod29rSkNMNGt0RXFaRmpOcEFvMkVZcWVqdEtBdFfSAfcBQVVfeXFMT1BXdU1yYzc2bXJNVS1hMTQ3SjZILUY0Z1pHQ1VlYnZUTHhlU1Z4RmpKWTIyRDA1NFNFMW9tRWlvUzZrSnp2eVJka3hOVVJmQXdIcjhaV0k3NjFYbG1rajJtNUIxaGFaS2prcTIzeC1yaVhOTEhKNVA3dTlWaS1FRGI2TllZbGF0M0JQcE82VjY0M0pxTnNsZjU3VE45T3hNMVRWOEx6MzJDX25tek0zUV9HTDE0bUJkRGJ0ZHBBdkFYMXhMRUlDWE9NWXRZVnRHUk1saTZ3RFVtam9XT1lUcE9DNWFreUZxTGdFUWRIeFpyeTd0M1czSQ?oc=5"
+---
+
+INDIA bloc’s outreach fails, Stalin says DMK has no option but to support Delimitation Bill The Hindu Delimitation Bill 2026 Live: Rahul-led INDIA bloc meets Pawar over delimitation debate, Supriya Sule absent India Today ‘The fight is on’: Rahul meets Sharad Pawar at Mumbai hospital over delimitation bill The Times of India
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi8AFBVV95cUxQblpjZjRPQ0F1a1p6LS1aRlBBSW45aEF3Zmd4RXJDUjNWeVhxS1dFbDI5dDhWUkwzNXE0VDlibjQ3TWlXWkJMeW05MTB6VzMtMXdfamV3QU1rSERaRTJwN3hxc0VUS05hc3liQXhyV1JPYmtXbUxEVW01TWwxUWNPZFR2aENQeU5pbW1HVXR2X3F0Z3BMREZzN3VTcWRITUJya3R6aXpuakcxVTI1ZGo3d1FzR21OeURJaGstS0NhQVdNTmJrazVIb2pBYWVUMHdvbkxod29rSkNMNGt0RXFaRmpOcEFvMkVZcWVqdEtBdFfSAfcBQVVfeXFMT1BXdU1yYzc2bXJNVS1hMTQ3SjZILUY0Z1pHQ1VlYnZUTHhlU1Z4RmpKWTIyRDA1NFNFMW9tRWlvUzZrSnp2eVJka3hOVVJmQXdIcjhaV0k3NjFYbG1rajJtNUIxaGFaS2prcTIzeC1yaVhOTEhKNVA3dTlWaS1FRGI2TllZbGF0M0JQcE82VjY0M0pxTnNsZjU3VE45T3hNMVRWOEx6MzJDX25tek0zUV9HTDE0bUJkRGJ0ZHBBdkFYMXhMRUlDWE9NWXRZVnRHUk1saTZ3RFVtam9XT1lUcE9DNWFreUZxTGdFUWRIeFpyeTd0M1czSQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

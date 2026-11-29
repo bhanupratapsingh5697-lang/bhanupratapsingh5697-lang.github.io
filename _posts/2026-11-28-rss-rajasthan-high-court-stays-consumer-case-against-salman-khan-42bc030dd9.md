@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rajasthan High Court Stays Consumer Case Against Salman Khan Over Allegedly Misleading Pan Masala Ad - Live Law"
+date: 2026-11-28 10:35:26 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWGx3MjVHbU9lYUJBc0RaQUNSUTRIZnNUX0VoSUdkNVZralo1RXBTOHRZOTliQnVOQzlURndLeWtrcER3Tzl1eDd4SDFuZ1NRWnpQbWFxWTVJZjhkR2ZaVmRybnVYTkRnQnBQb3lYdnhsQllXZWpWR1Z4eHRXNmcyVi0tRExjQUNmLWczR3prSWZVdGdkZlVMdHJaUEFna19IalYwRkI0RzRPajhXYjY2RHJ0WkVKSk9hbHJEQ05Sa1hoM3NySEtBMDlwUTdOQ2hGV2NB0gHYAUFVX3lxTE1IeE9xdTBZMzdoaDZHRnBRcTMweS11S1pYdXFxUm5DVjZWN2NFdFdDREdhOG9adGl0MGRoNE5mU3dtZmRkeGEwc0NmbXg5SWV2YTdQUHROaEZfRWZzeGJkd1AzbUNSX1Vta1VqXzdRdDByVlZsa3NzTzEtQkNfTVh0bzZOWHVuSlFscjdTYnhyckZ6Y3lLeHlzODlqVHp0UHZxVTVlVFZpRlNxTTViSllkNmRTQXZpNFJiMXY4RXVHX08zM0xIWk0xVDJpZUM3eDE5SkliWmRTMQ?oc=5"
+---
+
+Rajasthan High Court Stays Consumer Case Against Salman Khan Over Allegedly Misleading Pan Masala Ad Live Law
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWGx3MjVHbU9lYUJBc0RaQUNSUTRIZnNUX0VoSUdkNVZralo1RXBTOHRZOTliQnVOQzlURndLeWtrcER3Tzl1eDd4SDFuZ1NRWnpQbWFxWTVJZjhkR2ZaVmRybnVYTkRnQnBQb3lYdnhsQllXZWpWR1Z4eHRXNmcyVi0tRExjQUNmLWczR3prSWZVdGdkZlVMdHJaUEFna19IalYwRkI0RzRPajhXYjY2RHJ0WkVKSk9hbHJEQ05Sa1hoM3NySEtBMDlwUTdOQ2hGV2NB0gHYAUFVX3lxTE1IeE9xdTBZMzdoaDZHRnBRcTMweS11S1pYdXFxUm5DVjZWN2NFdFdDREdhOG9adGl0MGRoNE5mU3dtZmRkeGEwc0NmbXg5SWV2YTdQUHROaEZfRWZzeGJkd1AzbUNSX1Vta1VqXzdRdDByVlZsa3NzTzEtQkNfTVh0bzZOWHVuSlFscjdTYnhyckZ6Y3lLeHlzODlqVHp0UHZxVTVlVFZpRlNxTTViSllkNmRTQXZpNFJiMXY4RXVHX08zM0xIWk0xVDJpZUM3eDE5SkliWmRTMQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

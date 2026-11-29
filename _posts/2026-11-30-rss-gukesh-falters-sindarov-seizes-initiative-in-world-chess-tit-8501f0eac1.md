@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Gukesh Falters, Sindarov Seizes Initiative In World Chess Title Fight - Rediff.com"
+date: 2026-11-30 00:08:03 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVzdmWTZTTHNXSWdxN1F6M2M3SWt3NFBFZkFLbWNRcmk2a0V0M2twamZ2WnVET3ZPR3I3LXBadGRkUWF2THN4ck1xM251XzRCRm5Vc2libVI0OEVubjNmU2EyMjUwZFFqMUxjc1hDR25IeWVoaUt1eFJSdktJb0xaRWo0dFl6UFNKUnQzTUlwYTVfR1RubW5yYzNBSS16UVZNekpjLXA5Y9IBqgFBVV95cUxPSkFERWVrclgxNTBna29taG15M2UxZ0YyTDFFSEk3VFp5YXl3cVhhUjdGcnVRakJsUFdENktaOURIbUpLWlVUZkhoZmJyeW1sY2l0Y0gwemhOTjhfY3ZMWFRPczdyc1Q5b2ZUOE9OQnhGODBqWFZ2T01VcFFFMHJYUlRuSU1jVlVlOXlGU1E2bWRXVnZ4cjJ6MzJnV09za21FdXhEYWRRak5vQQ?oc=5"
+---
+
+Gukesh Falters, Sindarov Seizes Initiative In World Chess Title Fight Rediff.com
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMipwFBVV95cUxPVzdmWTZTTHNXSWdxN1F6M2M3SWt3NFBFZkFLbWNRcmk2a0V0M2twamZ2WnVET3ZPR3I3LXBadGRkUWF2THN4ck1xM251XzRCRm5Vc2libVI0OEVubjNmU2EyMjUwZFFqMUxjc1hDR25IeWVoaUt1eFJSdktJb0xaRWo0dFl6UFNKUnQzTUlwYTVfR1RubW5yYzNBSS16UVZNekpjLXA5Y9IBqgFBVV95cUxPSkFERWVrclgxNTBna29taG15M2UxZ0YyTDFFSEk3VFp5YXl3cVhhUjdGcnVRakJsUFdENktaOURIbUpLWlVUZkhoZmJyeW1sY2l0Y0gwemhOTjhfY3ZMWFRPczdyc1Q5b2ZUOE9OQnhGODBqWFZ2T01VcFFFMHJYUlRuSU1jVlVlOXlGU1E2bWRXVnZ4cjJ6MzJnV09za21FdXhEYWRRak5vQQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

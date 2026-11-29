@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rajasthan CM flags off Pink City Half Marathon, highlights fitness and healthy lifestyle - ThePrint"
+date: 2026-11-29 14:15:58 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOV9tSGE3LUQ2bkV6Ym81eDY2MnJzVkJHMExENEpXOFctOVNzWnFSMzA2ck5HMGx1N0VlM1BZb2VzQXV3Tl9HaUJ0TngwbXV5YlotYzduQVZDTmlHWUNZSjRnTFdzUDR3UVAxNmlUQ1lpdEhOU25aSEZaTHhXSFFVdl9rTGgtNjU2NDJYRjc0MGl2eUt3R2dQTHBRQ0ExVjlFUnlXMmgwNzZJMWVodTEzRXlyb1NwX3hxb29jME5YZ9IBxAFBVV95cUxNUTl1ckprZlE1Zm1tcDlZN2YyeUJ3T2lPTjBPSGt1TFZFUk54c21zRFhlckNma09MbXI0dl9Rb3VRbzgtYjRTbDdUTFdqQkQtejVIZUtzQVFXTXRON2NnRFhVbjNEd2h0eWlCZjVCZEp2MXhLYjQxZkpwbHc3alUyN25YUjI1aV9XMUlNV3pwYmxtbDhoRUVPbnMwYktoUWdZeV9IOFV3YlMwYkt2WTh0NFlhUVlyQXViUDM0ZkZFNXNPS1l6?oc=5"
+---
+
+Rajasthan CM flags off Pink City Half Marathon, highlights fitness and healthy lifestyle ThePrint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMivwFBVV95cUxQOV9tSGE3LUQ2bkV6Ym81eDY2MnJzVkJHMExENEpXOFctOVNzWnFSMzA2ck5HMGx1N0VlM1BZb2VzQXV3Tl9HaUJ0TngwbXV5YlotYzduQVZDTmlHWUNZSjRnTFdzUDR3UVAxNmlUQ1lpdEhOU25aSEZaTHhXSFFVdl9rTGgtNjU2NDJYRjc0MGl2eUt3R2dQTHBRQ0ExVjlFUnlXMmgwNzZJMWVodTEzRXlyb1NwX3hxb29jME5YZ9IBxAFBVV95cUxNUTl1ckprZlE1Zm1tcDlZN2YyeUJ3T2lPTjBPSGt1TFZFUk54c21zRFhlckNma09MbXI0dl9Rb3VRbzgtYjRTbDdUTFdqQkQtejVIZUtzQVFXTXRON2NnRFhVbjNEd2h0eWlCZjVCZEp2MXhLYjQxZkpwbHc3alUyN25YUjI1aV9XMUlNV3pwYmxtbDhoRUVPbnMwYktoUWdZeV9IOFV3YlMwYkt2WTh0NFlhUVlyQXViUDM0ZkZFNXNPS1l6?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

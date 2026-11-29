@@ -1,0 +1,17 @@
+---
+layout: post
+title: "CeNS and IIT Delhi develop cost effective white-lighting technologies for LEDs - The Hindu"
+date: 2026-11-29 20:38:31 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMizAFBVV95cUxNTEN1eEdEUUtpVW5XUGJJTVRja2xMZ3pyejhiRUJOaU9BZkhuMDhYbVo5R3FjLWxXX3lVRGYwa1NRZ0NBWFlIQmhVNFRyaE5SVlFhQ3dfVWNoYWVGOGtqNWlLN1Y1eEt4YUFlMkdkYjQwLXdsaVQ1WkNveHVMSkRBV2FfMDY0TFpJek1tcVdxazlOM3J5ZUxmVURjWjJvUXlaQVJMeG9BUnptd1d6S01QdnhXWm11ZWl3ZmdyY0F6bWlvVV9VMlM0MVN0R3bSAdMBQVVfeXFMTXpTRWd6V3UzTDZBY0JzSEJ0NFc5RS1DUkNCcGU4bVo1NUM2eHRTeFlpd1RxTVdIMGlIdzVYdFczd3JDYVJ6bFJqbWFfXzJaUHFyTUtlY29sTEJKS1UwZTAtc1RVWW02OFU0X256aXJfRmNNdzJ6TE5vbE5BdHZUZlFVNlBEX3pEU0dvWjU3VFJaYmdPa2QzOGdVV0xoWi1TanJ2RkRNNVpxcUxCcHRrSjlWVzlqaE5ucWRHVlh1V2pCc3U0b1VVVzk3TmF2aEtJanBXTQ?oc=5"
+---
+
+CeNS and IIT Delhi develop cost effective white-lighting technologies for LEDs The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMizAFBVV95cUxNTEN1eEdEUUtpVW5XUGJJTVRja2xMZ3pyejhiRUJOaU9BZkhuMDhYbVo5R3FjLWxXX3lVRGYwa1NRZ0NBWFlIQmhVNFRyaE5SVlFhQ3dfVWNoYWVGOGtqNWlLN1Y1eEt4YUFlMkdkYjQwLXdsaVQ1WkNveHVMSkRBV2FfMDY0TFpJek1tcVdxazlOM3J5ZUxmVURjWjJvUXlaQVJMeG9BUnptd1d6S01QdnhXWm11ZWl3ZmdyY0F6bWlvVV9VMlM0MVN0R3bSAdMBQVVfeXFMTXpTRWd6V3UzTDZBY0JzSEJ0NFc5RS1DUkNCcGU4bVo1NUM2eHRTeFlpd1RxTVdIMGlIdzVYdFczd3JDYVJ6bFJqbWFfXzJaUHFyTUtlY29sTEJKS1UwZTAtc1RVWW02OFU0X256aXJfRmNNdzJ6TE5vbE5BdHZUZlFVNlBEX3pEU0dvWjU3VFJaYmdPa2QzOGdVV0xoWi1TanJ2RkRNNVpxcUxCcHRrSjlWVzlqaE5ucWRHVlh1V2pCc3U0b1VVVzk3TmF2aEtJanBXTQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

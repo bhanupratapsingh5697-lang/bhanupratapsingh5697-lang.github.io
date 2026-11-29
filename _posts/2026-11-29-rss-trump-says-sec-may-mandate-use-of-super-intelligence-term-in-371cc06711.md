@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Trump says SEC may mandate use of ‘super intelligence’ term in bid to rebrand AI technology - ThePrint"
+date: 2026-11-29 13:13:38 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSlNyeGNrdWx0cG9FNXlLUkNycWJXODBTTF92M2wwZ01vUkJvZEZTSlVWaDFwbnBBdDZVYjZxVlVncXpxVnV5VmNhRmFtVTR0UnpaN1JVX08zQXFNSEx2ZGYzR1dvd18tN3ZTU2VJRDg1dTFjd0hjc0hCbjlPd0JxRFJuZG1yTTU4TkpzUUFiUmVQSm5oeEQ3RGlhSUlnbkV6NlZaNjdHRVhvSW5qRUZYLW9FSDl4ODd0ZnFBOTFyZ3ZqZ9IBxwFBVV95cUxNWXNhVzk1aEJRWVF1bkl6WVc3SXI4M1BTY1ExUjRhcHNsVE1OT1ZGc1ZsekxvY0VmS20xaFc0cW43anZfNDZNbHBIXzVmd2pRTGw5U2prbGtwNmk0MDRJWlVvZ0s3cWVMSGFtUW1YdHpOWVBQOTVpejUxd1p1cm5ySnZKTy1FSHVWd2c4ZG0xWDhqNW82U0EtN25IcGwtZGJuTXVEVl85Z2JYZkYzZlRsa0xDdFpJcXhjLU9jMzNkd3F4S2lPNFJV?oc=5"
+---
+
+Trump says SEC may mandate use of ‘super intelligence’ term in bid to rebrand AI technology ThePrint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSlNyeGNrdWx0cG9FNXlLUkNycWJXODBTTF92M2wwZ01vUkJvZEZTSlVWaDFwbnBBdDZVYjZxVlVncXpxVnV5VmNhRmFtVTR0UnpaN1JVX08zQXFNSEx2ZGYzR1dvd18tN3ZTU2VJRDg1dTFjd0hjc0hCbjlPd0JxRFJuZG1yTTU4TkpzUUFiUmVQSm5oeEQ3RGlhSUlnbkV6NlZaNjdHRVhvSW5qRUZYLW9FSDl4ODd0ZnFBOTFyZ3ZqZ9IBxwFBVV95cUxNWXNhVzk1aEJRWVF1bkl6WVc3SXI4M1BTY1ExUjRhcHNsVE1OT1ZGc1ZsekxvY0VmS20xaFc0cW43anZfNDZNbHBIXzVmd2pRTGw5U2prbGtwNmk0MDRJWlVvZ0s3cWVMSGFtUW1YdHpOWVBQOTVpejUxd1p1cm5ySnZKTy1FSHVWd2c4ZG0xWDhqNW82U0EtN25IcGwtZGJuTXVEVl85Z2JYZkYzZlRsa0xDdFpJcXhjLU9jMzNkd3F4S2lPNFJV?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

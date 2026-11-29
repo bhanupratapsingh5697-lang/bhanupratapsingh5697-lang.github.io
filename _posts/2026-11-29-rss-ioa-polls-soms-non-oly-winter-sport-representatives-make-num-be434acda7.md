@@ -1,0 +1,17 @@
+---
+layout: post
+title: "IOA polls: SOMs, non-Oly & winter sport representatives make numbers; Gagan favoured as president - The New Indian Express"
+date: 2026-11-29 21:33:04 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPczZwaGo3M2hvcGRyMC1OUWNTSTdwNlc0T2syZnFPTXBiZkQ5R2lHM29sTTRhZnFGdzZHeWhpbGJjc0hSN1BJRzRBVUQwTGpEMlJHckJROHIwRVBPRGJMa1hDSlg5dGNfSmd5UDNudUNsWU1nYkMtTGJsVjRvR0Rtb3pON25nRm80X0hsTzBhRWpMVzZybG9KaWJVQ2JVQWtGVmlTeUkxcGRpdW9FeXF6c2tCZVMwR0U5VGZRSC1VS1V6TkowV20yVHBlSTEzUUhfejJzcGZObHBsTEXSAegBQVVfeXFMTW1JcW5wcDEwVV96a2RPeV96a21kR1h1RllzenNTRVZCNGotUURfR3J2MXhfZi1UTjZ3a2FCYWJsbHBxSGppMDduWUFKUzVROWEtTmNnLUNLZXRrVWNfazB2NWdUcy00QjdCLVNkaWZKTVlqaEJOclBzaFgzYkRDbGk1YW5KcHQ0aHFHLVZVeEpZVFdKYmNzRWtsbzFsWklSUi1jOGdXNnM1ZW5aV2JxYUItVlBoZWlZVDB3bHdaZXRFVXdRWWl1QUhxVENrZE1lVFEzTExoRzJfVWpIZkVqYVh3X3JSRm92dA?oc=5"
+---
+
+IOA polls: SOMs, non-Oly & winter sport representatives make numbers; Gagan favoured as president The New Indian Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPczZwaGo3M2hvcGRyMC1OUWNTSTdwNlc0T2syZnFPTXBiZkQ5R2lHM29sTTRhZnFGdzZHeWhpbGJjc0hSN1BJRzRBVUQwTGpEMlJHckJROHIwRVBPRGJMa1hDSlg5dGNfSmd5UDNudUNsWU1nYkMtTGJsVjRvR0Rtb3pON25nRm80X0hsTzBhRWpMVzZybG9KaWJVQ2JVQWtGVmlTeUkxcGRpdW9FeXF6c2tCZVMwR0U5VGZRSC1VS1V6TkowV20yVHBlSTEzUUhfejJzcGZObHBsTEXSAegBQVVfeXFMTW1JcW5wcDEwVV96a2RPeV96a21kR1h1RllzenNTRVZCNGotUURfR3J2MXhfZi1UTjZ3a2FCYWJsbHBxSGppMDduWUFKUzVROWEtTmNnLUNLZXRrVWNfazB2NWdUcy00QjdCLVNkaWZKTVlqaEJOclBzaFgzYkRDbGk1YW5KcHQ0aHFHLVZVeEpZVFdKYmNzRWtsbzFsWklSUi1jOGdXNnM1ZW5aV2JxYUItVlBoZWlZVDB3bHdaZXRFVXdRWWl1QUhxVENrZE1lVFEzTExoRzJfVWpIZkVqYVh3X3JSRm92dA?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
