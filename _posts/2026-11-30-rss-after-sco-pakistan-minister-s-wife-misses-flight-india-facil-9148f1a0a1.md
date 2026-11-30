@@ -1,0 +1,17 @@
+---
+layout: post
+title: "After SCO, Pakistan minister’s wife misses flight; India facilitates return via Attari - The Indian Express"
+date: 2026-11-30 05:30:02 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUlZxT0V3RWpCampxS090ZnVVSkNXRTdWYm9UX1l4UGFleFJUUFlRc3NpUUY0dTRwV0hqMlgwb0ZzN3puZ09mdnpVQlFZWXdFQTgtNHpBMVZEMmMta21jbXVrMUtzTkl0YXJPSGxfTjRxUFlfMG9DWUdMbG10OVpQcjB2WmV5Ylh2X0p6Zk1fUHdtX0VwREtWRENPeWs5dVdXSGZZQ0NXNW91MkVsQkdyTUhvQdIBugFBVV95cUxPZC1KSE00bUlKTk9icUFDRFU5M21idF9WU2dzb1pYZGJDNTBGaTJIWWo2R0lzTXhldmpNSFZLYzBZUmdKZDVsZDRlX0RlWjFhUVRtSlIzNFhMb3hZZlZ3YmljQVZUeDQ4Z0RlSUtzYkotbFFYalRUX24wT0VVOGtHZTFBNU1Nb2Y5SE0tcGZKUEM4aG9TQ0NuNDcwQ3ppb2pmTFVkU3E1RmdueDk4R0JvbDRBTk5LNVhSX2c?oc=5"
+---
+
+After SCO, Pakistan minister’s wife misses flight; India facilitates return via Attari The Indian Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxPUlZxT0V3RWpCampxS090ZnVVSkNXRTdWYm9UX1l4UGFleFJUUFlRc3NpUUY0dTRwV0hqMlgwb0ZzN3puZ09mdnpVQlFZWXdFQTgtNHpBMVZEMmMta21jbXVrMUtzTkl0YXJPSGxfTjRxUFlfMG9DWUdMbG10OVpQcjB2WmV5Ylh2X0p6Zk1fUHdtX0VwREtWRENPeWs5dVdXSGZZQ0NXNW91MkVsQkdyTUhvQdIBugFBVV95cUxPZC1KSE00bUlKTk9icUFDRFU5M21idF9WU2dzb1pYZGJDNTBGaTJIWWo2R0lzTXhldmpNSFZLYzBZUmdKZDVsZDRlX0RlWjFhUVRtSlIzNFhMb3hZZlZ3YmljQVZUeDQ4Z0RlSUtzYkotbFFYalRUX24wT0VVOGtHZTFBNU1Nb2Y5SE0tcGZKUEM4aG9TQ0NuNDcwQ3ppb2pmTFVkU3E1RmdueDk4R0JvbDRBTk5LNVhSX2c?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

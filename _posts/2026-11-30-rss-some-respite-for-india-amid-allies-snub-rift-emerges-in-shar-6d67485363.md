@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Some Respite For INDIA Amid Allies' Snub, Rift Emerges In Sharad Pawar Camp - NDTV"
+date: 2026-11-30 11:26:36 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOWHlxeUZVVEt2SmVsa2E0dXhYM3RFZ1NUS3VuaUVqWExzNXBib0JhQXc0UzNHVUNlQWxYZjliaDNZbUtFdlg0eTFDYURBX0dOYzBMM2ZldnM3anQ0OThsWWNPMlFqYTlfWFNuNWNMZlpmMUVmMTctNjByYzNyOEtQM3VEaXJLUTN4NlJkQjN6blRtRU9HRlVVcmpXSHZpclZrdHZvQlBJWm1CU1I1UV9wRlVXU2w5ZjJ5UWVBaFFTTnRhTmRZZGkxazdjblMyOUVheDVaa0EzLVRyNkN0UUJCZnkzZ2RDOHFidVRKNVlhdmdoN1RxaWFLTUNXTdIBgwJBVV95cUxPd0cyTllXY2F4MHlfU2tWQmNIQTJtOUtoR0EtcHM5OXQtZUpuS0JDMnR0V3kxUzc4d3ZCRzVzT19GUm5pZVFLSWRBaHMxMFRIakpxZDBXVW56WjB4ZkwzOWNFNnN6VDYtLTVpWXhOWG43WFh5cmE2bUlCbU9tY0UtaWZkZ0NzNUd0eF9zc29vMHM3OGprVm9iMTRmM1g4SjE3d3NsdTh1dV9QTE5iVi1qbGVmSXdsdXAwUlJvb202cmtIZ0dKcDMyeWItbVlHVU5HcnFhSGtNWEUxWlNqVGk5M29TcW5XSnhHU3ZoN1lWeldpa0JnY0pzUzFaQ2pZVE94SGZz?oc=5"
+---
+
+Some Respite For INDIA Amid Allies' Snub, Rift Emerges In Sharad Pawar Camp NDTV Not a done deal yet? Fresh twist over NCP (SP)'s support for delimitation Bill The Times of India INDIA bloc’s outreach fails to convince Stalin, Pawar against delimitation Bills The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi-wFBVV95cUxOWHlxeUZVVEt2SmVsa2E0dXhYM3RFZ1NUS3VuaUVqWExzNXBib0JhQXc0UzNHVUNlQWxYZjliaDNZbUtFdlg0eTFDYURBX0dOYzBMM2ZldnM3anQ0OThsWWNPMlFqYTlfWFNuNWNMZlpmMUVmMTctNjByYzNyOEtQM3VEaXJLUTN4NlJkQjN6blRtRU9HRlVVcmpXSHZpclZrdHZvQlBJWm1CU1I1UV9wRlVXU2w5ZjJ5UWVBaFFTTnRhTmRZZGkxazdjblMyOUVheDVaa0EzLVRyNkN0UUJCZnkzZ2RDOHFidVRKNVlhdmdoN1RxaWFLTUNXTdIBgwJBVV95cUxPd0cyTllXY2F4MHlfU2tWQmNIQTJtOUtoR0EtcHM5OXQtZUpuS0JDMnR0V3kxUzc4d3ZCRzVzT19GUm5pZVFLSWRBaHMxMFRIakpxZDBXVW56WjB4ZkwzOWNFNnN6VDYtLTVpWXhOWG43WFh5cmE2bUlCbU9tY0UtaWZkZ0NzNUd0eF9zc29vMHM3OGprVm9iMTRmM1g4SjE3d3NsdTh1dV9QTE5iVi1qbGVmSXdsdXAwUlJvb202cmtIZ0dKcDMyeWItbVlHVU5HcnFhSGtNWEUxWlNqVGk5M29TcW5XSnhHU3ZoN1lWeldpa0JnY0pzUzFaQ2pZVE94SGZz?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
