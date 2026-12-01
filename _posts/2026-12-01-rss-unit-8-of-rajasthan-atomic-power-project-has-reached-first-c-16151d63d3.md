@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Unit-8 of Rajasthan Atomic Power Project has reached first criticality: PM Modi - The Hindu"
+date: 2026-12-01 00:20:19 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcmZtbGVpOUhLdnVCeGNBVHNkVFdINVlvQW1CcjlWTDdzMDFYSXRDLXJ5eWV3OWFTWkNtWDVLRDU1ejQzY0I2ZXRkTzU0TnlBT1BoM0FnZFV2akQybXpET1hmN2gzb2s3NVdWNWhTcXJ4ejVnWmRIeDdPaUdBX0dTYnRwYzJ3X3lLRkplQi1udnljcGxXaXZjUEZqZWJZbHJqM09CRGQ5TFJYVEhkQWFIV3ZRSDREdllNZnZhSjI5ak8tWXFLb0tmU3hHTmRzdHpOUmdr0gHaAUFVX3lxTE83azhUblZtcVF0X3BLdlVYblc1ejFBcW1XSmVvX3puVXZINGlNWktmWUhLRXpCbnBxeFF2OXZfTUs1TEhnaUcyTkRJdmozWHpDRG5XeFowSFZzdkY1S2tXdnlGQUxhS2ZPQnhUN3F1UUZvcjFuSUtheENzY3B3OTE4YlVsTUxVOExidkk2SDM5ZzBTbFprVWJabUhVVW1KRmRNUG1aZGxUNkJaY0lIbkRpaVZWLW9mb1lTWVJaVGNJQWYtOGlvSExXdHBPMlNhdXBmellnenl2bDBB?oc=5"
+---
+
+Unit-8 of Rajasthan Atomic Power Project has reached first criticality: PM Modi The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcmZtbGVpOUhLdnVCeGNBVHNkVFdINVlvQW1CcjlWTDdzMDFYSXRDLXJ5eWV3OWFTWkNtWDVLRDU1ejQzY0I2ZXRkTzU0TnlBT1BoM0FnZFV2akQybXpET1hmN2gzb2s3NVdWNWhTcXJ4ejVnWmRIeDdPaUdBX0dTYnRwYzJ3X3lLRkplQi1udnljcGxXaXZjUEZqZWJZbHJqM09CRGQ5TFJYVEhkQWFIV3ZRSDREdllNZnZhSjI5ak8tWXFLb0tmU3hHTmRzdHpOUmdr0gHaAUFVX3lxTE83azhUblZtcVF0X3BLdlVYblc1ejFBcW1XSmVvX3puVXZINGlNWktmWUhLRXpCbnBxeFF2OXZfTUs1TEhnaUcyTkRJdmozWHpDRG5XeFowSFZzdkY1S2tXdnlGQUxhS2ZPQnhUN3F1UUZvcjFuSUtheENzY3B3OTE4YlVsTUxVOExidkk2SDM5ZzBTbFprVWJabUhVVW1KRmRNUG1aZGxUNkJaY0lIbkRpaVZWLW9mb1lTWVJaVGNJQWYtOGlvSExXdHBPMlNhdXBmellnenl2bDBB?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

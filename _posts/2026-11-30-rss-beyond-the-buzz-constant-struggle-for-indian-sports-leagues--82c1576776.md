@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Beyond the buzz, constant struggle for Indian sports leagues | Hindustan Times - Hindustan Times"
+date: 2026-11-30 21:28:30 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNzI3RkxLZ05MXy1qMlZuaWNHX25Zek00YV8xemdwcFRzRlZMeTE1SVN3c1RHSmtxQ0IzODJkMWxXZ05XMWZUQUpUb3JqS0o1YTBDcGxONGZncWpvd2ZFb3lic3kyeElya1FIWjhmclFZUTZhMjUzclVKcGs5OVV1aUU0U25aaXlXWnhHd0dfeXNiWXkwd2RYTFZ6OXJEZEh2djVaQUx5a0hQUG51MXBUcVZucFV0MW1BNnRYNEhFT3psdlHSAcgBQVVfeXFMT0lJVllUS1k3M0lEb1UzdG9hQXFDS0pmanZVY3kwWkpBMENGbnpoaWRzWW0xbUpjcWRxUnU5d1BORlRuWEx2aFUzbHh4OXFoUjFXazRZWjh6UXJyd0ZzS2Y5Um9LWU5DZlpFU2k0a0o4WFY2RHBYNFhpR2JVU1FHZWQ1a1h1QmJaa0NPZ2pEX242Tk45ZGNta1JjWGxZOEs3Sl9ydXc2bEtURTVRZjl3NzdmaHBIQXZYVTlmRXk5c2l3cGVuQ2FMSk0?oc=5"
+---
+
+Beyond the buzz, constant struggle for Indian sports leagues | Hindustan Times Hindustan Times
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNzI3RkxLZ05MXy1qMlZuaWNHX25Zek00YV8xemdwcFRzRlZMeTE1SVN3c1RHSmtxQ0IzODJkMWxXZ05XMWZUQUpUb3JqS0o1YTBDcGxONGZncWpvd2ZFb3lic3kyeElya1FIWjhmclFZUTZhMjUzclVKcGs5OVV1aUU0U25aaXlXWnhHd0dfeXNiWXkwd2RYTFZ6OXJEZEh2djVaQUx5a0hQUG51MXBUcVZucFV0MW1BNnRYNEhFT3psdlHSAcgBQVVfeXFMT0lJVllUS1k3M0lEb1UzdG9hQXFDS0pmanZVY3kwWkpBMENGbnpoaWRzWW0xbUpjcWRxUnU5d1BORlRuWEx2aFUzbHh4OXFoUjFXazRZWjh6UXJyd0ZzS2Y5Um9LWU5DZlpFU2k0a0o4WFY2RHBYNFhpR2JVU1FHZWQ1a1h1QmJaa0NPZ2pEX242Tk45ZGNta1JjWGxZOEs3Sl9ydXc2bEtURTVRZjl3NzdmaHBIQXZYVTlmRXk5c2l3cGVuQ2FMSk0?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

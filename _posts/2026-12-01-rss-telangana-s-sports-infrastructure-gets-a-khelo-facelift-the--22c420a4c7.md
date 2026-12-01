@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Telangana’s sports infrastructure gets a Khelo facelift - The New Indian Express"
+date: 2026-12-01 07:17:03 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbGRXcTBhbkJ0TmY5UlR3ZUl3dWZMc0hCdlpGX1gwX3JrQ0xyazNSMjRpUDJkd1RBeHhDUW5TdTh2ek8zdUtnVTRjYVNLSjh6SlVIa3Rkd29Ob3M1N0pDcGVlLWpVenUybkd2ejhiV2pXdEQwU2ZQSWhmMkhMd2VEQ0d6UG4tSklvTWsxTTR0b1VuQzFhQm1iVmhJSWtDVXg4MjFpNlJHQ0dXMEFPc1MwNG9nYVZ4cmfSAcQBQVVfeXFMUHlrQzAwbk8tX0RjR1VOU1pBd1BibkkzU3VjTUNBRld5N3ZkYWpBNWRITXlKRnVraktYNDJrLWRsaUJMbzYzYmdyQm53VjkwWjFUaDlsekZfN0VPa1I0amlmOUxsN3J4eDFTWDlVblhYcEVDaE1aTHJlT3cxT1BmNkZyeXJjYzNqUjRxOTBEc1NHOEFBcktFdVpndWw0RFdRX0Jwa3lkV2FudkNHc0I3Ri1ILWp5d3hUR1dxT0NLRXhIS0tETA?oc=5"
+---
+
+Telangana’s sports infrastructure gets a Khelo facelift The New Indian Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMitwFBVV95cUxPbGRXcTBhbkJ0TmY5UlR3ZUl3dWZMc0hCdlpGX1gwX3JrQ0xyazNSMjRpUDJkd1RBeHhDUW5TdTh2ek8zdUtnVTRjYVNLSjh6SlVIa3Rkd29Ob3M1N0pDcGVlLWpVenUybkd2ejhiV2pXdEQwU2ZQSWhmMkhMd2VEQ0d6UG4tSklvTWsxTTR0b1VuQzFhQm1iVmhJSWtDVXg4MjFpNlJHQ0dXMEFPc1MwNG9nYVZ4cmfSAcQBQVVfeXFMUHlrQzAwbk8tX0RjR1VOU1pBd1BibkkzU3VjTUNBRld5N3ZkYWpBNWRITXlKRnVraktYNDJrLWRsaUJMbzYzYmdyQm53VjkwWjFUaDlsekZfN0VPa1I0amlmOUxsN3J4eDFTWDlVblhYcEVDaE1aTHJlT3cxT1BmNkZyeXJjYzNqUjRxOTBEc1NHOEFBcktFdVpndWw0RFdRX0Jwa3lkV2FudkNHc0I3Ri1ILWp5d3hUR1dxT0NLRXhIS0tETA?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

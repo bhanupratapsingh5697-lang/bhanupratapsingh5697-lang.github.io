@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Justice on the line: on cyberstalking, technology-driven crimes of revenge - The Hindu"
+date: 2026-12-01 00:20:00 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNS1JqY2k4dUVwQzdBMzEwWjc3N0N4ZUVTMTVUWWx6WE9Sdy1LMmJPeG9nS2UxMF9MY3lCZmx2ZXVqWmtGWEdsNk52S0tFSHdPMWJ5dGFPWDItLVpZbTFoeUNHVl9wTDVheDNBQjVLUndlZTZRSDYxQ0piQWFzdHBaOGI2SHR2MG9sQVg4VzBfQnN3REFQY3ZxVlA4R2pkcFRZS0hTTk95aFZDZjltaE1qWk82cmt5WnVUSkpidmlUWFdJSmdYaTVzamhyOHFyZGV20gHXAUFVX3lxTE04NUVWVERPbjdXZVJnYmUxNkM5WkVsTzhJN2J6MlBuc18zUnJ1N1VHV05qeC1JRm9CWThISkM4Um52dEZWeXR2Q3F2UEhFU3Z6RjhVbkU1MVNReXJhRjhLVXlWT0lJU2wzOFk3cEtiT21wRWcwYmJROEVKNlFSVnhadVo0Ukh2QWt3S280S1VKR3pES1Nod29qeDFsR3JlRXI1cFV4QURGX3RGcmQ4OTF3YjFwcnBjMjN1Z3h2SndsMUgzb0pYLUltbGhUMk04UUZCRzRyWUpZ?oc=5"
+---
+
+Justice on the line: on cyberstalking, technology-driven crimes of revenge The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi0AFBVV95cUxNS1JqY2k4dUVwQzdBMzEwWjc3N0N4ZUVTMTVUWWx6WE9Sdy1LMmJPeG9nS2UxMF9MY3lCZmx2ZXVqWmtGWEdsNk52S0tFSHdPMWJ5dGFPWDItLVpZbTFoeUNHVl9wTDVheDNBQjVLUndlZTZRSDYxQ0piQWFzdHBaOGI2SHR2MG9sQVg4VzBfQnN3REFQY3ZxVlA4R2pkcFRZS0hTTk95aFZDZjltaE1qWk82cmt5WnVUSkpidmlUWFdJSmdYaTVzamhyOHFyZGV20gHXAUFVX3lxTE04NUVWVERPbjdXZVJnYmUxNkM5WkVsTzhJN2J6MlBuc18zUnJ1N1VHV05qeC1JRm9CWThISkM4Um52dEZWeXR2Q3F2UEhFU3Z6RjhVbkU1MVNReXJhRjhLVXlWT0lJU2wzOFk3cEtiT21wRWcwYmJROEVKNlFSVnhadVo0Ukh2QWt3S280S1VKR3pES1Nod29qeDFsR3JlRXI1cFV4QURGX3RGcmQ4OTF3YjFwcnBjMjN1Z3h2SndsMUgzb0pYLUltbGhUMk04UUZCRzRyWUpZ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
