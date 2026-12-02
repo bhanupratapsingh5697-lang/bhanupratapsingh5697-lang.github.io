@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Sports Ministry Re-Affirms Yogasana Bharat As National Sports Federation - Rediff.com"
+date: 2026-12-01 19:03:12 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPODRlUzhUTUJCcG55VzBiUkJLdGphVGlDUDh2MkxmRVlFUHN0R29zeE1DSVg3ME1Felk3M0t1TzFVVFVYb29Xb0dfdEc2NkNWdWJtTUl4ajR2VU9Yd2w5eUZfdzA2bml2Z1YxX25KLU85VFVMYmtydXlnaGh4cUdMY3FfdEM5aWRUM2xnVmVzcHNZSVg0ekkzWk1HanIyemNfb1VXMFYtMlXSAasBQVVfeXFMUEI5Q1pxNVpvbk1HcXJJMndSdHdxdzdLUFNnUG1GZ295Nm1VaDVUeVpGdWQwS0xXQ0NZUzZUUC0zMWY5MXZ3eWliVnBkZHdPRUtKdlJqTU0yRUZGTVZtMTJlcFljeXVOaGtYUnRoZXI0RDlPb0ZFaWxYWHZneFYzZU54bnpFd0lJeERsNTFmVG1HOFdnaE93b0RubmdtZjhHRjlrUmlvaU5vM25n?oc=5"
+---
+
+Sports Ministry Re-Affirms Yogasana Bharat As National Sports Federation Rediff.com
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPODRlUzhUTUJCcG55VzBiUkJLdGphVGlDUDh2MkxmRVlFUHN0R29zeE1DSVg3ME1Felk3M0t1TzFVVFVYb29Xb0dfdEc2NkNWdWJtTUl4ajR2VU9Yd2w5eUZfdzA2bml2Z1YxX25KLU85VFVMYmtydXlnaGh4cUdMY3FfdEM5aWRUM2xnVmVzcHNZSVg0ekkzWk1HanIyemNfb1VXMFYtMlXSAasBQVVfeXFMUEI5Q1pxNVpvbk1HcXJJMndSdHdxdzdLUFNnUG1GZ295Nm1VaDVUeVpGdWQwS0xXQ0NZUzZUUC0zMWY5MXZ3eWliVnBkZHdPRUtKdlJqTU0yRUZGTVZtMTJlcFljeXVOaGtYUnRoZXI0RDlPb0ZFaWxYWHZneFYzZU54bnpFd0lJeERsNTFmVG1HOFdnaE93b0RubmdtZjhHRjlrUmlvaU5vM25n?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

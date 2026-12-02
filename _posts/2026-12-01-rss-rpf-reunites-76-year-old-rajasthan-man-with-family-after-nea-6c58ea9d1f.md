@@ -1,0 +1,17 @@
+---
+layout: post
+title: "RPF reunites 76-year-old Rajasthan man with family after nearly three decades - ThePrint"
+date: 2026-12-01 19:20:57 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ2hfM3ktbWJYLTdzUFNQMU1lclhUVHFBclhpWGpZWEhiM3RHc1FXMXVMbEs4MUNDWVpieFdwemU0c2NqV01ieklORGctcEJ3eFVzSFNkaUVfM01YempuQzA1TVI1czRlQk92ZHdmU2w3eFBvU2dSdjhTci1YQkctQ3JCSEhEQnhtZjJiLXFYdGJxUzdnZi1LQjNHNmNUZXZWRzNWYXh4RlFndFhMSWpEUUNR0gG3AUFVX3lxTE14MHExcnh6cHhGajg0bVhpNklqU3hIcTBZOXhBOUFGNkxGVTkxQWw2bDN6M3AyYktGNWlwMzlFNkV3aWNDWWdBQ3g0aUlXWVEzTHc3Ymo5NDVBQ01SRUdVNXZkYWNJLXhic0gwaFFIajVuRHNfeGVOM2l0Y0Z2anBkT0tKRTZLMnpNV3pvZ2NseXJhbEIwNTRPTlIzemNGckdvNTFiQ0VnV0IyUFhQNjJxb2dSNXdYSQ?oc=5"
+---
+
+RPF reunites 76-year-old Rajasthan man with family after nearly three decades ThePrint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ2hfM3ktbWJYLTdzUFNQMU1lclhUVHFBclhpWGpZWEhiM3RHc1FXMXVMbEs4MUNDWVpieFdwemU0c2NqV01ieklORGctcEJ3eFVzSFNkaUVfM01YempuQzA1TVI1czRlQk92ZHdmU2w3eFBvU2dSdjhTci1YQkctQ3JCSEhEQnhtZjJiLXFYdGJxUzdnZi1LQjNHNmNUZXZWRzNWYXh4RlFndFhMSWpEUUNR0gG3AUFVX3lxTE14MHExcnh6cHhGajg0bVhpNklqU3hIcTBZOXhBOUFGNkxGVTkxQWw2bDN6M3AyYktGNWlwMzlFNkV3aWNDWWdBQ3g0aUlXWVEzTHc3Ymo5NDVBQ01SRUdVNXZkYWNJLXhic0gwaFFIajVuRHNfeGVOM2l0Y0Z2anBkT0tKRTZLMnpNV3pvZ2NseXJhbEIwNTRPTlIzemNGckdvNTFiQ0VnV0IyUFhQNjJxb2dSNXdYSQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

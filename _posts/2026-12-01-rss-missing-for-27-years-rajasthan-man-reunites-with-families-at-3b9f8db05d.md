@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Missing For 27 Years, Rajasthan Man Reunites With Families At Ahmedabad Station - NDTV"
+date: 2026-12-01 07:16:49 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOE5TM1RmaXJhQWtZelJCVF9LU1VzaF9yVGFxMmlSUnpqMFdmWFhGWFhIdzhCQ2RyNEptdFE0LXN3QXlwY2tDanh2UDd3TXg0UFhOR1lZMHNQRHlueVViX3lNUXQ0NVRZV0w5RTl3dkRJcERoRmEwLUJQRm41ZU9TRnZmV1hFdEp4M2lwVEw4SjVfTlMzMDVsaXpfMHpfS1IzS0V6UzBQd05OR3NEc0tmM2ZCc1ZHSWJYeWhR0gHDAUFVX3lxTE9xZjVaVnpDbTNGb3FxNEdDWFBfNVJlYlFITklLZFBlN0dicGVZOEprQ2pST3R5U1l5LUljeTNQUzNycTdKNkUzOTVZMVlXNTZ0VU9fS3d4dG1iRjFRSzVhUlRvUE9BSjhzLXFsc2c0cmd6alFwcWFjUVZwNXpFZXFsSC1qTkYzZzFGcl9wczdUVUR3MlJlbExzazRaVnAtZkZqeGV5YWc4ZzlRSnFzTUNpSUs0WXRhd2dsT2ItVkNPRFBwdw?oc=5"
+---
+
+Missing For 27 Years, Rajasthan Man Reunites With Families At Ahmedabad Station NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOE5TM1RmaXJhQWtZelJCVF9LU1VzaF9yVGFxMmlSUnpqMFdmWFhGWFhIdzhCQ2RyNEptdFE0LXN3QXlwY2tDanh2UDd3TXg0UFhOR1lZMHNQRHlueVViX3lNUXQ0NVRZV0w5RTl3dkRJcERoRmEwLUJQRm41ZU9TRnZmV1hFdEp4M2lwVEw4SjVfTlMzMDVsaXpfMHpfS1IzS0V6UzBQd05OR3NEc0tmM2ZCc1ZHSWJYeWhR0gHDAUFVX3lxTE9xZjVaVnpDbTNGb3FxNEdDWFBfNVJlYlFITklLZFBlN0dicGVZOEprQ2pST3R5U1l5LUljeTNQUzNycTdKNkUzOTVZMVlXNTZ0VU9fS3d4dG1iRjFRSzVhUlRvUE9BSjhzLXFsc2c0cmd6alFwcWFjUVZwNXpFZXFsSC1qTkYzZzFGcl9wczdUVUR3MlJlbExzazRaVnAtZkZqeGV5YWc4ZzlRSnFzTUNpSUs0WXRhd2dsT2ItVkNPRFBwdw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually - MIT Technology Review"
+date: 2026-12-01 15:55:16 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcGEyQjJjenU1ZHhJVnFfQy1qZjlUYTluZkpTdFEzcXRfWTQxNXpRSFFQQXdRNkRKZ2hOU2MwVTR6NWpHUkNuTDZFd3NEM3hTMll6VUZuTlJiVlR5Z2Ezc0hZZkFNS1ZzVHdyMElZNEZWZTJMMVIyeXE5ZG9rR0hvVTh5ME1ac0pmd1NwQnRXRjR3ZkItYWpMblQwVDdpX21nMjN0QzBLQVloaF9odHVLYllfakFza3JwSjFqc2NfX2VOQdIBxwFBVV95cUxPNmJxOHAwcDNCRExEUlVCQ3FKU0ZEX2VpZ09VMkdXOUYwcEwwYWV6cVpqRkhrUi1aNHVHdG5KcHJFejkwS1YwU3pIcmFDSGI4OW1iNzZmaHN1a19jaUJmSU93eDhQSmdKQThTVUM3MDdFSlVaUXpWLVJ6cG90TzZua3o5blFNR215emdLcXFlcUhhTkM3QkZQenVjT3hPTGtTQXRJbC1MRTh4UnBRWVlxczhwWFl5VllmcUdjazFOYU5yWWxLTUo4?oc=5"
+---
+
+Anthropic’s bombshell cryptography breakthrough is kind of fine, actually MIT Technology Review
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcGEyQjJjenU1ZHhJVnFfQy1qZjlUYTluZkpTdFEzcXRfWTQxNXpRSFFQQXdRNkRKZ2hOU2MwVTR6NWpHUkNuTDZFd3NEM3hTMll6VUZuTlJiVlR5Z2Ezc0hZZkFNS1ZzVHdyMElZNEZWZTJMMVIyeXE5ZG9rR0hvVTh5ME1ac0pmd1NwQnRXRjR3ZkItYWpMblQwVDdpX21nMjN0QzBLQVloaF9odHVLYllfakFza3JwSjFqc2NfX2VOQdIBxwFBVV95cUxPNmJxOHAwcDNCRExEUlVCQ3FKU0ZEX2VpZ09VMkdXOUYwcEwwYWV6cVpqRkhrUi1aNHVHdG5KcHJFejkwS1YwU3pIcmFDSGI4OW1iNzZmaHN1a19jaUJmSU93eDhQSmdKQThTVUM3MDdFSlVaUXpWLVJ6cG90TzZua3o5blFNR215emdLcXFlcUhhTkM3QkZQenVjT3hPTGtTQXRJbC1MRTh4UnBRWVlxczhwWFl5VllmcUdjazFOYU5yWWxLTUo4?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

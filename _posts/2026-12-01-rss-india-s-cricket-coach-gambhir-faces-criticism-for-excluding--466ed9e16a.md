@@ -1,0 +1,17 @@
+---
+layout: post
+title: "India’s cricket coach Gambhir faces criticism for excluding Mohammed Siraj - Al Jazeera"
+date: 2026-12-01 18:20:17 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTE5KVmVPSk5NZi01VUxWZ3JFdFRnV2NzWDVQWERieFZZN2kwZjlHbDJyQkRUYnRYRzdXVnMzZ191XzkzUWVrR3ZHWjZtS2Q4Y3RWWlFBSlFtYmlKZ1VBbEVYUjRGREJxN28tNHd5MlhJRVNDUFlxNE1fbmNmTjZvMk0yY2swUkw0OEk2YWlzb2ZmVzhNZnhMajB2N0JVTzctSno2eTdROFZoVm9hUUJqdWZzVFBLYXBzY1HSAb8BQVVfeXFMTVFBdEY2NkhvY2lMWTlpRjBYZExSd3U0VVMzV1FkUlJna2dRSTA5dE9sZ0lFQmprcFFJMy1UdFZ0ZWpjQ2RlNEdvVFp4THYydUtrck84VFpHSTdfVlZLeVBBcTNlcHpnTWtQcl9zcExFcjRSYjhfSmQzVFJDNjluXzhPUTR3Q1ZqYnpHYS10bVQyXzJlOXJfemIwR2xYRmh2azZVNDJRYkRXUVBlTkwtZVZmYjRsYjhJSGFGVHE0aTg?oc=5"
+---
+
+India’s cricket coach Gambhir faces criticism for excluding Mohammed Siraj Al Jazeera
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiugFBVV95cUxOTE5KVmVPSk5NZi01VUxWZ3JFdFRnV2NzWDVQWERieFZZN2kwZjlHbDJyQkRUYnRYRzdXVnMzZ191XzkzUWVrR3ZHWjZtS2Q4Y3RWWlFBSlFtYmlKZ1VBbEVYUjRGREJxN28tNHd5MlhJRVNDUFlxNE1fbmNmTjZvMk0yY2swUkw0OEk2YWlzb2ZmVzhNZnhMajB2N0JVTzctSno2eTdROFZoVm9hUUJqdWZzVFBLYXBzY1HSAb8BQVVfeXFMTVFBdEY2NkhvY2lMWTlpRjBYZExSd3U0VVMzV1FkUlJna2dRSTA5dE9sZ0lFQmprcFFJMy1UdFZ0ZWpjQ2RlNEdvVFp4THYydUtrck84VFpHSTdfVlZLeVBBcTNlcHpnTWtQcl9zcExFcjRSYjhfSmQzVFJDNjluXzhPUTR3Q1ZqYnpHYS10bVQyXzJlOXJfemIwR2xYRmh2azZVNDJRYkRXUVBlTkwtZVZmYjRsYjhJSGFGVHE0aTg?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

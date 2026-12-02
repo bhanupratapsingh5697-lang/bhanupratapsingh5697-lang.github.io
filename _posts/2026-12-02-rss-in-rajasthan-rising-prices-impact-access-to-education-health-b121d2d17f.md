@@ -1,0 +1,17 @@
+---
+layout: post
+title: "In Rajasthan, rising prices impact access to education, healthcare - The Hindu"
+date: 2026-12-02 06:02:00 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdmFCSTlZVHpwVDdDUEVNQ3dFQnRRclFJNzZaYzA0ek5VaTNJdkY1clJzQWNpejN4Wi1XRWUtUWVWalhUcGlORmhTZkN2RW1EbXpwc1BrWjdfVFFvZV9lQnFSR1Npd3R1OVE1eVVKUnJtY0ZiemwwbFFhU0t5dlBhajVFTVZFNnpfeDIxQXJoZThxNTRzQzNORVBXODR5MUtNS0MzVDNqcUROWTFVbjFwYzNnQy1WYU14cU4xaXItdmlEbXY5VGU4S2Nkc1F0Z9IB1AFBVV95cUxNVWtETWtzNDdfWndseWY3Snh5MGEtRDhpR2dQZG14X3dnOGJmQnR5VHRHZGhWVWp5NUJfbldyMUZnRmFWVnM2ZVRXV19NS2k5eXBpUVpLY2NOdnF3ZWFRcDRLUlU5cnFzeWExcjR3NTRRUXQ4R1QtVUs0TWVQOFliYTEwQlR5ZXMxaFNPaHZiLUkxTmY5TV9NMXlmRUM0cHpSdFJCemx0ZXZLX3ZzRm5GNHRXTVNKeFlJcWVtcVZ4aGZZWlkwQlhoWWlFRFBkdl9YWVRpcA?oc=5"
+---
+
+In Rajasthan, rising prices impact access to education, healthcare The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxQdmFCSTlZVHpwVDdDUEVNQ3dFQnRRclFJNzZaYzA0ek5VaTNJdkY1clJzQWNpejN4Wi1XRWUtUWVWalhUcGlORmhTZkN2RW1EbXpwc1BrWjdfVFFvZV9lQnFSR1Npd3R1OVE1eVVKUnJtY0ZiemwwbFFhU0t5dlBhajVFTVZFNnpfeDIxQXJoZThxNTRzQzNORVBXODR5MUtNS0MzVDNqcUROWTFVbjFwYzNnQy1WYU14cU4xaXItdmlEbXY5VGU4S2Nkc1F0Z9IB1AFBVV95cUxNVWtETWtzNDdfWndseWY3Snh5MGEtRDhpR2dQZG14X3dnOGJmQnR5VHRHZGhWVWp5NUJfbldyMUZnRmFWVnM2ZVRXV19NS2k5eXBpUVpLY2NOdnF3ZWFRcDRLUlU5cnFzeWExcjR3NTRRUXQ4R1QtVUs0TWVQOFliYTEwQlR5ZXMxaFNPaHZiLUkxTmY5TV9NMXlmRUM0cHpSdFJCemx0ZXZLX3ZzRm5GNHRXTVNKeFlJcWVtcVZ4aGZZWlkwQlhoWWlFRFBkdl9YWVRpcA?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Punjab logs highest number of stubble burning cases followed by MP, UP and Rajasthan - The New Indian Express"
+date: 2026-12-01 22:32:33 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZ09QRGlkeG4zcW12M21MRjNoN282a2xXemxYWVZrdVJyTllYSWtjb1VHYVplVzN4Y2d5ckd3VGxtRXQ2YWhLTTVXVHU0VE1EWS1LYXNkM2YtWC15MlpFNnVfN043MzhmV1JIci00ZU5ZalQ5OUI2Y3Ywb2swRmxPcm0wNUdVZ3JJcG5NRXNBWkFEeGV0bXV4T2ZKYTdRVzI3LXhfQ3FLNV9XRkJxU2FFeDQ2cUZOZjNOd2s2YjNQdEhOcW82VU1CaVNCakdwMUXSAdwBQVVfeXFMT3NzNWhwQ2xqQUtMMXB3WGdOeWVKWTBrSlhiWG1QNHJXRjFJNHpZaWp4MG95R281S0oteno4Ql9Ybjk3U3N5eTFXTFR3VGFvbXpHaWN1SHUzdnFoQ1pocU1UcDJmM1ZQVHQ5VHhVNHBrbWhmUUJERUdRTU5ZQ0lvWVdZZGE2Vk9MQnd3MVFta25LbzE2Qmo2MFRycDNCczlGUk9fNlBVQnlBMVBYTzRlZ01MYTlyUFd0TGpSY2F0ZTBvYVpYNlY4bWk2SWU4VlZWeGs5M3JhSVl4RVBUeQ?oc=5"
+---
+
+Punjab logs highest number of stubble burning cases followed by MP, UP and Rajasthan The New Indian Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMizwFBVV95cUxPZ09QRGlkeG4zcW12M21MRjNoN282a2xXemxYWVZrdVJyTllYSWtjb1VHYVplVzN4Y2d5ckd3VGxtRXQ2YWhLTTVXVHU0VE1EWS1LYXNkM2YtWC15MlpFNnVfN043MzhmV1JIci00ZU5ZalQ5OUI2Y3Ywb2swRmxPcm0wNUdVZ3JJcG5NRXNBWkFEeGV0bXV4T2ZKYTdRVzI3LXhfQ3FLNV9XRkJxU2FFeDQ2cUZOZjNOd2s2YjNQdEhOcW82VU1CaVNCakdwMUXSAdwBQVVfeXFMT3NzNWhwQ2xqQUtMMXB3WGdOeWVKWTBrSlhiWG1QNHJXRjFJNHpZaWp4MG95R281S0oteno4Ql9Ybjk3U3N5eTFXTFR3VGFvbXpHaWN1SHUzdnFoQ1pocU1UcDJmM1ZQVHQ5VHhVNHBrbWhmUUJERUdRTU5ZQ0lvWVdZZGE2Vk9MQnd3MVFta25LbzE2Qmo2MFRycDNCczlGUk9fNlBVQnlBMVBYTzRlZ01MYTlyUFd0TGpSY2F0ZTBvYVpYNlY4bWk2SWU4VlZWeGs5M3JhSVl4RVBUeQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
