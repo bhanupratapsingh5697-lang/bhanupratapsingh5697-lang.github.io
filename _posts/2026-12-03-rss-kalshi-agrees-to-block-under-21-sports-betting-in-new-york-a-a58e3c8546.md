@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Kalshi agrees to block under-21 sports betting in New York as legal fight continues - Livemint"
+date: 2026-12-03 08:58:25 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSDdjbE5MSkVEdWFLNEd2ZXZqbW5KUDNhWFc2cERRc2ZOZFpXcjdtek9OYlQ4TFRDQzRMbzFRazloZjdOdU9yS3NyLS1NMkFiemJESVlId0NzN1B1RDgyMWpoWDJMYVkta2R4QjdPaTl0WEdDcTctYVRDeHduSGgzS0VMTkN0eWhfM0tVZTBTZmY4dHU0UFQyYmVGZi1qdnVVOEU1WnloS1ZHbXplTHdsN2tESUl6bENvTzFVeUdVUWxkLU9kQW5BNFhHSk9YQVczZ3gySS03TzHSAd4BQVVfeXFMTVFGelRFS0NtWDhRck9SeG5ZLU82a3pjV2VHWUsxYXJYbWwyUlI3cU9SUGNOMnJuYld5RXZabGFsN1FGMVo3eTEyS2JDZUEyWWs3UE95c3FmRnpzbVV5TFJDd0ZneXg3NjZnQzhma1lFZjJ4TmFJU21xeml3RG0xYmp3U1lDNWFocE5YSDBkMVI2aGQ5ZkNJcWtwVkh3Vk1EYUF2QmJfUG9ESjZJWWpjd1pnUmZRRkxzdkV5djROWVI3RDlaNm5tUmYwSTVZV2E0aXJHbkdGOGxKMkJuOFFn?oc=5"
+---
+
+Kalshi agrees to block under-21 sports betting in New York as legal fight continues Livemint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSDdjbE5MSkVEdWFLNEd2ZXZqbW5KUDNhWFc2cERRc2ZOZFpXcjdtek9OYlQ4TFRDQzRMbzFRazloZjdOdU9yS3NyLS1NMkFiemJESVlId0NzN1B1RDgyMWpoWDJMYVkta2R4QjdPaTl0WEdDcTctYVRDeHduSGgzS0VMTkN0eWhfM0tVZTBTZmY4dHU0UFQyYmVGZi1qdnVVOEU1WnloS1ZHbXplTHdsN2tESUl6bENvTzFVeUdVUWxkLU9kQW5BNFhHSk9YQVczZ3gySS03TzHSAd4BQVVfeXFMTVFGelRFS0NtWDhRck9SeG5ZLU82a3pjV2VHWUsxYXJYbWwyUlI3cU9SUGNOMnJuYld5RXZabGFsN1FGMVo3eTEyS2JDZUEyWWs3UE95c3FmRnpzbVV5TFJDd0ZneXg3NjZnQzhma1lFZjJ4TmFJU21xeml3RG0xYmp3U1lDNWFocE5YSDBkMVI2aGQ5ZkNJcWtwVkh3Vk1EYUF2QmJfUG9ESjZJWWpjd1pnUmZRRkxzdkV5djROWVI3RDlaNm5tUmYwSTVZV2E0aXJHbkdGOGxKMkJuOFFn?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

@@ -1,0 +1,17 @@
+---
+layout: post
+title: "India's envoy Kwatra meets US lawmakers, discusses bilateral ties - ET Government"
+date: 2026-12-03 12:37:41 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaXpFVHpfei02Z1BWQ2treVhldHdvc1RBV3VmQlhBWUFJUTRXN09Rd1oxQlZIWW03SGNmd2l6SnNaeEpKWk9mQzFmQ0ZWRFFEZEd4SzcwUzlWMTNHMllJaU45UHNRbWVSYmRWc3JuYXVzVzJaaHN2ZFZhaUtKUVV4RlJlWEo2X1p6NDNXQ2hpZEQ4NUNXbUF0d2FSSU1QUEFMUVROWEJRb2RlTWNZZ2JPQ0xmSDhwdmY1dXNObXVvVG5aeE5QYVB3dGJjaE04eGfSAdQBQVVfeXFMTzZRUGhTektPdTBVaGZER3JFS3BCNURPOExBN2N1SUVoUkR6RkU4V1pUcGtaYjhoS1E1RE52UzRjU2NPUVVKSTFwdjJXeFc1MHdGcWJ0RnQxX1lCUVFObV8tbXQtYWQzUzdJa0JIMHBONFowRy1SRXM4YTg0amt3aVBuZExmR1dPQjFkc1NvcHVURExRakEycWwwSXp6VFUzNzRGcF9WNEpIdGpCbmpFU0xlWnpZdHdHd3pxOEpqdVVPdkY2NUpXaHkzUFVCUkJZRVV6Qko?oc=5"
+---
+
+India's envoy Kwatra meets US lawmakers, discusses bilateral ties ET Government
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMizwFBVV95cUxPaXpFVHpfei02Z1BWQ2treVhldHdvc1RBV3VmQlhBWUFJUTRXN09Rd1oxQlZIWW03SGNmd2l6SnNaeEpKWk9mQzFmQ0ZWRFFEZEd4SzcwUzlWMTNHMllJaU45UHNRbWVSYmRWc3JuYXVzVzJaaHN2ZFZhaUtKUVV4RlJlWEo2X1p6NDNXQ2hpZEQ4NUNXbUF0d2FSSU1QUEFMUVROWEJRb2RlTWNZZ2JPQ0xmSDhwdmY1dXNObXVvVG5aeE5QYVB3dGJjaE04eGfSAdQBQVVfeXFMTzZRUGhTektPdTBVaGZER3JFS3BCNURPOExBN2N1SUVoUkR6RkU4V1pUcGtaYjhoS1E1RE52UzRjU2NPUVVKSTFwdjJXeFc1MHdGcWJ0RnQxX1lCUVFObV8tbXQtYWQzUzdJa0JIMHBONFowRy1SRXM4YTg0amt3aVBuZExmR1dPQjFkc1NvcHVURExRakEycWwwSXp6VFUzNzRGcF9WNEpIdGpCbmpFU0xlWnpZdHdHd3pxOEpqdVVPdkY2NUpXaHkzUFVCUkJZRVV6Qko?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

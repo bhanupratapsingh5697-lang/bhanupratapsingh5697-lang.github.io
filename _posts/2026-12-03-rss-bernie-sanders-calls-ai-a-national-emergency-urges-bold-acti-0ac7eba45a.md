@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Bernie Sanders calls AI a national emergency, urges bold action - Al Jazeera"
+date: 2026-12-03 03:32:15 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc0ZITV9oS3NaTVpocERhVlFyMVBncU9EWTN2NTQ5WFZfM2J2MjgwU2M5TjAtR2Y3dXVTUmZOLTV1cmM2YmVOeU1tdUhrYlZLenZ1VXpJbF9tVk9Hdy1sV0c2TUlBM0lvVXNjVFFNMkg4VzJnMUhkUE5OYVkwOC1VaWNyaVJrWkdLYVpMbkg1b1ZNWUZNWVhxaEp0WEwtT0xESGRuV0dYWHdCQdIBrwFBVV95cUxPTFBpMkttTWUyaWctUm1aRE1KckVpREJzMTJ2SmtaajRFSnVUZTY2VThVMmxoQVExQkpKR2JYcFdqd1RSR2M2Rzh4WnBrSUcyRjQzcVlzOEQ4VU85TW11bTdpektZZWVoM2hZR2ZGc0xKUkYyZzNXUnJncGZiOW1WaG05OS13NWt6XzJUU21nOW1Gb09pV3h3RS1aajQ0V29Kb2RBU0ZvQzg0aFJDMzZr?oc=5"
+---
+
+Bernie Sanders calls AI a national emergency, urges bold action Al Jazeera
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNc0ZITV9oS3NaTVpocERhVlFyMVBncU9EWTN2NTQ5WFZfM2J2MjgwU2M5TjAtR2Y3dXVTUmZOLTV1cmM2YmVOeU1tdUhrYlZLenZ1VXpJbF9tVk9Hdy1sV0c2TUlBM0lvVXNjVFFNMkg4VzJnMUhkUE5OYVkwOC1VaWNyaVJrWkdLYVpMbkg1b1ZNWUZNWVhxaEp0WEwtT0xESGRuV0dYWHdCQdIBrwFBVV95cUxPTFBpMkttTWUyaWctUm1aRE1KckVpREJzMTJ2SmtaajRFSnVUZTY2VThVMmxoQVExQkpKR2JYcFdqd1RSR2M2Rzh4WnBrSUcyRjQzcVlzOEQ4VU85TW11bTdpektZZWVoM2hZR2ZGc0xKUkYyZzNXUnJncGZiOW1WaG05OS13NWt6XzJUU21nOW1Gb09pV3h3RS1aajQ0V29Kb2RBU0ZvQzg0aFJDMzZr?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

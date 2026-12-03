@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Pune police file 13,000-page chargesheet against 26 in Kurash sports quota scam | Hindustan Times - Hindustan Times"
+date: 2026-12-03 07:43:20 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNl9BQTRRTmk4Wm9DRTduV3lwWHIxTXlobHNCR2ZUbmJ1UFZYQWVMV3FRNmFKU1JEcTFoWFNGdlU3ZlhXUG0yRzBqY1pld05uS2M2YkZkblhjQ0lRM0xpWXFRZjViQU1RTHRPVlJaeGwxTmxjMFM2Qm12cDRSY2NoekV6ZjM3ak1qc1JkTkdENzN2TmtGdFBvX0M4c3E2cDBvU003UDFkdjA0RlR5Y1R6V3ZpUUJOOUZXY1J3RWtud3o2LXZKTUJ3X2NPQXl5Qy0tQnZWY2tRRTBsQjRUZUV1RWVB0gHnAUFVX3lxTE1ERGJzN1lwV1lKdExvYVZOczNxVVotZHVaQjJrSTB4ZHZkcWhpa2ZUb0xDSldMOF9MLUFVTWgwWDg5bUIyQ00zanVjMTYxdHR1d2ZmRHlEM0hUNDZZd2dJQUlHeElkMllMQ1dxUTRSUTJzb0hNNkRfdnNzdFQtNG1YU0ZHLWFoVHlrRnZFblB6dG5IanF2cDh6VlRZakw1QXdhY2kzZDhrMjYtZEE2SVY2UkV3LVZ0U2pOeWl1MjBrOFQ4LWNzVWRwYkExUGNrd3JxU3U4Z01uaTZGVl9YcHp2OFFYYzFncw?oc=5"
+---
+
+Pune police file 13,000-page chargesheet against 26 in Kurash sports quota scam | Hindustan Times Hindustan Times
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNl9BQTRRTmk4Wm9DRTduV3lwWHIxTXlobHNCR2ZUbmJ1UFZYQWVMV3FRNmFKU1JEcTFoWFNGdlU3ZlhXUG0yRzBqY1pld05uS2M2YkZkblhjQ0lRM0xpWXFRZjViQU1RTHRPVlJaeGwxTmxjMFM2Qm12cDRSY2NoekV6ZjM3ak1qc1JkTkdENzN2TmtGdFBvX0M4c3E2cDBvU003UDFkdjA0RlR5Y1R6V3ZpUUJOOUZXY1J3RWtud3o2LXZKTUJ3X2NPQXl5Qy0tQnZWY2tRRTBsQjRUZUV1RWVB0gHnAUFVX3lxTE1ERGJzN1lwV1lKdExvYVZOczNxVVotZHVaQjJrSTB4ZHZkcWhpa2ZUb0xDSldMOF9MLUFVTWgwWDg5bUIyQ00zanVjMTYxdHR1d2ZmRHlEM0hUNDZZd2dJQUlHeElkMllMQ1dxUTRSUTJzb0hNNkRfdnNzdFQtNG1YU0ZHLWFoVHlrRnZFblB6dG5IanF2cDh6VlRZakw1QXdhY2kzZDhrMjYtZEE2SVY2UkV3LVZ0U2pOeWl1MjBrOFQ4LWNzVWRwYkExUGNrd3JxU3U4Z01uaTZGVl9YcHp2OFFYYzFncw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

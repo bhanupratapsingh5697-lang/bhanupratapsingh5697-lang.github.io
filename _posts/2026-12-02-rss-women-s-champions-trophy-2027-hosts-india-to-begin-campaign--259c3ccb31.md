@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Women's Champions Trophy 2027: Hosts India to begin campaign against England on February 14 - Cricinfo"
+date: 2026-12-02 22:34:49 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZy1od1habTZMRjlSLVdEdjQ2anNWYW9rVWxsVVZYcldrZi1zeXRGQ3NhY3VjYXByMXpILWpnUHBhVGw1UFBoY2o4Y0NTclFkQk1sZGFZcjduOWxKcm1xT3lDcDM3R2IwVlhIRVloMjhaOE1OajNiRXJNMnlLV0NpNV9mSjEtNEh2eFNPX3l4bDh6UWpGMFRId1R1eWJ0Uzh5QWl5WjJjYnY0VkVKdXlPM2xiTTJnMGQyRUNaUjBpWDcwQXNHU2RV0gHYAUFVX3lxTE5tWnJQRHk5QXJGM29LV1pOczlEaU9mdHBoYTJvbDc0VjhDbm9kdkhyVlRMWC1qeUc2UndBZDZ6MVRPb3FiNndVMko0NU1oVlJ5WWxYWmZOeU9jVnZDVzZEVk9JWmI2TFpKazQ0dXlFX1JualZLcHpxWE1OMmFOaS0yazNqbk11bzNneUJIbUptRjQxSDUzUFlUOFJlTTBobk5KQ3QyOXp0UDZOUXczMUxteG9NNmpVNzdqbGM0S1RLS3BaTlRyUkRBMG5vRFFMQVdTQkl1Z1Z6Qg?oc=5"
+---
+
+Women's Champions Trophy 2027: Hosts India to begin campaign against England on February 14 Cricinfo
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMixwFBVV95cUxOZy1od1habTZMRjlSLVdEdjQ2anNWYW9rVWxsVVZYcldrZi1zeXRGQ3NhY3VjYXByMXpILWpnUHBhVGw1UFBoY2o4Y0NTclFkQk1sZGFZcjduOWxKcm1xT3lDcDM3R2IwVlhIRVloMjhaOE1OajNiRXJNMnlLV0NpNV9mSjEtNEh2eFNPX3l4bDh6UWpGMFRId1R1eWJ0Uzh5QWl5WjJjYnY0VkVKdXlPM2xiTTJnMGQyRUNaUjBpWDcwQXNHU2RV0gHYAUFVX3lxTE5tWnJQRHk5QXJGM29LV1pOczlEaU9mdHBoYTJvbDc0VjhDbm9kdkhyVlRMWC1qeUc2UndBZDZ6MVRPb3FiNndVMko0NU1oVlJ5WWxYWmZOeU9jVnZDVzZEVk9JWmI2TFpKazQ0dXlFX1JualZLcHpxWE1OMmFOaS0yazNqbk11bzNneUJIbUptRjQxSDUzUFlUOFJlTTBobk5KQ3QyOXp0UDZOUXczMUxteG9NNmpVNzdqbGM0S1RLS3BaTlRyUkRBMG5vRFFMQVdTQkl1Z1Z6Qg?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

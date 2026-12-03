@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Review | ‘The Imitation Englishman’ by Devki Pande revisits India’s freedom struggle overseas - The Hindu"
+date: 2026-12-03 11:14:03 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMixwFBVV95cUxQVFJVby1Lem9XQUNQQ25GSXNOWEZRbVpoa0FNQU1UVFpvVUpTM29JUTNYRFFRcmFhSmVHdlVJUnZjelZuTml3Vm5Ub2tKVUxuNWVmM1ZiR1pBTzEyWlJUVklJQ2hHYl9aQmVMcFh5NFdPRGc2SDVyOEdWUVBUVjJxMjNPVHdKcENORFo1TjBUdG5xVDdiRW5EUWt6ZzBkb2RIZUt2eFJQa1BKcmZsNFpsQUlwR1ltMUt4dUMxQmZqcFdmZ3ZiT3hN0gHOAUFVX3lxTE4zZWhqaTZYY0NNcGF5ZjNiNWZRWmJaMlF5SDlodGk2WE1sNUJUQ0I5OXk2UE9rRVBNRnd6X1Q1YUE4TDl4U28xcHIzMDl2bWQxQkFua29qOUtPaE42eXg0Qzg0Tk9iQjNvQS0yNFFkZjlPeVBJWHJNM0thb2FobEdJTHFtRm5vaUFMSE9mX3VUNUl2MjJaRWUxbE1LU0R5MlJMS2dFSGZFaTNmTUJoR094WVBDUUxFaUFqYzA1Q3A4VWxtd09fYUhSTDlMX3pn?oc=5"
+---
+
+Review | ‘The Imitation Englishman’ by Devki Pande revisits India’s freedom struggle overseas The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMixwFBVV95cUxQVFJVby1Lem9XQUNQQ25GSXNOWEZRbVpoa0FNQU1UVFpvVUpTM29JUTNYRFFRcmFhSmVHdlVJUnZjelZuTml3Vm5Ub2tKVUxuNWVmM1ZiR1pBTzEyWlJUVklJQ2hHYl9aQmVMcFh5NFdPRGc2SDVyOEdWUVBUVjJxMjNPVHdKcENORFo1TjBUdG5xVDdiRW5EUWt6ZzBkb2RIZUt2eFJQa1BKcmZsNFpsQUlwR1ltMUt4dUMxQmZqcFdmZ3ZiT3hN0gHOAUFVX3lxTE4zZWhqaTZYY0NNcGF5ZjNiNWZRWmJaMlF5SDlodGk2WE1sNUJUQ0I5OXk2UE9rRVBNRnd6X1Q1YUE4TDl4U28xcHIzMDl2bWQxQkFua29qOUtPaE42eXg0Qzg0Tk9iQjNvQS0yNFFkZjlPeVBJWHJNM0thb2FobEdJTHFtRm5vaUFMSE9mX3VUNUl2MjJaRWUxbE1LU0R5MlJMS2dFSGZFaTNmTUJoR094WVBDUUxFaUFqYzA1Q3A4VWxtd09fYUhSTDlMX3pn?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
