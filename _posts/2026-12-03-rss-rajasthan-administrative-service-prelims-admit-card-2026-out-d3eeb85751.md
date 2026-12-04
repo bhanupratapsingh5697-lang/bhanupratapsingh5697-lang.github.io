@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rajasthan Administrative Service Prelims Admit Card 2026 Out, Check Exam Day Instructions - NDTV"
+date: 2026-12-03 16:18:14 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX3BySlNsVWRHOTJlVjhoYkJDV0RRM1UyS3lobnRfZFVMNnR1S2tTY3pDZVRDUzR6UHBIdE1Fa1ZFWV96SEIwdUdVaDk1ZmFPdWk5UWxWeFdWcFc5Y0draGREX3pqR001b2szMV9HWFAwU0Z5N1dqMmlQemZVdk5QT1dxOEw4Z2JGZlFmWjBTbmstdkxMYnNZYlVORTcxUzJuV0ZEQ3dfRXJTX1NpeGfSAbYBQVVfeXFMTnlfcVNzMUltbU5PR052X2tIQmlFbkV0VWRZR3NIcktZRXhBSGFINFYxZzFObVdzamtJVkFlZGNqUEkxcjBRbk96eW5CQjVRVzdDRjRmRm9Jc0ZxeEItX1E4blZhczlTMnJFbVpGNlFHNnVETG96LVZNYUJ1RjQtRVN4WXBhS0xHSWxnTkJOQ1g4SHhwVXg5ZmppbmdNaHluM01aNHJlUWJoY0EyLWRIX1pZVFBqNWc?oc=5"
+---
+
+Rajasthan Administrative Service Prelims Admit Card 2026 Out, Check Exam Day Instructions NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMirgFBVV95cUxOX3BySlNsVWRHOTJlVjhoYkJDV0RRM1UyS3lobnRfZFVMNnR1S2tTY3pDZVRDUzR6UHBIdE1Fa1ZFWV96SEIwdUdVaDk1ZmFPdWk5UWxWeFdWcFc5Y0draGREX3pqR001b2szMV9HWFAwU0Z5N1dqMmlQemZVdk5QT1dxOEw4Z2JGZlFmWjBTbmstdkxMYnNZYlVORTcxUzJuV0ZEQ3dfRXJTX1NpeGfSAbYBQVVfeXFMTnlfcVNzMUltbU5PR052X2tIQmlFbkV0VWRZR3NIcktZRXhBSGFINFYxZzFObVdzamtJVkFlZGNqUEkxcjBRbk96eW5CQjVRVzdDRjRmRm9Jc0ZxeEItX1E4blZhczlTMnJFbVpGNlFHNnVETG96LVZNYUJ1RjQtRVN4WXBhS0xHSWxnTkJOQ1g4SHhwVXg5ZmppbmdNaHluM01aNHJlUWJoY0EyLWRIX1pZVFBqNWc?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

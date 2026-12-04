@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Ikigai School of AI opens its first Rajasthan centre in Jaipur - theprint"
+date: 2026-12-03 10:00:56 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWGZqZXpKWHhHZjVnUlpNVFQzNkdIYlFvb3lPMi0xeklyZWJwalV3YWoyZjkweDJad01FNXJWa2luVkNuQTllbEt4NlVQQ1dMMGtET2xsZjc3YVo4bTl4UkJta0pLYzJmSFBYbTB6Z05EQzNCVEhwMmREMGhFM2IzSHRGS05rZThTbTFpcnJVZFU4VFNTZ081X3JDakNzTjdpdW1zUzJwejNfYUF5ZEhN0gG0AUFVX3lxTE5hdXVkQ2pOMjlsUmhuXzZ3cDVyVTBMN3J0SlNGQkk0V2JKSE9JbXFxanliUVNtT2lXV0M2Yy01M0ZYMmsxY0xiRTZEQmRrV1VST3VHSTdNQXVISmN0Skc4Zk1QTUJZaVphbjR5Q3d1SU42cGxIaExrTkZxdF9EUW5tMWJfUHRVLXRXczdVOHRxdzlmZlVtaUJuY0N5bG80Y0ZBM0toY1ZpUEhvbVI0dF9Eall2aw?oc=5"
+---
+
+Ikigai School of AI opens its first Rajasthan centre in Jaipur theprint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxOWGZqZXpKWHhHZjVnUlpNVFQzNkdIYlFvb3lPMi0xeklyZWJwalV3YWoyZjkweDJad01FNXJWa2luVkNuQTllbEt4NlVQQ1dMMGtET2xsZjc3YVo4bTl4UkJta0pLYzJmSFBYbTB6Z05EQzNCVEhwMmREMGhFM2IzSHRGS05rZThTbTFpcnJVZFU4VFNTZ081X3JDakNzTjdpdW1zUzJwejNfYUF5ZEhN0gG0AUFVX3lxTE5hdXVkQ2pOMjlsUmhuXzZ3cDVyVTBMN3J0SlNGQkk0V2JKSE9JbXFxanliUVNtT2lXV0M2Yy01M0ZYMmsxY0xiRTZEQmRrV1VST3VHSTdNQXVISmN0Skc4Zk1QTUJZaVphbjR5Q3d1SU42cGxIaExrTkZxdF9EUW5tMWJfUHRVLXRXczdVOHRxdzlmZlVtaUJuY0N5bG80Y0ZBM0toY1ZpUEhvbVI0dF9Eall2aw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

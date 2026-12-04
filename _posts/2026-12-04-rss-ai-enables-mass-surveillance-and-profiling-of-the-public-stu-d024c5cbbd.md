@@ -1,0 +1,17 @@
+---
+layout: post
+title: "AI enables mass surveillance and profiling of the public, study warns - Al Jazeera"
+date: 2026-12-04 09:55:36 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSTJDQjdmM3lZejBjYlZ5dWpXV0V5SHlJQllhSDlCMDkxMi1KNXVYR3VMdDlhUEtBNU1wZmI3dWIzMUEyZlJhNzdldkk1MGMyV25Cd2N2eWZxVkVTRmUybEk1cU0zZTUtYkJ6cFUzTUg3UkpvZ1VGYnpJOW5JcFctcUloRElxWlNHM2MyTzZJdHBkYW5CWGp1dXpjeUt5cFNxcW1WQlZyTmM2cVBkeGc3ZzRR0gG3AUFVX3lxTFBDR044YWFNdFY5c2ExVEY5MWJzUXluZzdzWENlOUN6XzdTTjFCdGVuR25iejdmQ1FTWVhocTlGeWlMSEdWcG1GSG9CekpMUEIzVXYyRS1ldEJEclRjMFVRdGxBazdIdHpxYWpiNGpLQW83aGxsVEc5NllaUHFaWkZnaDhVOV9IN055eWZtTHpMcTBtdVFhZS0yVDFiU21pR3p3aDJPZjBRdUhsenpnSlNXSlVrbTRzVQ?oc=5"
+---
+
+AI enables mass surveillance and profiling of the public, study warns Al Jazeera
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxNSTJDQjdmM3lZejBjYlZ5dWpXV0V5SHlJQllhSDlCMDkxMi1KNXVYR3VMdDlhUEtBNU1wZmI3dWIzMUEyZlJhNzdldkk1MGMyV25Cd2N2eWZxVkVTRmUybEk1cU0zZTUtYkJ6cFUzTUg3UkpvZ1VGYnpJOW5JcFctcUloRElxWlNHM2MyTzZJdHBkYW5CWGp1dXpjeUt5cFNxcW1WQlZyTmM2cVBkeGc3ZzRR0gG3AUFVX3lxTFBDR044YWFNdFY5c2ExVEY5MWJzUXluZzdzWENlOUN6XzdTTjFCdGVuR25iejdmQ1FTWVhocTlGeWlMSEdWcG1GSG9CekpMUEIzVXYyRS1ldEJEclRjMFVRdGxBazdIdHpxYWpiNGpLQW83aGxsVEc5NllaUHFaWkZnaDhVOV9IN055eWZtTHpMcTBtdVFhZS0yVDFiU21pR3p3aDJPZjBRdUhsenpnSlNXSlVrbTRzVQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

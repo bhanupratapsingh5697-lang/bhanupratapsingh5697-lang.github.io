@@ -1,0 +1,17 @@
+---
+layout: post
+title: "\"Why On Babri Anniversary?\" Politics Erupts Over PM Modi's Visit To Deepam Hill - NDTV"
+date: 2026-12-04 11:41:01 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQU3ZnajQ4YXdKVGIzWTVuZ0hjVzBGdl84Q3ozVEFUNW9OQWM0eE9vMzZUSWNfNjVyM09hZTN0azIzV0lWOTJPNnduZG53bXFkWEgyWWdTTlBRUjhxcHBGRlg4Mml3MHRwS21ONUVEZUl2Y1ZMMzlCRV9GaTZEOGhOc3lPVVBWeXhCU3Fwd1YwMXBBbTNud0xoWFR0c3ZKQ1ZqNV95S0diUWdIVTlKeXRaaGlTbFRuaE5BbGdEdVFvUmdEWFVxSU9BMEZKTmhkb1FMV0o5UlMxeXktQTlUZlF0Nk5JUVRyTUnSAe8BQVVfeXFMTVpraHF2WVVwa2pobWhLQi1FVmFjS3Q5WkdWWWh4ckNOYWxXdHhJaE8tTmo4R3FLUXJYQms1Q21mXzZ2d0Qtd2gtNkVjODE3Mkl1cWpxZWVxX1pxVmpPNm51MVUzbkZiVjN0RHVnMWRrV3hVcUViT0RRMkxNNmEzcE1oLXpWSm5rZUZFc2dIODNWNUxKb3B6d3hqR3pUU2dycEd0d243NUVzRFNMRGl3X2ROVW9FVURRbXhHN3BFRFdfM1I5el9mZnBFUk5GQjdVYzVyUFJlQzJtTjNuQTJzQ1V0YXAyQ0tKUzJGU1VQbFk?oc=5"
+---
+
+"Why On Babri Anniversary?" Politics Erupts Over PM Modi's Visit To Deepam Hill NDTV Blend traditional knowledge with modern institutions to build developed India: PM Modi The Hindu PM greets Indian Navy personnel on Navy Day PM India
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi5wFBVV95cUxQU3ZnajQ4YXdKVGIzWTVuZ0hjVzBGdl84Q3ozVEFUNW9OQWM0eE9vMzZUSWNfNjVyM09hZTN0azIzV0lWOTJPNnduZG53bXFkWEgyWWdTTlBRUjhxcHBGRlg4Mml3MHRwS21ONUVEZUl2Y1ZMMzlCRV9GaTZEOGhOc3lPVVBWeXhCU3Fwd1YwMXBBbTNud0xoWFR0c3ZKQ1ZqNV95S0diUWdIVTlKeXRaaGlTbFRuaE5BbGdEdVFvUmdEWFVxSU9BMEZKTmhkb1FMV0o5UlMxeXktQTlUZlF0Nk5JUVRyTUnSAe8BQVVfeXFMTVpraHF2WVVwa2pobWhLQi1FVmFjS3Q5WkdWWWh4ckNOYWxXdHhJaE8tTmo4R3FLUXJYQms1Q21mXzZ2d0Qtd2gtNkVjODE3Mkl1cWpxZWVxX1pxVmpPNm51MVUzbkZiVjN0RHVnMWRrV3hVcUViT0RRMkxNNmEzcE1oLXpWSm5rZUZFc2dIODNWNUxKb3B6d3hqR3pUU2dycEd0d243NUVzRFNMRGl3X2ROVW9FVURRbXhHN3BFRFdfM1I5el9mZnBFUk5GQjdVYzVyUFJlQzJtTjNuQTJzQ1V0YXAyQ0tKUzJGU1VQbFk?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

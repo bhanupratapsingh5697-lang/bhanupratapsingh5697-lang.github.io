@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rahul Gandhi Targets Amit Shah Over 'Kathmulla' Barb For Muslims In Parliament - NDTV"
+date: 2026-12-04 12:44:24 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQVBiQkN3bk55U18xdWtGVFpiZjltZnR2OU9DRXg4QzN2SzM4TGQxS0xKSXlOMnI0MUZUY2ZNMXFRcGVZMjVtOWFBVU0xOG5LaEpnS0NZbmprbGpCYVdjNzFfVTg4dG5EcHFtT0g4cXNUeTZLeWFtbDV3LURrVlBaN1dLR1ZtdUFrRF9TVDBnZlhvQTU1RzhwVjBxZTNIMGktU0VncHE5S0dSYzI5ZmJ3RHdJU1Q4T1Na0gHAAUFVX3lxTE00d2JPWUhJNkFoOXpiVGp6ZDBkaVVoVDlMN2hNcmhQQWd6SFh3ZlRSd1VaSlNDNk91X1RQQmp5Ukx6TGdZWVFLeUNtcnhRSTZTdF9ZYWNpRkZuOWIzcTNEU0xIQXFtOVBVNmxGZFFZS2hVay01Q3NVb3lJUzhCRWRUb2NyR2RKblktbW9KOXBRS3pLQmMzcEtDUnYzZVhoUlZnVGNHUmpDZEFhVWVPaGJhZkR3ajM5cXlIQmNuaGlRSA?oc=5"
+---
+
+Rahul Gandhi Targets Amit Shah Over 'Kathmulla' Barb For Muslims In Parliament NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQVBiQkN3bk55U18xdWtGVFpiZjltZnR2OU9DRXg4QzN2SzM4TGQxS0xKSXlOMnI0MUZUY2ZNMXFRcGVZMjVtOWFBVU0xOG5LaEpnS0NZbmprbGpCYVdjNzFfVTg4dG5EcHFtT0g4cXNUeTZLeWFtbDV3LURrVlBaN1dLR1ZtdUFrRF9TVDBnZlhvQTU1RzhwVjBxZTNIMGktU0VncHE5S0dSYzI5ZmJ3RHdJU1Q4T1Na0gHAAUFVX3lxTE00d2JPWUhJNkFoOXpiVGp6ZDBkaVVoVDlMN2hNcmhQQWd6SFh3ZlRSd1VaSlNDNk91X1RQQmp5Ukx6TGdZWVFLeUNtcnhRSTZTdF9ZYWNpRkZuOWIzcTNEU0xIQXFtOVBVNmxGZFFZS2hVay01Q3NVb3lJUzhCRWRUb2NyR2RKblktbW9KOXBRS3pLQmMzcEtDUnYzZVhoUlZnVGNHUmpDZEFhVWVPaGJhZkR3ajM5cXlIQmNuaGlRSA?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

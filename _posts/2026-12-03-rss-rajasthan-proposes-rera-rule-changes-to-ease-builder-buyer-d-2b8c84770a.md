@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rajasthan proposes RERA rule changes to ease builder-buyer disputes - Business Standard"
+date: 2026-12-03 16:58:43 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUWZFZmEzWXJrTUxlRXFqbkFwYU1HNXJ0d1BPME92V2JQRTlqMXNxcHo2VjRLZGlwNjNpZHBEc1Zwb0szb3RPd3ZQQUh0QlEtUHlUUThhRGJlZG9CTnJhMFg2V2VPLURFb1BPZ3BlUEVWRFVrQ2ZSU0JEOTBwU0stY19IN0QxQmVzRW5RSHJHWE5Eb1NjVWFGMlFPWF9TZmd3bUQwcHJwdzNjSjNScGxySllFRFY5bXdVZHdWanZBOElUbkswcHNFOHdHNURFS1XSAdQBQVVfeXFMTzZzX2p3ZjRQaW9PRUxOOXNqQVRmalNVOXR4VVI0MnpqS1FDekJwYkdmdFZGTzQyMFRKTVRHVG9JUDBLdFZwMmJTNEdpb0p4QTZOMEowcnFnNkI1RHZieHBKeDZmREFNZWxsQ3pMZktUczlDbzVQNVI2R1lmUlpPdUd4LTA4RUpjVGxoWTZHVjBUWWJLYzdZa2lCZlA0TTRLUXYtWXI4ZHZCUUdtcGVYajQ5VllJcE9keURTd3hxbllvMTJRVGVUT3hBQjk3RG9DVlBFaWs?oc=5"
+---
+
+Rajasthan proposes RERA rule changes to ease builder-buyer disputes Business Standard
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMizwFBVV95cUxPUWZFZmEzWXJrTUxlRXFqbkFwYU1HNXJ0d1BPME92V2JQRTlqMXNxcHo2VjRLZGlwNjNpZHBEc1Zwb0szb3RPd3ZQQUh0QlEtUHlUUThhRGJlZG9CTnJhMFg2V2VPLURFb1BPZ3BlUEVWRFVrQ2ZSU0JEOTBwU0stY19IN0QxQmVzRW5RSHJHWE5Eb1NjVWFGMlFPWF9TZmd3bUQwcHJwdzNjSjNScGxySllFRFY5bXdVZHdWanZBOElUbkswcHNFOHdHNURFS1XSAdQBQVVfeXFMTzZzX2p3ZjRQaW9PRUxOOXNqQVRmalNVOXR4VVI0MnpqS1FDekJwYkdmdFZGTzQyMFRKTVRHVG9JUDBLdFZwMmJTNEdpb0p4QTZOMEowcnFnNkI1RHZieHBKeDZmREFNZWxsQ3pMZktUczlDbzVQNVI2R1lmUlpPdUd4LTA4RUpjVGxoWTZHVjBUWWJLYzdZa2lCZlA0TTRLUXYtWXI4ZHZCUUdtcGVYajQ5VllJcE9keURTd3hxbllvMTJRVGVUT3hBQjk3RG9DVlBFaWs?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

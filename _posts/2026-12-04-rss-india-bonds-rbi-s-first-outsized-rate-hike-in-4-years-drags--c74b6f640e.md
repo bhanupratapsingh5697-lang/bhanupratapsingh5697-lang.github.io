@@ -1,0 +1,17 @@
+---
+layout: post
+title: "INDIA BONDS-RBI's first outsized rate hike in 4 years drags Indian bonds lower - bfsi.economictimes.indiatimes.com"
+date: 2026-12-04 11:28:04 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZ0htcGtyTDNJYi10cFdib2VhbWhlT19GT2FmTlhYLU5abHBkaUdTMWJyZlVEcHhfajlDcEgxWFAyRnRKUW9WM2hXWVFNQnRLcnNmdjJPcE05dWZZTnZ3ZjgxQzdlZWVFbHBaN2FMSUx3aTNobmljb2lPUmZ3dk5jbV91SFo3cEFaUXJRcmlyWU1yanpmSUV6U3ZCM1p6djEyT0ZIY0dvWUhQQUFTMldZQ0x6ZlRjZ3VEclhUcDVJR29rVVhiQTRJWGlEOVd6UUh1eURvNtIB2gFBVV95cUxPYlFZYlBkS1Q2NDQ4eVJVMTcyNExDZHc3WGZsbktNcktmLUQ5NTI0U0ZxQnA2UUM4RFJDX25XR2hJMnRQeHRZVnNEQTN1UTVvTk41Q3JFT1hfUlJleE5YYWZnU0pScnJrTGFUdFYxbExPZmFGNW11SjJuSm9FRG4yRERzT1VDSFpwSUFqam1XNEZMaFZ3cFNmXzZaQ3ZjcU9BZVcwaVpiZWx2bzhfeU05WWZaNUNOWWhXS2s5MzAwY3NTcGduVXlVZDRwMmFPRlJ6YlZlMU02RG96UQ?oc=5"
+---
+
+INDIA BONDS-RBI's first outsized rate hike in 4 years drags Indian bonds lower bfsi.economictimes.indiatimes.com
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZ0htcGtyTDNJYi10cFdib2VhbWhlT19GT2FmTlhYLU5abHBkaUdTMWJyZlVEcHhfajlDcEgxWFAyRnRKUW9WM2hXWVFNQnRLcnNmdjJPcE05dWZZTnZ3ZjgxQzdlZWVFbHBaN2FMSUx3aTNobmljb2lPUmZ3dk5jbV91SFo3cEFaUXJRcmlyWU1yanpmSUV6U3ZCM1p6djEyT0ZIY0dvWUhQQUFTMldZQ0x6ZlRjZ3VEclhUcDVJR29rVVhiQTRJWGlEOVd6UUh1eURvNtIB2gFBVV95cUxPYlFZYlBkS1Q2NDQ4eVJVMTcyNExDZHc3WGZsbktNcktmLUQ5NTI0U0ZxQnA2UUM4RFJDX25XR2hJMnRQeHRZVnNEQTN1UTVvTk41Q3JFT1hfUlJleE5YYWZnU0pScnJrTGFUdFYxbExPZmFGNW11SjJuSm9FRG4yRERzT1VDSFpwSUFqam1XNEZMaFZ3cFNmXzZaQ3ZjcU9BZVcwaVpiZWx2bzhfeU05WWZaNUNOWWhXS2s5MzAwY3NTcGduVXlVZDRwMmFPRlJ6YlZlMU02RG96UQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

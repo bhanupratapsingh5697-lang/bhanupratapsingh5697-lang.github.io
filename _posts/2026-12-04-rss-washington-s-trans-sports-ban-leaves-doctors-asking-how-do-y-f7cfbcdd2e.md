@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Washington's trans sports ban leaves doctors asking: How do you verify sex? - The Economic Times"
+date: 2026-12-04 07:17:00 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZ2JYMmpTLUkzb013Q1ZiSUZGLWpzUEhfdlhIWlROSzRHLVhBTy1BODZCZXZHMTRFUW1HSnJqdjJ2Nm9NVHlmRjNvOElpZFZrX3ZFRll5em5DODNMQTgzM29rbU5rWTVnaVFvWDIzQk1NQjhWLVBYYTNrY2FfTy0taXZqaGJFUmpENlpIREl2STVvdmhGU05NZF9vUWRoZ01mR2NpMXA3SnFLSDM1bnRaSVNjSktDMk00ejQ2ZnlkNl81S2JsVk83SVVnUF8zeHhRY1BlR1NNOGhyTzRQUk4wLUpqR0ZUcl9LRC1fZmJucl9yQzItOEQ4UNIB2gFBVV95cUxQZ2ZKSlU5c1pON0xiZVJwWjIzdHFLT04yOEZPTVlsUDd5dWdxZFVnRG1oeGtoZ2xVMUYwZkVfZmZkNnBJcTZMQi1pdUpEcFZWSkdPTno0cEZlUkFqWWZSdlNmald1a1VqZ1pRMjItamdSTHhFeU9VOEc1cGZSYVNNYnJ0OGRNblpJZk5lbWdQX0lYWC1iZHNtdWNwcVcyZTJmckVDREpzRmF2aEtFbE5TRzNpZ1NNMm44SmxxbWVfQzFzckp5bFlmcmlCOHZDaktoZW13b24tZ2plQQ?oc=5"
+---
+
+Washington's trans sports ban leaves doctors asking: How do you verify sex? The Economic Times
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZ2JYMmpTLUkzb013Q1ZiSUZGLWpzUEhfdlhIWlROSzRHLVhBTy1BODZCZXZHMTRFUW1HSnJqdjJ2Nm9NVHlmRjNvOElpZFZrX3ZFRll5em5DODNMQTgzM29rbU5rWTVnaVFvWDIzQk1NQjhWLVBYYTNrY2FfTy0taXZqaGJFUmpENlpIREl2STVvdmhGU05NZF9vUWRoZ01mR2NpMXA3SnFLSDM1bnRaSVNjSktDMk00ejQ2ZnlkNl81S2JsVk83SVVnUF8zeHhRY1BlR1NNOGhyTzRQUk4wLUpqR0ZUcl9LRC1fZmJucl9yQzItOEQ4UNIB2gFBVV95cUxQZ2ZKSlU5c1pON0xiZVJwWjIzdHFLT04yOEZPTVlsUDd5dWdxZFVnRG1oeGtoZ2xVMUYwZkVfZmZkNnBJcTZMQi1pdUpEcFZWSkdPTno0cEZlUkFqWWZSdlNmald1a1VqZ1pRMjItamdSTHhFeU9VOEc1cGZSYVNNYnJ0OGRNblpJZk5lbWdQX0lYWC1iZHNtdWNwcVcyZTJmckVDREpzRmF2aEtFbE5TRzNpZ1NNMm44SmxxbWVfQzFzckp5bFlmcmlCOHZDaktoZW13b24tZ2plQQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
