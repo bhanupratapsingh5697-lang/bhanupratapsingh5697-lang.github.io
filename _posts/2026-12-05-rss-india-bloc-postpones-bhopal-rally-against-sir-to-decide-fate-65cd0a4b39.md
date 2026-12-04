@@ -1,0 +1,17 @@
+---
+layout: post
+title: "INDIA bloc postpones Bhopal rally against SIR; to decide fate of NCP (SP), RJD - The Hindu"
+date: 2026-12-05 00:31:12 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdE9IYTZFQzJLV2ZmV1dGZkRYSkdIVkpRdUhTa3BvQUFXZE91VDRjYVV3WUQzMXZmeWlYZ2J5ai1GQklEUHNKYnRzQ2FEbGFKek9LUDFvSlozN1dVclN6M0hvRzZDZENJdmVkVldFRDAyZjl1LV9qcERqX0laN3N5MTVnTGJwTV90RjFvSEMzdWtPTnNpVTd5b1JrYnRkVVY2TXMyNjg1ZVZfNk5Vc1IxWjFiS1RyUl9VSUJ0WmNDM2J5SC1IVGtTWW9xblpFQdIB1AFBVV95cUxQM1NCQ3QtMUZDUk92NmFEcnNaaFEtNEFPOElkY0gwRHUyeHBhY1NuUGY3Ui1kQXhkZnU0QTluNkdmWE1ycnlHRlZfMEg3Sm9XXzJvWFlHMEYxZkRfcjY0azQydDJMdlVpdUVkZ2JsWmdVNklhaHlfSzhDX0hNdWZZc3NzVVBFMlNyY3FMRTV5ZFNHRGl6Nk1zZi1TbVhGSktNNDltTWJGLTBKdjNjSFh2WEFjeHBhems4YlVDYzRRXzFiVGh3UFRGeDJHWnJYWDJRLW1HQQ?oc=5"
+---
+
+INDIA bloc postpones Bhopal rally against SIR; to decide fate of NCP (SP), RJD The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxNdE9IYTZFQzJLV2ZmV1dGZkRYSkdIVkpRdUhTa3BvQUFXZE91VDRjYVV3WUQzMXZmeWlYZ2J5ai1GQklEUHNKYnRzQ2FEbGFKek9LUDFvSlozN1dVclN6M0hvRzZDZENJdmVkVldFRDAyZjl1LV9qcERqX0laN3N5MTVnTGJwTV90RjFvSEMzdWtPTnNpVTd5b1JrYnRkVVY2TXMyNjg1ZVZfNk5Vc1IxWjFiS1RyUl9VSUJ0WmNDM2J5SC1IVGtTWW9xblpFQdIB1AFBVV95cUxQM1NCQ3QtMUZDUk92NmFEcnNaaFEtNEFPOElkY0gwRHUyeHBhY1NuUGY3Ui1kQXhkZnU0QTluNkdmWE1ycnlHRlZfMEg3Sm9XXzJvWFlHMEYxZkRfcjY0azQydDJMdlVpdUVkZ2JsWmdVNklhaHlfSzhDX0hNdWZZc3NzVVBFMlNyY3FMRTV5ZFNHRGl6Nk1zZi1TbVhGSktNNDltTWJGLTBKdjNjSFh2WEFjeHBhems4YlVDYzRRXzFiVGh3UFRGeDJHWnJYWDJRLW1HQQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

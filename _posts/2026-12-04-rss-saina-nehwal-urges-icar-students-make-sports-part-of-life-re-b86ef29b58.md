@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Saina Nehwal Urges ICAR Students: Make Sports Part of Life - Rediff MoneyWiz"
+date: 2026-12-04 18:43:12 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMirgFBVV95cUxQS1pIazZVZHJiSzV4NjhTUFprWS14OGdrUGlQNnczWnk1SXJFUGVFT0dudVRZd1hLN1plZ2MtakVPUlRvTm5LWmVVeXlGRE16R1BsT095TEhUNXlETXpONW5iUHRrQzFHcjJRbHNXU0tMQzZSd3U4N3ctazhuQ3pOYjFTUEdSRklSWm45emNTQWt4TWtZQUdqU29ob0U5RmFxRTh3TGlRajIyLTdLMVHSAbMBQVVfeXFMUDJYVHNmUE43M1NPMHVubDJJbTVzMldYd2xSa0FlT0p3ajdldjd4c3VTYXZUUmRoSTlvaURZNnQ4Wm5LR09lUkZRMnEwb0J5UVlRLXBYRTdBNVYyblFyVzBmOXFDcnYyZXRnS0dJUnFuT1dLWUE1ZHVMdnRYdkg4c01Ic29jRkY0RUstcDdkZFZzX2xSbzZkS1VtT08tbDdNWncxLXhkYzVPWHhqUjdid2RmT2c?oc=5"
+---
+
+Saina Nehwal Urges ICAR Students: Make Sports Part of Life Rediff MoneyWiz
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMirgFBVV95cUxQS1pIazZVZHJiSzV4NjhTUFprWS14OGdrUGlQNnczWnk1SXJFUGVFT0dudVRZd1hLN1plZ2MtakVPUlRvTm5LWmVVeXlGRE16R1BsT095TEhUNXlETXpONW5iUHRrQzFHcjJRbHNXU0tMQzZSd3U4N3ctazhuQ3pOYjFTUEdSRklSWm45emNTQWt4TWtZQUdqU29ob0U5RmFxRTh3TGlRajIyLTdLMVHSAbMBQVVfeXFMUDJYVHNmUE43M1NPMHVubDJJbTVzMldYd2xSa0FlT0p3ajdldjd4c3VTYXZUUmRoSTlvaURZNnQ4Wm5LR09lUkZRMnEwb0J5UVlRLXBYRTdBNVYyblFyVzBmOXFDcnYyZXRnS0dJUnFuT1dLWUE1ZHVMdnRYdkg4c01Ic29jRkY0RUstcDdkZFZzX2xSbzZkS1VtT08tbDdNWncxLXhkYzVPWHhqUjdid2RmT2c?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

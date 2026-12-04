@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Integrate pan-India CCTV network, Amit Shah tells top police officers - The Hindu"
+date: 2026-12-05 01:23:15 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMixgFBVV95cUxPRkVCQW1aM0NjZEhZelBtM2F1Yk5LQkc0bWc4WFZVZUwtMExxdnpxTDh1d3ktTVFIelg0S05ZQmJDNS1MSnRGZVRVa1lDR3ljaVVlUTc2bk1KVENPOEgtcTFHYXNQY0RrSUJjS0pZMjdLcVcwS2hvd2lLMWcxQUI0RGVzYjF0YnNfZXk4Rm5BYjAzTjhtWVpmUGpPZEg1eGVOOGhXeGlmTXJGNWFTU29nVFN1eEJIQ2psUDVxd0t4SW9jTVZjX2fSAcwBQVVfeXFMUFViclYtT0VOeFlmX2x4VnNFc08ybTNkYllpLV9USFdwZmRmQkVlY19ac3dKT29lcFJISFZ0b1lMZjlabEI1cGNmYjBueEl5cFZFNXh4THFnYWhrMDFNRGlMX1lJcTItaWxmMHZJVDZBaThHQzVVUUc5NE1sYllnTjF5cmtIYXk5TWNHOXJKMDgyN0NfOUFXYi1xN2RVMmlyNDNObl9Eai02VnEtTnp0VjZWT3A4UWRaQVVMbGxUV1lTWWpyWEYwc0VEUVN1?oc=5"
+---
+
+Integrate pan-India CCTV network, Amit Shah tells top police officers The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMixgFBVV95cUxPRkVCQW1aM0NjZEhZelBtM2F1Yk5LQkc0bWc4WFZVZUwtMExxdnpxTDh1d3ktTVFIelg0S05ZQmJDNS1MSnRGZVRVa1lDR3ljaVVlUTc2bk1KVENPOEgtcTFHYXNQY0RrSUJjS0pZMjdLcVcwS2hvd2lLMWcxQUI0RGVzYjF0YnNfZXk4Rm5BYjAzTjhtWVpmUGpPZEg1eGVOOGhXeGlmTXJGNWFTU29nVFN1eEJIQ2psUDVxd0t4SW9jTVZjX2fSAcwBQVVfeXFMUFViclYtT0VOeFlmX2x4VnNFc08ybTNkYllpLV9USFdwZmRmQkVlY19ac3dKT29lcFJISFZ0b1lMZjlabEI1cGNmYjBueEl5cFZFNXh4THFnYWhrMDFNRGlMX1lJcTItaWxmMHZJVDZBaThHQzVVUUc5NE1sYllnTjF5cmtIYXk5TWNHOXJKMDgyN0NfOUFXYi1xN2RVMmlyNDNObl9Eai02VnEtTnp0VjZWT3A4UWRaQVVMbGxUV1lTWWpyWEYwc0VEUVN1?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

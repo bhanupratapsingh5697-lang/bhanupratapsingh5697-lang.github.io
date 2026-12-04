@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Why did INDIA bloc partners vote for delimitation bill, asks Owaisi - The Hindu"
+date: 2026-12-04 22:33:07 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPX3BrRUI2Y19sYmJ1RUJZbFV6LWVGcFNUdGVaNlBia3RFZGRiTWhNMXdBTVdDZzVqazlEQ0E5QlJTbmx4THh2ZEZJdjNjZi1ScFhjOE5mdm5xOGZXOWdyajQ4aWR2azZrVy1JTm1McjhuNC1NaTdoQjFleTAxdWdFcTJLdFhQcHluX2JLNEQ2Uzc0ZXc2ZVJCbTg5dDVfNnRMRXNHMTZDVml1Y3VJbHRIdW11d25DVkRGM09QRE1qbjFCa0FsV05HQVBuRzFDY2wt0gHXAUFVX3lxTE9vaGkzLVhPNE41OUFjVEQ5ekRtcWFiYVJlTUg5bUg4R0dKS0l1NE9nNDFoV21iOTVyU0NGMi1SUmJCRmdGRk56eUJkUVh0dGxnVnJSYUJaTElpY0RQYXdkQnNlMWZndEtERWhrOUhFb2Y5WWJrVUJNNlRjOVppLTRQSW5EeG5vN2tkNG02cVVkWk1GY1BVYVBhaGhHRDBYS2RZcjVSOFlWc2o0OVpFbS1iR193LUE3dGJQd1ZHZmZoVE13UHdXSWxxQWRyZkQxbWtZa3dObnlv?oc=5"
+---
+
+Why did INDIA bloc partners vote for delimitation bill, asks Owaisi The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPX3BrRUI2Y19sYmJ1RUJZbFV6LWVGcFNUdGVaNlBia3RFZGRiTWhNMXdBTVdDZzVqazlEQ0E5QlJTbmx4THh2ZEZJdjNjZi1ScFhjOE5mdm5xOGZXOWdyajQ4aWR2azZrVy1JTm1McjhuNC1NaTdoQjFleTAxdWdFcTJLdFhQcHluX2JLNEQ2Uzc0ZXc2ZVJCbTg5dDVfNnRMRXNHMTZDVml1Y3VJbHRIdW11d25DVkRGM09QRE1qbjFCa0FsV05HQVBuRzFDY2wt0gHXAUFVX3lxTE9vaGkzLVhPNE41OUFjVEQ5ekRtcWFiYVJlTUg5bUg4R0dKS0l1NE9nNDFoV21iOTVyU0NGMi1SUmJCRmdGRk56eUJkUVh0dGxnVnJSYUJaTElpY0RQYXdkQnNlMWZndEtERWhrOUhFb2Y5WWJrVUJNNlRjOVppLTRQSW5EeG5vN2tkNG02cVVkWk1GY1BVYVBhaGhHRDBYS2RZcjVSOFlWc2o0OVpFbS1iR193LUE3dGJQd1ZHZmZoVE13UHdXSWxxQWRyZkQxbWtZa3dObnlv?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

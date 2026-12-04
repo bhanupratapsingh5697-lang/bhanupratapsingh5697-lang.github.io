@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Indian minister, an aide to Modi, uses Islamophobic slur in Parliament - Al Jazeera"
+date: 2026-12-04 18:46:26 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMirgFBVV95cUxQc1pHLXhkekJtTkwzOV9ma3ZGT29qcUw0ZmpNc3ZmQi1oUmdSdG9XWmIwTXBZRm1WLWRvN2hZbGU4S3dTVlhvd0FwOGFoaUY2cUxhaXo1TWJOczFZY3RZU29pSUdlaVdUbTFMRzVQZnhQcC1xSHhmdGRKb05ibk9DTG41Z1ZxSHkza0pVX3duNGtsajZIYlpvR1hlXzZLZHF5MTlCQ3pmRzFRa2Z2N1HSAbMBQVVfeXFMT3lLN3B4NzVOa0MtSDNkVlZ6VFltdXRIbTYxY2RRcWs4RFVyNmQ1Z0djam9oLVFUX1VmbVU4UWN2R3paQTRWa0JVd0E2dHlTeHQ5YWRjaVlSdjJBclpKeDlhcnlOTVhBdzVYRERpWjZPeTJkdVRnV1FSQkUzRXY3TlNuUTNLSURjb2lLeWlUVF8tSUszNEVUMVVXS0duWVhqOUNKenpONGtjNWM0VGItWGpaNzA?oc=5"
+---
+
+Indian minister, an aide to Modi, uses Islamophobic slur in Parliament Al Jazeera
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMirgFBVV95cUxQc1pHLXhkekJtTkwzOV9ma3ZGT29qcUw0ZmpNc3ZmQi1oUmdSdG9XWmIwTXBZRm1WLWRvN2hZbGU4S3dTVlhvd0FwOGFoaUY2cUxhaXo1TWJOczFZY3RZU29pSUdlaVdUbTFMRzVQZnhQcC1xSHhmdGRKb05ibk9DTG41Z1ZxSHkza0pVX3duNGtsajZIYlpvR1hlXzZLZHF5MTlCQ3pmRzFRa2Z2N1HSAbMBQVVfeXFMT3lLN3B4NzVOa0MtSDNkVlZ6VFltdXRIbTYxY2RRcWs4RFVyNmQ1Z0djam9oLVFUX1VmbVU4UWN2R3paQTRWa0JVd0E2dHlTeHQ5YWRjaVlSdjJBclpKeDlhcnlOTVhBdzVYRERpWjZPeTJkdVRnV1FSQkUzRXY3TlNuUTNLSURjb2lLeWlUVF8tSUszNEVUMVVXS0duWVhqOUNKenpONGtjNWM0VGItWGpaNzA?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

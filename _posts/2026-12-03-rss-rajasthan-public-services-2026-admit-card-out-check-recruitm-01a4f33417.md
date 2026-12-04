@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rajasthan Public Services 2026 Admit Card Out: Check Recruitment Exam Details - NDTV"
+date: 2026-12-03 13:36:52 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQkJqNW9MOS1CakMwT1R4WVVRVnJKbDdkenh0QWh2MFBZbVlQWWlQTnkzUGIxNnpKaElBdFFhb3hlRnh6Yjh1bGE4MmJSczM3RDJQdHZqcC1uYWtyOGtZWkdiZVFLaEUxdDZmX1NtRVU3Z2xhVE5VRnEyNjhSSXI1eHRWNzN3NnEwRmM3Z0ZJWU9IWm52YUVfYXpjMnpxTVltSDhMU0MzSnYwTU5ibWhNTmF0S1NOTFlwa19rQ3RuMXY5OGPSAcsBQVVfeXFMTVVZOU5ZbTJJcUFROVQtZ00zX1R5bUZpa1duZmtDbGQ3M250Njg4LTduUWMyVGVXY0dkaGNLb01jZVZmclpmdFpRU01YRloxZ2RvMENqNENKWmNEZ1UtMEs5LWpocXBPV05jYXdTRWZTUG15ZzRaWnpPOVpJOWpVSGc3ZzNsZmg1ci1IRENjWEs2UUxTNkdDd3ktWUpiaGNKS3JHQWpmNU1NeXFxRzJZOXFIV3hDRVZycnNlNWtUQkJjZDVlYjBiT0FKZ3c?oc=5"
+---
+
+Rajasthan Public Services 2026 Admit Card Out: Check Recruitment Exam Details NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQkJqNW9MOS1CakMwT1R4WVVRVnJKbDdkenh0QWh2MFBZbVlQWWlQTnkzUGIxNnpKaElBdFFhb3hlRnh6Yjh1bGE4MmJSczM3RDJQdHZqcC1uYWtyOGtZWkdiZVFLaEUxdDZmX1NtRVU3Z2xhVE5VRnEyNjhSSXI1eHRWNzN3NnEwRmM3Z0ZJWU9IWm52YUVfYXpjMnpxTVltSDhMU0MzSnYwTU5ibWhNTmF0S1NOTFlwa19rQ3RuMXY5OGPSAcsBQVVfeXFMTVVZOU5ZbTJJcUFROVQtZ00zX1R5bUZpa1duZmtDbGQ3M250Njg4LTduUWMyVGVXY0dkaGNLb01jZVZmclpmdFpRU01YRloxZ2RvMENqNENKWmNEZ1UtMEs5LWpocXBPV05jYXdTRWZTUG15ZzRaWnpPOVpJOWpVSGc3ZzNsZmg1ci1IRENjWEs2UUxTNkdDd3ktWUpiaGNKS3JHQWpmNU1NeXFxRzJZOXFIV3hDRVZycnNlNWtUQkJjZDVlYjBiT0FKZ3c?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rajasthan CM approves prosecution of four officials in corruption cases - ThePrint"
+date: 2026-12-04 17:22:10 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcGhCNjFOSzNhVGFIdGU5RTZDWi1GZ3lIWHgyZFNBeWUzV0F6N0FoU0VEdGtzM2JuSWwtQnpDaDlPbktuenRDSW96THVpRHhwZW5WR2VVcTl4aTZwME1oSDB1RVNtZXNkZnppNHNxXzRKcmdRZm5vUC0tSVpZWThOTi1pNFc2QzhwYTFuXzVTeHFBZTFURmVuMm9ITDhmbjZaNXQxZnpNQjYzZ9IBrwFBVV95cUxQanpCYTlRVVM3dUE4ZVBjVlV6MEt2bGNmLXNFTGRIaG04NXNONmNWYm5XU01ISC1mNmtKNWcxaHp2THk0em12dTZpRmRlTU4zZnktYUhxM3ZjNFhzdURGUjd4eTB5b2hLWXlTdXFNQURvM0pVOWpoVGszQ3ZuTUUtQnZmUDNCNnJhaHIydjFmdmNOUFA1RDRlcjVtM0pHN25SNlpRdjU3QW5Balc3cUg0?oc=5"
+---
+
+Rajasthan CM approves prosecution of four officials in corruption cases ThePrint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcGhCNjFOSzNhVGFIdGU5RTZDWi1GZ3lIWHgyZFNBeWUzV0F6N0FoU0VEdGtzM2JuSWwtQnpDaDlPbktuenRDSW96THVpRHhwZW5WR2VVcTl4aTZwME1oSDB1RVNtZXNkZnppNHNxXzRKcmdRZm5vUC0tSVpZWThOTi1pNFc2QzhwYTFuXzVTeHFBZTFURmVuMm9ITDhmbjZaNXQxZnpNQjYzZ9IBrwFBVV95cUxQanpCYTlRVVM3dUE4ZVBjVlV6MEt2bGNmLXNFTGRIaG04NXNONmNWYm5XU01ISC1mNmtKNWcxaHp2THk0em12dTZpRmRlTU4zZnktYUhxM3ZjNFhzdURGUjd4eTB5b2hLWXlTdXFNQURvM0pVOWpoVGszQ3ZuTUUtQnZmUDNCNnJhaHIydjFmdmNOUFA1RDRlcjVtM0pHN25SNlpRdjU3QW5Balc3cUg0?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

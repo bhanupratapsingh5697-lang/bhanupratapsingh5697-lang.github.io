@@ -1,0 +1,17 @@
+---
+layout: post
+title: "SAT Reviews Fee Hike at State Sports Centres - Deccan Chronicle"
+date: 2026-12-04 23:44:10 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaU9nLUI0QjBXbmNZdXlLMVdXYVhLYWxSbkxmTENGQzk5SzFvdUxZM3JuRl9PZkdyYmtoT2VRNWpKZ0M1STM4WEtwVEdDZGlJR1d5LU4ydFNQVUtOUDBxQndhQ29CUi1TbHAyUVZkNnRNU0FUOEw4ei1uWXlvOFhiN09GeXo3YjA5T012eDBaem93RTMtanJmRXBTTUdfWXItTmcxUFZhVHVPb0pFUU040gG0AUFVX3lxTE16ajJXbnV2Vm05elhqQWxNOW81R3JQZWJmOFZULVVoY3hHVEJ1SW1GV2gySThZNkNwdktLeHZRTV9KdGtYTjhKWXNnZUVIRzRPN1pJY0QyMjN4WjlNVjRSeTM1WGFoNDliTnhFZ3pfdVBFV2FraEUtQUdoQjBoQ2J3cEVGMmg5a0dlTHhzTTBONXl4Nlh1MnhoTjZYT1Zqb3lWbEh3R0FXdmZDNjFNTmstMzA2UQ?oc=5"
+---
+
+SAT Reviews Fee Hike at State Sports Centres Deccan Chronicle
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxPaU9nLUI0QjBXbmNZdXlLMVdXYVhLYWxSbkxmTENGQzk5SzFvdUxZM3JuRl9PZkdyYmtoT2VRNWpKZ0M1STM4WEtwVEdDZGlJR1d5LU4ydFNQVUtOUDBxQndhQ29CUi1TbHAyUVZkNnRNU0FUOEw4ei1uWXlvOFhiN09GeXo3YjA5T012eDBaem93RTMtanJmRXBTTUdfWXItTmcxUFZhVHVPb0pFUU040gG0AUFVX3lxTE16ajJXbnV2Vm05elhqQWxNOW81R3JQZWJmOFZULVVoY3hHVEJ1SW1GV2gySThZNkNwdktLeHZRTV9KdGtYTjhKWXNnZUVIRzRPN1pJY0QyMjN4WjlNVjRSeTM1WGFoNDliTnhFZ3pfdVBFV2FraEUtQUdoQjBoQ2J3cEVGMmg5a0dlTHhzTTBONXl4Nlh1MnhoTjZYT1Zqb3lWbEh3R0FXdmZDNjFNTmstMzA2UQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

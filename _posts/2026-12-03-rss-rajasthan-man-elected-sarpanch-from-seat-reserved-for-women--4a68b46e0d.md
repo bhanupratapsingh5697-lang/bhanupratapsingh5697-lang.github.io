@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rajasthan: Man elected sarpanch from seat reserved for women in Karauli; returning officer suspended - ThePrint"
+date: 2026-12-03 10:18:54 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMizgFBVV95cUxONUt2ZWhXYjJrc3FRRk1IRlJtVHJxeEFFZ19BeFY2TUdTaE9ZUm5VUm5yNU1tVjYtMXZEZldsU04xeFdqWWNWanRnQkY2cnJzaWFwS1NiaVMxaU9FbU9MUFd2RzhNZGdWSzdZdnlGZUppVlFySmZQREdsRzNtZTcwRWpXaGRFVS05S3p1aHBDNHFqNU1DM3N1VlV5eEFGN2tDUVJZcENwdzZtRDNHMEhNRzF0c2NHM1VRSDlMWHN0aVMyb0ViZ1o3dFZ2QWItUdIB0wFBVV95cUxPRXIzUXRHaHZodm1NemhWTTRoVjhwaXdFazcyeGREVmM2U0hWYmVCdUN1djJKU0RXYXk5Tnhja3RGVVp4X1pPUnZJVHV2bGViXzZfQkU3dU8tb3ZWbkJwUThJOU9ObEZ2Ul9yNkd1UmRVM0ZtNkdlMEd4WWJrV3ZVTnpZbHdkVFBUNk5aRGZtalpFOXZpUkJvS3lWVEN3MlliYS1xSXg0cHcxYk1CSmdiNlFEWGVjNnc2V3J2QW1uOHhKcTBDcXBSeHV6M1hNS2ZWeUlF?oc=5"
+---
+
+Rajasthan: Man elected sarpanch from seat reserved for women in Karauli; returning officer suspended ThePrint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxONUt2ZWhXYjJrc3FRRk1IRlJtVHJxeEFFZ19BeFY2TUdTaE9ZUm5VUm5yNU1tVjYtMXZEZldsU04xeFdqWWNWanRnQkY2cnJzaWFwS1NiaVMxaU9FbU9MUFd2RzhNZGdWSzdZdnlGZUppVlFySmZQREdsRzNtZTcwRWpXaGRFVS05S3p1aHBDNHFqNU1DM3N1VlV5eEFGN2tDUVJZcENwdzZtRDNHMEhNRzF0c2NHM1VRSDlMWHN0aVMyb0ViZ1o3dFZ2QWItUdIB0wFBVV95cUxPRXIzUXRHaHZodm1NemhWTTRoVjhwaXdFazcyeGREVmM2U0hWYmVCdUN1djJKU0RXYXk5Tnhja3RGVVp4X1pPUnZJVHV2bGViXzZfQkU3dU8tb3ZWbkJwUThJOU9ObEZ2Ul9yNkd1UmRVM0ZtNkdlMEd4WWJrV3ZVTnpZbHdkVFBUNk5aRGZtalpFOXZpUkJvS3lWVEN3MlliYS1xSXg0cHcxYk1CSmdiNlFEWGVjNnc2V3J2QW1uOHhKcTBDcXBSeHV6M1hNS2ZWeUlF?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

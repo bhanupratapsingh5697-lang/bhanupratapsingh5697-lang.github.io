@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Mamata Banerjee's Apology To Bengal Voters And A Warning For INDIA Bloc - NDTV"
+date: 2026-12-05 00:00:22 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPR3NKMkZsaUx0R3QweWNFUG9IdGdQWUFzOUljdFpnRzM1dWlSWk9KNUROR1VRWGs4MjRybXYtaHVQZF83WjVwQWxmcUw2MmNlcV9hZXVCck9ybUtCRWJORXJLX05Vdl9zRDJmcmh5ZXJ4TEhnaHZFNjVyYVdwNU9meEUxSkxwQnc2QmI3a0JYMGUxekhubmFGT2V2VUhyYzVSQ29VUW9JaGoyOGdwVi05aFpHRlVHR1k3Z0QtY2FMSG53Z9IBygFBVV95cUxPd29fUE9sOW1vRFB3QkVuV2R1X3FST19lcnZveDUwd2RoV3VDLTVZZFd4U2VyUVMxS2VxQXVLM0NZa3lPcXRncmJmeWtDeDVIT2ZUUGd6MEhvbXNzeDJfUEJSZzZxUlFqSUs0dzlCWl9DMkFNWDdPX0JIQkZKSUtlOVZZeUF2QlJmRnFzVjhyZEVRdXd6dlNrMEI2blppZHhNUU1tQXkydnhXX25DUDAxZGFuVDVhcEtTRWlvWmEyZGlRU2NwNTF1SjJn?oc=5"
+---
+
+Mamata Banerjee's Apology To Bengal Voters And A Warning For INDIA Bloc NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPR3NKMkZsaUx0R3QweWNFUG9IdGdQWUFzOUljdFpnRzM1dWlSWk9KNUROR1VRWGs4MjRybXYtaHVQZF83WjVwQWxmcUw2MmNlcV9hZXVCck9ybUtCRWJORXJLX05Vdl9zRDJmcmh5ZXJ4TEhnaHZFNjVyYVdwNU9meEUxSkxwQnc2QmI3a0JYMGUxekhubmFGT2V2VUhyYzVSQ29VUW9JaGoyOGdwVi05aFpHRlVHR1k3Z0QtY2FMSG53Z9IBygFBVV95cUxPd29fUE9sOW1vRFB3QkVuV2R1X3FST19lcnZveDUwd2RoV3VDLTVZZFd4U2VyUVMxS2VxQXVLM0NZa3lPcXRncmJmeWtDeDVIT2ZUUGd6MEhvbXNzeDJfUEJSZzZxUlFqSUs0dzlCWl9DMkFNWDdPX0JIQkZKSUtlOVZZeUF2QlJmRnFzVjhyZEVRdXd6dlNrMEI2blppZHhNUU1tQXkydnhXX25DUDAxZGFuVDVhcEtTRWlvWmEyZGlRU2NwNTF1SjJn?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
