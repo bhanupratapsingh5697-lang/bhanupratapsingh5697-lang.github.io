@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Bitcoin slumps 10% to fall below $50,000 as tech doubts deepen - The Hindu"
+date: 2026-12-05 09:16:32 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTjVzdHQyZFc4NGh3S21YM3NTcHdjelUxaURSdUdrcWRxbDk5ZVREa1F1MjlqLU1KbzFmX01uUTkyT2FvU1VHR0M3VzhsdDhjUXBYajdUNjJDMXdFTG1zYmZ4clVOVGVQZHl3WC1PN3BpZHF0bWk5MWtTS2ZYYTNfa2htWUNhS0Y1UXdWVFA4MVc5d093VV9RTjhuc285WHk4NFFqamViN0FEVmFJRXR2dlduOTVvOUpWLWk1T3BoNTAxd9IByAFBVV95cUxNR0RjNGVqcEdrX3NHR0dNajVCZlVNTGlwZGNhLXppSXJ5dUdJTFdjam5VQTJnTGhDQ2JBU3hHaklhYUZlVHA0QXpneGx6SWN2TnhrLWw0RjhSaWx5cDBvYlFrOEZSSzBrNTVNODlnM0pJVVZpQjVlY2R6OFA5ZzJLOVN6RlpLdTBZODRhVGZwVTZJNmhDaV85Nlp6dE96OHRlRk5CN0IzSVF2aWd0RGFOQzRpbHFKaGU0SWpocUNCOTBzbV80dmtTZA?oc=5"
+---
+
+Bitcoin slumps 10% to fall below $50,000 as tech doubts deepen The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTjVzdHQyZFc4NGh3S21YM3NTcHdjelUxaURSdUdrcWRxbDk5ZVREa1F1MjlqLU1KbzFmX01uUTkyT2FvU1VHR0M3VzhsdDhjUXBYajdUNjJDMXdFTG1zYmZ4clVOVGVQZHl3WC1PN3BpZHF0bWk5MWtTS2ZYYTNfa2htWUNhS0Y1UXdWVFA4MVc5d093VV9RTjhuc285WHk4NFFqamViN0FEVmFJRXR2dlduOTVvOUpWLWk1T3BoNTAxd9IByAFBVV95cUxNR0RjNGVqcEdrX3NHR0dNajVCZlVNTGlwZGNhLXppSXJ5dUdJTFdjam5VQTJnTGhDQ2JBU3hHaklhYUZlVHA0QXpneGx6SWN2TnhrLWw0RjhSaWx5cDBvYlFrOEZSSzBrNTVNODlnM0pJVVZpQjVlY2R6OFA5ZzJLOVN6RlpLdTBZODRhVGZwVTZJNmhDaV85Nlp6dE96OHRlRk5CN0IzSVF2aWd0RGFOQzRpbHFKaGU0SWpocUNCOTBzbV80dmtTZA?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

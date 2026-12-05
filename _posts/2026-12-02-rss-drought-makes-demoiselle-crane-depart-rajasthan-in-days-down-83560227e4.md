@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Drought makes Demoiselle crane depart Rajasthan in days - Down To Earth"
+date: 2026-12-02 21:45:05 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUDhlNE5MYW9GdG9DeTM0U0txckRHc2pDYm5RdlFWclJKcDV1NW45MUp1Y0ZERXl3Q2tXNlVMSUJzNEJUSHdyMHB6QVdoaHY1NldXYmhEWjFkanpWSVFXUV9xQkhHb1BwUkZKVDBLb21GU2RxWlNiS3NRNnNYRFJxemZFRXZtbE5wT1ZOZ2RFQlFQaElrZzJVOFdUZE9NQTRTNm9LZ1JwUXgtQ2c00gG6AUFVX3lxTE54b2d3RFZ3TkZMSl9NXzBvdERyLUxndzREaWlrcVVFWEJRSmJ1Yy1HcmFHak5PczRkYkVmckdtWlJ6aTNka3Ztb2FLczJiMzh5RjNkcjNLeGdGZERhbWFmNkdHWnlVU2lsMDhlY1pEUWUwcjlrbUtScUk2d21rVTV6YlVwYnJ1WHZfc2lHaUxpUU9JbHBUTl90TkoxRGpGc0x1cjRBQ3Zaamc5Y25MbUx5MjczUDJKT3Z2Zw?oc=5"
+---
+
+Drought makes Demoiselle crane depart Rajasthan in days Down To Earth
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxNUDhlNE5MYW9GdG9DeTM0U0txckRHc2pDYm5RdlFWclJKcDV1NW45MUp1Y0ZERXl3Q2tXNlVMSUJzNEJUSHdyMHB6QVdoaHY1NldXYmhEWjFkanpWSVFXUV9xQkhHb1BwUkZKVDBLb21GU2RxWlNiS3NRNnNYRFJxemZFRXZtbE5wT1ZOZ2RFQlFQaElrZzJVOFdUZE9NQTRTNm9LZ1JwUXgtQ2c00gG6AUFVX3lxTE54b2d3RFZ3TkZMSl9NXzBvdERyLUxndzREaWlrcVVFWEJRSmJ1Yy1HcmFHak5PczRkYkVmckdtWlJ6aTNka3Ztb2FLczJiMzh5RjNkcjNLeGdGZERhbWFmNkdHWnlVU2lsMDhlY1pEUWUwcjlrbUtScUk2d21rVTV6YlVwYnJ1WHZfc2lHaUxpUU9JbHBUTl90TkoxRGpGc0x1cjRBQ3Zaamc5Y25MbUx5MjczUDJKT3Z2Zw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

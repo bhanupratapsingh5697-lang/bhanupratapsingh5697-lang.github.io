@@ -1,0 +1,17 @@
+---
+layout: post
+title: "\"Many Einsteins In INDIA Bloc, They Don't Need Me\": Asaduddin Owaisi Targets Rahul Gandhi - NDTV"
+date: 2026-12-05 09:10:55 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMHUwbnJpakJnUnB1a3ItbUxXQ0diVnNGcUJvSTAxSF9BODhseS1iUjJpQWZ3QWhMSFBvVzlhaFNhUUdKbDVKR3B0aEJwM1R1eUwzN3hPSEFvdldUdkFHWk9FWENLOTBqNzlBTm1mVHpiT3R3R050N3VONlc2aW1WRWdITnFMdzB4U2l4ODhKWjZpVWtMcXd2a3k3cE1OMk5NcEdTY0o0WFotUUlRdm1WLXliRXFxTDJ1WVctbmtBMzNiWWFmb2lMbGFGcjFMOWNmTGlZTW1qX01Hc0w1cmstTjVR0gHqAUFVX3lxTE1zUDhVVE05MVdBQURoeEJPeE51YmpZWElnTXdmYkNjQ1lnUHFkTXBGdkdzVTd6SWVqVWluY3VkamtuQVE4aHhGOTdlT3dVRXl2VUdtWkM5ZEZoTF9xRzA4TjZUeTA0MEtjenBoQWd1cU9HbF9uQTJpTlNSRUFLV3ZzZE1KeGlIcmVFcXZrSUp3a1gzMGpoaVdsTzN1ZDJ0VkhtM2VuY1I4UGpIOEM5LWRsbXZWRGpsWHpPaTZVRFhGTnRYWUhlaHo0MkxUVVhWWDhsdTR3QVFhR3ZEX194TFV2TFZEOU1OS09HQQ?oc=5"
+---
+
+"Many Einsteins In INDIA Bloc, They Don't Need Me": Asaduddin Owaisi Targets Rahul Gandhi NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMHUwbnJpakJnUnB1a3ItbUxXQ0diVnNGcUJvSTAxSF9BODhseS1iUjJpQWZ3QWhMSFBvVzlhaFNhUUdKbDVKR3B0aEJwM1R1eUwzN3hPSEFvdldUdkFHWk9FWENLOTBqNzlBTm1mVHpiT3R3R050N3VONlc2aW1WRWdITnFMdzB4U2l4ODhKWjZpVWtMcXd2a3k3cE1OMk5NcEdTY0o0WFotUUlRdm1WLXliRXFxTDJ1WVctbmtBMzNiWWFmb2lMbGFGcjFMOWNmTGlZTW1qX01Hc0w1cmstTjVR0gHqAUFVX3lxTE1zUDhVVE05MVdBQURoeEJPeE51YmpZWElnTXdmYkNjQ1lnUHFkTXBGdkdzVTd6SWVqVWluY3VkamtuQVE4aHhGOTdlT3dVRXl2VUdtWkM5ZEZoTF9xRzA4TjZUeTA0MEtjenBoQWd1cU9HbF9uQTJpTlNSRUFLV3ZzZE1KeGlIcmVFcXZrSUp3a1gzMGpoaVdsTzN1ZDJ0VkhtM2VuY1I4UGpIOEM5LWRsbXZWRGpsWHpPaTZVRFhGTnRYWUhlaHo0MkxUVVhWWDhsdTR3QVFhR3ZEX194TFV2TFZEOU1OS09HQQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

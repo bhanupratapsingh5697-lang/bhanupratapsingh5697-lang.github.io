@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Sandalwood is no longer a southern story. Rajasthan’s farmers are gambling on green gold - ThePrint"
+date: 2026-12-04 09:21:15 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTi1tTGpoTXdwaTJLY1FWdzBTMW1VNkx4RUplRUV1OWRJZm84RjV1YmMwazd0UV9zaTh0bHJkc1FwNmN6dTc5NE9sRF9tb3BrN2pXYWZLQVJOalFGTm9hZ0llSjJhMzdmWHNlQmJNWXFsVVU1cGt0d1lWbFpIajUtcXBkc3NCaDVXUmU5SExMdFd2R0FKaElwVjVSVDRWQ0hEZ3RmSUxEcXBNaHc2U3BlVUNJbzk3WU9LWDFQX0pGdHEyZkFBUzExd2R30gHPAUFVX3lxTE9GVVNQZlJEWlBPbnlOTlhJSmxiY1pJNW1jaTlpeFQ2dFpUYnhYM21nUTFJaVJYMlNsUklHV1kwMk1tXzNTcDNWNVpVd1c3ZFQxTDdiWlJBMTlGbHVsb25yZ0RqNncyYVdMU0RKVkZXMnAxMHRUMVB4MHFzU0dYbUFyZ1hqcUQ5Y3gtd2ZPWm5lRGswOUZTYU81SlRlMjZhYVdFcHlFcF9lMUlmRUw2b2lwb29vSkotMmcwUk5MR2JrdzlmQkdIeWZDVmVpckM3dw?oc=5"
+---
+
+Sandalwood is no longer a southern story. Rajasthan’s farmers are gambling on green gold ThePrint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiygFBVV95cUxNTi1tTGpoTXdwaTJLY1FWdzBTMW1VNkx4RUplRUV1OWRJZm84RjV1YmMwazd0UV9zaTh0bHJkc1FwNmN6dTc5NE9sRF9tb3BrN2pXYWZLQVJOalFGTm9hZ0llSjJhMzdmWHNlQmJNWXFsVVU1cGt0d1lWbFpIajUtcXBkc3NCaDVXUmU5SExMdFd2R0FKaElwVjVSVDRWQ0hEZ3RmSUxEcXBNaHc2U3BlVUNJbzk3WU9LWDFQX0pGdHEyZkFBUzExd2R30gHPAUFVX3lxTE9GVVNQZlJEWlBPbnlOTlhJSmxiY1pJNW1jaTlpeFQ2dFpUYnhYM21nUTFJaVJYMlNsUklHV1kwMk1tXzNTcDNWNVpVd1c3ZFQxTDdiWlJBMTlGbHVsb25yZ0RqNncyYVdMU0RKVkZXMnAxMHRUMVB4MHFzU0dYbUFyZ1hqcUQ5Y3gtd2ZPWm5lRGswOUZTYU81SlRlMjZhYVdFcHlFcF9lMUlmRUw2b2lwb29vSkotMmcwUk5MR2JrdzlmQkdIeWZDVmVpckM3dw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

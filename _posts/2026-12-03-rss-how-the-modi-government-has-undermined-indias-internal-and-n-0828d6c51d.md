@@ -1,0 +1,17 @@
+---
+layout: post
+title: "How the Modi Government Has Undermined Indias Internal and National Security - TheWire.in"
+date: 2026-12-03 17:30:10 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT254R2hrdnFnR253SkJSaFBiMDdTMlNpNE9pVVEyZV9IUG1ZOFFQSTIwMjVEbWNkam1pekpzQzhDTk9MZi1tejYxX2ZlakczTWdEQm9YZF9BUWVaVGxZMzFwQV9OMW41bWNxdjVLZTdJTzh6QkU0Q2tBWjh1c3JsdmZ6LU9IWGZoNUJNSVlmb3NBZE4zdEVPRTFJWnRkZWkteTNTTUJoYmExaEktQjAteGhHeG_SAboBQVVfeXFMUDItcVRJUTNPM0l4S3BmQVItYVhuaTNZcGxnN0g4ZU5KclVzRFJJZU12bzRqdk9UX2xNRld4bk5HNzZjSFg4RHBVRGZpWUZteUtiX3hHdVg5di1YWjBnWWUyVVlaMU5LRHFpT2lFNTVzcnZjRU8yeS1saHFSOFVacFVCdEhLNGhydkNEZExENmRXQm5EWVlkZGM3R3UxTUxjZE1kdElLTmNBdDJWVVZ5YkNFWjZ1a1hHbEl3?oc=5"
+---
+
+How the Modi Government Has Undermined Indias Internal and National Security TheWire.in
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMitAFBVV95cUxQT254R2hrdnFnR253SkJSaFBiMDdTMlNpNE9pVVEyZV9IUG1ZOFFQSTIwMjVEbWNkam1pekpzQzhDTk9MZi1tejYxX2ZlakczTWdEQm9YZF9BUWVaVGxZMzFwQV9OMW41bWNxdjVLZTdJTzh6QkU0Q2tBWjh1c3JsdmZ6LU9IWGZoNUJNSVlmb3NBZE4zdEVPRTFJWnRkZWkteTNTTUJoYmExaEktQjAteGhHeG_SAboBQVVfeXFMUDItcVRJUTNPM0l4S3BmQVItYVhuaTNZcGxnN0g4ZU5KclVzRFJJZU12bzRqdk9UX2xNRld4bk5HNzZjSFg4RHBVRGZpWUZteUtiX3hHdVg5di1YWjBnWWUyVVlaMU5LRHFpT2lFNTVzcnZjRU8yeS1saHFSOFVacFVCdEhLNGhydkNEZExENmRXQm5EWVlkZGM3R3UxTUxjZE1kdElLTmNBdDJWVVZ5YkNFWjZ1a1hHbEl3?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

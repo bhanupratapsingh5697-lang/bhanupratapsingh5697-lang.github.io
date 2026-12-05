@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Formidable summer: on India and El Niño impact - The Hindu"
+date: 2026-12-05 00:10:00 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWm5VYVotTWMwNUlZNGNXdmI2UjBNQWRwUWRjOUlMUUJCWEdxYWFqb0ZVQ2dHVk5KVTRfUXBOV0kyQmZKdElfMDQwVlkxMi12OW9SUTBKYWcxc29oUTV4NFVvaFhXYUJEcE5GUVhycEsyM1U1YmI5QkRtQmFjc0djbU92NE5Fb1cyTm5Sd01qSGtJRTQ1aU1GR1RmcGRVNUt6TDd4X1NuSzNWZXhG0gGzAUFVX3lxTE5aZlFWWUs3UHRha0N1LUhZOERvbzlrU040Y1hhSGlna1JFSlJMMzI0dUo5ZEVWdzV1ejZVNjFpTHBZaG90VWtEeV8wcy1yQmFRZDc4VjdjYVJxM0FLWkw2S1VPMmRib0VSSXpqb3JjLURiZkNHSTctU0ExWEQ5VTZXOEhkT0lhcTdQQXJGVkMzWXpuNmNMekljTnpIYldWUE9JOUdNcTdaeFZXTG9xYm81b2Zr?oc=5"
+---
+
+Formidable summer: on India and El Niño impact The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxQWm5VYVotTWMwNUlZNGNXdmI2UjBNQWRwUWRjOUlMUUJCWEdxYWFqb0ZVQ2dHVk5KVTRfUXBOV0kyQmZKdElfMDQwVlkxMi12OW9SUTBKYWcxc29oUTV4NFVvaFhXYUJEcE5GUVhycEsyM1U1YmI5QkRtQmFjc0djbU92NE5Fb1cyTm5Sd01qSGtJRTQ1aU1GR1RmcGRVNUt6TDd4X1NuSzNWZXhG0gGzAUFVX3lxTE5aZlFWWUs3UHRha0N1LUhZOERvbzlrU040Y1hhSGlna1JFSlJMMzI0dUo5ZEVWdzV1ejZVNjFpTHBZaG90VWtEeV8wcy1yQmFRZDc4VjdjYVJxM0FLWkw2S1VPMmRib0VSSXpqb3JjLURiZkNHSTctU0ExWEQ5VTZXOEhkT0lhcTdQQXJGVkMzWXpuNmNMekljTnpIYldWUE9JOUdNcTdaeFZXTG9xYm81b2Zr?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

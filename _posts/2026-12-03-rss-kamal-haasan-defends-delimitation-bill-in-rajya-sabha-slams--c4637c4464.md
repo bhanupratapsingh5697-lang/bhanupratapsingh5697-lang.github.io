@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Kamal Haasan Defends Delimitation Bill In Rajya Sabha, Slams \"Traitor\" Jibes - NDTV"
+date: 2026-12-03 13:55:54 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcXlDODNPUHM0ajZWVjFqME05RHNtdXlfUTl0UXhHZ2pUQ2dFRV9EOWxnWURwS2ZIemktZlJNd0ZjTjIzQkpMZ1ZQOUFaMHhrc3BWU2Q2UW9mQjYyX1hrU2NEWkl6SHNyRFdTZGQ1TE8td0M4bFVQdExGb1cyeVhfYkxKMlBLOTFEUUh1WUZrUWJlMk5nOE1RMmNtTlJaVFhiRENXT1RhM0lkeVlhQzdhWXhWTEjSAbwBQVVfeXFMTWp4aHhhZGNvbThheUgzZzBvc19tNExqYjhaMmlybXBjRG10S3BoMEJDTmhva0x5TThQQ2p0dk91UmNKeWN2VnJQcEJKNlRqTDdVVC0tZ2JOOUloUlJ5UHJBa1dUUXcxMThKWDdMUXZZc1dDMDkzUE9jclN3WWpHZ3JDd2JCOUZzUTJoa0RkX0dpRUdVZXp4SFRwaEpvaDBEMUs1WEJ4VzA5SFVYWWdJY2NUYURIeUhPeThseXo?oc=5"
+---
+
+Kamal Haasan Defends Delimitation Bill In Rajya Sabha, Slams "Traitor" Jibes NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMitAFBVV95cUxQcXlDODNPUHM0ajZWVjFqME05RHNtdXlfUTl0UXhHZ2pUQ2dFRV9EOWxnWURwS2ZIemktZlJNd0ZjTjIzQkpMZ1ZQOUFaMHhrc3BWU2Q2UW9mQjYyX1hrU2NEWkl6SHNyRFdTZGQ1TE8td0M4bFVQdExGb1cyeVhfYkxKMlBLOTFEUUh1WUZrUWJlMk5nOE1RMmNtTlJaVFhiRENXT1RhM0lkeVlhQzdhWXhWTEjSAbwBQVVfeXFMTWp4aHhhZGNvbThheUgzZzBvc19tNExqYjhaMmlybXBjRG10S3BoMEJDTmhva0x5TThQQ2p0dk91UmNKeWN2VnJQcEJKNlRqTDdVVC0tZ2JOOUloUlJ5UHJBa1dUUXcxMThKWDdMUXZZc1dDMDkzUE9jclN3WWpHZ3JDd2JCOUZzUTJoa0RkX0dpRUdVZXp4SFRwaEpvaDBEMUs1WEJ4VzA5SFVYWWdJY2NUYURIeUhPeThseXo?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

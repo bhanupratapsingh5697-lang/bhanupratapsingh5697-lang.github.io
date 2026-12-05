@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Pan-India traditional sports to feature at Khelo India - The New Indian Express"
+date: 2026-12-05 09:34:42 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQmsyU3ZrTENoSUtjejFZREgxT3Z5VDJDRmpZVExud01hWS02eFdVOTZ1cmZUWEVzT2ZEZXpXSDRGVlZaeEdTaUNPMTFhb0tKS1dUanJjUnEyNTlya2tEa0VKNXlIWWNmV0s4ZGxHR1M2amsyM2Mxc01wQVdJS0VCb01hXzhfaXM3aDlvVXVERlV2S0FHNnJLRThJaGdqN1BxemFEelNPOHQxMnlHOTA4SFpBU3JqVWPSAcQBQVVfeXFMTllrQ2d0eXhVSlVxclE2THBWSFhabjVVcHNJN1RjR0wweEFYN0NpU0dIWXRoRmNGSlhIY1J4MzNreVJTTDBXcDF3d1J4ZUoyRmZ2VGtTbWFRc1hHTnNEUXhjUjlyaFJiS3gyRDM5WHlBcGJpUFBhaDJkeGFmXzJVNzI5US1ZQXFvNUpEb2x1U3VPeWFIMjJOVHd4SHU5MGFqVTN0aWY1am5EemFkX3lnWlVCYkEtX05QVUtwd3Nxb1FBa2l6dg?oc=5"
+---
+
+Pan-India traditional sports to feature at Khelo India The New Indian Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMitwFBVV95cUxNQmsyU3ZrTENoSUtjejFZREgxT3Z5VDJDRmpZVExud01hWS02eFdVOTZ1cmZUWEVzT2ZEZXpXSDRGVlZaeEdTaUNPMTFhb0tKS1dUanJjUnEyNTlya2tEa0VKNXlIWWNmV0s4ZGxHR1M2amsyM2Mxc01wQVdJS0VCb01hXzhfaXM3aDlvVXVERlV2S0FHNnJLRThJaGdqN1BxemFEelNPOHQxMnlHOTA4SFpBU3JqVWPSAcQBQVVfeXFMTllrQ2d0eXhVSlVxclE2THBWSFhabjVVcHNJN1RjR0wweEFYN0NpU0dIWXRoRmNGSlhIY1J4MzNreVJTTDBXcDF3d1J4ZUoyRmZ2VGtTbWFRc1hHTnNEUXhjUjlyaFJiS3gyRDM5WHlBcGJpUFBhaDJkeGFmXzJVNzI5US1ZQXFvNUpEb2x1U3VPeWFIMjJOVHd4SHU5MGFqVTN0aWY1am5EemFkX3lnWlVCYkEtX05QVUtwd3Nxb1FBa2l6dg?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
