@@ -1,0 +1,17 @@
+---
+layout: post
+title: "India selection: Why is Samson dropped again? Why Jadeja over Axar in ODIs? - Cricinfo"
+date: 2026-12-05 11:08:00 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdUp2bzNTWWFINW5Ua1Qxc1lFaGs1MGhCTkdfdl9ldWg3U3FJVHh5ODl2RkJNZmlfeXVsNkROZ3EtMGl5OVNWcXFVajg5czNScmtDbnFvMjhHUHprdGo4eXotRWdqUVdKWE1rbjJRNVFnTFEyd09TaGMxYTNNcDAxOGJVSmRScVBqdXFuY0tyVWhtMUMtcnlGUW9fUHhUQ1BDU0xQV0VTRGhqQXNHeGJ0UDZBb1VQRHPSAcgBQVVfeXFMUGdlNnRSeUR4M2hONnlhZnhoSDV3czF0dS16c19VOC02ZzVIdU1WazhuWUJzd2YtNkNxMHRPT3hNOVVmNkNTdXRKLUNZM0VXMVQ3bVVJdTF5Vy1NdWlKUVoyX3RPaGhybm91Nkstc3N5b25YUUdlM1FxNnZyNlZFRnFtcVhIVVUyWFB3RzUtR0J1NjhhVDA3OThpc3pSdFk0S2I2Nl9JR0xodV9lMUt1c25icnF4czgwdUU2SjJ5UDlMNzdPZzNXeUE?oc=5"
+---
+
+India selection: Why is Samson dropped again? Why Jadeja over Axar in ODIs? Cricinfo
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMitwFBVV95cUxNdUp2bzNTWWFINW5Ua1Qxc1lFaGs1MGhCTkdfdl9ldWg3U3FJVHh5ODl2RkJNZmlfeXVsNkROZ3EtMGl5OVNWcXFVajg5czNScmtDbnFvMjhHUHprdGo4eXotRWdqUVdKWE1rbjJRNVFnTFEyd09TaGMxYTNNcDAxOGJVSmRScVBqdXFuY0tyVWhtMUMtcnlGUW9fUHhUQ1BDU0xQV0VTRGhqQXNHeGJ0UDZBb1VQRHPSAcgBQVVfeXFMUGdlNnRSeUR4M2hONnlhZnhoSDV3czF0dS16c19VOC02ZzVIdU1WazhuWUJzd2YtNkNxMHRPT3hNOVVmNkNTdXRKLUNZM0VXMVQ3bVVJdTF5Vy1NdWlKUVoyX3RPaGhybm91Nkstc3N5b25YUUdlM1FxNnZyNlZFRnFtcVhIVVUyWFB3RzUtR0J1NjhhVDA3OThpc3pSdFk0S2I2Nl9JR0xodV9lMUt1c25icnF4czgwdUU2SjJ5UDlMNzdPZzNXeUE?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

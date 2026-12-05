@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Fareed Zakaria On India-US Trade Deal, And A Possibility To Renegotiate In 2029 - NDTV"
+date: 2026-12-05 23:45:29 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONVJJMWh4SnRDRFJSaXh4OHNzemk3dVNyblF5REpYU21pcUFlQXY4UmhvOTFTM0lia1hFaU1aSkMzYjlGZUlHeFZaSThtbWNueF9xUlpCVW84aGxCdWdNS0VpUmlmeDZscXh6NUZ5MUQwQnJ2UUw3U1ZfVU1ZSC1CdnFsYXcxMGUwbVZaZW8tZHhLLWRTWGZwR2Noa002cDByTHpzZWp3cXpORWpyN3NzalFoN19qWlBRb1dv0gHDAUFVX3lxTFA0LUh4dmtxVDhsZ0o5Nks3RUV3VGV3cDJPUXNJVzcwbWlwbUw3azZxOHFmb3lvbkNhZmZraUFCVS16M2JpaDFCbUtWWmlycmdGY3EycVlYWDFKRlF4UGxKd3E1cDVtS3BNRDVxTFlRZGhZWlUtTnU2TDUzcU1FVFNEUFdnTklfS3VUbGlDb0tzVXlDZlEwWEh0cUVyOGltMldsemVPbzlVR09GNkpxYlVocG55dEtIYW5SY2ZndUhMRERBWQ?oc=5"
+---
+
+Fareed Zakaria On India-US Trade Deal, And A Possibility To Renegotiate In 2029 NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiuwFBVV95cUxONVJJMWh4SnRDRFJSaXh4OHNzemk3dVNyblF5REpYU21pcUFlQXY4UmhvOTFTM0lia1hFaU1aSkMzYjlGZUlHeFZaSThtbWNueF9xUlpCVW84aGxCdWdNS0VpUmlmeDZscXh6NUZ5MUQwQnJ2UUw3U1ZfVU1ZSC1CdnFsYXcxMGUwbVZaZW8tZHhLLWRTWGZwR2Noa002cDByTHpzZWp3cXpORWpyN3NzalFoN19qWlBRb1dv0gHDAUFVX3lxTFA0LUh4dmtxVDhsZ0o5Nks3RUV3VGV3cDJPUXNJVzcwbWlwbUw3azZxOHFmb3lvbkNhZmZraUFCVS16M2JpaDFCbUtWWmlycmdGY3EycVlYWDFKRlF4UGxKd3E1cDVtS3BNRDVxTFlRZGhZWlUtTnU2TDUzcU1FVFNEUFdnTklfS3VUbGlDb0tzVXlDZlEwWEh0cUVyOGltMldsemVPbzlVR09GNkpxYlVocG55dEtIYW5SY2ZndUhMRERBWQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

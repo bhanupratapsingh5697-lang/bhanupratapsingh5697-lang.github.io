@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Congress Panchayat Victory Signals Rajasthan Poll Gains Says Kharge - Asianet Newsable"
+date: 2026-12-05 21:00:03 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWjFzb3N0VGFWemFjNnlHZFg2MzcxQjFYQnY0dW5ic21uX1ZRYkFYVUc1V19vZWtXbUQ5Nk9NNG1xWkltV2ZVNXhCeV9GdDMxZndTeVpVd1M3Wmd6T3JZY3B5OVM2TDkzV1VLb0g2am1kUHowT0NsZjlhQWs3OUFSak5QMDVFb3JRelhRMm5oYV9GTWtQSWdvY3NSU2NuU3JQYm92LUtfbmJPZUlGUkxDbGxYVlVrcTJETEZ0bnNNanhycVhR0gHKAUFVX3lxTE5tdktsdEJIYS0zbzdzSnZETVZVTWZyM05RcnR3enBaNXQ4LWNQaDdldlg0WjlMUGFMSVA1a0lBSU9PYVRiSUNwSTQyOWlNM21pajBPN2s0S0ZNaUhWVWdEZVBxaEo0TFBaNExoQUlYb1pYWm03cXl5enNreXJ0MUZ2N1R1RmhGS2ZJbUZVTzVUc25BRTViWUZLd0wtNVhxLU94WXR5T2VoTUVqU2xqTy14RmlFT3EtR1liUDZJQUZEeXJobE42cGhwVnc?oc=5"
+---
+
+Congress Panchayat Victory Signals Rajasthan Poll Gains Says Kharge Asianet Newsable
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxNWjFzb3N0VGFWemFjNnlHZFg2MzcxQjFYQnY0dW5ic21uX1ZRYkFYVUc1V19vZWtXbUQ5Nk9NNG1xWkltV2ZVNXhCeV9GdDMxZndTeVpVd1M3Wmd6T3JZY3B5OVM2TDkzV1VLb0g2am1kUHowT0NsZjlhQWs3OUFSak5QMDVFb3JRelhRMm5oYV9GTWtQSWdvY3NSU2NuU3JQYm92LUtfbmJPZUlGUkxDbGxYVlVrcTJETEZ0bnNNanhycVhR0gHKAUFVX3lxTE5tdktsdEJIYS0zbzdzSnZETVZVTWZyM05RcnR3enBaNXQ4LWNQaDdldlg0WjlMUGFMSVA1a0lBSU9PYVRiSUNwSTQyOWlNM21pajBPN2s0S0ZNaUhWVWdEZVBxaEo0TFBaNExoQUlYb1pYWm03cXl5enNreXJ0MUZ2N1R1RmhGS2ZJbUZVTzVUc25BRTViWUZLd0wtNVhxLU94WXR5T2VoTUVqU2xqTy14RmlFT3EtR1liUDZJQUZEeXJobE42cGhwVnc?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

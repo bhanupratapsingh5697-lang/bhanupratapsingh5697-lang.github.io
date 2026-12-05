@@ -1,0 +1,17 @@
+---
+layout: post
+title: "India slams Pakistan over ‘Indian proxy’ link to Balochistan attack - The Hindu"
+date: 2026-12-05 23:17:49 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQXzd3QVREYl9PYTEtazhuelhvS2V6QW5pSVp5Q2QwZnRoczVFWmQxOUdHVEVPYnNzeUp5WkhNa0Z5UXcyWFBOT0VOMVB3SkdVTmRUS1VNUzVzcURQbDZuajdDNVloemFYZE1RZGtTajBhRXhJOThDLXpVaUp6ckZIcGJMRFRaZTlMM3N2ZzNEaGNERnlsMUZCUWNiRUdZdDhDV0lyR1VxZDZ4OV9MV0w1T3c0M1pCV2FZZUtVbjliS1JDTlRvdnZradIBzwFBVV95cUxQd2FpaFllRVNTWElRLVRLOE5yRlVkTWRtVG5RcnZpMXFmcEIwbjQzOWExam5McVBEakVLMTNqWElncGR4RTFRZ3h3UEtCanNqbV9JQzdMSW1sLW9jcC1QVmlKMTFHMHRiMFJ2RmVQWHBxM0E0U3BDQ3V3cXlYZm5oYVVkNmNKX1A3dkdkNy05d3c4eTVPLVVTejdWQmR4eV9RaXUwcHRsM0JXb29VYS1JdEl6ZE5xY0hSY3BheEZGeHdwdUkwVnVHOUpnU0s3REk?oc=5"
+---
+
+India slams Pakistan over ‘Indian proxy’ link to Balochistan attack The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQXzd3QVREYl9PYTEtazhuelhvS2V6QW5pSVp5Q2QwZnRoczVFWmQxOUdHVEVPYnNzeUp5WkhNa0Z5UXcyWFBOT0VOMVB3SkdVTmRUS1VNUzVzcURQbDZuajdDNVloemFYZE1RZGtTajBhRXhJOThDLXpVaUp6ckZIcGJMRFRaZTlMM3N2ZzNEaGNERnlsMUZCUWNiRUdZdDhDV0lyR1VxZDZ4OV9MV0w1T3c0M1pCV2FZZUtVbjliS1JDTlRvdnZradIBzwFBVV95cUxQd2FpaFllRVNTWElRLVRLOE5yRlVkTWRtVG5RcnZpMXFmcEIwbjQzOWExam5McVBEakVLMTNqWElncGR4RTFRZ3h3UEtCanNqbV9JQzdMSW1sLW9jcC1QVmlKMTFHMHRiMFJ2RmVQWHBxM0E0U3BDQ3V3cXlYZm5oYVVkNmNKX1A3dkdkNy05d3c4eTVPLVVTejdWQmR4eV9RaXUwcHRsM0JXb29VYS1JdEl6ZE5xY0hSY3BheEZGeHdwdUkwVnVHOUpnU0s3REk?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

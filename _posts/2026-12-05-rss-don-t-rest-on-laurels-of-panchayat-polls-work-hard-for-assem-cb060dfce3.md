@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Don’t rest on laurels of panchayat polls, work hard for Assembly elections: Pilot to Cong workers in Rajasthan - ThePrint"
+date: 2026-12-05 19:20:15 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSE5OOGdURTNrZVVVMFkxVFpOdmp1Tng1NXVWZmhodkludDVhSTd6cTZWSnpEU0dILU5laHFGWnozMFRZakc4R0h5azFZYWlwTkVvVFhJbzBxVDFqZlIxaDFmeEI1eWctS0pQSGlFNTNDZkZwM3lmQ29GNENDbm5Ld2g4R19SSnV2cDVUeEVlS21pSzhCYUFZT0w5TXJTaDZrTzVTRS1ieGl3eEtHSy1uSEpaX0ZDWkRLMnFidDBkOTI4NmllU2s4NXhWNEJRMndfWnVWcE9fcDF6QdIB3wFBVV95cUxOR2lDMENWLXJPcVVDV21OQmQzZlZxTFFCZWJLNlJybThNRncxTDJFSVR2UVF6N2htUXdZcXhtdk01T2FCVkFvUmtpRTc5cjFwUnVqZW4xMlFhYkEzY1VDbUdMaEJhTnFEOVpJYzFRYjdUVUJvS24tSTRVYmlXaWM1aE1RY2VSazFiU3ZZbzQ3SkNYVnZZeGZhMHZHWnBJV1dPOU1DNFJLSUhCeGhLVGhHWGl4RmplYmc0NjNIbTZ4NWNwbThCS2ljbnlKUjJiY0M4d2xCNGhkSjRISmRQYlo0?oc=5"
+---
+
+Don’t rest on laurels of panchayat polls, work hard for Assembly elections: Pilot to Cong workers in Rajasthan ThePrint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSE5OOGdURTNrZVVVMFkxVFpOdmp1Tng1NXVWZmhodkludDVhSTd6cTZWSnpEU0dILU5laHFGWnozMFRZakc4R0h5azFZYWlwTkVvVFhJbzBxVDFqZlIxaDFmeEI1eWctS0pQSGlFNTNDZkZwM3lmQ29GNENDbm5Ld2g4R19SSnV2cDVUeEVlS21pSzhCYUFZT0w5TXJTaDZrTzVTRS1ieGl3eEtHSy1uSEpaX0ZDWkRLMnFidDBkOTI4NmllU2s4NXhWNEJRMndfWnVWcE9fcDF6QdIB3wFBVV95cUxOR2lDMENWLXJPcVVDV21OQmQzZlZxTFFCZWJLNlJybThNRncxTDJFSVR2UVF6N2htUXdZcXhtdk01T2FCVkFvUmtpRTc5cjFwUnVqZW4xMlFhYkEzY1VDbUdMaEJhTnFEOVpJYzFRYjdUVUJvS24tSTRVYmlXaWM1aE1RY2VSazFiU3ZZbzQ3SkNYVnZZeGZhMHZHWnBJV1dPOU1DNFJLSUhCeGhLVGhHWGl4RmplYmc0NjNIbTZ4NWNwbThCS2ljbnlKUjJiY0M4d2xCNGhkSjRISmRQYlo0?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
