@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rajasthan High Court Full Bench Rejects 2016 Reference By Division Bench Citing Absence Of Specific... - Live Law"
+date: 2026-12-05 20:00:15 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZE5ldGZlTFRsRUpra2VjNlVRVHFxazNpR3NzT3ZEMWptSWxXLWR4Rk4yZlRpRDE0OE5lWmVQRWJCMzR0eHBpWXQ4Rl9JSmcxRzFoUURvbThEQTZLME9CSXJKZ0lSX1l1dG9RTWVIYzlJem5ieWk5a3J1M3A4QjhPVFlRSDhMTjZwLXFwYXlfTExMRTQ1c0FDZ25hbW9WYXVQdHdTZG5qQ2YwaXhhUzlCa001bTktdmp4aFdiOTVKQVXSAcYBQVVfeXFMT2pqZFg4cHcxdUJNdndmalFvWTJuNHo0V2gxWnNhS3BGT1R5N1E0dHpzbkxFd29kdWVjWnJBc25Mc3pBaXVPQUJiUVBDa3pQZFZrUDhyU014MnVmXy1ySTlDS2N6RGNGSUpzaG9jN3ZsN3hnUjR0VEJ4c292NFhDSWlXcXFpcDdDSUxaYWlYcWROR0VfaWFyQWlOeVUwQW1teDZZRVRibUJvcXF5RThRQWx4Q3NfdF8xdk1yOWpyNFJkUU1LQlhn?oc=5"
+---
+
+Rajasthan High Court Full Bench Rejects 2016 Reference By Division Bench Citing Absence Of Specific... Live Law
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZE5ldGZlTFRsRUpra2VjNlVRVHFxazNpR3NzT3ZEMWptSWxXLWR4Rk4yZlRpRDE0OE5lWmVQRWJCMzR0eHBpWXQ4Rl9JSmcxRzFoUURvbThEQTZLME9CSXJKZ0lSX1l1dG9RTWVIYzlJem5ieWk5a3J1M3A4QjhPVFlRSDhMTjZwLXFwYXlfTExMRTQ1c0FDZ25hbW9WYXVQdHdTZG5qQ2YwaXhhUzlCa001bTktdmp4aFdiOTVKQVXSAcYBQVVfeXFMT2pqZFg4cHcxdUJNdndmalFvWTJuNHo0V2gxWnNhS3BGT1R5N1E0dHpzbkxFd29kdWVjWnJBc25Mc3pBaXVPQUJiUVBDa3pQZFZrUDhyU014MnVmXy1ySTlDS2N6RGNGSUpzaG9jN3ZsN3hnUjR0VEJ4c292NFhDSWlXcXFpcDdDSUxaYWlYcWROR0VfaWFyQWlOeVUwQW1teDZZRVRibUJvcXF5RThRQWx4Q3NfdF8xdk1yOWpyNFJkUU1LQlhn?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

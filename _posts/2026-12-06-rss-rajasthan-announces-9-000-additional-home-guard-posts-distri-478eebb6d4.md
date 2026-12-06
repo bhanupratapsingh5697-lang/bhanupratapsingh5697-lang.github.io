@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rajasthan announces 9,000 additional Home Guard posts, district-level traffic wings - ThePrint"
+date: 2026-12-06 16:17:23 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMi05bHEybzdWd1dvMG1nd3F5dFFGSk9kRVAzVExRa0pkTFFOekQ5d3JMSGlyNWE2NDFjMDh0NEFxWGhaRXJsV2dBSl9aZVZqMkRrTUNvamw3TUUtalFPVWYtQTFGV3dpSFp5ZkcxbzBhWnhaM0c5ZGFRWmllVWFKalNyYUJVd3oyU3gyaEYyUXRrbG5rdFhid0NDeVJoeEd5Y1JpdlJvenZFT1VwLUkzeFJTRFdKTnPSAbwBQVVfeXFMTm1XOTRINnVhbTBoN2I4d3dpQjZTYnZtbTJEYXd4Ul9zN19DcmpiemtlbEhQYUhQRHViRm1qLVE3VWppSFc3bXQyZ2x5bVNjZnFzRWpPLXRieV9OTDFIMEl5cFVlRDdlNTZtWkhfREh4Q3lxVktQbWFvWlZyS3l1cjl1ZE1QX3d3bC1JRGdwTWxEYjJhMmxUd0xsb2s2M0RMSTFCUlRESnlUREptRWtobG5uZ3FvX0poNDdWeUM?oc=5"
+---
+
+Rajasthan announces 9,000 additional Home Guard posts, district-level traffic wings ThePrint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMitwFBVV95cUxOMi05bHEybzdWd1dvMG1nd3F5dFFGSk9kRVAzVExRa0pkTFFOekQ5d3JMSGlyNWE2NDFjMDh0NEFxWGhaRXJsV2dBSl9aZVZqMkRrTUNvamw3TUUtalFPVWYtQTFGV3dpSFp5ZkcxbzBhWnhaM0c5ZGFRWmllVWFKalNyYUJVd3oyU3gyaEYyUXRrbG5rdFhid0NDeVJoeEd5Y1JpdlJvenZFT1VwLUkzeFJTRFdKTnPSAbwBQVVfeXFMTm1XOTRINnVhbTBoN2I4d3dpQjZTYnZtbTJEYXd4Ul9zN19DcmpiemtlbEhQYUhQRHViRm1qLVE3VWppSFc3bXQyZ2x5bVNjZnFzRWpPLXRieV9OTDFIMEl5cFVlRDdlNTZtWkhfREh4Q3lxVktQbWFvWlZyS3l1cjl1ZE1QX3d3bC1JRGdwTWxEYjJhMmxUd0xsb2s2M0RMSTFCUlRESnlUREptRWtobG5uZ3FvX0poNDdWeUM?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Couple killed as car loses control, rams tree in Rajasthan’s Sri Ganganagar - ThePrint"
+date: 2026-12-06 20:18:08 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNm5RQXdQaWZIUU1BRk5yYXI4d0hDTThobzVCTi0xWDgyeW9oN3B1aEhWY2xiNXFpQ3kya2ZGWTZKZTZPRUZlRlJENDZUdkJvT3EydWl1N3ZGYWhkbFRVRHJMTkIyVVdZQkZWRC1qYWNqNDEwSHEwYWQzbmNBQ0JabWwtRmNocXVSN1FTREd5Q2lHZHdRZG40VFJVZy14Ujltcm1UX1dHQTR4aWpa0gGyAUFVX3lxTE5sbUd2UmxfSkY1SlZsRzBtUG9MeG1nakJQa21EZ2p4eEJYaTRjMmt1RV8wV0RXVjJ1OHRRSHh0QWtfYkNIT0lwTUluaC1SaDJEcTUtUzR1bmdJdEpaVy1Vc0hFblJMLVBTQ285WUNpV1MwZi00NzljQTVkMHVvaTFGdkVCX0tLdmVxUDl0NjBocjNGdTdmT1FjRlEwVmhEZjlzWXp3STZsa3R1ZVdFZzZwdFE?oc=5"
+---
+
+Couple killed as car loses control, rams tree in Rajasthan’s Sri Ganganagar ThePrint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxQNm5RQXdQaWZIUU1BRk5yYXI4d0hDTThobzVCTi0xWDgyeW9oN3B1aEhWY2xiNXFpQ3kya2ZGWTZKZTZPRUZlRlJENDZUdkJvT3EydWl1N3ZGYWhkbFRVRHJMTkIyVVdZQkZWRC1qYWNqNDEwSHEwYWQzbmNBQ0JabWwtRmNocXVSN1FTREd5Q2lHZHdRZG40VFJVZy14Ujltcm1UX1dHQTR4aWpa0gGyAUFVX3lxTE5sbUd2UmxfSkY1SlZsRzBtUG9MeG1nakJQa21EZ2p4eEJYaTRjMmt1RV8wV0RXVjJ1OHRRSHh0QWtfYkNIT0lwTUluaC1SaDJEcTUtUzR1bmdJdEpaVy1Vc0hFblJMLVBTQ285WUNpV1MwZi00NzljQTVkMHVvaTFGdkVCX0tLdmVxUDl0NjBocjNGdTdmT1FjRlEwVmhEZjlzWXp3STZsa3R1ZVdFZzZwdFE?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

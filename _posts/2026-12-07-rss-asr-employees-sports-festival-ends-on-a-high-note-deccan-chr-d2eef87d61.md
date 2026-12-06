@@ -1,0 +1,17 @@
+---
+layout: post
+title: "ASR Employees’ Sports Festival Ends on a High Note - Deccan Chronicle"
+date: 2026-12-07 00:03:55 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQi1YR3NOdU5WY09fci1MS1hzaFYwZzVGTlV3YlI4M003eWQtWllFMlV5eVVuMDRCYXNtZzExY3FPWmpkekszbjFHX0lxSmhudGtZc2lFSlktVUVlWHlWdFNMNHg1YVhKb1hxVFprckFNZmdPd3RNcnVqejBETjNyanZ6YndUU3FwOGR3anUzN0kzXzFsRGdmS0F4SWYwZnBsZWJpd3pIWFhkQjJndmYzcEFNT0pvT0s4Ri1ESdIBwgFBVV95cUxQb2ZYUmxCSV8wd1RtbEo5UERrSzVTZmVkZWdMQThhTHVRN2xKTVNERzBrQUFNZWRZX2VBM2x2cUc3NzJfSlNUSldQWVB3Q0Rkc1laMXRJcTEzaTQxMmY4dURvX29oeG1qTUtWaTlkSFM4YXdZTDJPckJtTVdzQm9HSHZXWDBCazNjZ0dvNElJcTkxZ25KWmNzSHYtZlVoSGU3dWI4THM1cXpHNHFEYXVvQXpxQURZeGRqbTJJMk4wUnVodw?oc=5"
+---
+
+ASR Employees’ Sports Festival Ends on a High Note Deccan Chronicle
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxOQi1YR3NOdU5WY09fci1MS1hzaFYwZzVGTlV3YlI4M003eWQtWllFMlV5eVVuMDRCYXNtZzExY3FPWmpkekszbjFHX0lxSmhudGtZc2lFSlktVUVlWHlWdFNMNHg1YVhKb1hxVFprckFNZmdPd3RNcnVqejBETjNyanZ6YndUU3FwOGR3anUzN0kzXzFsRGdmS0F4SWYwZnBsZWJpd3pIWFhkQjJndmYzcEFNT0pvT0s4Ri1ESdIBwgFBVV95cUxQb2ZYUmxCSV8wd1RtbEo5UERrSzVTZmVkZWdMQThhTHVRN2xKTVNERzBrQUFNZWRZX2VBM2x2cUc3NzJfSlNUSldQWVB3Q0Rkc1laMXRJcTEzaTQxMmY4dURvX29oeG1qTUtWaTlkSFM4YXdZTDJPckJtTVdzQm9HSHZXWDBCazNjZ0dvNElJcTkxZ25KWmNzSHYtZlVoSGU3dWI4THM1cXpHNHFEYXVvQXpxQURZeGRqbTJJMk4wUnVodw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

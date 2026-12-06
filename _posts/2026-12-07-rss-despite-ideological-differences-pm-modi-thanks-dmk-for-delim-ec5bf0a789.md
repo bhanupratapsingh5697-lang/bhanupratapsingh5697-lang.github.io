@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Despite Ideological Differences: PM Modi Thanks DMK For Delimitation Support - NDTV"
+date: 2026-12-07 00:27:13 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQUwwMjRDSndoalcyVjZvbDFyOE13dlpLZnVNcE82Uk9ZNXdfNko2b2R6dnU1YWJXQWIxVXFGVDdGYmk3NVNJQmZ3Q3QyMDUxT0gzSkRYMHE3VVVqMzZsdWdDSDBFcHAtWkwtdUplbHF3N2M4enMzYUNOdmk2MkNKT0hkUm1HLVcxUm1tSG1SRHpBd1lXMFV6MGxUcy1yUFBlSTMyanhLUFpNUG1KWk1lRDQ1T1d2M1XSAb8BQVVfeXFMTXBKWlg3dWJ6YWFqbm1Vc1BFLVNtaGtoV2EtYWNEWXpBQTZUNkViSDZJZ2dmbmdPMDNiYlZOUHZJOXNHZjJqT21WaDV3aGxCa0VzMjR2MXZlanVtTkJHbDFsQzVqemJzaXI5WFJINENCS1dfRkdlNEd2a0JBR2hzcVZXYi1hWVRfbHR1Rm5RMXpraEZzTnpjMGs4LUh0RHBJVUFNRjdLd2lzcVFLQ1c3QlZTMmRDdTNQWkxRbXhDN1U?oc=5"
+---
+
+Despite Ideological Differences: PM Modi Thanks DMK For Delimitation Support NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMitwFBVV95cUxOQUwwMjRDSndoalcyVjZvbDFyOE13dlpLZnVNcE82Uk9ZNXdfNko2b2R6dnU1YWJXQWIxVXFGVDdGYmk3NVNJQmZ3Q3QyMDUxT0gzSkRYMHE3VVVqMzZsdWdDSDBFcHAtWkwtdUplbHF3N2M4enMzYUNOdmk2MkNKT0hkUm1HLVcxUm1tSG1SRHpBd1lXMFV6MGxUcy1yUFBlSTMyanhLUFpNUG1KWk1lRDQ1T1d2M1XSAb8BQVVfeXFMTXBKWlg3dWJ6YWFqbm1Vc1BFLVNtaGtoV2EtYWNEWXpBQTZUNkViSDZJZ2dmbmdPMDNiYlZOUHZJOXNHZjJqT21WaDV3aGxCa0VzMjR2MXZlanVtTkJHbDFsQzVqemJzaXI5WFJINENCS1dfRkdlNEd2a0JBR2hzcVZXYi1hWVRfbHR1Rm5RMXpraEZzTnpjMGs4LUh0RHBJVUFNRjdLd2lzcVFLQ1c3QlZTMmRDdTNQWkxRbXhDN1U?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
