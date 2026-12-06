@@ -1,0 +1,17 @@
+---
+layout: post
+title: "'Wages will have to improve': Sitharaman to 'nudge' India Inc after PM Modi's message - The Times of India"
+date: 2026-12-05 19:16:00 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPbU1OOWVBeGQ1Zm1RVnZOMlIzeW1vaGVkOVROT1hodVBZczhuUllyQXpWRjkwQXFyQjRxODU4VEl4VjdLRHEwU25wX1VUME1melF0WVdpbVVRZlNsVVljdTZVdjJWRUxEVUp0NERYRE54UjRVVDdXb3ZaaHVKNzFEWmVrZG5pempOLWFrbnUzTTV2TGFPcGt4eWJtbHU4dmxjdG91MmlVbUJLUU1zR1VKS1Q5LVNxY1cyVkdVUDA3RHVEWWpRTWdiWHpTVzZ4X2pWYVhsaWpYMkF5cFgxVGtKTG5kRTVuNWc2cVRfT21GWXdxb1JkQ0dTM9IB_gFBVV95cUxNeXAtczJ6Z09NUFBGQTdPdzRaZGc5bWZyaklGX0lxZGdKWkVWTFZUSWhvZkhSQUN1YkJRelVJVUNaVVFoa2YyM1NUbmJ3Rko3MkxlSDVjOVJ3alJBWHJKdkVydHc2UmNDd2tuX2JZTWRubmNDZHlTWXJGcTd3X1k0ZVZlZnV0bTBKTmxhOVQwdjQ4TjdmNnBVZXN1dXl5YXVQdlF2OW53M1UxZzdYTV9jdnp3N1JVMW1pNDhkQUVjU3N3UXFhbEZsMWVTNW1obTVKWUhQUzNscmNhU21KekV5YldFM0ljeXJrT1k4bVFIRGEzNDVQeDZHV0JLV096QQ?oc=5"
+---
+
+'Wages will have to improve': Sitharaman to 'nudge' India Inc after PM Modi's message The Times of India
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi-AFBVV95cUxPbU1OOWVBeGQ1Zm1RVnZOMlIzeW1vaGVkOVROT1hodVBZczhuUllyQXpWRjkwQXFyQjRxODU4VEl4VjdLRHEwU25wX1VUME1melF0WVdpbVVRZlNsVVljdTZVdjJWRUxEVUp0NERYRE54UjRVVDdXb3ZaaHVKNzFEWmVrZG5pempOLWFrbnUzTTV2TGFPcGt4eWJtbHU4dmxjdG91MmlVbUJLUU1zR1VKS1Q5LVNxY1cyVkdVUDA3RHVEWWpRTWdiWHpTVzZ4X2pWYVhsaWpYMkF5cFgxVGtKTG5kRTVuNWc2cVRfT21GWXdxb1JkQ0dTM9IB_gFBVV95cUxNeXAtczJ6Z09NUFBGQTdPdzRaZGc5bWZyaklGX0lxZGdKWkVWTFZUSWhvZkhSQUN1YkJRelVJVUNaVVFoa2YyM1NUbmJ3Rko3MkxlSDVjOVJ3alJBWHJKdkVydHc2UmNDd2tuX2JZTWRubmNDZHlTWXJGcTd3X1k0ZVZlZnV0bTBKTmxhOVQwdjQ4TjdmNnBVZXN1dXl5YXVQdlF2OW53M1UxZzdYTV9jdnp3N1JVMW1pNDhkQUVjU3N3UXFhbEZsMWVTNW1obTVKWUhQUzNscmNhU21KekV5YldFM0ljeXJrT1k4bVFIRGEzNDVQeDZHV0JLV096QQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

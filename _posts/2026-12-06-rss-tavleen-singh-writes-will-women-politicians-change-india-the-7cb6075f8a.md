@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Tavleen Singh writes: Will women politicians change India? - The Indian Express"
+date: 2026-12-06 06:16:57 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMXd4UmhhR1VuMTlYaUk3WWZXajRLR0lXQUVBQ1VpRzhkR3BXbjhKUUY5LW5LcWNWX04wQkQ3RWZfOUpxTEJ5bnNwNXlGbS1vUUVMdmRKWkttdnI0Y0RCd1UxTTR3eE9iNHhES3dINjNiUHZPNnUxSGxVYldoa19TWWdCdWVqR3ltbnJwZUhlbS1aQUh0TDBzTDBaelVXUV9hYVNtRjBhUzhjTVN5cTUzLWMxcFhEN3RWUU96QmtSaTcyLXBpY3fSAcwBQVVfeXFMTmJyek5TS2JqQzNZdHNCT3BnTVhidjhSNWlZeExFalRMNENieElFa1JCdmRpdlc4anZfNllmS0JtTVBOOEJzQ0RLQ2llNTBPdk5SQkRsSE1hdC1SazdEc2dYbHM1UEYtTFM1SWhMM3lKbzRQWHJzVWFpSzFxOUh4SUpNNm9xSEh0X3JROExNU2VacWRNa3k2VUNYQVJOcEp1cXRieGxjN09EZVUyWVdOd3BwUUl5bTJwY0piZE1MRlZPeWc0S2pmR1FfZXNZ?oc=5"
+---
+
+Tavleen Singh writes: Will women politicians change India? The Indian Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMixgFBVV95cUxQMXd4UmhhR1VuMTlYaUk3WWZXajRLR0lXQUVBQ1VpRzhkR3BXbjhKUUY5LW5LcWNWX04wQkQ3RWZfOUpxTEJ5bnNwNXlGbS1vUUVMdmRKWkttdnI0Y0RCd1UxTTR3eE9iNHhES3dINjNiUHZPNnUxSGxVYldoa19TWWdCdWVqR3ltbnJwZUhlbS1aQUh0TDBzTDBaelVXUV9hYVNtRjBhUzhjTVN5cTUzLWMxcFhEN3RWUU96QmtSaTcyLXBpY3fSAcwBQVVfeXFMTmJyek5TS2JqQzNZdHNCT3BnTVhidjhSNWlZeExFalRMNENieElFa1JCdmRpdlc4anZfNllmS0JtTVBOOEJzQ0RLQ2llNTBPdk5SQkRsSE1hdC1SazdEc2dYbHM1UEYtTFM1SWhMM3lKbzRQWHJzVWFpSzFxOUh4SUpNNm9xSEh0X3JROExNU2VacWRNa3k2VUNYQVJOcEp1cXRieGxjN09EZVUyWVdOd3BwUUl5bTJwY0piZE1MRlZPeWc0S2pmR1FfZXNZ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rajasthan CM Chairs Meet on 60-Day Action Plan for Rural Development - Asianet Newsable"
+date: 2026-12-06 00:30:04 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQ2pfOVVBeGUta3dNMFRabG5zbGo0dmZ0OXh4QmpiWDlvenBOWGtjSWRYUjNXV1lfcFFvZjA0RTV1TC1URy1mNTBOTU5EZHU4c0kzdm12WV8zT3lOUFBMaVRpNHhFQlBPN25rWXNmUmhwN0RtOVpPd0h0dFFQRUNpS0RLOV9hNWVQTXBxZGUzcXkzNUFBY1J6SGtZQ1ZUNmNkYTl6U3ZFUHE2NEJONUVFRHJWSHFmR1Ztb0VxYVlCaFFpMzkySkHSAcsBQVVfeXFMT1VBQWlHdFBIZFVMVmJWSG1FaVdLRjB2V3prTG5KRGhRM1Z3SDlxV1ZvWUNLMDZ1d0dRcE5mX05EeTBBXzVOMldmTFFfa1lzblljVHExWjNnVUJGdl9Jdzl3TXMtcl9nc3hXWlhVMGpaYWdBMW9Pb2hKVlpXX0ppZll4dmZHYW8yTlRuVk8zUU5HX0JBVXZnNVdYMDE3aHJ3dHF0SkMwT3FXYS14c3Q5T1VXZjhUUVhiclJQd3d0M0Y0dEhoZGhmNV96Nmc?oc=5"
+---
+
+Rajasthan CM Chairs Meet on 60-Day Action Plan for Rural Development Asianet Newsable
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMixgFBVV95cUxNQ2pfOVVBeGUta3dNMFRabG5zbGo0dmZ0OXh4QmpiWDlvenBOWGtjSWRYUjNXV1lfcFFvZjA0RTV1TC1URy1mNTBOTU5EZHU4c0kzdm12WV8zT3lOUFBMaVRpNHhFQlBPN25rWXNmUmhwN0RtOVpPd0h0dFFQRUNpS0RLOV9hNWVQTXBxZGUzcXkzNUFBY1J6SGtZQ1ZUNmNkYTl6U3ZFUHE2NEJONUVFRHJWSHFmR1Ztb0VxYVlCaFFpMzkySkHSAcsBQVVfeXFMT1VBQWlHdFBIZFVMVmJWSG1FaVdLRjB2V3prTG5KRGhRM1Z3SDlxV1ZvWUNLMDZ1d0dRcE5mX05EeTBBXzVOMldmTFFfa1lzblljVHExWjNnVUJGdl9Jdzl3TXMtcl9nc3hXWlhVMGpaYWdBMW9Pb2hKVlpXX0ppZll4dmZHYW8yTlRuVk8zUU5HX0JBVXZnNVdYMDE3aHJ3dHF0SkMwT3FXYS14c3Q5T1VXZjhUUVhiclJQd3d0M0Y0dEhoZGhmNV96Nmc?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

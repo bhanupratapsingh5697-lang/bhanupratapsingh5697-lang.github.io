@@ -1,0 +1,17 @@
+---
+layout: post
+title: "‘Flag must fly daily’: Erect 51 large Tricolours across Jaipur, orders Rajasthan High Court - The Indian Express"
+date: 2026-12-05 13:48:06 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPemdQTlMwOXM4WmxQc0FJMEtremgwMWwxV2RYLUM5eFFkUEtfdkNfYWlNTHllb2dNaktzV3BIQzhtemJPNjl6WVJEY2ZheUpwaFl6S3I5cF9xdzduZXUxWk5wZ1MwTnFaajRUdEZ2Q091aFJTd0c5UHZzTTZXV2hRVmk5ZTlJd3dBS21wS1p0bGstZUlweXJ4YmxkS25PemdQalJVQ294VmR4eElHdlVScW5zX1c1SGFS0gG_AUFVX3lxTE9yS3A1LWVZT2xkdXJlWldsQWxwX1RHeVBwT3pNWmFyQWVqcmdsNUo1S0JRem1fd2JrS1JjcTF6Z2N4Z0lManZyUkJ4eVhZeG96X0o4SnduTDZmUHc2c3lETS1QNFlaSkt4NzlrZkpEemRnNUZOR3diWnZUMnFFQk15amhrbXRVRUQ4bWZlWm8zVDhCaUlINFNBd3hnMXZlUFBKNU9XWnZTZmk2UzY0Rm4wMkNtbXJtMW1kbWV5X29n?oc=5"
+---
+
+‘Flag must fly daily’: Erect 51 large Tricolours across Jaipur, orders Rajasthan High Court The Indian Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPemdQTlMwOXM4WmxQc0FJMEtremgwMWwxV2RYLUM5eFFkUEtfdkNfYWlNTHllb2dNaktzV3BIQzhtemJPNjl6WVJEY2ZheUpwaFl6S3I5cF9xdzduZXUxWk5wZ1MwTnFaajRUdEZ2Q091aFJTd0c5UHZzTTZXV2hRVmk5ZTlJd3dBS21wS1p0bGstZUlweXJ4YmxkS25PemdQalJVQ294VmR4eElHdlVScW5zX1c1SGFS0gG_AUFVX3lxTE9yS3A1LWVZT2xkdXJlWldsQWxwX1RHeVBwT3pNWmFyQWVqcmdsNUo1S0JRem1fd2JrS1JjcTF6Z2N4Z0lManZyUkJ4eVhZeG96X0o4SnduTDZmUHc2c3lETS1QNFlaSkt4NzlrZkpEemRnNUZOR3diWnZUMnFFQk15amhrbXRVRUQ4bWZlWm8zVDhCaUlINFNBd3hnMXZlUFBKNU9XWnZTZmk2UzY0Rm4wMkNtbXJtMW1kbWV5X29n?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
