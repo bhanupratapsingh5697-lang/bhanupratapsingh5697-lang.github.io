@@ -1,0 +1,17 @@
+---
+layout: post
+title: "India rejects Pakistan’s accusation of its role in deadly mine attack - The Hindu"
+date: 2026-12-06 21:32:51 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMizwFBVV95cUxOc1FsRi1LUEd2SVlzM2FwX1ZBUUFlajVSZXgwN082Y2JCbGtZUVV6dDZfSUVqZVNrSXhlaENKaF9XbVBUREJTUW9WQ0QwS2w4bHozQzFOUThEVDRjbzhxRWJWVS1nUV9fcEVSUE5Tc0RwQ3FDVmFscHNRYWFkOFFEZGZrYVl6QzNiT0pZSHR5dnNMc0hjZTBJd3pKZGlKSERHdUUwMGJqa1hsLXdSQ2g5NlpUb0JZWGRnbFY3a1NGdFRLSlpHS0VULWZpQUZreTjSAdYBQVVfeXFMT1Z5Q1JRWkh5TTdqYzk2bWFsX2c3ZUlTTkMtYU5MYVFWZVhuS2NaWlZTbFEwZ3hfdXJ6bkNVeGRsSmp2WXVjMXl4YUtpODB5OXBYVml5XzJadWNlSmgtSWZUVmhQTUY0ZUNzUHNaMWxCQjlfajB4bmNScU13UWxKZU5HSlB6VDNEanZWeG05dlZYRmhQQmg4VHllVWtzaFdwYmJZcU5iaXppZU9RbU5Rd2lDalRHN3FfT080OXY5cmZpZWE3b1BacEFIYURUMlF3Z3VSWFdHZw?oc=5"
+---
+
+India rejects Pakistan’s accusation of its role in deadly mine attack The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMizwFBVV95cUxOc1FsRi1LUEd2SVlzM2FwX1ZBUUFlajVSZXgwN082Y2JCbGtZUVV6dDZfSUVqZVNrSXhlaENKaF9XbVBUREJTUW9WQ0QwS2w4bHozQzFOUThEVDRjbzhxRWJWVS1nUV9fcEVSUE5Tc0RwQ3FDVmFscHNRYWFkOFFEZGZrYVl6QzNiT0pZSHR5dnNMc0hjZTBJd3pKZGlKSERHdUUwMGJqa1hsLXdSQ2g5NlpUb0JZWGRnbFY3a1NGdFRLSlpHS0VULWZpQUZreTjSAdYBQVVfeXFMT1Z5Q1JRWkh5TTdqYzk2bWFsX2c3ZUlTTkMtYU5MYVFWZVhuS2NaWlZTbFEwZ3hfdXJ6bkNVeGRsSmp2WXVjMXl4YUtpODB5OXBYVml5XzJadWNlSmgtSWZUVmhQTUY0ZUNzUHNaMWxCQjlfajB4bmNScU13UWxKZU5HSlB6VDNEanZWeG05dlZYRmhQQmg4VHllVWtzaFdwYmJZcU5iaXppZU9RbU5Rd2lDalRHN3FfT080OXY5cmZpZWE3b1BacEFIYURUMlF3Z3VSWFdHZw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

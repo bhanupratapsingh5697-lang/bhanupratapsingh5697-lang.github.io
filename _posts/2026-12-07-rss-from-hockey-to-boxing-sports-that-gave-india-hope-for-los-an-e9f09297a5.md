@@ -1,0 +1,17 @@
+---
+layout: post
+title: "From hockey to boxing: Sports that gave India hope for Los Angeles Olympics 2028 - Moneycontrol.com"
+date: 2026-12-07 11:40:47 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYU1oNURIRWRoNmZGVXc3eUpVLUI4X25HaS00NTg3cXNZcG1qYTc3dlNJdUZOZ2VaMWZMVWhPdjBMT3QtV1lFUTY4OGk5Sl9EZUVIZDdqOUEyTXJzVDN3ZS1oeWk5d0VvV1hMbDZWZ1hsSWh6QXdUdlY5blp4SVpNTVIyUXZGWTNBNFY0aDk2SktuYmxQUG9EaDIyMTQ0am1vdHctdG5FWVJ6aTVQaE54RHdtM1FDeGxQRkNsMXZ6eUIwXzRfVGV4M1NGVjRoQTJjTDMw0gHYAUFVX3lxTFBKNFFSNmtCQ1E5amJXRWtUTDdRcjAwX25HNnNGYzhfck0zTnEyUzUza0ZUMmFMS3I5MkRKeWJ4R1hkcUlrd2pTaDdySGdpNmM2TXBqQi1VazdWR2lUNmpGZWNUeGZmNlJ1WENIMTBGQlluaVVRYi1pd1YxMVRadkN3YktnWXBNY1hMbXJXZkdRR1U0TDl1OVZJVG8zLWxseXplZV9Nem5GRzZNUE11bE53bkxIYjlLRG5sZTNfZVhsZ00wbFdoaDIzcXRuX0lvYTFZUTlsVlhucw?oc=5"
+---
+
+From hockey to boxing: Sports that gave India hope for Los Angeles Olympics 2028 Moneycontrol.com
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNYU1oNURIRWRoNmZGVXc3eUpVLUI4X25HaS00NTg3cXNZcG1qYTc3dlNJdUZOZ2VaMWZMVWhPdjBMT3QtV1lFUTY4OGk5Sl9EZUVIZDdqOUEyTXJzVDN3ZS1oeWk5d0VvV1hMbDZWZ1hsSWh6QXdUdlY5blp4SVpNTVIyUXZGWTNBNFY0aDk2SktuYmxQUG9EaDIyMTQ0am1vdHctdG5FWVJ6aTVQaE54RHdtM1FDeGxQRkNsMXZ6eUIwXzRfVGV4M1NGVjRoQTJjTDMw0gHYAUFVX3lxTFBKNFFSNmtCQ1E5amJXRWtUTDdRcjAwX25HNnNGYzhfck0zTnEyUzUza0ZUMmFMS3I5MkRKeWJ4R1hkcUlrd2pTaDdySGdpNmM2TXBqQi1VazdWR2lUNmpGZWNUeGZmNlJ1WENIMTBGQlluaVVRYi1pd1YxMVRadkN3YktnWXBNY1hMbXJXZkdRR1U0TDl1OVZJVG8zLWxseXplZV9Nem5GRzZNUE11bE53bkxIYjlLRG5sZTNfZVhsZ00wbFdoaDIzcXRuX0lvYTFZUTlsVlhucw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rajasthan Service Rules| Maternity Leave Has To Be Counted By Occasions Availed During Service, Not By... - Verdictum"
+date: 2026-12-06 10:00:03 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMTltVTlONmV0NUp4Nk1vWkI4dUNoN2J3X2lFQzEwLVczZWJTOEJtdFdBNkhFYmV0S1QwNmxxcFc4cXg3SDFJYXB6cklVOU1TWWNHd3JUV2FuYVVFN1hyVUNMZWExTnQtMFZscHRqWmFLTnhVWGxQeU5NZ1U5bzFCaWRlMUJRX2U2b1QzVENUQ2I1bXZ4dktEcGxVS3RiLVNxTVRoWURSOWZIMTBwUEZ1dEpKTnZoOUNRa2ZCUDkxT2xyZW9kNFNjZnY3M2ZUMDI4bDZLTUF5SUl4SkRucU9TUNIB5gFBVV95cUxNSTNROFpTenI4WlZLUWZtS2w4X0o5N0lTQWg1azM5YXMwamI0M29KR2xzWFJ5MHYwbVJVSDJ3OEQwU2t0WGMtYnVEOWIwTWhXU1N2cDN0OE5CQk5UR09SRkhaT3dLcE9Ca2UtWjh5Uk1oMW9nM3NHNnhuV0dDMDJGWDdVSGZvbmF3MWFXOGRiaGlyRDBEcWt4aXM3blllYUFEYy1ydEIzdWdScFlCSFJOWC1aNU42NDZjbFZFSENYZDBfR1NxZW1Cb1pZUE93RDFwZkd6Vm9fT3N6NXBpZzhUeUNjb0t5dw?oc=5"
+---
+
+Rajasthan Service Rules| Maternity Leave Has To Be Counted By Occasions Availed During Service, Not By... Verdictum
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMTltVTlONmV0NUp4Nk1vWkI4dUNoN2J3X2lFQzEwLVczZWJTOEJtdFdBNkhFYmV0S1QwNmxxcFc4cXg3SDFJYXB6cklVOU1TWWNHd3JUV2FuYVVFN1hyVUNMZWExTnQtMFZscHRqWmFLTnhVWGxQeU5NZ1U5bzFCaWRlMUJRX2U2b1QzVENUQ2I1bXZ4dktEcGxVS3RiLVNxTVRoWURSOWZIMTBwUEZ1dEpKTnZoOUNRa2ZCUDkxT2xyZW9kNFNjZnY3M2ZUMDI4bDZLTUF5SUl4SkRucU9TUNIB5gFBVV95cUxNSTNROFpTenI4WlZLUWZtS2w4X0o5N0lTQWg1azM5YXMwamI0M29KR2xzWFJ5MHYwbVJVSDJ3OEQwU2t0WGMtYnVEOWIwTWhXU1N2cDN0OE5CQk5UR09SRkhaT3dLcE9Ca2UtWjh5Uk1oMW9nM3NHNnhuV0dDMDJGWDdVSGZvbmF3MWFXOGRiaGlyRDBEcWt4aXM3blllYUFEYy1ydEIzdWdScFlCSFJOWC1aNU42NDZjbFZFSENYZDBfR1NxZW1Cb1pZUE93RDFwZkd6Vm9fT3N6NXBpZzhUeUNjb0t5dw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Will AI take away jobs? WEF expects technology to reshape 79% of roles by 2032 - The Times of India"
+date: 2026-12-07 10:14:00 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRm9KeWJaS2ViSW40VTB6eVpndjFHaVdLb204d3p2TENsa2dGNmJJWTJwdkR4bHUyTzNHRmdqNU1YTWxLWmNVMmctanB3bEx4TDNJSGRqU3B3VXRDZ1dTX3ZPejRQeVoxajRUVjd1c2k3WldiNWFOQnZEVEdGa0dqVERfd0t3MXE0UkVfTnJBWlNidExqUGpOLTgtb25MS1oyY2ZuVjBjMWwxUDVBdjNBcms3X2JIdFVURHhHWlR0Z2hyUGdEb1JObG05TDJhcE9OMUZhenpWUk9zSmtQQVc1U0ZiN2VSR2VJ0gHuAUFVX3lxTFBqb0VjRlBnM0tzbWxGVHE5bjRHVnVvV0RjNzNwRnRhWVd1U05ULU9GbXZVNnNyUzU0SDJ5dFdhUktReFhJeUJoVEUtMnY5ZXhhMUN0S1FGYWlHNndmQXM0QW9hT3NTOFBNUjRtb2hJY3A0X3N3cVJnRlUxb0FKbVBMVWpKcm02NExVRi0yUmRwYzFqa3E4Q3p5N05JNk16VUlRMFdrVlZOZ2dlUnUtbzc3eUV3M3RHbUpiMW1OeEh4TWk5X290WG9NM1FKck5sWWtKcnFVbUFzVVQwZ0hzajRJVUtYUWZkUGRzVjVzUkE?oc=5"
+---
+
+Will AI take away jobs? WEF expects technology to reshape 79% of roles by 2032 The Times of India
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPRm9KeWJaS2ViSW40VTB6eVpndjFHaVdLb204d3p2TENsa2dGNmJJWTJwdkR4bHUyTzNHRmdqNU1YTWxLWmNVMmctanB3bEx4TDNJSGRqU3B3VXRDZ1dTX3ZPejRQeVoxajRUVjd1c2k3WldiNWFOQnZEVEdGa0dqVERfd0t3MXE0UkVfTnJBWlNidExqUGpOLTgtb25MS1oyY2ZuVjBjMWwxUDVBdjNBcms3X2JIdFVURHhHWlR0Z2hyUGdEb1JObG05TDJhcE9OMUZhenpWUk9zSmtQQVc1U0ZiN2VSR2VJ0gHuAUFVX3lxTFBqb0VjRlBnM0tzbWxGVHE5bjRHVnVvV0RjNzNwRnRhWVd1U05ULU9GbXZVNnNyUzU0SDJ5dFdhUktReFhJeUJoVEUtMnY5ZXhhMUN0S1FGYWlHNndmQXM0QW9hT3NTOFBNUjRtb2hJY3A0X3N3cVJnRlUxb0FKbVBMVWpKcm02NExVRi0yUmRwYzFqa3E4Q3p5N05JNk16VUlRMFdrVlZOZ2dlUnUtbzc3eUV3M3RHbUpiMW1OeEh4TWk5X290WG9NM1FKck5sWWtKcnFVbUFzVVQwZ0hzajRJVUtYUWZkUGRzVjVzUkE?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

@@ -1,0 +1,17 @@
+---
+layout: post
+title: "BEL and Globals Sign Strategic MoU for Cyber Defence and Cyber Warfare Technologies - TheWire.in"
+date: 2026-12-07 12:38:08 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMivwFBVV95cUxNY1BFNFg1cGdRem5iT2lYdEYzSS0yVjJObmNpSlFQZXJJZlBnYzYtVUlmMkcwRFM4Y3FjRHNEdUVhcUdwSEJYRzR5a0Y0WHRoYTAxeVZXakl1WnBhbFhwRHBBbkE0YllHUE1zenBUTnFGMXpwTzNEMThPQ0dEN3pidW0zc2hLZHNOSVdibmVzOV9RcEVJMnB4LTQ2U051Zm0yQmNpMmhhS01ZTkxuVk9mODBlRkwzb2l2UUNWdGtKONIBxAFBVV95cUxPbThkcmxsMl93VEtvSzMtWHg5Nk1PLXNNd0VOVG9hWkp3S3BSUXFYeTB2XzJQTTlFN2habmc5S2hsSTV0SlZaYUpQLVFRZnJXX3JPdGVaeGUzWnlmR2FHTE1Jd2NqTG8yN1RDMkV4QlI3Mk9veXExSm0zMWtTLWtJSGk3TjNfMm05ZzUwY25YV2x6TTFuaGJXVnFMamtSMmdsc3Z4WGZ1ZXVVRG0ydFdsUVdnSHJmd2Q0YlB1b0lfU2xUanRS?oc=5"
+---
+
+BEL and Globals Sign Strategic MoU for Cyber Defence and Cyber Warfare Technologies TheWire.in
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMivwFBVV95cUxNY1BFNFg1cGdRem5iT2lYdEYzSS0yVjJObmNpSlFQZXJJZlBnYzYtVUlmMkcwRFM4Y3FjRHNEdUVhcUdwSEJYRzR5a0Y0WHRoYTAxeVZXakl1WnBhbFhwRHBBbkE0YllHUE1zenBUTnFGMXpwTzNEMThPQ0dEN3pidW0zc2hLZHNOSVdibmVzOV9RcEVJMnB4LTQ2U051Zm0yQmNpMmhhS01ZTkxuVk9mODBlRkwzb2l2UUNWdGtKONIBxAFBVV95cUxPbThkcmxsMl93VEtvSzMtWHg5Nk1PLXNNd0VOVG9hWkp3S3BSUXFYeTB2XzJQTTlFN2habmc5S2hsSTV0SlZaYUpQLVFRZnJXX3JPdGVaeGUzWnlmR2FHTE1Jd2NqTG8yN1RDMkV4QlI3Mk9veXExSm0zMWtTLWtJSGk3TjNfMm05ZzUwY25YV2x6TTFuaGJXVnFMamtSMmdsc3Z4WGZ1ZXVVRG0ydFdsUVdnSHJmd2Q0YlB1b0lfU2xUanRS?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
