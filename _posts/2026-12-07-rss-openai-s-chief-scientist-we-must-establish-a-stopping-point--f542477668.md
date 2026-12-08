@@ -1,0 +1,17 @@
+---
+layout: post
+title: "OpenAI’s chief scientist: “We must establish a stopping point” - MIT Technology Review"
+date: 2026-12-07 16:51:08 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ0VNendISjljeVBBeDJrZTYtd1hkRTFDWmdNLV9sRUNuZ1ZYalFKQzJEX3dRVm4ta3o5MTR6cWd0TVgxVnB2SXhQYlZJY180R1pCLTFyR3hYZVJZaGdZUUlkWmZNVVJDeWtxT0YwczZvUWphVHpzV2R4T2VsSXN0WHA2VWpIWnNBbGJPVFVDODh6MnBXVUJQTmZsMlg0U2xMLWdPSzU5WFQtVlZ3NWpOQtIBtgFBVV95cUxOWDFSSk4zRlFid25JZ3BkZXlvbGdKRGtIY2FjZklETHBoMkFpWDB3UmZCVU5QLTRLMWNfSTdzZmMzUkdaX1lDTEh6Z0RSQnl3S0NmTTd3cDVoRGh6Y2RabmpCOTZUZWtaVUo0WkQtbTVldTh4RElPOTFjNjhKSW1pMElZdldiTFdHNTJEeWNjYzdRNVhDYUNMQ1FIOEJoV1RYRmV3M0dDR1EtNTVQSW5GZTl3ajAzQQ?oc=5"
+---
+
+OpenAI’s chief scientist: “We must establish a stopping point” MIT Technology Review
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ0VNendISjljeVBBeDJrZTYtd1hkRTFDWmdNLV9sRUNuZ1ZYalFKQzJEX3dRVm4ta3o5MTR6cWd0TVgxVnB2SXhQYlZJY180R1pCLTFyR3hYZVJZaGdZUUlkWmZNVVJDeWtxT0YwczZvUWphVHpzV2R4T2VsSXN0WHA2VWpIWnNBbGJPVFVDODh6MnBXVUJQTmZsMlg0U2xMLWdPSzU5WFQtVlZ3NWpOQtIBtgFBVV95cUxOWDFSSk4zRlFid25JZ3BkZXlvbGdKRGtIY2FjZklETHBoMkFpWDB3UmZCVU5QLTRLMWNfSTdzZmMzUkdaX1lDTEh6Z0RSQnl3S0NmTTd3cDVoRGh6Y2RabmpCOTZUZWtaVUo0WkQtbTVldTh4RElPOTFjNjhKSW1pMElZdldiTFdHNTJEeWNjYzdRNVhDYUNMQ1FIOEJoV1RYRmV3M0dDR1EtNTVQSW5GZTl3ajAzQQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

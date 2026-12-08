@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Exclusive: Ahead Of PM Modi's Florida Visit, US Ambassador's \"Good Things\" Hint - NDTV"
+date: 2026-12-07 23:15:56 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdmlGRVp6QmtEVFpCUE03b0ZaQjV0YlE2cG5FNTR6c003LThNMDMyRXZQeEI5dUpISUhxVDJfQ0NBWFNwemtkVGFoQTRmb0c4UWJPYjR5eXNDUl95eHhhdDZqTEI0NktYVFplX0sxUU1Sc2VPVVpxZGNGMWJYYm50aXpZUVA3cUZIM05pRjRZcmhIeHExZ2lpR2hCd1F2a2dkQy1PRXVaajdlV2xSOEFzdWtGS2J4YlZMQW9WQkNaTjhJWl8yblh5SmhSWXhHcGItazMzczNpZ1F0S0FYT1M0R2lR0gHqAUFVX3lxTE1sX3Y3b3d3YmdCT0xIWnI4TVZKUFZNV1FOd0hldjVOSTRId2ZkWXZrbF9YczNkUXJya19BbkE3TWhNM21SWXlGamNBOXpVUU5jQmh5dHdHMnl4TU11QmRCRmdCMm00dHozVWRQR2RNNDJzVWJZNXFkUzhDcjVsUXdtMTVYZm1rVWJpeHVfTERnZ21iRThfeEVEem01M3BKQTNWRmUtMVJ2dE5SVTBGZGNYQktqcGVYR2pFWFd5MGp3QzZkNldUa2JQYUN3UUhfYUlFc3NVbWxqd2R3SWNhek1TUU5vOTVlQlYtUQ?oc=5"
+---
+
+Exclusive: Ahead Of PM Modi's Florida Visit, US Ambassador's "Good Things" Hint NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdmlGRVp6QmtEVFpCUE03b0ZaQjV0YlE2cG5FNTR6c003LThNMDMyRXZQeEI5dUpISUhxVDJfQ0NBWFNwemtkVGFoQTRmb0c4UWJPYjR5eXNDUl95eHhhdDZqTEI0NktYVFplX0sxUU1Sc2VPVVpxZGNGMWJYYm50aXpZUVA3cUZIM05pRjRZcmhIeHExZ2lpR2hCd1F2a2dkQy1PRXVaajdlV2xSOEFzdWtGS2J4YlZMQW9WQkNaTjhJWl8yblh5SmhSWXhHcGItazMzczNpZ1F0S0FYT1M0R2lR0gHqAUFVX3lxTE1sX3Y3b3d3YmdCT0xIWnI4TVZKUFZNV1FOd0hldjVOSTRId2ZkWXZrbF9YczNkUXJya19BbkE3TWhNM21SWXlGamNBOXpVUU5jQmh5dHdHMnl4TU11QmRCRmdCMm00dHozVWRQR2RNNDJzVWJZNXFkUzhDcjVsUXdtMTVYZm1rVWJpeHVfTERnZ21iRThfeEVEem01M3BKQTNWRmUtMVJ2dE5SVTBGZGNYQktqcGVYR2pFWFd5MGp3QzZkNldUa2JQYUN3UUhfYUlFc3NVbWxqd2R3SWNhek1TUU5vOTVlQlYtUQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

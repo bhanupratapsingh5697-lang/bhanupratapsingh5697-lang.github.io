@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rajasthan ACB Nabs Discom Official In Bribe Case - Rediff.com"
+date: 2026-12-07 15:21:49 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVFJhOE9SLWlSNkVRMS1oTWZGdkdmNmFJRFBBLUhuU211c2paSUlkdFRtYXhDcWNOODA5eVF3OGU0bnlMS1RIU1ZJUFJqYjdtQnFfSC1YMlNPZmN3Q3lRdlM5YjluU2NGbTlpbjJYV2pENklnSXVLVFF0cElnLWRpRjdwQmY2Z0VOMHJrXzZCWmo0LXh1RURhX0JnOW9fZzVfNEEzLVB2R0dsX19POUVN0gGyAUFVX3lxTE5qdnUxTHZZMHFXU3RPbVB1c3lSZ0lfTWpPTkVxLVkwZWRxQk1kLWRFMlQ4T3htbXFzU2gxY1JlUk1CdGFjdWxYZDZpVmxKNU91WXZYTXVnYzQ3dmJBdFRsYkdkR3RlVzQ4UzhxS2lJc01ScWN5N3QtT1lTR29PZkxoU0tObGl0WGdFZG1uSmVNRGgtUlI2WjBUMGw0NDlvYXdjQ04tdzlSZ0xBVnF2Y0Q1eVE?oc=5"
+---
+
+Rajasthan ACB Nabs Discom Official In Bribe Case Rediff.com
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxQVFJhOE9SLWlSNkVRMS1oTWZGdkdmNmFJRFBBLUhuU211c2paSUlkdFRtYXhDcWNOODA5eVF3OGU0bnlMS1RIU1ZJUFJqYjdtQnFfSC1YMlNPZmN3Q3lRdlM5YjluU2NGbTlpbjJYV2pENklnSXVLVFF0cElnLWRpRjdwQmY2Z0VOMHJrXzZCWmo0LXh1RURhX0JnOW9fZzVfNEEzLVB2R0dsX19POUVN0gGyAUFVX3lxTE5qdnUxTHZZMHFXU3RPbVB1c3lSZ0lfTWpPTkVxLVkwZWRxQk1kLWRFMlQ4T3htbXFzU2gxY1JlUk1CdGFjdWxYZDZpVmxKNU91WXZYTXVnYzQ3dmJBdFRsYkdkR3RlVzQ4UzhxS2lJc01ScWN5N3QtT1lTR29PZkxoU0tObGl0WGdFZG1uSmVNRGgtUlI2WjBUMGw0NDlvYXdjQ04tdzlSZ0xBVnF2Y0Q1eVE?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

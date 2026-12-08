@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Tilak Varma recalls India vs Pakistan Asia Cup final: We gave them the response they deserved - India Today"
+date: 2026-12-07 19:10:27 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMizgFBVV95cUxQVlEyZFFJdGxSZFctRTdWWkc0RXotSTNSRkNJaFByaEVsdVU5V21GcUZER3JCOWlLUUpPclE0cm5CZ0NQbjNIMHR1YktHOTYtc0hCYlJXOTkwc3k1d2l3M1Y2S2N4SnJqQVBfMGl1MU5KZWhRTmdPTmJSM0JFVUNkX1FIaHZZSWtvU2NYVmFDWmlmTDZMeHdDWXJnN3Ywc19TX1hDSWZlSTlUZ096bWVGZFIwT2RReDNFWHFBc2tNRGVvZi02Y2huZjAxaU1SQdIB0wFBVV95cUxQZ250V05VU2tOVG9fWnVOdm9sbml1LTR4SUdUaVVZOHE5MWoxMlQzRHV5RmQtaDRPbmhpdDNfSHprYlp2SDJNeXhDbnBjVHljMFNDS1NSNGFrZE5PRFdfYXpreEk1WVppUWl5eXlFQzdiM0EwZGZiQVg2dVZjYzhqdnRBMGhrcUlfUXR2SHFWWFlQZ3ZWRVNuNm96bUlNczVkbW0xcFctcU1uX19BTTRnaTZyVzlxMF9ValMzcjBucVJndWVKTkI3N1o0WHZwaFZhRmpv?oc=5"
+---
+
+Tilak Varma recalls India vs Pakistan Asia Cup final: We gave them the response they deserved India Today
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxQVlEyZFFJdGxSZFctRTdWWkc0RXotSTNSRkNJaFByaEVsdVU5V21GcUZER3JCOWlLUUpPclE0cm5CZ0NQbjNIMHR1YktHOTYtc0hCYlJXOTkwc3k1d2l3M1Y2S2N4SnJqQVBfMGl1MU5KZWhRTmdPTmJSM0JFVUNkX1FIaHZZSWtvU2NYVmFDWmlmTDZMeHdDWXJnN3Ywc19TX1hDSWZlSTlUZ096bWVGZFIwT2RReDNFWHFBc2tNRGVvZi02Y2huZjAxaU1SQdIB0wFBVV95cUxQZ250V05VU2tOVG9fWnVOdm9sbml1LTR4SUdUaVVZOHE5MWoxMlQzRHV5RmQtaDRPbmhpdDNfSHprYlp2SDJNeXhDbnBjVHljMFNDS1NSNGFrZE5PRFdfYXpreEk1WVppUWl5eXlFQzdiM0EwZGZiQVg2dVZjYzhqdnRBMGhrcUlfUXR2SHFWWFlQZ3ZWRVNuNm96bUlNczVkbW0xcFctcU1uX19BTTRnaTZyVzlxMF9ValMzcjBucVJndWVKTkI3N1o0WHZwaFZhRmpv?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

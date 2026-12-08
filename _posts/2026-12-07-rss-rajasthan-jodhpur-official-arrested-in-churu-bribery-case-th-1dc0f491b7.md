@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rajasthan: Jodhpur official arrested in Churu bribery case - The Hans India"
+date: 2026-12-07 16:49:11 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSG5PdHp5X29yQXJkeDZYRzVoNkE0cER3X3RqcDN2bHVMNGdQeDRTWmlvVUZ5OElyVHBic2tLRDZaUG5maTd4Q0lZQnBDc3oyamdfZncxdUwycEh4ZEh2eWxUbnk4c2RUWUJnZnZFTWRSb2JCQXQ5dWdDTWoza0p2VFRPRHQtc0V0RHJsYWQ4MG8tNmhKenpTbW1aQ1N3M3FNbzlfY2c4MTdzdnhJ0gGyAUFVX3lxTE5WTmVzemFuRFRqdVBsN0QyS0lHZm5qaUUyR3A1a3JwMVNaUGthWmh5enRNc3QtUEpaSUlpMUNfZzQ4V1h6aUNWU3JsbzJBbU9fS1hQekYxU2NZeEcwWDR3NUt2dWNZbnJxV3RTZXdjZk91RVlLQ040cjQ4NmlndEdKT2lEOXpXZ3NuSW1pR0thUGFDUmRXaUdJakc5ZnlrdUh1Tk50YXg4bXBMclkyYjBwOFE?oc=5"
+---
+
+Rajasthan: Jodhpur official arrested in Churu bribery case The Hans India
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxNSG5PdHp5X29yQXJkeDZYRzVoNkE0cER3X3RqcDN2bHVMNGdQeDRTWmlvVUZ5OElyVHBic2tLRDZaUG5maTd4Q0lZQnBDc3oyamdfZncxdUwycEh4ZEh2eWxUbnk4c2RUWUJnZnZFTWRSb2JCQXQ5dWdDTWoza0p2VFRPRHQtc0V0RHJsYWQ4MG8tNmhKenpTbW1aQ1N3M3FNbzlfY2c4MTdzdnhJ0gGyAUFVX3lxTE5WTmVzemFuRFRqdVBsN0QyS0lHZm5qaUUyR3A1a3JwMVNaUGthWmh5enRNc3QtUEpaSUlpMUNfZzQ4V1h6aUNWU3JsbzJBbU9fS1hQekYxU2NZeEcwWDR3NUt2dWNZbnJxV3RTZXdjZk91RVlLQ040cjQ4NmlndEdKT2lEOXpXZ3NuSW1pR0thUGFDUmRXaUdJakc5ZnlrdUh1Tk50YXg4bXBMclkyYjBwOFE?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

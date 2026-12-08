@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Karnataka govt. wants SEC rolls for GBA polls, cites Rajasthan’s example - The Hindu"
+date: 2026-12-07 18:56:00 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcWp0c3dkX0Znd184eGNlQXU5cEc0VHI1VDZSUk5iNmVVU2lDM3RTSmF4TnNoWkNEN1k1M1dGSkNRVUlXUnp3T2tFT29Hc0dOUmpUaTRITXFnWHJ2V0pFdFgtOWJYcHFtbWNvcGZxYjFEQ29sSkowRUtrUFRsMGQzT2xHRnJwbmpEOXJkR3NBRU9vTlhQamVkMTZpQjdSQTFkTExSZW5ZQ3JjdVY4VGZUQ1dWbV83R1lSd2ZJMlF0X1gwbFlpQmRFZ1U0MDNkTTZIMEHSAdgBQVVfeXFMUHZfcVpOZUw4ekpiMGlGWUZBRUduemxob2Q3a194S3dkczRvakJKRlctVU5EWjBOUEViQkdBTmRsMVViOWRFWkpsZlhiVjlFT3lCbUFsdTdmOUttRXBiOEE0N1RSbFA5Rl82NWtIR1ljRVF3QTk5RHlEdFE4Y0FpVWYxRzhsTV9paDVVZlBvQ2ltLXJkdE5DcXpxdE10WWNLWndXRUVPeFV0U3pKTldVQVoyaHlSa3lFVS02MW1BMFpvUlcwNXlzV21CQ3prdFp6bWlGV2RTWXBa?oc=5"
+---
+
+Karnataka govt. wants SEC rolls for GBA polls, cites Rajasthan’s example The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcWp0c3dkX0Znd184eGNlQXU5cEc0VHI1VDZSUk5iNmVVU2lDM3RTSmF4TnNoWkNEN1k1M1dGSkNRVUlXUnp3T2tFT29Hc0dOUmpUaTRITXFnWHJ2V0pFdFgtOWJYcHFtbWNvcGZxYjFEQ29sSkowRUtrUFRsMGQzT2xHRnJwbmpEOXJkR3NBRU9vTlhQamVkMTZpQjdSQTFkTExSZW5ZQ3JjdVY4VGZUQ1dWbV83R1lSd2ZJMlF0X1gwbFlpQmRFZ1U0MDNkTTZIMEHSAdgBQVVfeXFMUHZfcVpOZUw4ekpiMGlGWUZBRUduemxob2Q3a194S3dkczRvakJKRlctVU5EWjBOUEViQkdBTmRsMVViOWRFWkpsZlhiVjlFT3lCbUFsdTdmOUttRXBiOEE0N1RSbFA5Rl82NWtIR1ljRVF3QTk5RHlEdFE4Y0FpVWYxRzhsTV9paDVVZlBvQ2ltLXJkdE5DcXpxdE10WWNLWndXRUVPeFV0U3pKTldVQVoyaHlSa3lFVS02MW1BMFpvUlcwNXlzV21CQ3prdFp6bWlGV2RTWXBa?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

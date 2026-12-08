@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Man wanted in Rajasthan double murder case held in Haryana after 6 years - ThePrint"
+date: 2026-12-07 18:19:29 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONEdJQlJ5QzhadUJGUmdxSUtaOWNDRkZmUzNnZk1sN0oxMzFxM3JLNjExTjV3QzJjaElfaWhxS0I5SEltVUhvdGg4S2VYdmhaY0k1akZlaldncEtUcUVYVjIweTZGQksyQ1lKci1mX0tuWm5qNERyR3lyQlN0Q25pQ3dMUmx5WGpvOWM1WkJGU3R4T2VacHRyYjlyQi0zek5uT3dMRk9UZWJfVzDSAbABQVVfeXFMTWpiTThtc3JPUUdDMGVPMUc1WFNyUURodU1KaVNwOGxBNlZJd01WMF9vNzZuYlhTTFpFaUJ2bjd5WE12OTV2QzNVcTRnZWozRDZoVUJaS09EajcwTGU0bEFKU3NjWVJMU1hUY0czY3NCeU9LamkyN3Mwakh6OF9wNHdna1ViT2oxVFBIOTJVMUtWVHpxRjlrYm5sUmdjMER0VG5XSUdOMlp5dll3YXNHanU?oc=5"
+---
+
+Man wanted in Rajasthan double murder case held in Haryana after 6 years ThePrint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiqwFBVV95cUxONEdJQlJ5QzhadUJGUmdxSUtaOWNDRkZmUzNnZk1sN0oxMzFxM3JLNjExTjV3QzJjaElfaWhxS0I5SEltVUhvdGg4S2VYdmhaY0k1akZlaldncEtUcUVYVjIweTZGQksyQ1lKci1mX0tuWm5qNERyR3lyQlN0Q25pQ3dMUmx5WGpvOWM1WkJGU3R4T2VacHRyYjlyQi0zek5uT3dMRk9UZWJfVzDSAbABQVVfeXFMTWpiTThtc3JPUUdDMGVPMUc1WFNyUURodU1KaVNwOGxBNlZJd01WMF9vNzZuYlhTTFpFaUJ2bjd5WE12OTV2QzNVcTRnZWozRDZoVUJaS09EajcwTGU0bEFKU3NjWVJMU1hUY0czY3NCeU9LamkyN3Mwakh6OF9wNHdna1ViT2oxVFBIOTJVMUtWVHpxRjlrYm5sUmdjMER0VG5XSUdOMlp5dll3YXNHanU?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

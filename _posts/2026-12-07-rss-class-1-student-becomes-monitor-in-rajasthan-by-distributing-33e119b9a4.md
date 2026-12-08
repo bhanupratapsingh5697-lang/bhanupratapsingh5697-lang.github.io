@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Class 1 Student Becomes Monitor In Rajasthan By Distributing Kurkure, Internet Says \"Freebies Strike Again\" - NDTV"
+date: 2026-12-07 16:02:46 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWFd0NW5laFphTVFfb1YwNXV3RjdxWldBM2RvR1NpaUo4OWlJOUxQVnJHaHJUMFNUVWI3YzNUZkI3REhjZ1UyYlFqZTFNb0gtTDRHVzkxN1A3OWhqdTlEdEJwWTh1M0JTS1FJNklwdjFHb0ZVWEg0VVR0dVR2MEc2TC1kVG5WcjE5QlppWVJGNjVCV0tUdkFIQWc2MFRSWjR0UEk0ejFpNUx0T0FtZWFKMVdwQW9MYUl5Szc1WjZndHppd3VqNUNRYVUyTnB1WHBJRVhCaVNPTVlZZl8t0gHkAUFVX3lxTE1zdDd5WHJZblJqUzdab040UU9uTjUwdFJJSkxBdHNwUXplYllMUDBYYkFzT0piQk1vSjZJVjBibXpJMEtua0M2UVhsMW9xaFZfMHhxWWoxa3JUUzRCRzIwaVQtTXlJZ3RIZEZaTXVHRVV6a21ZV3FoMVltbHlWOFEtSmVXMGZxRUQ2VUhKdkpfMUNLVHdZX0huczE2YnZMTGpBQWZrUTZXbmdUSW9qZWxwZGdWMXN2bllMSFlCbzBnZjZfRnZ0Y3BiLWdEUEM2cXJIblhsY1dxMXVRay1HbnNKaGVqaA?oc=5"
+---
+
+Class 1 Student Becomes Monitor In Rajasthan By Distributing Kurkure, Internet Says "Freebies Strike Again" NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPWFd0NW5laFphTVFfb1YwNXV3RjdxWldBM2RvR1NpaUo4OWlJOUxQVnJHaHJUMFNUVWI3YzNUZkI3REhjZ1UyYlFqZTFNb0gtTDRHVzkxN1A3OWhqdTlEdEJwWTh1M0JTS1FJNklwdjFHb0ZVWEg0VVR0dVR2MEc2TC1kVG5WcjE5QlppWVJGNjVCV0tUdkFIQWc2MFRSWjR0UEk0ejFpNUx0T0FtZWFKMVdwQW9MYUl5Szc1WjZndHppd3VqNUNRYVUyTnB1WHBJRVhCaVNPTVlZZl8t0gHkAUFVX3lxTE1zdDd5WHJZblJqUzdab040UU9uTjUwdFJJSkxBdHNwUXplYllMUDBYYkFzT0piQk1vSjZJVjBibXpJMEtua0M2UVhsMW9xaFZfMHhxWWoxa3JUUzRCRzIwaVQtTXlJZ3RIZEZaTXVHRVV6a21ZV3FoMVltbHlWOFEtSmVXMGZxRUQ2VUhKdkpfMUNLVHdZX0huczE2YnZMTGpBQWZrUTZXbmdUSW9qZWxwZGdWMXN2bllMSFlCbzBnZjZfRnZ0Y3BiLWdEUEM2cXJIblhsY1dxMXVRay1HbnNKaGVqaA?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

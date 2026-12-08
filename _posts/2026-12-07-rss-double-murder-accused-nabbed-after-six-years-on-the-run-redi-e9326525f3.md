@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Double Murder Accused Nabbed After Six Years On The Run - Rediff.com"
+date: 2026-12-07 18:25:35 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaG5fVGxyTFQ3YXlqUFEtZThKWnJWeTlrUmVQcHg4dC0ySUZvcTQ0Nmt3VklxYWFwdmM3VlAycGhDTHFMbldYaUJORHlPZXBMZ2w2UFR2SVFGMzYtcGZaT1BuM3F4djNaOS0ta1VlejcyQnE4cktYNTJVNmlNNFFFUjZxd0RZaU1kQW04aGtUOTVkSERFUVhtWkNjNmtDT2t1dlVNcGpRVlNDd1XSAa4BQVVfeXFMUEREZHVDWlBfVk8waTV4TEJPck85Y3M3MVctSThyV3RlMzVDRDBTcjlRWG8wcE9nclFSb2tKXy1nUUlCMEV3SU5OTHI1MmFxLUkxazduZDhxWnpOaU5yVmVjenZTUWF4azBpUWlWU2pLRDh4T2lDWF9oNmxmVXRhcDR5WW5iQ1M1T0NCcER3QWttcnNLTnd0bnMtVVJRTDZJbDREY09pcTUyRkVZeXdR?oc=5"
+---
+
+Double Murder Accused Nabbed After Six Years On The Run Rediff.com
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaG5fVGxyTFQ3YXlqUFEtZThKWnJWeTlrUmVQcHg4dC0ySUZvcTQ0Nmt3VklxYWFwdmM3VlAycGhDTHFMbldYaUJORHlPZXBMZ2w2UFR2SVFGMzYtcGZaT1BuM3F4djNaOS0ta1VlejcyQnE4cktYNTJVNmlNNFFFUjZxd0RZaU1kQW04aGtUOTVkSERFUVhtWkNjNmtDT2t1dlVNcGpRVlNDd1XSAa4BQVVfeXFMUEREZHVDWlBfVk8waTV4TEJPck85Y3M3MVctSThyV3RlMzVDRDBTcjlRWG8wcE9nclFSb2tKXy1nUUlCMEV3SU5OTHI1MmFxLUkxazduZDhxWnpOaU5yVmVjenZTUWF4azBpUWlWU2pLRDh4T2lDWF9oNmxmVXRhcDR5WW5iQ1M1T0NCcER3QWttcnNLTnd0bnMtVVJRTDZJbDREY09pcTUyRkVZeXdR?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

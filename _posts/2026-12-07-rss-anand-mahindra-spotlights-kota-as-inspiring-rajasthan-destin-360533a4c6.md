@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Anand Mahindra spotlights Kota as inspiring Rajasthan destination - Daily Excelsior"
+date: 2026-12-07 04:02:00 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMingFBVV95cUxNSjQ1U1ZoRUZfZzU4dXJYaXdyN290T05lZ2VoT0tTNzVoQ3pOdFJSSFZYN2pVYmhMTV9QYWpRazRrbVRhY3E3Y1N5Y0pCdjFDMXRtNFVHdkhlWjA1NG5DSVBBcS16V1REcDZVakpUSzdPZmUwV1AwVmlQbDBSdDFGVUVCOTkyTWJQUVVCdklBN21kU0hQdXQyaVNpVDhGQdIBogFBVV95cUxNM2J1VUltVlROVTFXTW5uXzdSY015UU0yYmh5VVIzY1lIbjg2a2NEX3JldVZidEhpWWhBZzB5M1FacWY4ZzJfRnI4aVdfTVZsQXR0NXhSLUg2OW9HNUxRTUlTal9LMjBzSXRMSUpTc1hieWpfSHhuc084T0pydzZSTUpyUGFtOTQ0ZnhvRzhIQnNTVWNpQXJDeFlWYndoLW1FcHc?oc=5"
+---
+
+Anand Mahindra spotlights Kota as inspiring Rajasthan destination Daily Excelsior
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMingFBVV95cUxNSjQ1U1ZoRUZfZzU4dXJYaXdyN290T05lZ2VoT0tTNzVoQ3pOdFJSSFZYN2pVYmhMTV9QYWpRazRrbVRhY3E3Y1N5Y0pCdjFDMXRtNFVHdkhlWjA1NG5DSVBBcS16V1REcDZVakpUSzdPZmUwV1AwVmlQbDBSdDFGVUVCOTkyTWJQUVVCdklBN21kU0hQdXQyaVNpVDhGQdIBogFBVV95cUxNM2J1VUltVlROVTFXTW5uXzdSY015UU0yYmh5VVIzY1lIbjg2a2NEX3JldVZidEhpWWhBZzB5M1FacWY4ZzJfRnI4aVdfTVZsQXR0NXhSLUg2OW9HNUxRTUlTal9LMjBzSXRMSUpTc1hieWpfSHhuc084T0pydzZSTUpyUGFtOTQ0ZnhvRzhIQnNTVWNpQXJDeFlWYndoLW1FcHc?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
