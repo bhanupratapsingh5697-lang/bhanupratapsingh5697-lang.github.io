@@ -1,0 +1,17 @@
+---
+layout: post
+title: "India-Canada trade deal talks may miss Modi visit deadline - The Hindu"
+date: 2026-12-08 11:02:50 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUl81M0xCY0ZQNEdtWnpFY3dpRF9BS3VPODc3VWhjWVAtVE00NW11Q3FrejFBZWswdDNMd05LM1E4NXVDNkR6dEVEY2pZdzZOeGlsM0JwZVIyV3Z6VGxPYm0wUk9kb0FMeG4zV1B0WnNVTERFQVRoSGxMbGp4eWd2QUM2YnZHLVdsRUQyb3kwcUo3V2thSkF3bHVtVGJwb3JmVDdTcV9vVlN4SGpZMm92OHl3ZG5MeDFuMXVIRkt5c3E1SmJDV3RqUzRlUEYtWmlZbWRQMThB0gHcAUFVX3lxTE1JXzJyN0xOUzFfOGZ4ZjBVbDlWTXdDUy1EQUZ0OTVvLWwybVpOUU1uV09aNWxRR1kzVW5lOWkyNjVPeF9tbko4TWZteWwtTEkzUG1kOFNscTJNaFh6U0dRMk9Jd3NTVE0wdVdLVXB3VzBVSzZ4cFpuU2pvVHRjLWxnS1VPOWw1TGsxeG40RlctUnloTVJkUjAwaFdWbFJMNnF5Um85aFdCX1ZDV09KbFdySENBSU5BNnk5X0pvS21pcFFPT2wxbmRDTS1lU1BIT1dSdzVhcW1ralNHd1E?oc=5"
+---
+
+India-Canada trade deal talks may miss Modi visit deadline The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUl81M0xCY0ZQNEdtWnpFY3dpRF9BS3VPODc3VWhjWVAtVE00NW11Q3FrejFBZWswdDNMd05LM1E4NXVDNkR6dEVEY2pZdzZOeGlsM0JwZVIyV3Z6VGxPYm0wUk9kb0FMeG4zV1B0WnNVTERFQVRoSGxMbGp4eWd2QUM2YnZHLVdsRUQyb3kwcUo3V2thSkF3bHVtVGJwb3JmVDdTcV9vVlN4SGpZMm92OHl3ZG5MeDFuMXVIRkt5c3E1SmJDV3RqUzRlUEYtWmlZbWRQMThB0gHcAUFVX3lxTE1JXzJyN0xOUzFfOGZ4ZjBVbDlWTXdDUy1EQUZ0OTVvLWwybVpOUU1uV09aNWxRR1kzVW5lOWkyNjVPeF9tbko4TWZteWwtTEkzUG1kOFNscTJNaFh6U0dRMk9Jd3NTVE0wdVdLVXB3VzBVSzZ4cFpuU2pvVHRjLWxnS1VPOWw1TGsxeG40RlctUnloTVJkUjAwaFdWbFJMNnF5Um85aFdCX1ZDV09KbFdySENBSU5BNnk5X0pvS21pcFFPT2wxbmRDTS1lU1BIT1dSdzVhcW1ralNHd1E?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

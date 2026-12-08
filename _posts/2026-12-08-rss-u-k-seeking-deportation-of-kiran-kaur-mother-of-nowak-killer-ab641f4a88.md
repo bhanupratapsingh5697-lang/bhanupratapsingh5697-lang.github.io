@@ -1,0 +1,17 @@
+---
+layout: post
+title: "U.K. seeking deportation of Kiran Kaur, mother of Nowak killer, to India - The Hindu"
+date: 2026-12-08 22:59:25 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMizAFBVV95cUxNelJLdF84ek5acWxnUHp1SlNqckU2ZGc4M0FUREtJMzBuTThKd0dYX0dtaEFrcm5kVF8xTHJfN2VhMDBKNFlrbElOTVl0bkJkWGxuNjlXZFJnWVJpbzFpeEZnQ3FmRmk5alRFYXktVzNkVmRDU2FWVG5ZSkdqNDdjZ2M0d3NOMHRZbnZvOTlzbEhLa3YtY3RaWFFPdzBfWWJ6OFphY3pFV1dqaEp4dFlleXpvZC03R3RnVl9SNjlCeldWS0lDQ2xwTG83T2bSAdMBQVVfeXFMT1BEdGFsNVREcnVfZDl4aW9ldlUzZEdoNlgyX3ZSNnFVQU0xYnVMYkEwdmQtVkFGTTc2NERzd244ME56MmJVcW03UUN2aDV2MFFKZ21lUzZYSnBsZFVoUEZRdE5Kb3lvVVNfUE1HTkhDa0NkejJGR0dJM2VWUXhhM01UMURHTmRRN05mYmk2NmNjeEVtVUp6b19fa2w5MnE2NkdkUmVQR0JDdzRKUjRMeDRTbEs0MnQzLTF6NFllYURvNzdsZUhPaV81N3g1YVVGaWdqYw?oc=5"
+---
+
+U.K. seeking deportation of Kiran Kaur, mother of Nowak killer, to India The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMizAFBVV95cUxNelJLdF84ek5acWxnUHp1SlNqckU2ZGc4M0FUREtJMzBuTThKd0dYX0dtaEFrcm5kVF8xTHJfN2VhMDBKNFlrbElOTVl0bkJkWGxuNjlXZFJnWVJpbzFpeEZnQ3FmRmk5alRFYXktVzNkVmRDU2FWVG5ZSkdqNDdjZ2M0d3NOMHRZbnZvOTlzbEhLa3YtY3RaWFFPdzBfWWJ6OFphY3pFV1dqaEp4dFlleXpvZC03R3RnVl9SNjlCeldWS0lDQ2xwTG83T2bSAdMBQVVfeXFMT1BEdGFsNVREcnVfZDl4aW9ldlUzZEdoNlgyX3ZSNnFVQU0xYnVMYkEwdmQtVkFGTTc2NERzd244ME56MmJVcW03UUN2aDV2MFFKZ21lUzZYSnBsZFVoUEZRdE5Kb3lvVVNfUE1HTkhDa0NkejJGR0dJM2VWUXhhM01UMURHTmRRN05mYmk2NmNjeEVtVUp6b19fa2w5MnE2NkdkUmVQR0JDdzRKUjRMeDRTbEs0MnQzLTF6NFllYURvNzdsZUhPaV81N3g1YVVGaWdqYw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

@@ -1,0 +1,17 @@
+---
+layout: post
+title: "750 Guests, Helicopter Carrying Cash Box And A Fake India-US Defence Deal - NDTV"
+date: 2026-12-08 17:58:28 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMitgFBVV95cUxPemwyTFJHRURnaFlDUUhyQWxPa2dJWkR5bGNNakJaVnhyV05lamE5eGh1eVZrNVpiQUNTNHVVU3JRc1dUclJmZTdMWGxycWdYSk95UnFnR0hvcXNvUlVKam5iekxuTnU4ZVVjRHF3M2FlY0ptSUtDd1VCVXBiNlgzWV8tSVVYcXJVNTZNcFgxWHMwWW5LRXZ5TE9scjFOTm1qV21ybTVpUXNLS0U0UWladWxEZlcwUdIBvgFBVV95cUxOcjNWZ3dmRkM2REJWUmxJY0FmTHB0R3prTWVXQmJlMFYyN3h5Rk90UUJvNTJuMUItNnpXR3pfZzZ4T2tlY2d6WWVrNi1LbDZXc3RTMkJqQUF2M2p1TmthaEtnT24yMlJpMGhBX0R4eFpaa2JNV0lFZDlNY0dmVUUxMWZvX0sxY09vM1hXNlhiR190b1BCZ0wycEtsNl9wTzlfOEJOQ3NqSUgyaG1pUUliZzNQdzNSQzQxTHpZaHN3?oc=5"
+---
+
+750 Guests, Helicopter Carrying Cash Box And A Fake India-US Defence Deal NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMitgFBVV95cUxPemwyTFJHRURnaFlDUUhyQWxPa2dJWkR5bGNNakJaVnhyV05lamE5eGh1eVZrNVpiQUNTNHVVU3JRc1dUclJmZTdMWGxycWdYSk95UnFnR0hvcXNvUlVKam5iekxuTnU4ZVVjRHF3M2FlY0ptSUtDd1VCVXBiNlgzWV8tSVVYcXJVNTZNcFgxWHMwWW5LRXZ5TE9scjFOTm1qV21ybTVpUXNLS0U0UWladWxEZlcwUdIBvgFBVV95cUxOcjNWZ3dmRkM2REJWUmxJY0FmTHB0R3prTWVXQmJlMFYyN3h5Rk90UUJvNTJuMUItNnpXR3pfZzZ4T2tlY2d6WWVrNi1LbDZXc3RTMkJqQUF2M2p1TmthaEtnT24yMlJpMGhBX0R4eFpaa2JNV0lFZDlNY0dmVUUxMWZvX0sxY09vM1hXNlhiR190b1BCZ0wycEtsNl9wTzlfOEJOQ3NqSUgyaG1pUUliZzNQdzNSQzQxTHpZaHN3?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

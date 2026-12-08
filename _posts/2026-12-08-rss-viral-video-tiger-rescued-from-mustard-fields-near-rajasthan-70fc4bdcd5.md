@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Viral Video: Tiger Rescued From Mustard Fields Near Rajasthan's Ranthambore Reserve! (WATCH) - Asianet Newsable"
+date: 2026-12-08 14:44:12 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeFZ2cGNGaW56aUdIaU8wMUp1MVVMbTI0d1ZWbVI1UjFtdE56djRrZ1VDdFVLRFFvT0ZwQjZnUUZlaWU2WFlFWFlmR1I1Qk15ZGxuaXRzVG10c3l5UUF5MUktbXBadzlDOExWa3I2bGthSnVTbk1XaGt4WkFwSHh1QWZwNTl2bG9hTVVjR2hRVGg4d2pEVE9Rbl9kZGYxbjk5NzNTUVpKdFBwazloSXZjQ1dXbjJiUlZpTjZHbS0yTzVoRER5cGfSAcsBQVVfeXFMT2YxWmtFRFRrN1pBcjlTdzFTU1RXZklpQ1N0NWlTT3EtY2EwOWZETVpDRDR6Q0hMR2RDTzk3YnJZaXVITnh1aW9kYTFJWElmbzBNUUx4VGE0bzRJSFlzekpROEwtajV6TjM2Ymt3UjFZZnpPdlVrbFM4UlV2MWNzN3BqQkVLU3JIejZSV0Nfb2hBdmFHaUlNRXo1X0dVRzkxUkFJbE1nekhJRXdKRVRmT3ZZZGNXOFNfSEpZdnJOUWZWM1NkTTJtTzdqaEU?oc=5"
+---
+
+Viral Video: Tiger Rescued From Mustard Fields Near Rajasthan's Ranthambore Reserve! (WATCH) Asianet Newsable
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMixgFBVV95cUxPeFZ2cGNGaW56aUdIaU8wMUp1MVVMbTI0d1ZWbVI1UjFtdE56djRrZ1VDdFVLRFFvT0ZwQjZnUUZlaWU2WFlFWFlmR1I1Qk15ZGxuaXRzVG10c3l5UUF5MUktbXBadzlDOExWa3I2bGthSnVTbk1XaGt4WkFwSHh1QWZwNTl2bG9hTVVjR2hRVGg4d2pEVE9Rbl9kZGYxbjk5NzNTUVpKdFBwazloSXZjQ1dXbjJiUlZpTjZHbS0yTzVoRER5cGfSAcsBQVVfeXFMT2YxWmtFRFRrN1pBcjlTdzFTU1RXZklpQ1N0NWlTT3EtY2EwOWZETVpDRDR6Q0hMR2RDTzk3YnJZaXVITnh1aW9kYTFJWElmbzBNUUx4VGE0bzRJSFlzekpROEwtajV6TjM2Ymt3UjFZZnpPdlVrbFM4UlV2MWNzN3BqQkVLU3JIejZSV0Nfb2hBdmFHaUlNRXo1X0dVRzkxUkFJbE1nekhJRXdKRVRmT3ZZZGNXOFNfSEpZdnJOUWZWM1NkTTJtTzdqaEU?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

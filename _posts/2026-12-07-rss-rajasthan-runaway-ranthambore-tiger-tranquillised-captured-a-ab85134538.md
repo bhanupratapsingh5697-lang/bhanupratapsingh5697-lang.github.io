@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rajasthan: ‘Runaway’ Ranthambore tiger tranquillised, captured after dwelling near village - ThePrint"
+date: 2026-12-07 21:19:10 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdzRxRGloSzkzcWF4ZjJOMFI2RG1ha2RBSnlXOGFDLWdMaEJqS01iN3N5dktTRDAtRERhUHhFN2dHRk43dFBDN2M5dGdWYkRXMlZFNjZtdmlWQUVvdnhsWlZURlJ2SVlNUWo0WXdqdnR1NDJzejJYb3BwRmYxNWp6ZjdkTjZhcTAwcExUREExRHFBa2JETmpUYk9fR093LXZDUUVCaFRDaXNwa29iQks0X0w0azdsY2VBcUgzWW9R0gHDAUFVX3lxTFBRcjhNNUlEbWpDajBTcXc3WjdHa3d0Mk5fTDR1aU9GNmFUeFN4LTlsXy1NNTVkQlFSZ1lwbXk2MHVxdTl0VkFxSm5nbFZqdDJrV2ZfLVFlRzNPZEgxUTVMV3BFc09RMkhJb2x3ZzR5aW5qZ25LZFhabnRjazY5VEl3VExpQ1dqZlpLUFVsb0ZVYUQ5ODF4TjJLSnRoREtJdGpJdWZYYVdxeUswNTlsQzBjSDRfX1ZCbENzVkhlT1JIZ3FlWQ?oc=5"
+---
+
+Rajasthan: ‘Runaway’ Ranthambore tiger tranquillised, captured after dwelling near village ThePrint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxNdzRxRGloSzkzcWF4ZjJOMFI2RG1ha2RBSnlXOGFDLWdMaEJqS01iN3N5dktTRDAtRERhUHhFN2dHRk43dFBDN2M5dGdWYkRXMlZFNjZtdmlWQUVvdnhsWlZURlJ2SVlNUWo0WXdqdnR1NDJzejJYb3BwRmYxNWp6ZjdkTjZhcTAwcExUREExRHFBa2JETmpUYk9fR093LXZDUUVCaFRDaXNwa29iQks0X0w0azdsY2VBcUgzWW9R0gHDAUFVX3lxTFBRcjhNNUlEbWpDajBTcXc3WjdHa3d0Mk5fTDR1aU9GNmFUeFN4LTlsXy1NNTVkQlFSZ1lwbXk2MHVxdTl0VkFxSm5nbFZqdDJrV2ZfLVFlRzNPZEgxUTVMV3BFc09RMkhJb2x3ZzR5aW5qZ25LZFhabnRjazY5VEl3VExpQ1dqZlpLUFVsb0ZVYUQ5ODF4TjJLSnRoREtJdGpJdWZYYVdxeUswNTlsQzBjSDRfX1ZCbENzVkhlT1JIZ3FlWQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

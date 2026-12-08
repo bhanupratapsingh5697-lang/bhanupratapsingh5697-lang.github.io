@@ -1,0 +1,17 @@
+---
+layout: post
+title: "India is not getting bigger, but is getting more effective - The Hindu"
+date: 2026-12-08 00:08:00 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY2xxSTVqVTZiSkZTelIycnF6MFN4aVBQeWJsQkhKR082Zng2V2ZWVFhuTV9nSTJaVlJIa2puYTdTc3dOVHl6TWlfRk5BTnJVaGZXNllDSG5qLTk0dXN6dEh1cTA4bUJubTNwM2lXcEljQkxxd1ZUM3VRellzZkVwcTNSaWpyM3QwN3NsV0c3SF9ONWQ1WkFZYk1zVVE3MXVja3Z4SVJ6MGZBWElTOEFSVFY4eVBJdjDSAb4BQVVfeXFMTi1UOXNyTFgxbklWbWV5XzFCLWp6a0dWZ2F1Q01fckp2RnY5ZFdEdWlpV2Q4alhmSzFMRVB1emRXT011Zm12VGlwQ2hTUjUtVFAwTWFUTVdFbXYtbmpKeHo4V0hmcGNUQTlYOV8wenRiNkpGcmZQcldMekpUM2V6THhnbVUyZzd0MXhiRUtKT3BPbEd0WnhaTGNIcDVMTklJYU1NbHJsalhyNzE5cy1RU09UUU0wUzlucVlhQ3lxZw?oc=5"
+---
+
+India is not getting bigger, but is getting more effective The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMitwFBVV95cUxPY2xxSTVqVTZiSkZTelIycnF6MFN4aVBQeWJsQkhKR082Zng2V2ZWVFhuTV9nSTJaVlJIa2puYTdTc3dOVHl6TWlfRk5BTnJVaGZXNllDSG5qLTk0dXN6dEh1cTA4bUJubTNwM2lXcEljQkxxd1ZUM3VRellzZkVwcTNSaWpyM3QwN3NsV0c3SF9ONWQ1WkFZYk1zVVE3MXVja3Z4SVJ6MGZBWElTOEFSVFY4eVBJdjDSAb4BQVVfeXFMTi1UOXNyTFgxbklWbWV5XzFCLWp6a0dWZ2F1Q01fckp2RnY5ZFdEdWlpV2Q4alhmSzFMRVB1emRXT011Zm12VGlwQ2hTUjUtVFAwTWFUTVdFbXYtbmpKeHo4V0hmcGNUQTlYOV8wenRiNkpGcmZQcldMekpUM2V6THhnbVUyZzd0MXhiRUtKT3BPbEd0WnhaTGNIcDVMTklJYU1NbHJsalhyNzE5cy1RU09UUU0wUzlucVlhQ3lxZw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
