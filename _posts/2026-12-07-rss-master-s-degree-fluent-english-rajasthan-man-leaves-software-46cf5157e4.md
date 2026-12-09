@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Master's Degree, Fluent English: Rajasthan Man Leaves Software Engineering Job To Become A Sadhu - NDTV"
+date: 2026-12-07 13:35:09 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdHNGVlk3bnVzT2M1cWJLalhZR3FOakw3dXJudVdwd2lsS1AzUHBCODZCbmUyUDFhTzBqdDk2VHNXb2JONUVoMWRjcHc3Y25Lbk5CbmRObmRpYzdHNGhDTlgtV2NhSTR3YVhnSEpLVkgxZGVBa2tHb2JNakhkZWJRbzRLOEVMQmpxRmxRTGZkYS14WURvcmxRcXVMc3F5b3cySW5xMy1PUUhHMUNGc1F6WEI3V1ZGNkEwTlZGb3VVZ0xDTzlHTUdMVXlUblRrMnhrOGtZdnR2WjV6SU3SAeMBQVVfeXFMTzZhTGVQaUNGNC13Z2lxRS1qQm1pNElUbTVWTHJPTW12LXZ6WEpiMjh3RXpFeUZhM0xoUkllV2JSYkt3dHdld0NsbHpYNUdGS1ZwVXFjcFJzT1F2bXRWcGlTemF0VVFNdFVGOXdpVjdJUHJKTnNfV216WElLcWotZF84RTQ5eC1LTkVJVzJqb3A3cVJfSUhId0lPV2J3d2l5OGUxU0JtczYwYVRpcENxY1dRZDF2OFFNaEY3MEREcE01ZnRyWFo5R1BFbHRja0ZPOUJZM3ZaMlJPOEdUWjU2NTBBcnM?oc=5"
+---
+
+Master's Degree, Fluent English: Rajasthan Man Leaves Software Engineering Job To Become A Sadhu NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdHNGVlk3bnVzT2M1cWJLalhZR3FOakw3dXJudVdwd2lsS1AzUHBCODZCbmUyUDFhTzBqdDk2VHNXb2JONUVoMWRjcHc3Y25Lbk5CbmRObmRpYzdHNGhDTlgtV2NhSTR3YVhnSEpLVkgxZGVBa2tHb2JNakhkZWJRbzRLOEVMQmpxRmxRTGZkYS14WURvcmxRcXVMc3F5b3cySW5xMy1PUUhHMUNGc1F6WEI3V1ZGNkEwTlZGb3VVZ0xDTzlHTUdMVXlUblRrMnhrOGtZdnR2WjV6SU3SAeMBQVVfeXFMTzZhTGVQaUNGNC13Z2lxRS1qQm1pNElUbTVWTHJPTW12LXZ6WEpiMjh3RXpFeUZhM0xoUkllV2JSYkt3dHdld0NsbHpYNUdGS1ZwVXFjcFJzT1F2bXRWcGlTemF0VVFNdFVGOXdpVjdJUHJKTnNfV216WElLcWotZF84RTQ5eC1LTkVJVzJqb3A3cVJfSUhId0lPV2J3d2l5OGUxU0JtczYwYVRpcENxY1dRZDF2OFFNaEY3MEREcE01ZnRyWFo5R1BFbHRja0ZPOUJZM3ZaMlJPOEdUWjU2NTBBcnM?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

@@ -1,0 +1,17 @@
+---
+layout: post
+title: "IID-E​​uroclear tie-up opens global securities markets to Indian investors - The Hindu"
+date: 2026-12-09 16:30:04 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQmlhX25PUU0taDNLbE5DOHRPMUM3aHdKcVZEQTdIcjdsZE1mQXhVeEd0aWxLMFpjTGNxY200a0k2cmp3b0t0dm9QM2ZLY3NVOGdRNW1VbHlsQkVPYmNxVmJhZGJ1aG9zdmlraERpd1d6bXpqY0dQTldzS0ZQNkRiODlTY2hWR29EMmtab000My1nRDVKQXpDS3JTSFpGbHpVQm9CbkZzQmRPSDc1QVhHY1dkYWdkZlNMM05Gb01YRE5kSVJQMExlLS1hZ2pvYlnSAdYBQVVfeXFMTVEtRE1JY3pmSW9RZlN2TFpIVUE0eHdBWFQwRVFCdUpSN3FiemREZ19fYjkwd0t6WXRNZ05rVzhhRDdHZW53djc1amdMTW9xT3ZCcDNpYlRYUm1nUHN4MVB4d1ZWNGhOMGVGYnFiVjZOS1dFUjBWQy14eUV0NjY3TEM4UFp4WkpySzBTbll0OFpxMEF0Z1R4NXdyYjl0M0U5S1Y1XzFJeTdsZjc2cVdQTDl6TXM2Mk1VTUhMbUhqSDVpNHNaZmlBaGJVeEpjTTlZa0tSUXVDZw?oc=5"
+---
+
+IID-E​​uroclear tie-up opens global securities markets to Indian investors The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMizwFBVV95cUxNQmlhX25PUU0taDNLbE5DOHRPMUM3aHdKcVZEQTdIcjdsZE1mQXhVeEd0aWxLMFpjTGNxY200a0k2cmp3b0t0dm9QM2ZLY3NVOGdRNW1VbHlsQkVPYmNxVmJhZGJ1aG9zdmlraERpd1d6bXpqY0dQTldzS0ZQNkRiODlTY2hWR29EMmtab000My1nRDVKQXpDS3JTSFpGbHpVQm9CbkZzQmRPSDc1QVhHY1dkYWdkZlNMM05Gb01YRE5kSVJQMExlLS1hZ2pvYlnSAdYBQVVfeXFMTVEtRE1JY3pmSW9RZlN2TFpIVUE0eHdBWFQwRVFCdUpSN3FiemREZ19fYjkwd0t6WXRNZ05rVzhhRDdHZW53djc1amdMTW9xT3ZCcDNpYlRYUm1nUHN4MVB4d1ZWNGhOMGVGYnFiVjZOS1dFUjBWQy14eUV0NjY3TEM4UFp4WkpySzBTbll0OFpxMEF0Z1R4NXdyYjl0M0U5S1Y1XzFJeTdsZjc2cVdQTDl6TXM2Mk1VTUhMbUhqSDVpNHNaZmlBaGJVeEpjTTlZa0tSUXVDZw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

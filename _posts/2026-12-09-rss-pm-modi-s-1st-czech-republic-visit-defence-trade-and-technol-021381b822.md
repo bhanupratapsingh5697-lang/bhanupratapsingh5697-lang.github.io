@@ -1,0 +1,17 @@
+---
+layout: post
+title: "PM Modi's 1st Czech Republic Visit: Defence, Trade And Technology On Agenda - NDTV"
+date: 2026-12-09 13:15:28 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVmt2UnppQll2SXdKakloZ0NPbGNOUm5HV3dQTkJaUEExdkxVR0V1QU5jQXB1RF92c3Q0c0ozZ0VUTkpnMjFGT3NxdWRFTy1LRS1qeUJZc0ppcmk2ckVaTVREaGltRU82MDJXVTNiU2ZPVGhYNEQ2MFAwYmRZb3o0V3BmUTdFUjFKOUxxc0JMT1hmdmctdWlKeHpyZGRGbnV5Z0dZUFlkWGt1dktTMy1DdUxCONIBuwFBVV95cUxPazQxanpHT2QzSm40Skg4cFJCcFBheEZ5RUZiTG1aN0lPOEpaejJfeV9OOTJkOW0tSzFFS2xrQ1BhWl9EVUZkNndFbk85VlFsclVrTmR5dFBLZ0ZiXy1ia2pDb0pfUWlhYWsya1lDYjBFM3pCSUVQRmpfZ1pLbUZkSk8yUHlJaW9Jcy1LLXVSUUtiOVBhUnEzcHk5Q3JzWlVRaU9zcldRRHZQdC16ZzIyUV8tZFZUaHlRTk5n?oc=5"
+---
+
+PM Modi's 1st Czech Republic Visit: Defence, Trade And Technology On Agenda NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxOVmt2UnppQll2SXdKakloZ0NPbGNOUm5HV3dQTkJaUEExdkxVR0V1QU5jQXB1RF92c3Q0c0ozZ0VUTkpnMjFGT3NxdWRFTy1LRS1qeUJZc0ppcmk2ckVaTVREaGltRU82MDJXVTNiU2ZPVGhYNEQ2MFAwYmRZb3o0V3BmUTdFUjFKOUxxc0JMT1hmdmctdWlKeHpyZGRGbnV5Z0dZUFlkWGt1dktTMy1DdUxCONIBuwFBVV95cUxPazQxanpHT2QzSm40Skg4cFJCcFBheEZ5RUZiTG1aN0lPOEpaejJfeV9OOTJkOW0tSzFFS2xrQ1BhWl9EVUZkNndFbk85VlFsclVrTmR5dFBLZ0ZiXy1ia2pDb0pfUWlhYWsya1lDYjBFM3pCSUVQRmpfZ1pLbUZkSk8yUHlJaW9Jcy1LLXVSUUtiOVBhUnEzcHk5Q3JzWlVRaU9zcldRRHZQdC16ZzIyUV8tZFZUaHlRTk5n?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

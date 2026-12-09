@@ -1,0 +1,17 @@
+---
+layout: post
+title: "ADB raises India’s growth forecast by 10 bps to 7.1% for FY27 - BusinessLine"
+date: 2026-12-09 14:56:52 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSnh5clJseFRfTU05VlhURi03M2NTYWtjMXplZ3VETGhIXy1aWnJ2b1VOcC1tRHBGV21ndmtXanA0U2Q1QTdCWlA4ZGZwTlFQWHlIM0FXV3liZjBJdWhmNFJ4aGxTb1hmMHNTd0t5Y2xzLU1qa3NIYnRXQmJ4WXRkcUUtX01QbF9KS0psck1RQ190WWZTc3N5V0JUZzd0a0xwczF6c3VzeG96ZDBpdEtlNVNyVlZ3RU5XNUc3cnoxcETSAccBQVVfeXFMTWVfcGhRM0NqRlFOUWtQeERia216N0MwSzB4TDhvVmtFQVVlQjFwQnVKSU13MHYtcC1leEc4Q1cwekx3N1lqeVd3T2tCVVgxM3pxcnhWWUg0TXBCZEE5RDVTbmtReS1YSnJMX0p6aEEySE5IUTV1NEJGVzg4UWJpdlBFTVhaSkI1OEdQR0Raal9hbm1QdlQ4RmZfdTc0M1FObTBwZzM0cWdXcGJrcy1XNzhPQzVzd3RFWGRYdzVkbFZFUkwyYjZBbw?oc=5"
+---
+
+ADB raises India’s growth forecast by 10 bps to 7.1% for FY27 BusinessLine
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQSnh5clJseFRfTU05VlhURi03M2NTYWtjMXplZ3VETGhIXy1aWnJ2b1VOcC1tRHBGV21ndmtXanA0U2Q1QTdCWlA4ZGZwTlFQWHlIM0FXV3liZjBJdWhmNFJ4aGxTb1hmMHNTd0t5Y2xzLU1qa3NIYnRXQmJ4WXRkcUUtX01QbF9KS0psck1RQ190WWZTc3N5V0JUZzd0a0xwczF6c3VzeG96ZDBpdEtlNVNyVlZ3RU5XNUc3cnoxcETSAccBQVVfeXFMTWVfcGhRM0NqRlFOUWtQeERia216N0MwSzB4TDhvVmtFQVVlQjFwQnVKSU13MHYtcC1leEc4Q1cwekx3N1lqeVd3T2tCVVgxM3pxcnhWWUg0TXBCZEE5RDVTbmtReS1YSnJMX0p6aEEySE5IUTV1NEJGVzg4UWJpdlBFTVhaSkI1OEdQR0Raal9hbm1QdlQ4RmZfdTc0M1FObTBwZzM0cWdXcGJrcy1XNzhPQzVzd3RFWGRYdzVkbFZFUkwyYjZBbw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

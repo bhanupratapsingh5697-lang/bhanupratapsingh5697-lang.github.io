@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Kapil Dev Ventures Into Multi-Sport Franchise Ownership With AKRIXX Sports - Rediff.com"
+date: 2026-12-09 12:00:07 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSzYwUkpTUUJTMDdmNkpmbXRPMC1qM2U5QnF1cHJYcE1QZjZhTFMzR2xKNExKMld6Ql9YWFE0bThaZFdZNnFKMllJR1V2Z2VrRmEyR0szaWdhYlNpbFpHM0FreGVXU3FCV1ZMN2JSVWNxU1RvakF1Qkc2NkVVZ3ppOUlRenNnRkNxT0RWNHpOMXNUMzhXb2hKUElBVmNPdDlQcXBVRXptMNIBqgFBVV95cUxPN3Bid0ZsWlpxUm5YdHY0UkpTR0Z0cU1mRi05U1EwdzFFZG4yTy0zOUxvaG4zVXVOVTkzNTVmZnQ2UUcySlhLNjlyd3FoREhwT1dVdGlpUGZTc0tvcGVDZWdFU2E3VnZKb09XTEtiUXl3TV9la1Bqbnk0SEFhc1AxMXNWYVRkUVgxNlZ2QUcyY3l3VktyUFhIS1pLd2FFN0xBZXQyTVdodHI3dw?oc=5"
+---
+
+Kapil Dev Ventures Into Multi-Sport Franchise Ownership With AKRIXX Sports Rediff.com
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMipwFBVV95cUxNSzYwUkpTUUJTMDdmNkpmbXRPMC1qM2U5QnF1cHJYcE1QZjZhTFMzR2xKNExKMld6Ql9YWFE0bThaZFdZNnFKMllJR1V2Z2VrRmEyR0szaWdhYlNpbFpHM0FreGVXU3FCV1ZMN2JSVWNxU1RvakF1Qkc2NkVVZ3ppOUlRenNnRkNxT0RWNHpOMXNUMzhXb2hKUElBVmNPdDlQcXBVRXptMNIBqgFBVV95cUxPN3Bid0ZsWlpxUm5YdHY0UkpTR0Z0cU1mRi05U1EwdzFFZG4yTy0zOUxvaG4zVXVOVTkzNTVmZnQ2UUcySlhLNjlyd3FoREhwT1dVdGlpUGZTc0tvcGVDZWdFU2E3VnZKb09XTEtiUXl3TV9la1Bqbnk0SEFhc1AxMXNWYVRkUVgxNlZ2QUcyY3l3VktyUFhIS1pLd2FFN0xBZXQyTVdodHI3dw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

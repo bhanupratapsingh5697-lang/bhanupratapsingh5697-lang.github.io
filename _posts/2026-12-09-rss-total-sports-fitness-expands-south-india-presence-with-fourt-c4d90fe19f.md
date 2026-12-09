@@ -1,0 +1,17 @@
+---
+layout: post
+title: "TOTAL Sports & Fitness Expands South India Presence with Fourth Store, Enters Salem - ThePrint"
+date: 2026-12-09 11:00:40 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOHJLV1A2MHZ2c0xlakVibVhTN0JYN1FET1lUekFCTEktLVZ5NkNfTjN0aVpGZ0t4dTRCYUZEZENDeVFUWjhmOHVDSEt4djMtcEtpZHl3NWpqS2ZpZkZ1X0oyNWxyb3NuQ2N4bnhnNjBIQmh2VDZXc3FNMnhiUDF1U19qZWJTdHRjVjNyT0RRVDEwUFp4VmpWd0ZrSERXLVRRMktabVNWWGhtRmZJa21xSFlKa3IwVHc3aEs0V0FFVTZyci1wQ19V0gHMAUFVX3lxTFBVSE1TRlAwd3g5ajhyZTh3eEJhaktKRlRsZnlFYmtZY1M3QnY1ampYZzJqVjRfV0JpQ3NRNUZycTliaUdTdWE3VXF3SkhLbGk2T1ZnRVJxMElDMkQ3T3FuNnFibktURTFCNkFqOFZ4bVpXVW1PM1lfQm5BdXBMSmwtQ09zQzVVbnNjSmdrb3kzNk93d2lFTmFEcG1TemZvYTljTGo5aFhHV1N6cXdDU3QzbTRpQi1QNV9KSzVmajgyWUZNUVd6aTZuRWRTVw?oc=5"
+---
+
+TOTAL Sports & Fitness Expands South India Presence with Fourth Store, Enters Salem ThePrint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMixwFBVV95cUxNOHJLV1A2MHZ2c0xlakVibVhTN0JYN1FET1lUekFCTEktLVZ5NkNfTjN0aVpGZ0t4dTRCYUZEZENDeVFUWjhmOHVDSEt4djMtcEtpZHl3NWpqS2ZpZkZ1X0oyNWxyb3NuQ2N4bnhnNjBIQmh2VDZXc3FNMnhiUDF1U19qZWJTdHRjVjNyT0RRVDEwUFp4VmpWd0ZrSERXLVRRMktabVNWWGhtRmZJa21xSFlKa3IwVHc3aEs0V0FFVTZyci1wQ19V0gHMAUFVX3lxTFBVSE1TRlAwd3g5ajhyZTh3eEJhaktKRlRsZnlFYmtZY1M3QnY1ampYZzJqVjRfV0JpQ3NRNUZycTliaUdTdWE3VXF3SkhLbGk2T1ZnRVJxMElDMkQ3T3FuNnFibktURTFCNkFqOFZ4bVpXVW1PM1lfQm5BdXBMSmwtQ09zQzVVbnNjSmdrb3kzNk93d2lFTmFEcG1TemZvYTljTGo5aFhHV1N6cXdDU3QzbTRpQi1QNV9KSzVmajgyWUZNUVd6aTZuRWRTVw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
