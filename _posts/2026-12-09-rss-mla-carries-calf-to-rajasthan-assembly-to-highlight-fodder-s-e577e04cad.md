@@ -1,0 +1,17 @@
+---
+layout: post
+title: "MLA carries calf to Rajasthan Assembly to highlight fodder shortage - ThePrint"
+date: 2026-12-09 16:19:46 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYXV3UFBLN25zSk5hV2R5QWVFQlg5c1pGcjZxRzdVUjAtMWZ1VEJKalNsVVp4cGJyY1g2emdmLXdWcVhlaVNmaEpDSzhpenc1Z1lBX3gtWndLTU5HZUpsSC1TeVdCS2RVdVBzVlRvMEE5Y0pEWjI5UEVVYXFZWVAyUHkzNFJZckd4cnF1dmJsOG05b2JJX1BST0lDbF91U3o4dzNyZNIBqgFBVV95cUxQdnAxTVp0MHQ4aDFRQU9TMFFsR1BGSzJhS3Q1WjZJSmhTVkpHY1dhVHp0WDR5ZUs2Q05zNEctcldGOWNTLXVPNFFWcFIweE0ydVpzV085dmpQTXhqY0JUdURyZDJmd09Yc1BaTzlhWERpd2pCeGhhSnpDS19fSUtNVDZmR0dXYUNyWlFSVUI3MzFSZ1dpMTNPMGRtZGJsa3Nnd1ZWS2FQN2d1Zw?oc=5"
+---
+
+MLA carries calf to Rajasthan Assembly to highlight fodder shortage ThePrint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMipAFBVV95cUxNYXV3UFBLN25zSk5hV2R5QWVFQlg5c1pGcjZxRzdVUjAtMWZ1VEJKalNsVVp4cGJyY1g2emdmLXdWcVhlaVNmaEpDSzhpenc1Z1lBX3gtWndLTU5HZUpsSC1TeVdCS2RVdVBzVlRvMEE5Y0pEWjI5UEVVYXFZWVAyUHkzNFJZckd4cnF1dmJsOG05b2JJX1BST0lDbF91U3o4dzNyZNIBqgFBVV95cUxQdnAxTVp0MHQ4aDFRQU9TMFFsR1BGSzJhS3Q1WjZJSmhTVkpHY1dhVHp0WDR5ZUs2Q05zNEctcldGOWNTLXVPNFFWcFIweE0ydVpzV085dmpQTXhqY0JUdURyZDJmd09Yc1BaTzlhWERpd2pCeGhhSnpDS19fSUtNVDZmR0dXYUNyWlFSVUI3MzFSZ1dpMTNPMGRtZGJsa3Nnd1ZWS2FQN2d1Zw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

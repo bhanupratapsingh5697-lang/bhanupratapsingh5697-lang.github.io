@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Study flags Delhi ‘largesse’ to Dhaka in Ganga pact, Bangladesh gets 12% extra water - Telegraph India"
+date: 2026-12-10 05:57:17 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTVpoN1N3ck84QnZhQlpYQnhFSHE0b2d0MU0zSE1ma3QxMURMcHB5Wk5PWklEbE53cVFyZ0ZqWUFkdlZEUlBkQjdBaHd5WUtrd2VkNTRMbmdlbDBjSWFDZlNjdTVNMFJVeWJ1bnltNGdLYUpuOGFPT1IweldCTHVQY3B2Q0F5LXBNN3Etekh5cWNTdFBFUXZ3d0oxaVlLc2VJRHA2WjRFV1hoMG9vZ3NnUmpTdm5vWWxZZGFPNERBZ3NKS2VKdk5FZUtQREVBUdIB0wFBVV95cUxOLTJOV0xtVmVhbWlSS0c0SXhEZFE1aFlhUmtCeEFGRXRNdlQ2aGlSMnNKOC1NdlhYZXdVZGFFejhwRUlsWi1PdGFJZmhILUdEOTZJY2E0THVzM1lmV2xZTTFMYzBod19oVzlLd21BUVFJdExxdXlMd3MwYzBrNDQ5ZTBENkJlS0NHemJSdTJxYzJEdFljalJsaFdzWFg1cm9WbUNsWHdZSmZhdEJGc0N0ZHVmb3RON3ZUUTRMYmp1SXR4M3RVV0t0VXhiTGd2THJOWmZn?oc=5"
+---
+
+Study flags Delhi ‘largesse’ to Dhaka in Ganga pact, Bangladesh gets 12% extra water Telegraph India
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxPTVpoN1N3ck84QnZhQlpYQnhFSHE0b2d0MU0zSE1ma3QxMURMcHB5Wk5PWklEbE53cVFyZ0ZqWUFkdlZEUlBkQjdBaHd5WUtrd2VkNTRMbmdlbDBjSWFDZlNjdTVNMFJVeWJ1bnltNGdLYUpuOGFPT1IweldCTHVQY3B2Q0F5LXBNN3Etekh5cWNTdFBFUXZ3d0oxaVlLc2VJRHA2WjRFV1hoMG9vZ3NnUmpTdm5vWWxZZGFPNERBZ3NKS2VKdk5FZUtQREVBUdIB0wFBVV95cUxOLTJOV0xtVmVhbWlSS0c0SXhEZFE1aFlhUmtCeEFGRXRNdlQ2aGlSMnNKOC1NdlhYZXdVZGFFejhwRUlsWi1PdGFJZmhILUdEOTZJY2E0THVzM1lmV2xZTTFMYzBod19oVzlLd21BUVFJdExxdXlMd3MwYzBrNDQ5ZTBENkJlS0NHemJSdTJxYzJEdFljalJsaFdzWFg1cm9WbUNsWHdZSmZhdEJGc0N0ZHVmb3RON3ZUUTRMYmp1SXR4M3RVV0t0VXhiTGd2THJOWmZn?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

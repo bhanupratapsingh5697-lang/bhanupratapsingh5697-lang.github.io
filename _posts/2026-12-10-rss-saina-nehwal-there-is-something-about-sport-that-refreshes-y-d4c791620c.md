@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Saina Nehwal: There is something about sport that refreshes you - The New Indian Express"
+date: 2026-12-10 06:00:00 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcVVyYm5PLThJYTFIU25UM2NTbWlPb0xRWWpMSURGS1VKSkhjQTBnRXVCZ1h4MWRaTG5Oc2hOM0REYnQ0SzR3VWY5VHh3VVAxR3NkZXFwbmZUU2hvOVU0bzNESDhMNmdjc3ZkS21Kb2pnSWJqTXJEWDd0YlljQWhuWXVLNHE3NklFV0tBaE56SUxCZTVwdU5QU2lmaVpJNlgydHNrZXg4emk5eEp3Nkw4S2dKdDh1ZkNJWWd1TWRNajJOd9IBzwFBVV95cUxNb1UxZ3FldjJYb2hPNnJvd05JYlJ3bEhCY0t5REhZbFhLaEpsbVpYY2h2amVaYWRFZldsVjhha1N1YTFVRlFJTHppbC1hWEdkY2JHYVpYMXhHU1dMYUJPNUNGNmdaQkEwNy1YOW1wNWMxOVktMkYwa19jeUdWSW9McTFVbWFwNkl2QVExRVpBaWlBSl8xTHBHZ21HV2w4ZmNNYjExbk5ZcWZEMTNIZnQ1ZWdIRGJNTVZGOEluQ3AzR3VCVzZQMXlDc2tBVkZreGM?oc=5"
+---
+
+Saina Nehwal: There is something about sport that refreshes you The New Indian Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcVVyYm5PLThJYTFIU25UM2NTbWlPb0xRWWpMSURGS1VKSkhjQTBnRXVCZ1h4MWRaTG5Oc2hOM0REYnQ0SzR3VWY5VHh3VVAxR3NkZXFwbmZUU2hvOVU0bzNESDhMNmdjc3ZkS21Kb2pnSWJqTXJEWDd0YlljQWhuWXVLNHE3NklFV0tBaE56SUxCZTVwdU5QU2lmaVpJNlgydHNrZXg4emk5eEp3Nkw4S2dKdDh1ZkNJWWd1TWRNajJOd9IBzwFBVV95cUxNb1UxZ3FldjJYb2hPNnJvd05JYlJ3bEhCY0t5REhZbFhLaEpsbVpYY2h2amVaYWRFZldsVjhha1N1YTFVRlFJTHppbC1hWEdkY2JHYVpYMXhHU1dMYUJPNUNGNmdaQkEwNy1YOW1wNWMxOVktMkYwa19jeUdWSW9McTFVbWFwNkl2QVExRVpBaWlBSl8xTHBHZ21HV2w4ZmNNYjExbk5ZcWZEMTNIZnQ1ZWdIRGJNTVZGOEluQ3AzR3VCVzZQMXlDc2tBVkZreGM?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

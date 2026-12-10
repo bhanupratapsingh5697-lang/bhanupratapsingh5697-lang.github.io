@@ -1,0 +1,17 @@
+---
+layout: post
+title: "MLA Bhati reaches assembly with calf, flags fodder & water crisis in Rajasthan - The Times of India"
+date: 2026-12-10 01:36:00 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWi15NFMtVFVuVGFUMy1NLXNOMFpJN1QyTE1Tb2ZTZXAwVFVCSmZDSlRzTzdORGs1Qk95X0s1RlNVb3pIVExpcGF3N2hBOW9XT0RSWjVoTDVGU2JQX1Q1WC1GcU42cjVfMEJOMkNWNWwtU2FyTFFuUGY0WlQxeUgydFVrQ1MtNE1rZy1DUGp1SWlOckRVaUVnS0NNQ0xuLWdVdjNMNE9NUFJaZzhqTFNQQ0VPdGFDODVORnM4UnVMRHlVSGNXMlp0bDFmLUxfUDJqQjViWFMxNVBiNWNvUG0wVnpsNNIB6AFBVV95cUxNNUpJZEotX0xRLVliNG1scGk4Tk5mWHgxOHlxRzJVcHBLZGFabGdsRXVPYVRSdkNvYktJTGpxT1owckZNdVFnV0h4VzJBYXQ1Zldmd040MHVSVlJzVHhhVU9ocnA2TkJuMmp6RE5rY2JicWtvUUw4T3ZzWnF6dHBhdGFDQWVBVElNcWJrXzVkd2JnbzJVekpqZy1zbk9pTGlHRTZ5VHV0anBxdEJBUm5BTzBEalZGMHVSU1VWTTVCYWs3d1NreV84MC1lSHhQV2RXeXVBN3pXRVNSSzFOS3ZUVnFNSUJTZEJI?oc=5"
+---
+
+MLA Bhati reaches assembly with calf, flags fodder & water crisis in Rajasthan The Times of India
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNWi15NFMtVFVuVGFUMy1NLXNOMFpJN1QyTE1Tb2ZTZXAwVFVCSmZDSlRzTzdORGs1Qk95X0s1RlNVb3pIVExpcGF3N2hBOW9XT0RSWjVoTDVGU2JQX1Q1WC1GcU42cjVfMEJOMkNWNWwtU2FyTFFuUGY0WlQxeUgydFVrQ1MtNE1rZy1DUGp1SWlOckRVaUVnS0NNQ0xuLWdVdjNMNE9NUFJaZzhqTFNQQ0VPdGFDODVORnM4UnVMRHlVSGNXMlp0bDFmLUxfUDJqQjViWFMxNVBiNWNvUG0wVnpsNNIB6AFBVV95cUxNNUpJZEotX0xRLVliNG1scGk4Tk5mWHgxOHlxRzJVcHBLZGFabGdsRXVPYVRSdkNvYktJTGpxT1owckZNdVFnV0h4VzJBYXQ1Zldmd040MHVSVlJzVHhhVU9ocnA2TkJuMmp6RE5rY2JicWtvUUw4T3ZzWnF6dHBhdGFDQWVBVElNcWJrXzVkd2JnbzJVekpqZy1zbk9pTGlHRTZ5VHV0anBxdEJBUm5BTzBEalZGMHVSU1VWTTVCYWs3d1NreV84MC1lSHhQV2RXeXVBN3pXRVNSSzFOS3ZUVnFNSUJTZEJI?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

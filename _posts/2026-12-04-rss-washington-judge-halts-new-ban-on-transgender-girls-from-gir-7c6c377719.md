@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Washington judge halts new ban on transgender girls from girls school sports - PBS"
+date: 2026-12-04 05:57:56 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY2RsTlZmc292UGs5SHZEU2Vic2VmY3BRdFdXSGtRTUVLcXRLMTJYUzNWbldtejNVX2xfU2RremxkUGJRMVM4NW8yYXRlZzEwbXRKZkZGc0NscWdxdnZqRVlkclFRN1R0MXF0eVg5cU1XU0VPbk5Ya0dLR3VlZU83N3l1eXE2UVlad28yRDFSeGI2WHIwOHdUeG0tUEpaRTVFOGpDSHRuWENxQ05COEFRV2xlWWLSAboBQVVfeXFMTWxQd1ZaSnF5NnJRM2RxMEljVVp3YzdJZjk2QWJWQ085UmdkZnFaSjhYTHluSVhDSjJpUjRQRHpsNkxsM2d3WkJKNXppYUJPN0x5ZHZSQXMyOVVZNDlKSHlQcUV2R1VVSVlOREFyUHBfVkp3cnJ4LVB6RkJVNS12VDF6XzdISnBYbDFfRnRIYnNzNHJCNGdEYm1DNEo1aFkzQnQwV0dnTFlGU3p3VTVkSE1oMEhHS0tNTjln?oc=5"
+---
+
+Washington judge halts new ban on transgender girls from girls school sports PBS
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMitAFBVV95cUxQY2RsTlZmc292UGs5SHZEU2Vic2VmY3BRdFdXSGtRTUVLcXRLMTJYUzNWbldtejNVX2xfU2RremxkUGJRMVM4NW8yYXRlZzEwbXRKZkZGc0NscWdxdnZqRVlkclFRN1R0MXF0eVg5cU1XU0VPbk5Ya0dLR3VlZU83N3l1eXE2UVlad28yRDFSeGI2WHIwOHdUeG0tUEpaRTVFOGpDSHRuWENxQ05COEFRV2xlWWLSAboBQVVfeXFMTWxQd1ZaSnF5NnJRM2RxMEljVVp3YzdJZjk2QWJWQ085UmdkZnFaSjhYTHluSVhDSjJpUjRQRHpsNkxsM2d3WkJKNXppYUJPN0x5ZHZSQXMyOVVZNDlKSHlQcUV2R1VVSVlOREFyUHBfVkp3cnJ4LVB6RkJVNS12VDF6XzdISnBYbDFfRnRIYnNzNHJCNGdEYm1DNEo1aFkzQnQwV0dnTFlGU3p3VTVkSE1oMEhHS0tNTjln?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

@@ -1,0 +1,17 @@
+---
+layout: post
+title: "'Results a wake-up call': Rajasthan CM Bhajan Lal pulls up MLAs over panchayat poll defeat - The New Indian Express"
+date: 2026-12-09 14:31:58 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZktONU5SWjhFQ2pBWlVYYVFRSEw2ZmZLWDRlaTdnUk9qbktydVZRWXdtMU1aOWN1ckRvVkNaZmtrbFJRY2w5a0NoTVYzVGtUSm5yTndteVUzTUs0b3QyTzNTVUthUGpBSGJ1VEkyUW1CanJPc2l4TUFZT2VQQWQ3YXRjYUxXMzJ6czJfWXlSMFk1V3R5dVZqVy1wbjFUTm0zUzdOYzVuaVBLemFoTUg2UXM0WlNOS1ZnOFE0eUVJTENNMUJIM2ZuWXAtNlQyY1dTVVIwOGVVMUs1cjlGQXlNR0pqY9IB8AFBVV95cUxNcVBkQ2VaTGJyN3M3a3VCVmQ1dGJtWnFNT2V4MWt5TFdKejBJOWR4YXNTQXRsdnFOcW9yRDBEWVFfam9tSjl1VzFEemhKdVUxcVd1ZFktcmJTNmp2dUdqWDhxX2EtZTdxLXkwZHVYRmZKMUktSThDVTkzMkZSeWUwTW5jeHp6OXNBT2RGT041Unh0Q3BYQVlmY1Q2dF81NTdZdnd3anJSeFpyQ2l4cHQ0NVdMc1owa3N1LXM5M2RxRzcyci12SUxMVG9rZDFKWXVtRWEyVkxjSERldWxqejR1TVBpRWVYeFd5NFBtUzFPQVg?oc=5"
+---
+
+'Results a wake-up call': Rajasthan CM Bhajan Lal pulls up MLAs over panchayat poll defeat The New Indian Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZktONU5SWjhFQ2pBWlVYYVFRSEw2ZmZLWDRlaTdnUk9qbktydVZRWXdtMU1aOWN1ckRvVkNaZmtrbFJRY2w5a0NoTVYzVGtUSm5yTndteVUzTUs0b3QyTzNTVUthUGpBSGJ1VEkyUW1CanJPc2l4TUFZT2VQQWQ3YXRjYUxXMzJ6czJfWXlSMFk1V3R5dVZqVy1wbjFUTm0zUzdOYzVuaVBLemFoTUg2UXM0WlNOS1ZnOFE0eUVJTENNMUJIM2ZuWXAtNlQyY1dTVVIwOGVVMUs1cjlGQXlNR0pqY9IB8AFBVV95cUxNcVBkQ2VaTGJyN3M3a3VCVmQ1dGJtWnFNT2V4MWt5TFdKejBJOWR4YXNTQXRsdnFOcW9yRDBEWVFfam9tSjl1VzFEemhKdVUxcVd1ZFktcmJTNmp2dUdqWDhxX2EtZTdxLXkwZHVYRmZKMUktSThDVTkzMkZSeWUwTW5jeHp6OXNBT2RGT041Unh0Q3BYQVlmY1Q2dF81NTdZdnd3anJSeFpyQ2l4cHQ0NVdMc1owa3N1LXM5M2RxRzcyci12SUxMVG9rZDFKWXVtRWEyVkxjSERldWxqejR1TVBpRWVYeFd5NFBtUzFPQVg?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Search Firm Involved In Michigan Athletics Director Search Resigns - FOX Sports"
+date: 2026-12-04 03:21:04 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVTZReElWOGZwTjR3OW1jdmJ2TjY2VzhlMnRUNE5HSUFPcWVVWWFUQnRZdkNQVnVCX2ZxVXlqWVBqSzM0MDZYc2VlOGlHSE1Da1paQmhMNVBoTUVDQU9EVS1YQjVDTXJQUXVtMzEyeVZhMEJ1ZjlVVlVVbFdJM05qRGI5T3ZOMWNaWTlYSWlsQUpfTmkwZ3o5VmZxSFBDLURZNERGU0pDQWvSAagBQVVfeXFMTjk4dnRCVVNNUm1hZjNQRThVQmNKRW9Dd2hUc3oxOUFVeUNRNy1HY0Y5LU01djZYQTE4Z045QXV3eGNIYVEtd0dUSXVyZk4xbmhHbkNLOWZ2SDFYM2dMeGktRWcxajBtTXBxUExfNmJWQ0RQNFN4LWVpNVRIV1lSX0p2Y0F5cl9rRGdHd1duRkN1V2VvNjQxdzA3cEFyeDRsekZHSkZBNjNq?oc=5"
+---
+
+Search Firm Involved In Michigan Athletics Director Search Resigns FOX Sports
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVTZReElWOGZwTjR3OW1jdmJ2TjY2VzhlMnRUNE5HSUFPcWVVWWFUQnRZdkNQVnVCX2ZxVXlqWVBqSzM0MDZYc2VlOGlHSE1Da1paQmhMNVBoTUVDQU9EVS1YQjVDTXJQUXVtMzEyeVZhMEJ1ZjlVVlVVbFdJM05qRGI5T3ZOMWNaWTlYSWlsQUpfTmkwZ3o5VmZxSFBDLURZNERGU0pDQWvSAagBQVVfeXFMTjk4dnRCVVNNUm1hZjNQRThVQmNKRW9Dd2hUc3oxOUFVeUNRNy1HY0Y5LU01djZYQTE4Z045QXV3eGNIYVEtd0dUSXVyZk4xbmhHbkNLOWZ2SDFYM2dMeGktRWcxajBtTXBxUExfNmJWQ0RQNFN4LWVpNVRIV1lSX0p2Y0F5cl9rRGdHd1duRkN1V2VvNjQxdzA3cEFyeDRsekZHSkZBNjNq?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
