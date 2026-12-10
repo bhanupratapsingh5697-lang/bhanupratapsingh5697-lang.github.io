@@ -1,0 +1,17 @@
+---
+layout: post
+title: "'India Is A Reliable Trading Partner. Period': Ontario Minister To NDTV - NDTV"
+date: 2026-12-11 03:12:35 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNLTlVUmFKa1lXeTZGRzZuZm5mOFpGNU5xbEUyX182RDBuTmVjOVdqWVRQQzFjVjY5bXIwVGNoQjdxaHRuZVAwcURhaWJ0S2N0NGlDaG94c2dqYzhtUEhYSHRhLV90M3dzM2xZTlk2V01SZkJCWk8zN1p0cXU2Z3NXc3FrWVQ5eTJVNVNfSW5TRmJjdVZuZVpSYnM4Uk5hd2xoUlBXYkFiQzNObzM5Y2RLLUppdWxXa2hBX1E2R3pSX2Q3NDQtQ05zZFlOWkY2NUdOVGJGNG1Va9IB3wFBVV95cUxOSHBWeERYeldhYUNheVVFQzVvV2tFc1Z3VFo2MHRvaXQtVk4yWUpBVnFSdElXTU5oQjZNUUFVeHk3dHhLbmEyOXNmVlIzYzA2OXNNcWZuRWtNWldwbWxHWFdKaEVOZm5QZGMzdEs0cTUtOHlYdmpINkVQTUxxeFE2YWFudURXRTJYZnRCLVd4UjRMZ0oyNHBzSDgwYjlLZjBodzl5VFlMTlNPMmpHTEl1UE43SzZ6VzQxZEpPN2h4ekhaX3pXR2VnNWN5OW1vdXJ3djVfMWtUa19vVEV1OVBR?oc=5"
+---
+
+'India Is A Reliable Trading Partner. Period': Ontario Minister To NDTV NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNLTlVUmFKa1lXeTZGRzZuZm5mOFpGNU5xbEUyX182RDBuTmVjOVdqWVRQQzFjVjY5bXIwVGNoQjdxaHRuZVAwcURhaWJ0S2N0NGlDaG94c2dqYzhtUEhYSHRhLV90M3dzM2xZTlk2V01SZkJCWk8zN1p0cXU2Z3NXc3FrWVQ5eTJVNVNfSW5TRmJjdVZuZVpSYnM4Uk5hd2xoUlBXYkFiQzNObzM5Y2RLLUppdWxXa2hBX1E2R3pSX2Q3NDQtQ05zZFlOWkY2NUdOVGJGNG1Va9IB3wFBVV95cUxOSHBWeERYeldhYUNheVVFQzVvV2tFc1Z3VFo2MHRvaXQtVk4yWUpBVnFSdElXTU5oQjZNUUFVeHk3dHhLbmEyOXNmVlIzYzA2OXNNcWZuRWtNWldwbWxHWFdKaEVOZm5QZGMzdEs0cTUtOHlYdmpINkVQTUxxeFE2YWFudURXRTJYZnRCLVd4UjRMZ0oyNHBzSDgwYjlLZjBodzl5VFlMTlNPMmpHTEl1UE43SzZ6VzQxZEpPN2h4ekhaX3pXR2VnNWN5OW1vdXJ3djVfMWtUa19vVEV1OVBR?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

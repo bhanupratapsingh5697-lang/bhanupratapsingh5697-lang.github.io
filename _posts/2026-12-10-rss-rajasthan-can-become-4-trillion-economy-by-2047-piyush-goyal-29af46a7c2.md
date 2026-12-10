@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rajasthan can become $4 trillion economy by 2047: Piyush Goyal - ET Government"
+date: 2026-12-10 20:34:58 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOXhxV2ZnekpXbVJCQ1lscERpRjd0Um54eWlaWXFqNmtCSUtHMFFiVkNzdHNZSUZnSDQteUlseTJ0TjM0NnM3ZUNZa0pBLVgyem0yendGMUtxVGNGRlNMQkNTYWV5SDY0VTRqbkdVZG56V1lmNXdLSGFmUWhNeW5NX1hNSEVhRnBrNUhGM0pVeUdiRGJVSTFKelNjRmtyT0xSWTZ1ZDRfN1JIOU0yaWlYUGVFNG5qQV9mRnR4dmJPMEtCZng3Q3k4OTBjVdIB0AFBVV95cUxNVlhQYWxEbW1YRERnak1OWkJLUzZkMHNtbGFEZmhSaXNXNHlHcU1MMktDQjNqXzNxTExqUW9OZHVRX05pc1M1MExGTE1QN3FWRXFMYXJwQ2dyNi1ydFY1UXIzYUxacVJZNVBlZHdiNGZadmdLX0dLN2VZYVV0Q3BmUnF6eW1lQlk1U0loYXFzMmFfMFpNU3V0aWF2NTMyeGQwbHR6UG9fVTAzWndLdUR5NS00eVY3QUVRTk9hS2pjZUJPQ3pHQlJrOTI4anNSa1B2?oc=5"
+---
+
+Rajasthan can become $4 trillion economy by 2047: Piyush Goyal ET Government
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiywFBVV95cUxOOXhxV2ZnekpXbVJCQ1lscERpRjd0Um54eWlaWXFqNmtCSUtHMFFiVkNzdHNZSUZnSDQteUlseTJ0TjM0NnM3ZUNZa0pBLVgyem0yendGMUtxVGNGRlNMQkNTYWV5SDY0VTRqbkdVZG56V1lmNXdLSGFmUWhNeW5NX1hNSEVhRnBrNUhGM0pVeUdiRGJVSTFKelNjRmtyT0xSWTZ1ZDRfN1JIOU0yaWlYUGVFNG5qQV9mRnR4dmJPMEtCZng3Q3k4OTBjVdIB0AFBVV95cUxNVlhQYWxEbW1YRERnak1OWkJLUzZkMHNtbGFEZmhSaXNXNHlHcU1MMktDQjNqXzNxTExqUW9OZHVRX05pc1M1MExGTE1QN3FWRXFMYXJwQ2dyNi1ydFY1UXIzYUxacVJZNVBlZHdiNGZadmdLX0dLN2VZYVV0Q3BmUnF6eW1lQlk1U0loYXFzMmFfMFpNU3V0aWF2NTMyeGQwbHR6UG9fVTAzWndLdUR5NS00eVY3QUVRTk9hS2pjZUJPQ3pHQlJrOTI4anNSa1B2?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

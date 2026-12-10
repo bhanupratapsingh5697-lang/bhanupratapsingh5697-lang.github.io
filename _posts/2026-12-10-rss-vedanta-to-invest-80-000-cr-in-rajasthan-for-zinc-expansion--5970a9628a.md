@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Vedanta to Invest ₹80,000 Cr in Rajasthan for Zinc Expansion - Rediff MoneyWiz"
+date: 2026-12-10 17:11:41 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMisAFBVV95cUxPR2FPdGE0a1FuX2x5MjZjY0hDc0pVTjJUYklpMTEyWWs2dmZfLVZsN3c2R1hrNGoxNmFLNUJkbkVyNmhmVFNIN0p6X3dhN0UyTXVoaVZnUFZJT3pLTWJ6YkpoWDVRal91SzYwaWNKVndNQTdyaGhGM2hHWWNIbFctRDR2eFV5YzUydjFIRFQxQ21YSGlFWkNQYUtmZXV0UHdidlM0cjJQWVZ4TTRJNVRGLdIBtgFBVV95cUxPcjlKSUNJS2FhRHRkZFp1LTJNbTFNMi1pNnYtZ05aYXMwZENad0pGcGZjdmEyd2xfd2d2TFZfSENhTHRGWVhOcWxDaHotcjFsSlJyU0lCUkhPekxyWHNRcnAxTG5JdmctRGRBV0lfNF9nOW11Y1kxWjhoTFpESnM0WUwxSTRMRHFPNGRtQWU3R3FjYlYzc3NUdmVJYWE4R1ZJSUZGUWl3VFRwbVNwa1l1VDM0c3FvUQ?oc=5"
+---
+
+Vedanta to Invest ₹80,000 Cr in Rajasthan for Zinc Expansion Rediff MoneyWiz
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMisAFBVV95cUxPR2FPdGE0a1FuX2x5MjZjY0hDc0pVTjJUYklpMTEyWWs2dmZfLVZsN3c2R1hrNGoxNmFLNUJkbkVyNmhmVFNIN0p6X3dhN0UyTXVoaVZnUFZJT3pLTWJ6YkpoWDVRal91SzYwaWNKVndNQTdyaGhGM2hHWWNIbFctRDR2eFV5YzUydjFIRFQxQ21YSGlFWkNQYUtmZXV0UHdidlM0cjJQWVZ4TTRJNVRGLdIBtgFBVV95cUxPcjlKSUNJS2FhRHRkZFp1LTJNbTFNMi1pNnYtZ05aYXMwZENad0pGcGZjdmEyd2xfd2d2TFZfSENhTHRGWVhOcWxDaHotcjFsSlJyU0lCUkhPekxyWHNRcnAxTG5JdmctRGRBV0lfNF9nOW11Y1kxWjhoTFpESnM0WUwxSTRMRHFPNGRtQWU3R3FjYlYzc3NUdmVJYWE4R1ZJSUZGUWl3VFRwbVNwa1l1VDM0c3FvUQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

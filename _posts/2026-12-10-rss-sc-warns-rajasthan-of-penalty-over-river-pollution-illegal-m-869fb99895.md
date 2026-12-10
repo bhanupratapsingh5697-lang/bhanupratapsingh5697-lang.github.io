@@ -1,0 +1,17 @@
+---
+layout: post
+title: "SC Warns Rajasthan of Penalty Over River Pollution, Illegal Mining - Deccan Chronicle"
+date: 2026-12-10 15:03:01 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTlAtUVpfRGp4djQtc1AzWldPXzU1d3Jsb1NseHN3TzNFZThhcDQ0Smk3SmJwSUpJdmNsUFZxWUlWVV9VWW5RS3k0TVMzblh4eEQ3NkJrb2Vyb1VqZlZEOEdneVdyNFY0U0wyb0IyX1hMZElnbEJZMVZPY09rcVZmdy1BQUJEREJZV3FGbkJUQzRIZzJhR3lPdVNWY1FxOUcydFlmcWduWDRUdk1vbHIwakdWano2SlRlYmZONE5TcDVZWlQ10gHKAUFVX3lxTE9sM09BZWcyWjZuQW1CaGJwR0RjX2VNWVZGX3Y5TFQ1STlfNWg4UHpNSjBXdFlaMGRDNUNLVUF5WWpKZXVFc1V5TzAtd2FOOUJJZGNvTjFCRzdTUmQycEtfZ3VrVzhmaTN3dUpBMkJ1eWhPR3RjOTNwRHFON3JLeDRFdUJZQXNiWkxITjFvR09aSXRJajExazdiLThESzYwZVRDQnNSRmJ3QUVVU3N2eDlRVmVKMEdWTVBubUN5alVXeTgydGM4XzNydXc?oc=5"
+---
+
+SC Warns Rajasthan of Penalty Over River Pollution, Illegal Mining Deccan Chronicle
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxPTlAtUVpfRGp4djQtc1AzWldPXzU1d3Jsb1NseHN3TzNFZThhcDQ0Smk3SmJwSUpJdmNsUFZxWUlWVV9VWW5RS3k0TVMzblh4eEQ3NkJrb2Vyb1VqZlZEOEdneVdyNFY0U0wyb0IyX1hMZElnbEJZMVZPY09rcVZmdy1BQUJEREJZV3FGbkJUQzRIZzJhR3lPdVNWY1FxOUcydFlmcWduWDRUdk1vbHIwakdWano2SlRlYmZONE5TcDVZWlQ10gHKAUFVX3lxTE9sM09BZWcyWjZuQW1CaGJwR0RjX2VNWVZGX3Y5TFQ1STlfNWg4UHpNSjBXdFlaMGRDNUNLVUF5WWpKZXVFc1V5TzAtd2FOOUJJZGNvTjFCRzdTUmQycEtfZ3VrVzhmaTN3dUpBMkJ1eWhPR3RjOTNwRHFON3JLeDRFdUJZQXNiWkxITjFvR09aSXRJajExazdiLThESzYwZVRDQnNSRmJ3QUVVU3N2eDlRVmVKMEdWTVBubUN5alVXeTgydGM4XzNydXc?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
