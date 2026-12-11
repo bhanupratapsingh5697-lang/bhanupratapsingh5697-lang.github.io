@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Congress is INDIA bloc’s ‘cohesive force’, Supriya Shrinate insists amid delimitation rift - Telegraph India"
+date: 2026-12-11 14:20:12 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWkZmYXdLMHhYMHlsUFcxbU56aU45LTh0OER4b3FWUzJpSUZjbm8xZ3o4RjBCS282NlI5N2RaUW53VF9weklFcmpWMHhOVUpJaHlTUHlkXy1oX0Z5ZDNBTmNobEQwQ1hWSndZS2taUHFMZWlNZEVhNDVJTUxSNlVYU1Y4RF9RZGl4VmxuTFBQRGJlSi1qS284VnhRbGFxVVhmOVpIT04tTXhiYkNYS2hTZ2pwak9IaHd3U0l1RGdiZUZiYlJPeUM0RWdleG13dEpy0gHWAUFVX3lxTE56UFNuV2dKMHZIYlJzX2ZPUWhOT3hJUzlCcFUyd09tRkozOVNXRURPTk5rUHQwLTRoSDI5cHdjVDlCeFh6ME0yeUtEWm9LOGdZZkxRXy1CNEdBcVQ5aTNYQTFrRFlrbWtwejRSZ0JhdlM3R2prdGdXN2dFbFZIdjBOYUZsQXpNOTZ5dFIyb1BrbXh2NGx4QVYzM2ZJYkV4bFlCRGN3aDROODI0YnA0NE82SVE3UWMwaW0xN1F6RGJMTW9GaFEyRmJGWURMejFvY3FuQ3VOUmc?oc=5"
+---
+
+Congress is INDIA bloc’s ‘cohesive force’, Supriya Shrinate insists amid delimitation rift Telegraph India
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWkZmYXdLMHhYMHlsUFcxbU56aU45LTh0OER4b3FWUzJpSUZjbm8xZ3o4RjBCS282NlI5N2RaUW53VF9weklFcmpWMHhOVUpJaHlTUHlkXy1oX0Z5ZDNBTmNobEQwQ1hWSndZS2taUHFMZWlNZEVhNDVJTUxSNlVYU1Y4RF9RZGl4VmxuTFBQRGJlSi1qS284VnhRbGFxVVhmOVpIT04tTXhiYkNYS2hTZ2pwak9IaHd3U0l1RGdiZUZiYlJPeUM0RWdleG13dEpy0gHWAUFVX3lxTE56UFNuV2dKMHZIYlJzX2ZPUWhOT3hJUzlCcFUyd09tRkozOVNXRURPTk5rUHQwLTRoSDI5cHdjVDlCeFh6ME0yeUtEWm9LOGdZZkxRXy1CNEdBcVQ5aTNYQTFrRFlrbWtwejRSZ0JhdlM3R2prdGdXN2dFbFZIdjBOYUZsQXpNOTZ5dFIyb1BrbXh2NGx4QVYzM2ZJYkV4bFlCRGN3aDROODI0YnA0NE82SVE3UWMwaW0xN1F6RGJMTW9GaFEyRmJGWURMejFvY3FuQ3VOUmc?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

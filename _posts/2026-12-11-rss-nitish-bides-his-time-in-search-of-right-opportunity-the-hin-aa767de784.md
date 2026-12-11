@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Nitish bides his time in search of right opportunity - The Hindu"
+date: 2026-12-11 20:02:43 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeDdsalc5c2lDaVQ4eElPSGdpcHJ3Vno5MTNTY3JlLVhkS21WaHlJckJUbTRKbnhRQWJXT0twNmZFeVV1SzJpekVBeExVRTB5NEJ3NmNNTkt1ZVhwQ3pZOE1vVnZsQ1JBc0tMYzk2dGlDREUxcGhzU3Z4eFNIQzhBRlFBU1NrY3RwZEViSF9BX3FpYUNjNWtzNVVhckoyWlYwWk1kcWljeEp0bkxBcXZMZ9IBtwFBVV95cUxOaDFWa2RJUWJmeG5PX1VyN0ZNcHpVOEN3NjIzQWx0enhYM281VUVmZ0xoaWJIalhOZDhPN2FMS2RpT1M3R2p3aVZtc3IxelNQc3ZBc1JFclR4Ml81NDJDbXhlbE4zS2hxbWgxQWpULTE0VldUS2EtOU1HRHRtSU5xTlU5Qmp1OTJxLUJVM29GZ09PdmFrM3NiSHpYWGtnc3dTNzRMa0tJQ3B2bUJPOUdKaGNkOHZNVVU?oc=5"
+---
+
+Nitish bides his time in search of right opportunity The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMisAFBVV95cUxOeDdsalc5c2lDaVQ4eElPSGdpcHJ3Vno5MTNTY3JlLVhkS21WaHlJckJUbTRKbnhRQWJXT0twNmZFeVV1SzJpekVBeExVRTB5NEJ3NmNNTkt1ZVhwQ3pZOE1vVnZsQ1JBc0tMYzk2dGlDREUxcGhzU3Z4eFNIQzhBRlFBU1NrY3RwZEViSF9BX3FpYUNjNWtzNVVhckoyWlYwWk1kcWljeEp0bkxBcXZMZ9IBtwFBVV95cUxOaDFWa2RJUWJmeG5PX1VyN0ZNcHpVOEN3NjIzQWx0enhYM281VUVmZ0xoaWJIalhOZDhPN2FMS2RpT1M3R2p3aVZtc3IxelNQc3ZBc1JFclR4Ml81NDJDbXhlbE4zS2hxbWgxQWpULTE0VldUS2EtOU1HRHRtSU5xTlU5Qmp1OTJxLUJVM29GZ09PdmFrM3NiSHpYWGtnc3dTNzRMa0tJQ3B2bUJPOUdKaGNkOHZNVVU?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

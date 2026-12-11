@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Drones and elephants join India’s chaotic hunt for escaped wild tiger - Al Jazeera"
+date: 2026-12-11 19:26:01 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMirwFBVV95cUxPOXpxWVV2dUhVM0V1elJLYndseWY4QlhLQVpaS1g3djYtU3JnWXlFMVMzclRYcVVza3NIanMxV096WDRhRXY3YlBaOU5PeGF5LWZvbTZzSmhLNURpUkFjcFRLT2ROSmVJWFBBQWVhVzN6UkduT2ppZmQ4LVdQUXhJdlRpbzE3NWtjYzN2ZUx1dmpPZUZYQU5QOEVqTWJlMUU2WV9TbG1xUHo4WTN5bjM00gG0AUFVX3lxTFBhNFdUcDFoZUxDM1JGWUVOOTViZnJIYXdTSEwxczdtWWtETTFsRHMtX3dNeUp0TVE0MHhGY2h3MFJfcFJXcVNZYW5BbEVWdnVyS3FOcjRqMFp3cmo1TllhRjhlQ2RjS1ZGV2lNbm41MENUTExHWkZiR0dXMTlhWUh0NTh5c3k1WlI2ejJUckRlSEpDblM0V3BhWVVWc1B3TGs5Y0lMX2ZoeUpDaE5IX2Q0TWZUZQ?oc=5"
+---
+
+Drones and elephants join India’s chaotic hunt for escaped wild tiger Al Jazeera
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxPOXpxWVV2dUhVM0V1elJLYndseWY4QlhLQVpaS1g3djYtU3JnWXlFMVMzclRYcVVza3NIanMxV096WDRhRXY3YlBaOU5PeGF5LWZvbTZzSmhLNURpUkFjcFRLT2ROSmVJWFBBQWVhVzN6UkduT2ppZmQ4LVdQUXhJdlRpbzE3NWtjYzN2ZUx1dmpPZUZYQU5QOEVqTWJlMUU2WV9TbG1xUHo4WTN5bjM00gG0AUFVX3lxTFBhNFdUcDFoZUxDM1JGWUVOOTViZnJIYXdTSEwxczdtWWtETTFsRHMtX3dNeUp0TVE0MHhGY2h3MFJfcFJXcVNZYW5BbEVWdnVyS3FOcjRqMFp3cmo1TllhRjhlQ2RjS1ZGV2lNbm41MENUTExHWkZiR0dXMTlhWUh0NTh5c3k1WlI2ejJUckRlSEpDblM0V3BhWVVWc1B3TGs5Y0lMX2ZoeUpDaE5IX2Q0TWZUZQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

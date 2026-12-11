@@ -1,0 +1,17 @@
+---
+layout: post
+title: "\"Rudderless Ship\": Supreme Court Slams Rajasthan Pollution Board, Flags Policy Paralysis On River... - Verdictum"
+date: 2026-12-10 15:20:19 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOHMxSzlsWmVsMVhTVVpJSlVrODBDVHlMLXYyc3hISjZrNTZtNHVNVG0wbVpOb3pnQzh1aURmQTl1N3ZYOUs0NWhkQzl1UTB4NkxrZXdFTnVIc1Y2bjdidGZ6bE45RVdoYkVUWkdOa28zaFdrUWtValktUkpYNUI3S25lYkhXZ1BVTmh1bEpxMFp6S2VCajlrNjhVUTZ5Um1lUEFtU3lzT3NRSWt1YjlBUXlnZndBZWZwdDROdVZn0gHDAUFVX3lxTE03Q2h0S2wtNUZUMDlvam9EUHc2NzR2MlVwaEZvLVpPQy1wMWI1WWt1ZXROSzcxMmJLbm9SR1JfdW43M0VtSWRHU3BjU1J1QnpubGxha0NLZWZ3dUlKOGZUcXJPTDJ1VnpZQ0RpVF9mQWNxd3RlRzN5UXlNTUxEbzJWMUxFdHkzUlZsd1h2R1I2SWR6RVFIeTZPYXA5Ulh3NGZOeE9RR1VvRXhFRDg4cXdzYjk0MTc0cTZZcXF3NzhMYkhhZw?oc=5"
+---
+
+"Rudderless Ship": Supreme Court Slams Rajasthan Pollution Board, Flags Policy Paralysis On River... Verdictum
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxQOHMxSzlsWmVsMVhTVVpJSlVrODBDVHlMLXYyc3hISjZrNTZtNHVNVG0wbVpOb3pnQzh1aURmQTl1N3ZYOUs0NWhkQzl1UTB4NkxrZXdFTnVIc1Y2bjdidGZ6bE45RVdoYkVUWkdOa28zaFdrUWtValktUkpYNUI3S25lYkhXZ1BVTmh1bEpxMFp6S2VCajlrNjhVUTZ5Um1lUEFtU3lzT3NRSWt1YjlBUXlnZndBZWZwdDROdVZn0gHDAUFVX3lxTE03Q2h0S2wtNUZUMDlvam9EUHc2NzR2MlVwaEZvLVpPQy1wMWI1WWt1ZXROSzcxMmJLbm9SR1JfdW43M0VtSWRHU3BjU1J1QnpubGxha0NLZWZ3dUlKOGZUcXJPTDJ1VnpZQ0RpVF9mQWNxd3RlRzN5UXlNTUxEbzJWMUxFdHkzUlZsd1h2R1I2SWR6RVFIeTZPYXA5Ulh3NGZOeE9RR1VvRXhFRDg4cXdzYjk0MTc0cTZZcXF3NzhMYkhhZw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

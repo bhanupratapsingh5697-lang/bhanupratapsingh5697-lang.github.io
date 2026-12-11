@@ -1,0 +1,17 @@
+---
+layout: post
+title: "India makes a play for the global sports goods market. Can Meerut and Jalandhar scale up? - The Economic Times"
+date: 2026-12-11 13:57:12 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbW81V015dHBzQVV2VHhkVmVXSEJlTTZna1k5SE5sbW03OFNnRVB4SDdwN0FNRThZZ19qNjBxYXl0Zm55Z3U3UnU5SDl5RkF6Qmg1TDVzRjVRZHlhRTRKYTA5Q01kaXhOUndoNHBMRmI2aTVXcVQ4Z2FMSFp6R3hhS3pYUWFEWElqSEItT1dyUmFsRjFkcmxia1ozMWVwNVd3b2lveHg4NElzNHREYmdRcE5YU2JmSy1iOHU0anMtQXRqX0otVFFaWm1GRlFRUVg3S182cW52ZGRzaElFT0RBTkpLTXlJSFNf0gHuAUFVX3lxTE1xakdwUU9aN3phcDRLZW0yeXdEZUtlN1d4dlVEMHRXVDRXUWVLMmNwMGhCTy1URHRTakVaZ1RkX1B4MnRJS3lhVDQ5WTVYY3RyV2JCNWdBWTFfM3lKX1gyS0RUVnpDcFJESmdsYXhMaDBvSC14YmM0RDhpWEFVbFV0Q2pNX09LdUJmUnVHSFJEVjZPUFBoZk1RQjQ1M3NPQks3Q3ZIdmJLcmE0TVBHaFZCVkdHQmRaYVp6UzkyYjVTOHhKaEtmb2FwZFVqb19kRXY1MTB6dmFZWnFBUU0wXzdfaTh0SmVhZUhpeEFVQWc?oc=5"
+---
+
+India makes a play for the global sports goods market. Can Meerut and Jalandhar scale up? The Economic Times
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNbW81V015dHBzQVV2VHhkVmVXSEJlTTZna1k5SE5sbW03OFNnRVB4SDdwN0FNRThZZ19qNjBxYXl0Zm55Z3U3UnU5SDl5RkF6Qmg1TDVzRjVRZHlhRTRKYTA5Q01kaXhOUndoNHBMRmI2aTVXcVQ4Z2FMSFp6R3hhS3pYUWFEWElqSEItT1dyUmFsRjFkcmxia1ozMWVwNVd3b2lveHg4NElzNHREYmdRcE5YU2JmSy1iOHU0anMtQXRqX0otVFFaWm1GRlFRUVg3S182cW52ZGRzaElFT0RBTkpLTXlJSFNf0gHuAUFVX3lxTE1xakdwUU9aN3phcDRLZW0yeXdEZUtlN1d4dlVEMHRXVDRXUWVLMmNwMGhCTy1URHRTakVaZ1RkX1B4MnRJS3lhVDQ5WTVYY3RyV2JCNWdBWTFfM3lKX1gyS0RUVnpDcFJESmdsYXhMaDBvSC14YmM0RDhpWEFVbFV0Q2pNX09LdUJmUnVHSFJEVjZPUFBoZk1RQjQ1M3NPQks3Q3ZIdmJLcmE0TVBHaFZCVkdHQmRaYVp6UzkyYjVTOHhKaEtmb2FwZFVqb19kRXY1MTB6dmFZWnFBUU0wXzdfaTh0SmVhZUhpeEFVQWc?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

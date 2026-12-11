@@ -1,0 +1,17 @@
+---
+layout: post
+title: "INDIA bloc faces trust deficit as Congress questions allies over delimitation - The Hindu"
+date: 2026-12-11 20:13:06 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVDNmVjBkOEl5elhKTEZWQnBKWnIzUC1Pelo1QWFZRW9ZQkU2XzJwZ0hLVkJudEhqR0lRWVoxOVlxLVMtTkVuWHpySDY2c3c4WFg3MXQtVGlqemp4ei1GZEJpdDhkYzY4V2VPVmNNVG5kRG9IYmV5QnZnOGVIVVdkQ0dGaWNQR2VCaXB6X2M3cTlrbXE5R2ZNRVJBQ216ZHlmU1prQ2pRbmRtQ0I2N1IwTUxXbHlRZEJNLXY3ZENZVE1jRFptcnYxNdIBzwFBVV95cUxPMHpYX3B3X1l5VENlX2FvMU81R2IxdERGVTFGZUhweGowZkxCbTlXZlV6bmh3a2JOdFZlRDFOSmgxUTg0X2tsV1JuNTZfdkl2aTg1MHg2d1FDZzlTQzVkQWJGTkF6OV9TRkMwcUYzUUJLMXdhVWFiMmZieUNHc3VMRjFlTkpsQjBRUTV4ZGhyRllQYmxwUGwwMGFxV081WFozSll6anI4cW5qVUN6a3hfNUV0UExKenozNE5mUkI3enFIQUdJYWEwdUhISzYyOUk?oc=5"
+---
+
+INDIA bloc faces trust deficit as Congress questions allies over delimitation The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVDNmVjBkOEl5elhKTEZWQnBKWnIzUC1Pelo1QWFZRW9ZQkU2XzJwZ0hLVkJudEhqR0lRWVoxOVlxLVMtTkVuWHpySDY2c3c4WFg3MXQtVGlqemp4ei1GZEJpdDhkYzY4V2VPVmNNVG5kRG9IYmV5QnZnOGVIVVdkQ0dGaWNQR2VCaXB6X2M3cTlrbXE5R2ZNRVJBQ216ZHlmU1prQ2pRbmRtQ0I2N1IwTUxXbHlRZEJNLXY3ZENZVE1jRFptcnYxNdIBzwFBVV95cUxPMHpYX3B3X1l5VENlX2FvMU81R2IxdERGVTFGZUhweGowZkxCbTlXZlV6bmh3a2JOdFZlRDFOSmgxUTg0X2tsV1JuNTZfdkl2aTg1MHg2d1FDZzlTQzVkQWJGTkF6OV9TRkMwcUYzUUJLMXdhVWFiMmZieUNHc3VMRjFlTkpsQjBRUTV4ZGhyRllQYmxwUGwwMGFxV081WFozSll6anI4cW5qVUN6a3hfNUV0UExKenozNE5mUkI3enFIQUdJYWEwdUhISzYyOUk?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

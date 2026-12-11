@@ -1,0 +1,17 @@
+---
+layout: post
+title: "HC sets aside Vedanta arbitration win on Rajasthan oil costs, backs govt in $1.66 bn dispute - ThePrint"
+date: 2026-12-11 19:17:16 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNXd2NlhLOUY5R0pENzBTRVk4bmlITUVMSVRKaklKUkdOZnhmRGl4TDdUOWJDa1k4TDd4cjRuRU1lRjk1WHlyNmdfRDFZalpOd1psWDA0QW5nbFhHdmdQdGhVbzA5NC1XOEJRcDhyZ3Z0QlNzZGlwNmh5emk5emFyb0xNeTdESlNTendVblZDQklkWnU5UElQQ3ZjTWxMQ29aY1ZUenUyWlBwb1J1VVdKNF9fbG5pNWU0MUZiVmluTjNvTTTSAcgBQVVfeXFMTmgtNmdrY3FzUF9jaWlXWFhUUVFYYUdXM3ctNlEtOFF1aUpmWDNlZFVCTUk5VnUxWGo0U3BKLXZUc3l4Q0dtcGJzWklCRHJ2NGhpb0FDWXNiSFAzOVViV2JuVlA2VkNwbWV2OG5iNk5paFJIQklINDJfZVN6dnk5WVNpbXVaQzhBVmJvNHF6Yy1CdXJWckJMRThEdE9ZY3V6TTVPNlVNc21pMnFVUmV1b2ViWktET01NeWR4ZFBJM3E4RVNwdEE2N2s?oc=5"
+---
+
+HC sets aside Vedanta arbitration win on Rajasthan oil costs, backs govt in $1.66 bn dispute ThePrint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNXd2NlhLOUY5R0pENzBTRVk4bmlITUVMSVRKaklKUkdOZnhmRGl4TDdUOWJDa1k4TDd4cjRuRU1lRjk1WHlyNmdfRDFZalpOd1psWDA0QW5nbFhHdmdQdGhVbzA5NC1XOEJRcDhyZ3Z0QlNzZGlwNmh5emk5emFyb0xNeTdESlNTendVblZDQklkWnU5UElQQ3ZjTWxMQ29aY1ZUenUyWlBwb1J1VVdKNF9fbG5pNWU0MUZiVmluTjNvTTTSAcgBQVVfeXFMTmgtNmdrY3FzUF9jaWlXWFhUUVFYYUdXM3ctNlEtOFF1aUpmWDNlZFVCTUk5VnUxWGo0U3BKLXZUc3l4Q0dtcGJzWklCRHJ2NGhpb0FDWXNiSFAzOVViV2JuVlA2VkNwbWV2OG5iNk5paFJIQklINDJfZVN6dnk5WVNpbXVaQzhBVmJvNHF6Yy1CdXJWckJMRThEdE9ZY3V6TTVPNlVNc21pMnFVUmV1b2ViWktET01NeWR4ZFBJM3E4RVNwdEE2N2s?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

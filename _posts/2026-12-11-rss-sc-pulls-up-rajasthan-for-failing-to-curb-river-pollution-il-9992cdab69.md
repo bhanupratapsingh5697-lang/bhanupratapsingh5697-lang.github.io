@@ -1,0 +1,17 @@
+---
+layout: post
+title: "SC pulls up Rajasthan for failing to curb river pollution, illegal mining - Rediff.com"
+date: 2026-12-11 01:57:11 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRTcxaEl6d19HVGgwUXE4dkJ2WW52bzJQeHBkRkpIQndjZ3dZY0FMNjI4S2JwUzI4Sjg4TVc0OEJjcVBRVE4xc20wTTViNnA3YThXVmg0Q1pnYkJQdVNuNm1wbUlFNVc5Mk1PVkxoSGdTVUxscFpJNEowZDJjY1ZMeFZVNS1MY3BSYVFtd2EtUWdSR0tQQ0ZVcTdiVC1kTUoySnNfRzFUaDZSTFo4SEZ0THBRY0FkZzFsSmhNeNIBvwFBVV95cUxPbDQ1d2NDM2R0Mko2a0JsTF9iVmF1ejVwTVdLNDZYSWMxeV9sYkJ1YUhQWTJnaXBLV3FfbnRKVmV6QUFyN3ZSUHFQc1VZQloxdmlqWDRCX25PeGc5dzhYck9OdnE3eDRHREJlMWVhUS1YMkw0eUhwVFRhNTlPOEhXSkQwRGVkRmVpM0U4c2lqdDlkaFpJVTFONFlzQUFWSVY3Wm03cG9sTmo3SVhTT1BmU05Wc1JjaTlmTjVqSUMxbw?oc=5"
+---
+
+SC pulls up Rajasthan for failing to curb river pollution, illegal mining Rediff.com
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxPRTcxaEl6d19HVGgwUXE4dkJ2WW52bzJQeHBkRkpIQndjZ3dZY0FMNjI4S2JwUzI4Sjg4TVc0OEJjcVBRVE4xc20wTTViNnA3YThXVmg0Q1pnYkJQdVNuNm1wbUlFNVc5Mk1PVkxoSGdTVUxscFpJNEowZDJjY1ZMeFZVNS1MY3BSYVFtd2EtUWdSR0tQQ0ZVcTdiVC1kTUoySnNfRzFUaDZSTFo4SEZ0THBRY0FkZzFsSmhNeNIBvwFBVV95cUxPbDQ1d2NDM2R0Mko2a0JsTF9iVmF1ejVwTVdLNDZYSWMxeV9sYkJ1YUhQWTJnaXBLV3FfbnRKVmV6QUFyN3ZSUHFQc1VZQloxdmlqWDRCX25PeGc5dzhYck9OdnE3eDRHREJlMWVhUS1YMkw0eUhwVFRhNTlPOEhXSkQwRGVkRmVpM0U4c2lqdDlkaFpJVTFONFlzQUFWSVY3Wm03cG9sTmo3SVhTT1BmU05Wc1JjaTlmTjVqSUMxbw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
