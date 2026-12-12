@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Indian sport needs its stars, and Gambhir must accept their value - Business Standard"
+date: 2026-12-12 09:30:19 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUk4tUmpicHAzN1FwZFk5M2o2bEU5SUFjWGpmS1dlWlZWV3NmSjlYWFh0T0Ftc2V6bXlkRGZodmtTTlRNWkI4OW9HellzcE1jVjVyUlBBeDZpdHdFejJFM1VrOGVnUFd5MVY2aHVmby1aQ1I2UGtTc05SWjJ0dUx0MU12V1RRSzdqaS1ubjA0cHdGNjlRQURlOEd6OE9xZ1hOVWRnOU5LNGM3dGk5V2xZT05GQnpUVy1XS0hBblM4SFpUeTdWNnp3UkIzWGlnTU11TkHSAdcBQVVfeXFMTUtKZ2dUeElUTGt0aV80N05ERjUwZFJjd3NaUHVRcHhVQmpoZERQal9RTnIzMldIMkdXV0x2bkVpRmE1OWg3MHhoMmhUM3p2SnNCRzNzS1BZOFIyM1JpanBzSXpGWGVFZEZWZVBmVjlTWVVnakZkblhuWkJxZFZxMXNIcy1BczBWdy05cm1iREdtc093dVZYMWQ3bWxZQmhRaWp4djFybEFhUzdiai1lM2pnTFdzZTRTazZoZUdxTmxaMG9ON2h6WWdGQy1wQ05aemwxWkdvem8?oc=5"
+---
+
+Indian sport needs its stars, and Gambhir must accept their value Business Standard
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUk4tUmpicHAzN1FwZFk5M2o2bEU5SUFjWGpmS1dlWlZWV3NmSjlYWFh0T0Ftc2V6bXlkRGZodmtTTlRNWkI4OW9HellzcE1jVjVyUlBBeDZpdHdFejJFM1VrOGVnUFd5MVY2aHVmby1aQ1I2UGtTc05SWjJ0dUx0MU12V1RRSzdqaS1ubjA0cHdGNjlRQURlOEd6OE9xZ1hOVWRnOU5LNGM3dGk5V2xZT05GQnpUVy1XS0hBblM4SFpUeTdWNnp3UkIzWGlnTU11TkHSAdcBQVVfeXFMTUtKZ2dUeElUTGt0aV80N05ERjUwZFJjd3NaUHVRcHhVQmpoZERQal9RTnIzMldIMkdXV0x2bkVpRmE1OWg3MHhoMmhUM3p2SnNCRzNzS1BZOFIyM1JpanBzSXpGWGVFZEZWZVBmVjlTWVVnakZkblhuWkJxZFZxMXNIcy1BczBWdy05cm1iREdtc093dVZYMWQ3bWxZQmhRaWp4djFybEFhUzdiai1lM2pnTFdzZTRTazZoZUdxTmxaMG9ON2h6WWdGQy1wQ05aemwxWkdvem8?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

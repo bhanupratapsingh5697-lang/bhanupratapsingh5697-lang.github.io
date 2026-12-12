@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Future Of Investing: How Technology Helped Small-Town Investors In India? - NDTV"
+date: 2026-12-11 14:45:33 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNzNsMlMyNkpfM0lSemE5Y1VRamU3Si1KbVhUUHRSOTBqelJrQVgzdTdiU3B1SGdWYmZ4dV90MjlZY29DcmRJRVFhZFg0NFpKM1pCMklXbEk3RmNrb3VxWGF1eHRMOE9UT21iYTM2RXVRbTBvQXh0YkoyQTJDNlRBaFBPeV92dm90M0drY1VOSXBiWmNwcnJKaDRHOWZ1X09VMkV5VGtaS1RGSHY0aGJ5OWMwNXVoQdIBvgFBVV95cUxOekdESjJCRW40NVhPeVZkbVZtWFZ1R0xuaERLODA5MjNhOExjdDRranNjU3JQV3d4ZG5BTjVCblZ1UjZSVXRraG1XT1lwUmVCdDJuVXhvVm1vSDFfeUdqMHhBdllEcEdmTm9ldjRPbVhIU205UzZwWFNsNmZIak9hS0IzX0ZLajM0Y2FjMTQ5NUg0ektPWDJpOGxiWm5jMEVBaVppamxJVklmT3NoZGt4UHc5cm9QWWJTNmQ0V053?oc=5"
+---
+
+Future Of Investing: How Technology Helped Small-Town Investors In India? NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMitgFBVV95cUxPNzNsMlMyNkpfM0lSemE5Y1VRamU3Si1KbVhUUHRSOTBqelJrQVgzdTdiU3B1SGdWYmZ4dV90MjlZY29DcmRJRVFhZFg0NFpKM1pCMklXbEk3RmNrb3VxWGF1eHRMOE9UT21iYTM2RXVRbTBvQXh0YkoyQTJDNlRBaFBPeV92dm90M0drY1VOSXBiWmNwcnJKaDRHOWZ1X09VMkV5VGtaS1RGSHY0aGJ5OWMwNXVoQdIBvgFBVV95cUxOekdESjJCRW40NVhPeVZkbVZtWFZ1R0xuaERLODA5MjNhOExjdDRranNjU3JQV3d4ZG5BTjVCblZ1UjZSVXRraG1XT1lwUmVCdDJuVXhvVm1vSDFfeUdqMHhBdllEcEdmTm9ldjRPbVhIU205UzZwWFNsNmZIak9hS0IzX0ZLajM0Y2FjMTQ5NUg0ektPWDJpOGxiWm5jMEVBaVppamxJVklmT3NoZGt4UHc5cm9QWWJTNmQ0V053?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

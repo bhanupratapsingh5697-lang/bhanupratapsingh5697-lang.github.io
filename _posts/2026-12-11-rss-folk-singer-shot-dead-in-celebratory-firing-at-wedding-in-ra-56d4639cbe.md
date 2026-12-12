@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Folk singer shot dead in celebratory firing at wedding in Rajasthan’s Jodhpur, family stages protest - ThePrint"
+date: 2026-12-11 20:23:24 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMizgFBVV95cUxNRDhQWE9VWmNnOHNrSElFdUUzNGRnVGMxZlo3Uk9hdWZqMVF4UDBGcUFDWFI1Sm83ci1KYU1HNmlQdWVnNlhYd3NqcVVPRVZjc2VLT2dBMUR2VUVkMmZEdVdPaWtUM2NxNmxDc3FFMjA1NmdzX0xSTk1CM0VkYkE2ZmtDdjJYOVJuTFBVVXQ2azFPdWU3Vl9PWWF4V3lVYlZSZktoWmc2OHQycTktRWRWQVg5QUlTb0RndFRUTTBialg4TklGeDNEWDBZNnVwUdIB0wFBVV95cUxQVkVwOUVFLTczR3hhcG1iaDFoMk9qMUhlOXlZa2RHUHp1YUVONVBkdy1FSURFZm1KM3NQWFRsMG5aUUctREZnMVpWb2x4TmxDRjVmRXR5NWdsNmNKSEsyWTQwY0szbEcxT0Y3UnV5OW1vMXpuTUZtbm1DeE5pM09fVVgxbWswRGpOSGFrVGxwV05WUGZZM1Q0ODJISGpkSldjMGp5azBUUjhRSGloaWFDNVNXNjZPQlJ1bzd5WWNPWm01UDN0TlJ6c3dYQWxiajM1SmFr?oc=5"
+---
+
+Folk singer shot dead in celebratory firing at wedding in Rajasthan’s Jodhpur, family stages protest ThePrint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxNRDhQWE9VWmNnOHNrSElFdUUzNGRnVGMxZlo3Uk9hdWZqMVF4UDBGcUFDWFI1Sm83ci1KYU1HNmlQdWVnNlhYd3NqcVVPRVZjc2VLT2dBMUR2VUVkMmZEdVdPaWtUM2NxNmxDc3FFMjA1NmdzX0xSTk1CM0VkYkE2ZmtDdjJYOVJuTFBVVXQ2azFPdWU3Vl9PWWF4V3lVYlZSZktoWmc2OHQycTktRWRWQVg5QUlTb0RndFRUTTBialg4TklGeDNEWDBZNnVwUdIB0wFBVV95cUxQVkVwOUVFLTczR3hhcG1iaDFoMk9qMUhlOXlZa2RHUHp1YUVONVBkdy1FSURFZm1KM3NQWFRsMG5aUUctREZnMVpWb2x4TmxDRjVmRXR5NWdsNmNKSEsyWTQwY0szbEcxT0Y3UnV5OW1vMXpuTUZtbm1DeE5pM09fVVgxbWswRGpOSGFrVGxwV05WUGZZM1Q0ODJISGpkSldjMGp5azBUUjhRSGloaWFDNVNXNjZPQlJ1bzd5WWNPWm01UDN0TlJ6c3dYQWxiajM1SmFr?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

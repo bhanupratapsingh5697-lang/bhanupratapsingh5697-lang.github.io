@@ -1,0 +1,17 @@
+---
+layout: post
+title: "‘How will juniors become seniors?’: Zerodha CTO Kailash Nadh on AI, jobs and the future of software - Moneycontrol.com"
+date: 2026-12-12 10:23:02 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcTJwZE0tTnhCZ0pidHBkTDA2bDlwLUtfbjE0alM4MVBqRVJzcXFjRWZKYnFTNDZlTlAtM0lDLXpFUVh4WnpaX2ZhbWJkWVVOdkk3VVFJZkFHZVMyWjA3by1wMkh2dTRqeXpjMEJVNXhLNWV5M1VsYlFFY055YVlQdG90OHFGSmNOREFsWkdHMExoUlpjOWZPUjhfWGhFUDZDc0d0YnRPUzFxUDE3My00MFNpeU40UUhLZ0lLM2N1eFVuazZ0b096YjVVXzBDWWN2YXoyd3pNOGdEN1NIcWdEOThqRXU1V09KNVI4Z9IB8gFBVV95cUxNZkZubzB4YlBrSUVMNW1abloydXBBN3doNEVqTnEwVXhJQkpvakFaYUE2Yy1SUHIyMHhnaXdTT1JOR3hkbVM4dlNPUXktbFVxRWhtQXlneUFMb0YtU1AweHdfUDlvVmlOek1NNFlJdVl5NS1IUlBnTGwyM2d3bjJsYjdFVkhpal9weGhyMURGLTZGRWVmUnNBV3FOd05WRHRobkVZaE15a0lXTENWLWFTZkJ3amZZakV0eFdsWUhjR21VSm9uWnhQT2ZQcDJSa3FCMml2TUhkSjc4TWg2NHljRGh3N1ZwaFJ4ekU5RGNEcldfZw?oc=5"
+---
+
+‘How will juniors become seniors?’: Zerodha CTO Kailash Nadh on AI, jobs and the future of software Moneycontrol.com
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcTJwZE0tTnhCZ0pidHBkTDA2bDlwLUtfbjE0alM4MVBqRVJzcXFjRWZKYnFTNDZlTlAtM0lDLXpFUVh4WnpaX2ZhbWJkWVVOdkk3VVFJZkFHZVMyWjA3by1wMkh2dTRqeXpjMEJVNXhLNWV5M1VsYlFFY055YVlQdG90OHFGSmNOREFsWkdHMExoUlpjOWZPUjhfWGhFUDZDc0d0YnRPUzFxUDE3My00MFNpeU40UUhLZ0lLM2N1eFVuazZ0b096YjVVXzBDWWN2YXoyd3pNOGdEN1NIcWdEOThqRXU1V09KNVI4Z9IB8gFBVV95cUxNZkZubzB4YlBrSUVMNW1abloydXBBN3doNEVqTnEwVXhJQkpvakFaYUE2Yy1SUHIyMHhnaXdTT1JOR3hkbVM4dlNPUXktbFVxRWhtQXlneUFMb0YtU1AweHdfUDlvVmlOek1NNFlJdVl5NS1IUlBnTGwyM2d3bjJsYjdFVkhpal9weGhyMURGLTZGRWVmUnNBV3FOd05WRHRobkVZaE15a0lXTENWLWFTZkJ3amZZakV0eFdsWUhjR21VSm9uWnhQT2ZQcDJSa3FCMml2TUhkSjc4TWg2NHljRGh3N1ZwaFJ4ekU5RGNEcldfZw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

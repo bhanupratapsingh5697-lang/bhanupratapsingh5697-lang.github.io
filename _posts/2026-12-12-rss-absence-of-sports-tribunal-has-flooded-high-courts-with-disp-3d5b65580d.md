@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Absence of sports tribunal has flooded high courts with disputes, says Delhi high court | India News - Hindustan Times"
+date: 2026-12-12 09:39:31 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQXhfMHFIc2QzbDBXb3BNM0JkNzRpd3NkS2QxS3dZRUZfek9fc3BDT184R2hhVllXR0toTVNTZjczTG10b3ltTGlZVWk2RjQtZ1VOT2VKd0JBMTZkWXFzWnNZdTNsVmg1SHFpbFFTNDE3T1UydjI5aC1VV0dDd1BmTmRDTnRYdk5oZ2ZkaGc3WElsNnZVOFQ0WnpWSTJsc2Y0TFhpd3c0VkFSMFFlTDZFSFFaZ3QwNW5SYzRjaVJPdlVyRnp1bnE4STAwREVYVHNiS25xSzM0Q0QyV2YxcGpzWTBnQdIB6AFBVV95cUxOWFRkdExGT3VnZWRidTRTRjVnTmV3am14dnUxVmZJalR1VThyVmFnYVNsZzVtQ0hjRUR4d19ITmpIOFpSYk0wc0ItX2ZETjRTb1FtZ3E2alhKd095WTRyLWhnQi1La05zLWktV2VvYUlqUmhsMHFDZlA2cVNFZEgwMXN4bk9fWGQ4UllsSDZBNHdJRzNrWXVJZVNPLXZuNkNtUUhkbmRKbUIzMmthdUFfVjJ0U211RVc3Tl9KN2U3MV9EVVRkWGFGTFVfNjBOOTg5dkFjX2REaHVWTUgtSHQ1ZzB6VWdpTmw4?oc=5"
+---
+
+Absence of sports tribunal has flooded high courts with disputes, says Delhi high court | India News Hindustan Times
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQXhfMHFIc2QzbDBXb3BNM0JkNzRpd3NkS2QxS3dZRUZfek9fc3BDT184R2hhVllXR0toTVNTZjczTG10b3ltTGlZVWk2RjQtZ1VOT2VKd0JBMTZkWXFzWnNZdTNsVmg1SHFpbFFTNDE3T1UydjI5aC1VV0dDd1BmTmRDTnRYdk5oZ2ZkaGc3WElsNnZVOFQ0WnpWSTJsc2Y0TFhpd3c0VkFSMFFlTDZFSFFaZ3QwNW5SYzRjaVJPdlVyRnp1bnE4STAwREVYVHNiS25xSzM0Q0QyV2YxcGpzWTBnQdIB6AFBVV95cUxOWFRkdExGT3VnZWRidTRTRjVnTmV3am14dnUxVmZJalR1VThyVmFnYVNsZzVtQ0hjRUR4d19ITmpIOFpSYk0wc0ItX2ZETjRTb1FtZ3E2alhKd095WTRyLWhnQi1La05zLWktV2VvYUlqUmhsMHFDZlA2cVNFZEgwMXN4bk9fWGQ4UllsSDZBNHdJRzNrWXVJZVNPLXZuNkNtUUhkbmRKbUIzMmthdUFfVjJ0U211RVc3Tl9KN2U3MV9EVVRkWGFGTFVfNjBOOTg5dkFjX2REaHVWTUgtSHQ1ZzB6VWdpTmw4?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
