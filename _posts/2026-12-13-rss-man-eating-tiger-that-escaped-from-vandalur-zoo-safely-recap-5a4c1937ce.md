@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Man-Eating Tiger That Escaped From Vandalur Zoo \"Safely Recaptured Alive\" - NDTV"
+date: 2026-12-13 05:44:00 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcG8wSGFQRTc0OXNOYnFnNDdMd0ZDVFk4cDRHdVQ0cWl4NHlibGxyU041cXpLc3NfNExrNEYyZjJiYm9zMVhfS1l6RjJGMHRsRzNlQ3hxUjVzN2RSOVE3UmJKYlBfY0pmeFh4UXc4QldzVDVfaDJ3NnMyUE9aWGFCdllyQ1BFTm1xZUdwYVRJUUdObzhyTWlyV3lMYUlmZElrc3hiNlVDZ1VHczNQeFY5RzFR0gG6AUFVX3lxTFBnTDJRLU10endEOXBIQjV2TGY4dEdaVzJRSzJUTzdxZlFzc0dQbk91RGN3dG44dEkxM09ZMmUyMXN3d3Q5Q243djZvbUNsWGFCQ0RzXzd3WEdUZ0ZPNTdHUkRpTUNJODBTOXRCS1FvRjBHRExGMWdzR0Nwc1VGMDFNWGdXa3BxOXQxZ1ppaUx3SmJtNWJlRmVnYUE2WjhmWGpNNGZaV1RMTFdyTklEX1c0Rmo2Y3lWVUc3Zw?oc=5"
+---
+
+Man-Eating Tiger That Escaped From Vandalur Zoo "Safely Recaptured Alive" NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxPcG8wSGFQRTc0OXNOYnFnNDdMd0ZDVFk4cDRHdVQ0cWl4NHlibGxyU041cXpLc3NfNExrNEYyZjJiYm9zMVhfS1l6RjJGMHRsRzNlQ3hxUjVzN2RSOVE3UmJKYlBfY0pmeFh4UXc4QldzVDVfaDJ3NnMyUE9aWGFCdllyQ1BFTm1xZUdwYVRJUUdObzhyTWlyV3lMYUlmZElrc3hiNlVDZ1VHczNQeFY5RzFR0gG6AUFVX3lxTFBnTDJRLU10endEOXBIQjV2TGY4dEdaVzJRSzJUTzdxZlFzc0dQbk91RGN3dG44dEkxM09ZMmUyMXN3d3Q5Q243djZvbUNsWGFCQ0RzXzd3WEdUZ0ZPNTdHUkRpTUNJODBTOXRCS1FvRjBHRExGMWdzR0Nwc1VGMDFNWGdXa3BxOXQxZ1ppaUx3SmJtNWJlRmVnYUE2WjhmWGpNNGZaV1RMTFdyTklEX1c0Rmo2Y3lWVUc3Zw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

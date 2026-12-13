@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Pravasi Rajasthani Divas 2026 Celebrates the Vision of Viksit Rajasthan for Viksit Bharat - TheWire.in"
+date: 2026-12-12 17:59:22 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUUlDRHhKbzduMU1DQXRpMGNZZE1WdVY3akRxQUJKUlFuOHJNY3J0UzVuYWRTR3RMN2E1bGlTNGF3cHZiUm14SzlYb0w3aGNtLTkxdVdfbGdOTFBpMlJVdl9oaExTM3dEcURqQlhQeWxjam4zRUJlbmg4Y2pCME5PNV9yUXFHRDRkOGtwdUZCX20zdVV2S3ZBWnZiQ3VHM3pKYXdxMy1QTllkYkJld0plNDkyRmdFTFgzSVJMemtETUMzVjlObVVB0gHMAUFVX3lxTE1jMjAyYTBBNEp4YUp2TWdiV1FWcTFNVXJKc0tqdDBwQzBSVTVTRGxzRHRVYUhpWkJfZGcydFlaUktITEZCeldZT25Bd3B2V0k4UzBLd3c3OE1zNXVPZEliS3pHX2lrUzF0cjRWcmZGWTlGZEhwb2JnTVFLMGdKWlRfOGgxUFdnSVVlZTFaQVcyTXY0T19LaVdNVXlUVFdGYkZTbTVwLVhhR281MWtvcUh5R2RjQ09MU2FOQzhCblNsaGh5ZFB0WUt4RENWTg?oc=5"
+---
+
+Pravasi Rajasthani Divas 2026 Celebrates the Vision of Viksit Rajasthan for Viksit Bharat TheWire.in
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMixwFBVV95cUxOUUlDRHhKbzduMU1DQXRpMGNZZE1WdVY3akRxQUJKUlFuOHJNY3J0UzVuYWRTR3RMN2E1bGlTNGF3cHZiUm14SzlYb0w3aGNtLTkxdVdfbGdOTFBpMlJVdl9oaExTM3dEcURqQlhQeWxjam4zRUJlbmg4Y2pCME5PNV9yUXFHRDRkOGtwdUZCX20zdVV2S3ZBWnZiQ3VHM3pKYXdxMy1QTllkYkJld0plNDkyRmdFTFgzSVJMemtETUMzVjlObVVB0gHMAUFVX3lxTE1jMjAyYTBBNEp4YUp2TWdiV1FWcTFNVXJKc0tqdDBwQzBSVTVTRGxzRHRVYUhpWkJfZGcydFlaUktITEZCeldZT25Bd3B2V0k4UzBLd3c3OE1zNXVPZEliS3pHX2lrUzF0cjRWcmZGWTlGZEhwb2JnTVFLMGdKWlRfOGgxUFdnSVVlZTFaQVcyTXY0T19LaVdNVXlUVFdGYkZTbTVwLVhhR281MWtvcUh5R2RjQ09MU2FOQzhCblNsaGh5ZFB0WUt4RENWTg?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

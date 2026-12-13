@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Vedanta to invest ₹80,000 cr in Rajasthan for Hindustan Zinc expansion - Business Standard"
+date: 2026-12-10 19:57:48 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNDFHMlZZMURBME5ISkRaRkhFRU5JZll2R3dQeWJDMGJ0VnBvYm1hMFNUVHlEN180U1BmR3puQlA1SVk0cVZGb1FKYjZ0X2NHeGFmNGVpSHB3cThVeHNwNXJsMXJDTTd3Uk5LZGZGcjFYa1FBY0hWRjRRZEc1STRIWUZmaWdvSV9kX3daWXl5bFZoMnRFVkRTM1ZKWXk3QUhhWUd2bWZmakZScGxmaVh0Sm1aLXlHZnZmYzF2WnZBcnJWNTBBQ1Q5SkVDZ2hvZmpUdUlOTNIB2gFBVV95cUxPaDBvU3llUk9LV1NqTmItVTJfYjM5OUYwRHFWcWU3ZEN4bW1uNWczSkItNFc0NExiaUNyTUtjR1U4MFc3V2FfbC1GUnFscjFzaU94YVpXaURZeDFLSU5EMlpPbEp6alhGSmpFc3JaNUJiUU9lSmw3LUx1T3B3WXFsYmpvbGRmbGRKNU0wczVQMlpMbjZGRHl2SnlSWW84RDFJVTJnQmR5NDktRlFTQ1ptNy1CanBrMmRjbUk5LXVFb1lFekp4TXZYdTVib0VHR1I1cW9kN2hObHlRUQ?oc=5"
+---
+
+Vedanta to invest ₹80,000 cr in Rajasthan for Hindustan Zinc expansion Business Standard
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNDFHMlZZMURBME5ISkRaRkhFRU5JZll2R3dQeWJDMGJ0VnBvYm1hMFNUVHlEN180U1BmR3puQlA1SVk0cVZGb1FKYjZ0X2NHeGFmNGVpSHB3cThVeHNwNXJsMXJDTTd3Uk5LZGZGcjFYa1FBY0hWRjRRZEc1STRIWUZmaWdvSV9kX3daWXl5bFZoMnRFVkRTM1ZKWXk3QUhhWUd2bWZmakZScGxmaVh0Sm1aLXlHZnZmYzF2WnZBcnJWNTBBQ1Q5SkVDZ2hvZmpUdUlOTNIB2gFBVV95cUxPaDBvU3llUk9LV1NqTmItVTJfYjM5OUYwRHFWcWU3ZEN4bW1uNWczSkItNFc0NExiaUNyTUtjR1U4MFc3V2FfbC1GUnFscjFzaU94YVpXaURZeDFLSU5EMlpPbEp6alhGSmpFc3JaNUJiUU9lSmw3LUx1T3B3WXFsYmpvbGRmbGRKNU0wczVQMlpMbjZGRHl2SnlSWW84RDFJVTJnQmR5NDktRlFTQ1ptNy1CanBrMmRjbUk5LXVFb1lFekp4TXZYdTVib0VHR1I1cW9kN2hObHlRUQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Vedanta to Invest in Critical Minerals & Rajasthan Expansion - Rediff MoneyWiz"
+date: 2026-12-12 18:43:19 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYXoyUU42MHlfTlFpb1V5NlVYb3hEbUZOTmtCRFJSS2RFRjkyalpIWDB1X0ZJaVAzUHNSbGdhSEV6RDQ1RmJjOXBod1ZBczRFWlZuX3QwejVnS2lvYk52dmxZd0hscWpiVUVsVUVfc28yc0dyZHVYTVpfTEVxSENBdXAwMk1WdlZvVlQ5eldvVlpkVi1YUnF0YTBwUThONHJRb3F5Y0dwYUhSeGxodnN30gG0AUFVX3lxTE4zYXJIc2hmSXZ4Z3R2V1pHLTNyRk56MzU2VHBjNnFqa3QwQ05fc0Q2cWp3YVdtSUVKSnE2cWUtdTJlODBkZVZyWUh3MUFGNXdlQ3h2N3UyV1BaRnZRNzFZTkV6M1J5MWh5eUFmMFJ3SkJJck54SlZfY1dIRjQtWEZwN054eHVYeEdZdFVZRXZxekFhV3dsMXcyVjVLZExUODhpN1JWNk50S2dRU3hqLUdOc3RLVg?oc=5"
+---
+
+Vedanta to Invest in Critical Minerals & Rajasthan Expansion Rediff MoneyWiz
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxNYXoyUU42MHlfTlFpb1V5NlVYb3hEbUZOTmtCRFJSS2RFRjkyalpIWDB1X0ZJaVAzUHNSbGdhSEV6RDQ1RmJjOXBod1ZBczRFWlZuX3QwejVnS2lvYk52dmxZd0hscWpiVUVsVUVfc28yc0dyZHVYTVpfTEVxSENBdXAwMk1WdlZvVlQ5eldvVlpkVi1YUnF0YTBwUThONHJRb3F5Y0dwYUhSeGxodnN30gG0AUFVX3lxTE4zYXJIc2hmSXZ4Z3R2V1pHLTNyRk56MzU2VHBjNnFqa3QwQ05fc0Q2cWp3YVdtSUVKSnE2cWUtdTJlODBkZVZyWUh3MUFGNXdlQ3h2N3UyV1BaRnZRNzFZTkV6M1J5MWh5eUFmMFJ3SkJJck54SlZfY1dIRjQtWEZwN054eHVYeEdZdFVZRXZxekFhV3dsMXcyVjVLZExUODhpN1JWNk50S2dRU3hqLUdOc3RLVg?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

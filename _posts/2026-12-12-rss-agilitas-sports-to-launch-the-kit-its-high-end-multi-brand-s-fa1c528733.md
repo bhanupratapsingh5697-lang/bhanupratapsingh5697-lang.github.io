@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Agilitas Sports to launch The KIT, its high-end multi-brand sportswear retail brand - Fortune India"
+date: 2026-12-12 19:29:32 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTmtDaTdPRmdURWpQRGdlRVdxd2RRNGdhd0J6Tk1mVTJ1YzRWU3J6cFNnWjZ2X0wxcWxxUDRna3F3UGxHd2RNOGg1cXFqV2J4MG5pT3ItQmotY0l3YXV2SjFyNy1VWWdTaUZGcWRVcnNuWVlMN3hmeFZjUmJfSEhwMjB6TnJpbDFRQU9vWndkaEdsQ1ZGTmswOVk2Y2R1MThPZnMyOUJJN1pyRm9hWFhDeERPeFZTLXI4dnB0T1d0VGJVVHlSX3hn0gHUAUFVX3lxTE9wMmdtX2JIYUd3UUllT1NJOHl5d0tKQkloV2ZmalJjR2w2YXBXc1RWWVdHcVZjRTkyLTZFSHRZN2I0eEVjU1huMnAzY3kxaFFxWHl1dHlGaWZtbmt5WWdqUzdTXzlzN0RKc0ROaFc3bTI3VHotcjA2RkxvNFZBQVJkdUlDMGtsMmFnYUZMWnUzRFdnMkQ3Z1MzX0F1YlRjaFlEVkxQQ2JMOEF1dHdwV3laRVZvSEZQb1dtZll5eU1SWGtPZzIxTk5Ga1RiSHJEMlZGeXYx?oc=5"
+---
+
+Agilitas Sports to launch The KIT, its high-end multi-brand sportswear retail brand Fortune India
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMixwFBVV95cUxQTmtDaTdPRmdURWpQRGdlRVdxd2RRNGdhd0J6Tk1mVTJ1YzRWU3J6cFNnWjZ2X0wxcWxxUDRna3F3UGxHd2RNOGg1cXFqV2J4MG5pT3ItQmotY0l3YXV2SjFyNy1VWWdTaUZGcWRVcnNuWVlMN3hmeFZjUmJfSEhwMjB6TnJpbDFRQU9vWndkaEdsQ1ZGTmswOVk2Y2R1MThPZnMyOUJJN1pyRm9hWFhDeERPeFZTLXI4dnB0T1d0VGJVVHlSX3hn0gHUAUFVX3lxTE9wMmdtX2JIYUd3UUllT1NJOHl5d0tKQkloV2ZmalJjR2w2YXBXc1RWWVdHcVZjRTkyLTZFSHRZN2I0eEVjU1huMnAzY3kxaFFxWHl1dHlGaWZtbmt5WWdqUzdTXzlzN0RKc0ROaFc3bTI3VHotcjA2RkxvNFZBQVJkdUlDMGtsMmFnYUZMWnUzRFdnMkQ3Z1MzX0F1YlRjaFlEVkxQQ2JMOEF1dHdwV3laRVZvSEZQb1dtZll5eU1SWGtPZzIxTk5Ga1RiSHJEMlZGeXYx?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

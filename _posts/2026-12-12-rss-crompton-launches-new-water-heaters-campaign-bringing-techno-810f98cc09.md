@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Crompton Launches New Water Heaters Campaign, Bringing Technology That Cares to Consumers - TheWire.in"
+date: 2026-12-12 15:43:12 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZG5mSWRDU0IycHJNcWhjd1FJUFEzY2pTVThpMlRNVEJ3dHFyVUN2Nm00cXRvcWVtekpUYlVweFU3Vk9XakRvWUJIanBaUE1aQVJNaXZTQzB2ZTFiaE85NDNwcF8wZUtwYWNKNVZibExfMnpWWVdRR0ctYVQyVVBqUlBWSTJwcEdnWU81WkpZVm5ZcVF5cDRnYTFueXdPTUNFRklzVE1xWXYtV2VyS25WYy14b1JzSU9TSXc1ZHRSeExTWGNWYkHSAcsBQVVfeXFMUHZmQTd3NjJzcGgzdDJNa21YVkx5cjZ1ZkVNWk1vaEFHLXJYSnNqX05hQmo1OE8tOFB5RlJSODRiNmpzT2FwZUJvbGRhc3BMOVZ1bGh2UDVhd21xZzg2WnBYbEVZM2F4NkxKcHBlMU5xOU9JaGRScTRZenBzM0V1YXcxX1hBeHZyWWFPZXdEcFZITVJOd3NJSGlRdy1WT1dEaVljM0xPN0RDT2tYNlM0QjNBdEVmX0p5QVo4aWlOM0lnU2J2MEJIUDFkOEE?oc=5"
+---
+
+Crompton Launches New Water Heaters Campaign, Bringing Technology That Cares to Consumers TheWire.in
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMixgFBVV95cUxOZG5mSWRDU0IycHJNcWhjd1FJUFEzY2pTVThpMlRNVEJ3dHFyVUN2Nm00cXRvcWVtekpUYlVweFU3Vk9XakRvWUJIanBaUE1aQVJNaXZTQzB2ZTFiaE85NDNwcF8wZUtwYWNKNVZibExfMnpWWVdRR0ctYVQyVVBqUlBWSTJwcEdnWU81WkpZVm5ZcVF5cDRnYTFueXdPTUNFRklzVE1xWXYtV2VyS25WYy14b1JzSU9TSXc1ZHRSeExTWGNWYkHSAcsBQVVfeXFMUHZmQTd3NjJzcGgzdDJNa21YVkx5cjZ1ZkVNWk1vaEFHLXJYSnNqX05hQmo1OE8tOFB5RlJSODRiNmpzT2FwZUJvbGRhc3BMOVZ1bGh2UDVhd21xZzg2WnBYbEVZM2F4NkxKcHBlMU5xOU9JaGRScTRZenBzM0V1YXcxX1hBeHZyWWFPZXdEcFZITVJOd3NJSGlRdy1WT1dEaVljM0xPN0RDT2tYNlM0QjNBdEVmX0p5QVo4aWlOM0lnU2J2MEJIUDFkOEE?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

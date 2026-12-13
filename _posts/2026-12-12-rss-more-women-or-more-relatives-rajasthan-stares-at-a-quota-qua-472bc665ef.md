@@ -1,0 +1,17 @@
+---
+layout: post
+title: "More Women Or More Relatives? Rajasthan Stares At A Quota Quandary After Delimitation - NDTV"
+date: 2026-12-12 16:45:32 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUjBRYmVDSFY5bG81bGs4RHhIOU9LUEp6VEhsQVBpRVRLT2xpcmI0UUs2WnRDdUNvd294TmhnUXpiV2EzejQ3R0pETlhacUZsdTF4ZVA2cXMwYUwxNFZZY01yNHhRZGZ6czVlWU96aTE3NXNsRlh2dldObERDRGJLTU1wLXNOLUh0WnFJWVFIZ1lpV0RobFkxNC15Q3BzZjlSeWx0Ynp4NU1CYTZkYVZvRG9vankwWDZWUXJHbzRBdmladW9tV01LWkxqVFhacGvSAdcBQVVfeXFMUEtYMTdSWXpxM0d6ZWR4UW94WEJRN1I4bEk2ZTRMMXkzdTlXVG1hMGlSX1JnZG5hQmozcUx6WExBaFhnZnFXVjhiMC1BM2ZJYi1mWnM2bnNSRVF2UlN1bmNPdDQ4S0JpQ1R3TWR0ZzFvYjVjRVRGYjJscGlsRkVEdWFGUkxUTnhNeS1Tenozcjd0TjZvckdSSm1qc2JBZlJFclczSklQWVZNUlllamtqWGtYUFg4ZEJHWjlMTndLbE53R2RJa0I0WVE0ZlFlbElmMjBkTlpNXzA?oc=5"
+---
+
+More Women Or More Relatives? Rajasthan Stares At A Quota Quandary After Delimitation NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMizwFBVV95cUxPUjBRYmVDSFY5bG81bGs4RHhIOU9LUEp6VEhsQVBpRVRLT2xpcmI0UUs2WnRDdUNvd294TmhnUXpiV2EzejQ3R0pETlhacUZsdTF4ZVA2cXMwYUwxNFZZY01yNHhRZGZ6czVlWU96aTE3NXNsRlh2dldObERDRGJLTU1wLXNOLUh0WnFJWVFIZ1lpV0RobFkxNC15Q3BzZjlSeWx0Ynp4NU1CYTZkYVZvRG9vankwWDZWUXJHbzRBdmladW9tV01LWkxqVFhacGvSAdcBQVVfeXFMUEtYMTdSWXpxM0d6ZWR4UW94WEJRN1I4bEk2ZTRMMXkzdTlXVG1hMGlSX1JnZG5hQmozcUx6WExBaFhnZnFXVjhiMC1BM2ZJYi1mWnM2bnNSRVF2UlN1bmNPdDQ4S0JpQ1R3TWR0ZzFvYjVjRVRGYjJscGlsRkVEdWFGUkxUTnhNeS1Tenozcjd0TjZvckdSSm1qc2JBZlJFclczSklQWVZNUlllamtqWGtYUFg4ZEJHWjlMTndLbE53R2RJa0I0WVE0ZlFlbElmMjBkTlpNXzA?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
