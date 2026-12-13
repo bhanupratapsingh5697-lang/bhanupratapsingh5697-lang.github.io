@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Made in India, powered by foreign defence technology - The Hindu"
+date: 2026-12-14 00:16:00 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcWs2T0p4aHREeGZHYkx3dlk1VUtBRkpWOFRmaEhmNF8wM1cwMTNxa3FQVnhYYUVvaTVLU1BVUTZGTHZLMG4wR3dnamphaVhwQWtDNGZZdjJtRUVQcUlfbkkwT0h2UkpnekVTMURBdk9ZNW43Zlh6cFZ2eVgyb3NsbmxkVnpnSkpMMDBwcGZqT0twemRyUjFWX244ZDFrZFhuUUIyTTF0b0VfWHkwUVHSAbQBQVVfeXFMTzhZUHhQTU9wb1dZOVFXenI5d0NKTHFaUFFTY0FoRjdwblNPUlBYTkdhVjBNVzY0UTg0eFcwcWZzR1FkRk5OclFXdEdKWlQtMFFpc2dPblRJZlZOSFBtcTBieXBUTG1ScnU2RjZCeWw5cEdYRTZjbGwzenl6WEVON3dpU3RDMGJHejJXZnBsb0JsQlU4blVRYXMwQURjczh4MGJqbU5idlR0R09pZzE0Q0dWcDJ4?oc=5"
+---
+
+Made in India, powered by foreign defence technology The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMirgFBVV95cUxOcWs2T0p4aHREeGZHYkx3dlk1VUtBRkpWOFRmaEhmNF8wM1cwMTNxa3FQVnhYYUVvaTVLU1BVUTZGTHZLMG4wR3dnamphaVhwQWtDNGZZdjJtRUVQcUlfbkkwT0h2UkpnekVTMURBdk9ZNW43Zlh6cFZ2eVgyb3NsbmxkVnpnSkpMMDBwcGZqT0twemRyUjFWX244ZDFrZFhuUUIyTTF0b0VfWHkwUVHSAbQBQVVfeXFMTzhZUHhQTU9wb1dZOVFXenI5d0NKTHFaUFFTY0FoRjdwblNPUlBYTkdhVjBNVzY0UTg0eFcwcWZzR1FkRk5OclFXdEdKWlQtMFFpc2dPblRJZlZOSFBtcTBieXBUTG1ScnU2RjZCeWw5cEdYRTZjbGwzenl6WEVON3dpU3RDMGJHejJXZnBsb0JsQlU4blVRYXMwQURjczh4MGJqbU5idlR0R09pZzE0Q0dWcDJ4?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

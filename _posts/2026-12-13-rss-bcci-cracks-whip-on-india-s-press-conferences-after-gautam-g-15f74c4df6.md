@@ -1,0 +1,17 @@
+---
+layout: post
+title: "BCCI Cracks Whip On India's Press Conferences After Gautam Gambhir Controversy - News18"
+date: 2026-12-13 17:13:52 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTVRqVldaQ0F6enhZQWdFbGtUTE1fOUVJRFdhT0xqT0k5WmxYcVdtQXg2R2FBcVZGNFd6LXB2NTh1SXRyc1VMT3VRSVE0djF4UGNram1uZU1UT1R6dHVEcGJlU2ZkYk1pcUYxajhqRDJEUW9aZG15bThsZXBySlJLNVpadmgxZnhVVTJlUzduZkNXLVM2d3d4M3d2YzdtaDMwdVNUTUk5cUlyYVZRakZDUkpiUzFGbERJSHpHN2VMMFdFaW1lZnfSAcsBQVVfeXFMUHVsZVV5dGxBZ0VEbEdkajR0YkIwTHhCN1IyRzdBNHNhTnFuQVp2bjVZeWZxZnhOc1ctcnMtUFUyczI3dU9aYzdKNTh3TXlZcnk0OHAySjdrMkFFRUo1T3NJN3pDaGlzYlB4TUFiMHJSR3l3V2NUYTR6VGdQNE9Ea0ZJc0cxUjRyT2NMbnkxTDlLX2FyS3lLYU5MaEFDLWpveFNKZmMyZnpEd0dzMVp6aGNlei10VGYybW1BRjdUMW5zYWc2cE5DZ1ZsNlE?oc=5"
+---
+
+BCCI Cracks Whip On India's Press Conferences After Gautam Gambhir Controversy News18
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMixgFBVV95cUxPTVRqVldaQ0F6enhZQWdFbGtUTE1fOUVJRFdhT0xqT0k5WmxYcVdtQXg2R2FBcVZGNFd6LXB2NTh1SXRyc1VMT3VRSVE0djF4UGNram1uZU1UT1R6dHVEcGJlU2ZkYk1pcUYxajhqRDJEUW9aZG15bThsZXBySlJLNVpadmgxZnhVVTJlUzduZkNXLVM2d3d4M3d2YzdtaDMwdVNUTUk5cUlyYVZRakZDUkpiUzFGbERJSHpHN2VMMFdFaW1lZnfSAcsBQVVfeXFMUHVsZVV5dGxBZ0VEbEdkajR0YkIwTHhCN1IyRzdBNHNhTnFuQVp2bjVZeWZxZnhOc1ctcnMtUFUyczI3dU9aYzdKNTh3TXlZcnk0OHAySjdrMkFFRUo1T3NJN3pDaGlzYlB4TUFiMHJSR3l3V2NUYTR6VGdQNE9Ea0ZJc0cxUjRyT2NMbnkxTDlLX2FyS3lLYU5MaEFDLWpveFNKZmMyZnpEd0dzMVp6aGNlei10VGYybW1BRjdUMW5zYWc2cE5DZ1ZsNlE?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

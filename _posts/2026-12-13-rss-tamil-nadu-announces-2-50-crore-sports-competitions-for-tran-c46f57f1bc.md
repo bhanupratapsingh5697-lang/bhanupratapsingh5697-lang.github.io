@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Tamil Nadu announces ₹2.50-crore sports competitions for transgender persons - Mathrubhumi English"
+date: 2026-12-13 21:31:41 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMk1EdC01bzNVUFRyWG51Wk9EcG5kYk1BQ2FlckRReU1zMHVFWWFBYVRkMkhGX1FXRnFYSnVIMlFoaDYyZkd5Z2dzQTR5a1Zhb1hyT1hDS3NwVk8ybzYzbHNsZVhpTTJZdjZaejFFTjRBQzZLMmpucG1oOVY4SDFGcWxoQUIyc3FLNzYxNjNLT0cySFJuSzZTS0ZkcmtJWjRKSjBUWjB6SmZXa1JuNUdZNUdTclE4ZWvSAbwBQVVfeXFMTm1wVzk4X2RyV0VjQ3dud1dnVFByLW1pU3FZVU1aRE5qeEgwSjV2Zmh2a2pMMmduajF5YThUbHdpSlVFYzk0X08wTVlpOUNaTnVGeGJETWdndTV6VGdkYUQwbnpGSGJyNGtBcTdMU0taMnBUeURERkZob0tvSkVaT0RYQjBVYUFpaWk1Q0hFZmFMV2QtTkZyR1BDbTkxcnl5OVU3RjFQWUtLS2ZDQ19iNGhCUGhkVnZROEFIREQ?oc=5"
+---
+
+Tamil Nadu announces ₹2.50-crore sports competitions for transgender persons Mathrubhumi English
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMitwFBVV95cUxPMk1EdC01bzNVUFRyWG51Wk9EcG5kYk1BQ2FlckRReU1zMHVFWWFBYVRkMkhGX1FXRnFYSnVIMlFoaDYyZkd5Z2dzQTR5a1Zhb1hyT1hDS3NwVk8ybzYzbHNsZVhpTTJZdjZaejFFTjRBQzZLMmpucG1oOVY4SDFGcWxoQUIyc3FLNzYxNjNLT0cySFJuSzZTS0ZkcmtJWjRKSjBUWjB6SmZXa1JuNUdZNUdTclE4ZWvSAbwBQVVfeXFMTm1wVzk4X2RyV0VjQ3dud1dnVFByLW1pU3FZVU1aRE5qeEgwSjV2Zmh2a2pMMmduajF5YThUbHdpSlVFYzk0X08wTVlpOUNaTnVGeGJETWdndTV6VGdkYUQwbnpGSGJyNGtBcTdMU0taMnBUeURERkZob0tvSkVaT0RYQjBVYUFpaWk1Q0hFZmFMV2QtTkZyR1BDbTkxcnl5OVU3RjFQWUtLS2ZDQ19iNGhCUGhkVnZROEFIREQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

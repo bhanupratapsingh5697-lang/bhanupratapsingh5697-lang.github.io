@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Violent protests rock Rajasthans Udaipur city after murder; prohibitory orders clamped, mobile internet suspended - The Tribune"
+date: 2026-12-13 20:10:25 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWktYSXhYMVZXMmpzMnhDeTVMbzlXd3NJQ2tZQmh0MUJTSlZIN05GMjBUMmRCNWFyVXJ3OTRFa0paZ0RTV1RLVzJIcF9sQlBNYnM4bXZERHMxX2lWZ3pzSnE0ZnZpMDFWNFFhUjNsNjNUMWQzV2ktRU5vX3p3Sk80bGNBdmFIT2NoWEhzUEJJSFhBTmVHYndQLTlES1R2NnUyb1VrNG1RV2VBTnNaYWxhOHpxdVpGRGJhOW1ueURjb0ItV1EtZWfSAcoBQVVfeXFMUDFBS1JYY0dYX05XeGI0REQ0ZXJ2TEY1d19jM0JwMHJGbGtpcE1Xel9yeUgwVlB4dmk0VmYxeldvYWtOOXlfTGRYVnV1YW43VGRod0MtYVlIdDRMajNiaW80N1JlOHlDR3paOHg0SU94WUZCV0JGdlNhWUxNNGNBanVOdkVTRWNKekRMV3dvT0JJc05QY1lwTC1OQ2k4N2RRZ2liSmZTOWxyX2R3Rk52TDlkSkh4Sk1kRmpNWWFIZ080V2VWNFVfYmZPdw?oc=5"
+---
+
+Violent protests rock Rajasthans Udaipur city after murder; prohibitory orders clamped, mobile internet suspended The Tribune
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMixgFBVV95cUxPWktYSXhYMVZXMmpzMnhDeTVMbzlXd3NJQ2tZQmh0MUJTSlZIN05GMjBUMmRCNWFyVXJ3OTRFa0paZ0RTV1RLVzJIcF9sQlBNYnM4bXZERHMxX2lWZ3pzSnE0ZnZpMDFWNFFhUjNsNjNUMWQzV2ktRU5vX3p3Sk80bGNBdmFIT2NoWEhzUEJJSFhBTmVHYndQLTlES1R2NnUyb1VrNG1RV2VBTnNaYWxhOHpxdVpGRGJhOW1ueURjb0ItV1EtZWfSAcoBQVVfeXFMUDFBS1JYY0dYX05XeGI0REQ0ZXJ2TEY1d19jM0JwMHJGbGtpcE1Xel9yeUgwVlB4dmk0VmYxeldvYWtOOXlfTGRYVnV1YW43VGRod0MtYVlIdDRMajNiaW80N1JlOHlDR3paOHg0SU94WUZCV0JGdlNhWUxNNGNBanVOdkVTRWNKekRMV3dvT0JJc05QY1lwTC1OQ2k4N2RRZ2liSmZTOWxyX2R3Rk52TDlkSkh4Sk1kRmpNWWFIZ080V2VWNFVfYmZPdw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

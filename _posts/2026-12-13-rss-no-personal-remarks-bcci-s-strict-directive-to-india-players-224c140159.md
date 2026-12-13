@@ -1,0 +1,17 @@
+---
+layout: post
+title: "'No personal remarks' - BCCI's strict directive to India players and support staff for media briefings - Cricinfo"
+date: 2026-12-13 18:56:09 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWm11YW5xdnh0b1cxOGN1Q0NVaDFkcXZjWkdOTXpvXzY4cXdma3VvUEsyYzhmbHNMVy14OGk5d1J3Q3UwdWhBSS1lV21YU0o1U3Z4MENWbk9GZUVZSHVmOUdPNzlFWmpIS29Hd2V4VzJjMHhMSERybnhwbTZzMFhtQ2xQZ3UwYWJLakRISUVHWUdKbHM4aC1RT3d1VG82cm9FSkNOcEJvbzRmQ0RoRGRORC1zOHlRR3ZXalZpYi1TZHNOZ9IB0wFBVV95cUxNUTNFaXc3WlU0UVdsOVA2V09VUmdPRm1lSlV4dGNrcWpWNEhOTEFTWVRTODJkSnZXWmN1NVZjRTBaOVY1aFdPNlE1WUpQdTdvVGVMRTRNQUcxMHZqd2xIVTVpUDV0Wm83NHd2VEtmR1hLNlBEaEFyZzlSUkpFSjVZbEdsanY2OTlKZzUwY25lRHl1b29hRDVha0swNXBfM3Vxc3EwSENrRDVGMDd3UW4zQUZxS1BidDJVQ2dLa25HUXlTQmxIaU00VFItNnRJanoxaGFv?oc=5"
+---
+
+'No personal remarks' - BCCI's strict directive to India players and support staff for media briefings Cricinfo
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQWm11YW5xdnh0b1cxOGN1Q0NVaDFkcXZjWkdOTXpvXzY4cXdma3VvUEsyYzhmbHNMVy14OGk5d1J3Q3UwdWhBSS1lV21YU0o1U3Z4MENWbk9GZUVZSHVmOUdPNzlFWmpIS29Hd2V4VzJjMHhMSERybnhwbTZzMFhtQ2xQZ3UwYWJLakRISUVHWUdKbHM4aC1RT3d1VG82cm9FSkNOcEJvbzRmQ0RoRGRORC1zOHlRR3ZXalZpYi1TZHNOZ9IB0wFBVV95cUxNUTNFaXc3WlU0UVdsOVA2V09VUmdPRm1lSlV4dGNrcWpWNEhOTEFTWVRTODJkSnZXWmN1NVZjRTBaOVY1aFdPNlE1WUpQdTdvVGVMRTRNQUcxMHZqd2xIVTVpUDV0Wm83NHd2VEtmR1hLNlBEaEFyZzlSUkpFSjVZbEdsanY2OTlKZzUwY25lRHl1b29hRDVha0swNXBfM3Vxc3EwSENrRDVGMDd3UW4zQUZxS1BidDJVQ2dLa25HUXlTQmxIaU00VFItNnRJanoxaGFv?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
