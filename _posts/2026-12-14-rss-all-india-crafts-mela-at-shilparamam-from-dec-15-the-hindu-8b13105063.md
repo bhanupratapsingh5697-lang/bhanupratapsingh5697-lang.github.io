@@ -1,0 +1,17 @@
+---
+layout: post
+title: "All India crafts mela at Shilparamam from Dec. 15 - The Hindu"
+date: 2026-12-14 19:03:14 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMitgFBVV95cUxQME5DdWhnTGZHUEFGNGdsWTRub0xJQTh5WTVxVWtSQTdFYmdsOHY2aFg5ZUlHckNmaEFVV2hWWHJIZndSQjBaZFU0Y2dXTEhZR0Zhb0lSWEwxc2tfRWVzdGlpcGx0c3pVQ0RSOWVvT3BpeExvSVQtTHZicXdZLWx3Yjhtdld0Ymd5aDhVX2ZVcXdVMjByQVBxREQ4WFFYOFVVNjFhNXJ0ZlNadC1fU0pBUWc5NWhxUdIBvAFBVV95cUxOWUdEZVIyZVJvdE9ETko5Ri0wNW5yelYyZlJKbkZrTjFwMS1ybUY5TzBIMWxSXzFZbTdUNTZBbDlrS2JyaU1Ha0o0Nm9aRV9jR1ptM0lWQy0yYTRuaktoZGZ5dFh4VGRjYUxDRlg3dnZfN1hIQWF2RVJZZjJ0UnlOLVB0dUlMMEM2Ynpsa0NUQ2xmb2V5d0lqMnhfeFJRYUhMQmY5NWdPQW40ZjZlb0xudF9BOF81WVQxVWFDMg?oc=5"
+---
+
+All India crafts mela at Shilparamam from Dec. 15 The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMitgFBVV95cUxQME5DdWhnTGZHUEFGNGdsWTRub0xJQTh5WTVxVWtSQTdFYmdsOHY2aFg5ZUlHckNmaEFVV2hWWHJIZndSQjBaZFU0Y2dXTEhZR0Zhb0lSWEwxc2tfRWVzdGlpcGx0c3pVQ0RSOWVvT3BpeExvSVQtTHZicXdZLWx3Yjhtdld0Ymd5aDhVX2ZVcXdVMjByQVBxREQ4WFFYOFVVNjFhNXJ0ZlNadC1fU0pBUWc5NWhxUdIBvAFBVV95cUxOWUdEZVIyZVJvdE9ETko5Ri0wNW5yelYyZlJKbkZrTjFwMS1ybUY5TzBIMWxSXzFZbTdUNTZBbDlrS2JyaU1Ha0o0Nm9aRV9jR1ptM0lWQy0yYTRuaktoZGZ5dFh4VGRjYUxDRlg3dnZfN1hIQWF2RVJZZjJ0UnlOLVB0dUlMMEM2Ynpsa0NUQ2xmb2V5d0lqMnhfeFJRYUhMQmY5NWdPQW40ZjZlb0xudF9BOF81WVQxVWFDMg?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

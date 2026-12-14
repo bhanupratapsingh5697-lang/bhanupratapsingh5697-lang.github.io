@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rajasthan Passes Uniform Civil Code Bill, Congress Stages Walkout - NDTV"
+date: 2026-12-14 14:39:33 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbzFlMi1zZGwxWDZTcXFkOWVJYnpYRFZQdWFGSno4c3FlbU9aVGJnUHB2czNoNkUtY3RvU1BNNVRKVGpzOENPbTRHOWduOXdKdWRDbmdIZVNUYlNfNnhwV3RDQ3VPc09NSkJqTm95cE9lajZfUVZ0RnRxN3BvU1hrMW1fV0VwSDdTbDNkemRpYUlYSVZnTE9zaEEzU21sbXdMbFpPNHhwR2_SAbABQVVfeXFMT2EtU01acjRnSEFzTWttZGd3S2g3bFJZZnNNalZuQkY4STByRUktT3FGdnl0RkxCVlFxdzh2QV9ITjBaTXpsaWEyMDByY0t4ai1HTHZ4aDBvMENWMTRrOEpSNTJYNTRuQ2lrVmkwOGFETWZuZUYxSXFSeDZkdzJkSnV1MVBZVVB5cHVYVlJOWkdyRVNpd3N1X2NLaGJvaDFSQmRIYWRHQ0FXRU1mVlZQQy0?oc=5"
+---
+
+Rajasthan Passes Uniform Civil Code Bill, Congress Stages Walkout NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNbzFlMi1zZGwxWDZTcXFkOWVJYnpYRFZQdWFGSno4c3FlbU9aVGJnUHB2czNoNkUtY3RvU1BNNVRKVGpzOENPbTRHOWduOXdKdWRDbmdIZVNUYlNfNnhwV3RDQ3VPc09NSkJqTm95cE9lajZfUVZ0RnRxN3BvU1hrMW1fV0VwSDdTbDNkemRpYUlYSVZnTE9zaEEzU21sbXdMbFpPNHhwR2_SAbABQVVfeXFMT2EtU01acjRnSEFzTWttZGd3S2g3bFJZZnNNalZuQkY4STByRUktT3FGdnl0RkxCVlFxdzh2QV9ITjBaTXpsaWEyMDByY0t4ai1HTHZ4aDBvMENWMTRrOEpSNTJYNTRuQ2lrVmkwOGFETWZuZUYxSXFSeDZkdzJkSnV1MVBZVVB5cHVYVlJOWkdyRVNpd3N1X2NLaGJvaDFSQmRIYWRHQ0FXRU1mVlZQQy0?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

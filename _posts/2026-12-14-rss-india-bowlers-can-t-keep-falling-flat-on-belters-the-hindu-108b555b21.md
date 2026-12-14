@@ -1,0 +1,17 @@
+---
+layout: post
+title: "India bowlers can’t keep falling flat on belters - The Hindu"
+date: 2026-12-14 18:12:46 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZnN2TlJuUVdrQ2lHekF2ZTM4cFVMQXNaQkVqTTRkbi1Zd3IydUswSFhObVZoNWdrMW5oSzlBS29XMnd5VDJDV01TdVd6bmhWY2pXYVh2S3pGRE9kdmYzenFFQkxYRmRhYWsyVmU0WUJpUTJnaEx5VTdMQkJNUkVxbFhSZE1nQXdXTE5WVzRuemNjd0tfZkRYdXFJc2RlVlZpeTBiQlVxTlBpZ9IBsAFBVV95cUxQd0JfcVo1S2dRc1U3TUw2NmR3QjRRcUxXWHYtOTNfSWY5WHNtM2FfME5MNkhiczBtX3VQaUhjcWlZU3RSaEEyaXN3S241bkltaFREaXQyU0hKQ1FwQ3I3dEs3NDY0Q2pDTE1uVnNOUEZFZ1ZSOVJ0Q3YxaFFfdnI5SDZSVnlVUnBXRmRFUjlxdVAzUHJEcFZRWks0eGxUZmRCQ1paSURvWWFhWjhkTHlOLQ?oc=5"
+---
+
+India bowlers can’t keep falling flat on belters The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZnN2TlJuUVdrQ2lHekF2ZTM4cFVMQXNaQkVqTTRkbi1Zd3IydUswSFhObVZoNWdrMW5oSzlBS29XMnd5VDJDV01TdVd6bmhWY2pXYVh2S3pGRE9kdmYzenFFQkxYRmRhYWsyVmU0WUJpUTJnaEx5VTdMQkJNUkVxbFhSZE1nQXdXTE5WVzRuemNjd0tfZkRYdXFJc2RlVlZpeTBiQlVxTlBpZ9IBsAFBVV95cUxQd0JfcVo1S2dRc1U3TUw2NmR3QjRRcUxXWHYtOTNfSWY5WHNtM2FfME5MNkhiczBtX3VQaUhjcWlZU3RSaEEyaXN3S241bkltaFREaXQyU0hKQ1FwQ3I3dEs3NDY0Q2pDTE1uVnNOUEZFZ1ZSOVJ0Q3YxaFFfdnI5SDZSVnlVUnBXRmRFUjlxdVAzUHJEcFZRWks0eGxUZmRCQ1paSURvWWFhWjhkTHlOLQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

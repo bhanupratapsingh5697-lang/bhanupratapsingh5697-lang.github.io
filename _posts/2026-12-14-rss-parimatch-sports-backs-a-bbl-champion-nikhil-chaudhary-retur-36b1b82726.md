@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Parimatch Sports Backs a BBL Champion: Nikhil Chaudhary Returns to the Hobart Hurricanes - TheWire.in"
+date: 2026-12-14 15:03:28 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNHlkRHRhQzIwMXAyMkNuMGE0dlRXZ0Q2T2FkTmZhT1pOQUptYWR3d3ktR3pUVGdQTWVqbXB0eTI0UXhod25RWFVid2FGZTlHbV9oQUNKMURVeVViMjhOOXU5QXBFT3NCRWI0WjlqVjljMkRkQm1WUEpBcDB1UHljX1AtMjNrY3FGcGkwQjkyOTRoVDhOdFF4bTJqZnhsT1RVcVBVNVk2b09RVXoyQXMwRlo0akdOQzhwVDRSclJ6VGYzRTRj0gHKAUFVX3lxTFBLRDl1bkZ0dkdNRWQ0TzVvUTBjMjc4aFhkZlpCTGRNUU80cjdNQTFvZWdSOTJoME4tQWhOVFJ6c1JvQXNvZDlMNHJIWHJWbUgxSk5SMFhPWVJPY0NmekVxbmNMVjE2WEEwclZ5Z25FSmFLUF9WY1FUdE5udHVndktCZEpfNTNxd3B3LUlqZ29PeFROTEpkaVRtMWNNT1JJMi1NZGowQ242RzlhTkx4WW1Gb2tKNVNmRzdEemRYbWRVZFd5b0MtZk9Nc0E?oc=5"
+---
+
+Parimatch Sports Backs a BBL Champion: Nikhil Chaudhary Returns to the Hobart Hurricanes TheWire.in
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxQNHlkRHRhQzIwMXAyMkNuMGE0dlRXZ0Q2T2FkTmZhT1pOQUptYWR3d3ktR3pUVGdQTWVqbXB0eTI0UXhod25RWFVid2FGZTlHbV9oQUNKMURVeVViMjhOOXU5QXBFT3NCRWI0WjlqVjljMkRkQm1WUEpBcDB1UHljX1AtMjNrY3FGcGkwQjkyOTRoVDhOdFF4bTJqZnhsT1RVcVBVNVk2b09RVXoyQXMwRlo0akdOQzhwVDRSclJ6VGYzRTRj0gHKAUFVX3lxTFBLRDl1bkZ0dkdNRWQ0TzVvUTBjMjc4aFhkZlpCTGRNUU80cjdNQTFvZWdSOTJoME4tQWhOVFJ6c1JvQXNvZDlMNHJIWHJWbUgxSk5SMFhPWVJPY0NmekVxbmNMVjE2WEEwclZ5Z25FSmFLUF9WY1FUdE5udHVndktCZEpfNTNxd3B3LUlqZ29PeFROTEpkaVRtMWNNT1JJMi1NZGowQ242RzlhTkx4WW1Gb2tKNVNmRzdEemRYbWRVZFd5b0MtZk9Nc0E?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

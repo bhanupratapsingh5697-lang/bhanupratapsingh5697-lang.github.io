@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Industry must take a lead role in running ITIs under PM-SETU: Sandeep Verma - ET Government"
+date: 2026-12-13 17:11:26 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYl90UTFsdVV0R0ZRb24zQXM2clJWOWpTSGlJSDUtV01FRmUwWU9DbjdRcEVsNG1WMlR5b3JzMlE5VXBUV2tFdElTU1pnUFBGMWdlUnRlRTUycldiNHFqcC1QT1dWcmJGa0tQWk5leEpqbFhLc0x3YlNJaVhNaXFNVlBHQklDMFhqTnA5dXh0MlhIZnplSlYwU05FV0k2Z0h3T2dQRGcwR2F3bVZvZ0EwMmxZRnN0T1FzcE5qdGRFNUdiUkhQdkJPaE1iMGdOVDJhSGV6N1VvNUltRGdZbkHSAeMBQVVfeXFMUFNYYVNuRFBwMkZ2TTVoM3BiaFlsZ0JFNkN0UkFqSl9NVE90QlM0MEFna09PSkZRNjFiZ3RLSTUzSnRGYzNmc0xDRzlUU21EZlZmbElSOVd6akpBNmdQS1oyUXBWNklDalJmMFRRbDJzZ2FaTW1tRHNiNlFpdFUzUGF0WDd4M3JaTFBienpiR1VnU0pwbTJISVBNbm01eEgyODNSd2k3LTBfYXd3X25sQXpQbTE3WTEyNlZMQTJqSjVNQUpIN0YxQ1BvXzFmMW9qUHd2RHVhLW9GWUxTS29ISVdZMnc?oc=5"
+---
+
+Industry must take a lead role in running ITIs under PM-SETU: Sandeep Verma ET Government
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNYl90UTFsdVV0R0ZRb24zQXM2clJWOWpTSGlJSDUtV01FRmUwWU9DbjdRcEVsNG1WMlR5b3JzMlE5VXBUV2tFdElTU1pnUFBGMWdlUnRlRTUycldiNHFqcC1QT1dWcmJGa0tQWk5leEpqbFhLc0x3YlNJaVhNaXFNVlBHQklDMFhqTnA5dXh0MlhIZnplSlYwU05FV0k2Z0h3T2dQRGcwR2F3bVZvZ0EwMmxZRnN0T1FzcE5qdGRFNUdiUkhQdkJPaE1iMGdOVDJhSGV6N1VvNUltRGdZbkHSAeMBQVVfeXFMUFNYYVNuRFBwMkZ2TTVoM3BiaFlsZ0JFNkN0UkFqSl9NVE90QlM0MEFna09PSkZRNjFiZ3RLSTUzSnRGYzNmc0xDRzlUU21EZlZmbElSOVd6akpBNmdQS1oyUXBWNklDalJmMFRRbDJzZ2FaTW1tRHNiNlFpdFUzUGF0WDd4M3JaTFBienpiR1VnU0pwbTJISVBNbm01eEgyODNSd2k3LTBfYXd3X25sQXpQbTE3WTEyNlZMQTJqSjVNQUpIN0YxQ1BvXzFmMW9qUHd2RHVhLW9GWUxTS29ISVdZMnc?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Railway Sports Promotion Board Wins 6th Senior Women's Hockey Championship - Rediff.com"
+date: 2026-12-14 15:54:57 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeHlPZnQ1a0pyV2xsdTY0ZW44YUU1RWRKZndra1VzRi1GYUFGWWdkQVBmSjR1cXhLeFVDeTdtOFBUbzdlaE5FXzdRQlJaVTBZeDlqMHlxMThReGVRcDlGSUtkaFpYakM2YldMMGFXQ05lYkc4eFZCeEgwU3JlaHhheElfWm55bWctUURldW9UcVhVck5zaWZPbG9TdUNVdU5OZkdCVzNjVm9kQdIBrAFBVV95cUxPTS0wbjFDU194T2xNc3FfeVowSU9rOWhnS3lqWFJmWXF1NzlPeUZHU2VUMmZlTVlEeV9JSzVqY3lfTjE4U3V4aVRpOUhzR2dpQTNjRV9uckFvOWk2eDV1NDFNeDhOR0pYVzdWVWNjMFFfSnNvZlhzMC1Tay1SaFV3RG5nNVpfTGFnZjBkQ3ZUZkVYMlEyLW0xNnpXTm54Y0pDOFVqVFVZSFZKaXZa?oc=5"
+---
+
+Railway Sports Promotion Board Wins 6th Senior Women's Hockey Championship Rediff.com
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeHlPZnQ1a0pyV2xsdTY0ZW44YUU1RWRKZndra1VzRi1GYUFGWWdkQVBmSjR1cXhLeFVDeTdtOFBUbzdlaE5FXzdRQlJaVTBZeDlqMHlxMThReGVRcDlGSUtkaFpYakM2YldMMGFXQ05lYkc4eFZCeEgwU3JlaHhheElfWm55bWctUURldW9UcVhVck5zaWZPbG9TdUNVdU5OZkdCVzNjVm9kQdIBrAFBVV95cUxPTS0wbjFDU194T2xNc3FfeVowSU9rOWhnS3lqWFJmWXF1NzlPeUZHU2VUMmZlTVlEeV9JSzVqY3lfTjE4U3V4aVRpOUhzR2dpQTNjRV9uckFvOWk2eDV1NDFNeDhOR0pYVzdWVWNjMFFfSnNvZlhzMC1Tay1SaFV3RG5nNVpfTGFnZjBkQ3ZUZkVYMlEyLW0xNnpXTm54Y0pDOFVqVFVZSFZKaXZa?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

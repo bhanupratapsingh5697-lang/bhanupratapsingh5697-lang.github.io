@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Mahabir Phogat accuses WFI of 'deliberately torturing' Vinesh, seeks Sports Minister's intervention - The Hans India"
+date: 2026-12-14 17:52:01 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPT25xbnNNVmpMdlMzb2FoZDlTTVFJZlhWckhDWDNGNFQ0NDN6SHF1UXNBeEo1b2JmNXZaTXRQOF9JR2FvSkxtUFo0MGxHQWVEUWJuQmxSdWtueW91ZzIwUVJfMVYtUzNyZV9vRmpRa3I2a1VFLUJOc2JvekFQZnNZU0V1N1Raemh3YXFxU2xJMGp1Ql9XRjRaREVtd2kteWY3M05Nc1R4SDVZNVRqLW5HWjZiTnU2NVRLV2lCRy1ZcHVBSTU3OTY3bExOOFRzQ3RDc3NkTjRn0gHbAUFVX3lxTE40VTJuSk03S1lId05lZVRZRWowcnZlTFVISTJ1XzNic2FLblJwakhBb0xsSmVXRkZvQVJNRFR4RklHZ2l1SEczNzlaeEZ1eHl3bTAyYUEzLVhDTEU2aGE0bFpUdjZ0cEo1bm12M29uX3d0NlhOVVZleHdGRzFBS2twNWYzc0d1WTV5TDlOUFVYNE1jQnpwUGQweVBLaEthNzNsWEJnQTYzcnI1UUZWb01DekhLamtRV2tBNHVRTUJxTF9GaWxsbXJhNkpYbUlwWE9SbGRQWk1tZnQ3bw?oc=5"
+---
+
+Mahabir Phogat accuses WFI of 'deliberately torturing' Vinesh, seeks Sports Minister's intervention The Hans India
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPT25xbnNNVmpMdlMzb2FoZDlTTVFJZlhWckhDWDNGNFQ0NDN6SHF1UXNBeEo1b2JmNXZaTXRQOF9JR2FvSkxtUFo0MGxHQWVEUWJuQmxSdWtueW91ZzIwUVJfMVYtUzNyZV9vRmpRa3I2a1VFLUJOc2JvekFQZnNZU0V1N1Raemh3YXFxU2xJMGp1Ql9XRjRaREVtd2kteWY3M05Nc1R4SDVZNVRqLW5HWjZiTnU2NVRLV2lCRy1ZcHVBSTU3OTY3bExOOFRzQ3RDc3NkTjRn0gHbAUFVX3lxTE40VTJuSk03S1lId05lZVRZRWowcnZlTFVISTJ1XzNic2FLblJwakhBb0xsSmVXRkZvQVJNRFR4RklHZ2l1SEczNzlaeEZ1eHl3bTAyYUEzLVhDTEU2aGE0bFpUdjZ0cEo1bm12M29uX3d0NlhOVVZleHdGRzFBS2twNWYzc0d1WTV5TDlOUFVYNE1jQnpwUGQweVBLaEthNzNsWEJnQTYzcnI1UUZWb01DekhLamtRV2tBNHVRTUJxTF9GaWxsbXJhNkpYbUlwWE9SbGRQWk1tZnQ3bw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
