@@ -1,0 +1,17 @@
+---
+layout: post
+title: "‘No personal remarks’: India’s cricket board warns after Gambhir outburst - Al Jazeera"
+date: 2026-12-14 12:29:40 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc2pKVGNXcFNLcVVTNUF5OWZOQjhqZWVYLXhUNnQtNzBkaTF1aUpINXFTaHJhTUFwZS1NdWdqSVFRUzUzd3g4cTAzZUhYdU1GNE1NdEhqeHdXV2hLYllNZW9yRUgxSEhmLU1LajhPTWo1ZWhZd0xGZlJ3VG1KMnU1SnJRTkxJRUl0bWdIMEx3UWYzTXpiWVhXU0NKSC0zQllNRk1lTTVtZ3BlVGo0VVQwRzR1a9IBuAFBVV95cUxPSzNsa3k5ZHVRZDlNSnNTV0FKbHJiNGRId2JJV3RLZDJyZERFdHdFSVBsQ2Zmc1V5MkFTSHZMc2VSekhZSEQ3c2FrSHR1ZVNzbEE1aWRoODJpYThYN3pzNEp5NjhuaWtsY2pRUERNQXRWb3hYd0Nmc3Z3N25pYUtHQ0wzaHM0QllJVnZCbWkzamNWSlNNZUVRcTRKNkdsU2lxZDZOM2hib1EyM2pUVDZhZ3R6UzktU0U1?oc=5"
+---
+
+‘No personal remarks’: India’s cricket board warns after Gambhir outburst Al Jazeera
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxNc2pKVGNXcFNLcVVTNUF5OWZOQjhqZWVYLXhUNnQtNzBkaTF1aUpINXFTaHJhTUFwZS1NdWdqSVFRUzUzd3g4cTAzZUhYdU1GNE1NdEhqeHdXV2hLYllNZW9yRUgxSEhmLU1LajhPTWo1ZWhZd0xGZlJ3VG1KMnU1SnJRTkxJRUl0bWdIMEx3UWYzTXpiWVhXU0NKSC0zQllNRk1lTTVtZ3BlVGo0VVQwRzR1a9IBuAFBVV95cUxPSzNsa3k5ZHVRZDlNSnNTV0FKbHJiNGRId2JJV3RLZDJyZERFdHdFSVBsQ2Zmc1V5MkFTSHZMc2VSekhZSEQ3c2FrSHR1ZVNzbEE1aWRoODJpYThYN3pzNEp5NjhuaWtsY2pRUERNQXRWb3hYd0Nmc3Z3N25pYUtHQ0wzaHM0QllJVnZCbWkzamNWSlNNZUVRcTRKNkdsU2lxZDZOM2hib1EyM2pUVDZhZ3R6UzktU0U1?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

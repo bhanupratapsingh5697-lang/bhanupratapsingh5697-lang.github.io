@@ -1,0 +1,17 @@
+---
+layout: post
+title: "India-U.S. deal moves forward, but tariffs not set and other terms largely the same as in February - The Hindu"
+date: 2026-12-15 12:52:08 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNSVhib0owVnFHQmYwMHFNRDNibUhkelRUVGlnNnV4ZGxSWVhIcDNEaFlwQTNCUGRPV3FFeGNwekpaYkdZeUd5NE1YQWhYM0tPWjdsYWpfVmh5ejdoV2oyY0kyT0F4c2JFNEdaY0pZcXNlcHVOSFdBbEREdFZ2MzRhc1QzSklpajVNRVRONlphVXdUaTA5aFRRWHFzY2RKeTR5c0s3U0hlQ3NDb3UwN1JLVE5pa2dhVVd1M05ZSldGcHlucjhxSmRFMFVOaG5Lbjh1cE1JVGtNRGR3NHpiT2ZkbzJ5SkZzcE1DMEVPT1VR0gH0AUFVX3lxTE9JdVptWFZLMTRsQkxDWndtdUtTczdZXzZDclYtMTl2VlpLLW5wV1BROVBrUVp6QUlLeVgxRFJrQmc1TW9OXzJpY3hfeGxWdlpVNEJLMXJnZWN2NEE3aHRnNmNXVktBbi1jOTNyRDJuRDRPN0ljdFRHLXZjWDZwTWZXUmlLc1ctRkNjQm5iUElrcS1tQzAtRXRoSjVyVkVOYWRqLXJQVWFmX2RnaXVvcklHcDU3VU1KeGxYMU1lUUE2REtSaFB2OEFNSWFacWVfSkdzUkg0NlVzcWItUUxWWXJFUkhJVTNpQVQ3UVRtNG9ORzNDQlI?oc=5"
+---
+
+India-U.S. deal moves forward, but tariffs not set and other terms largely the same as in February The Hindu Dairy, cereals and sugar off the table: Understanding India's red lines in US trade deal The Times of India Rush Hour: Opposition says US trade deal ‘opaque’, Air India crash report in sealed cover and more Scroll.in
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi7gFBVV95cUxNSVhib0owVnFHQmYwMHFNRDNibUhkelRUVGlnNnV4ZGxSWVhIcDNEaFlwQTNCUGRPV3FFeGNwekpaYkdZeUd5NE1YQWhYM0tPWjdsYWpfVmh5ejdoV2oyY0kyT0F4c2JFNEdaY0pZcXNlcHVOSFdBbEREdFZ2MzRhc1QzSklpajVNRVRONlphVXdUaTA5aFRRWHFzY2RKeTR5c0s3U0hlQ3NDb3UwN1JLVE5pa2dhVVd1M05ZSldGcHlucjhxSmRFMFVOaG5Lbjh1cE1JVGtNRGR3NHpiT2ZkbzJ5SkZzcE1DMEVPT1VR0gH0AUFVX3lxTE9JdVptWFZLMTRsQkxDWndtdUtTczdZXzZDclYtMTl2VlpLLW5wV1BROVBrUVp6QUlLeVgxRFJrQmc1TW9OXzJpY3hfeGxWdlpVNEJLMXJnZWN2NEE3aHRnNmNXVktBbi1jOTNyRDJuRDRPN0ljdFRHLXZjWDZwTWZXUmlLc1ctRkNjQm5iUElrcS1tQzAtRXRoSjVyVkVOYWRqLXJQVWFmX2RnaXVvcklHcDU3VU1KeGxYMU1lUUE2REtSaFB2OEFNSWFacWVfSkdzUkg0NlVzcWItUUxWWXJFUkhJVTNpQVQ3UVRtNG9ORzNDQlI?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

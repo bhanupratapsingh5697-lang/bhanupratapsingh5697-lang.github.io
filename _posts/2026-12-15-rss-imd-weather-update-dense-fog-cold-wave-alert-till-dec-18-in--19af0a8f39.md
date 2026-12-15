@@ -1,0 +1,17 @@
+---
+layout: post
+title: "IMD weather update: Dense fog, cold-wave alert till Dec 18 in Delhi, Rajasthan; travel advisories issued - The Week"
+date: 2026-12-15 10:56:45 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNV0NhOHRjaHdLcGNSTmxGV0owZ0NMRm1jVWJVOTl6Ty16MDVhRWRqdHp1Rm5HVlMxN1lSM1FYTVZXaDVUWjItaVhTTzVNOXZQQ3BZQUZZeEVWZnA4YUU4b2FCMXlULWJzdGMtSXBLczE1UEwtVzY3UFNvcU9FYWNFNU1EUGFmVDItNk5GUWwwaFdiWEZ4WDNfVnBkaDdqemE4Vm5KX2g0cnNBNnRqZ25qU3JyTEVDcG5wdmFtdkdMbGNfQ0pubUlnTXhTTU82RHdQMG9IZEZXUmNoWmwzaVE0NkZXTEPSAeoBQVVfeXFMTUhlNjVZMVg4SEdQYjhZSW1XbDBiTTdTVmxZenVaRmRaVFBHYm5JeTdBdkwweWhZd0hZb2s1b3U2T1RLUFIyTThKdDdxc21JZ05jLXRCSzg3U002cVJFZDVpNjhVM3pfUk9wOTdxclphUlEwRnNJdXducHMwZndiaWpyX3Rwb3JKR0FjNWE4MVdhbnZmYzRJNHRuZ1I2ZUItTDVodTlkcVNLNHlpUWdQcEVwSDFPV2pZc2pkOGQ2anRLRkI1cHpYcnc1TnY1UG8zMGd4VVNpVnFYOElKdHpvcTBLWmJlZFVQeThB?oc=5"
+---
+
+IMD weather update: Dense fog, cold-wave alert till Dec 18 in Delhi, Rajasthan; travel advisories issued The Week
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi5AFBVV95cUxNV0NhOHRjaHdLcGNSTmxGV0owZ0NMRm1jVWJVOTl6Ty16MDVhRWRqdHp1Rm5HVlMxN1lSM1FYTVZXaDVUWjItaVhTTzVNOXZQQ3BZQUZZeEVWZnA4YUU4b2FCMXlULWJzdGMtSXBLczE1UEwtVzY3UFNvcU9FYWNFNU1EUGFmVDItNk5GUWwwaFdiWEZ4WDNfVnBkaDdqemE4Vm5KX2g0cnNBNnRqZ25qU3JyTEVDcG5wdmFtdkdMbGNfQ0pubUlnTXhTTU82RHdQMG9IZEZXUmNoWmwzaVE0NkZXTEPSAeoBQVVfeXFMTUhlNjVZMVg4SEdQYjhZSW1XbDBiTTdTVmxZenVaRmRaVFBHYm5JeTdBdkwweWhZd0hZb2s1b3U2T1RLUFIyTThKdDdxc21JZ05jLXRCSzg3U002cVJFZDVpNjhVM3pfUk9wOTdxclphUlEwRnNJdXducHMwZndiaWpyX3Rwb3JKR0FjNWE4MVdhbnZmYzRJNHRuZ1I2ZUItTDVodTlkcVNLNHlpUWdQcEVwSDFPV2pZc2pkOGQ2anRLRkI1cHpYcnc1TnY1UG8zMGd4VVNpVnFYOElKdHpvcTBLWmJlZFVQeThB?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

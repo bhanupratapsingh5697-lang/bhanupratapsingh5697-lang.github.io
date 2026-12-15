@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Delhi High Court Directs Union Government To Constitute National Sports Tribunal Within Four Weeks - Verdictum"
+date: 2026-12-15 11:08:59 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPS3BRdU9hMGcyT3p0cHFUUUNvZ1FEbjJpSVJpLXVnT280LVlEeHR2T3QxYVFQeDE3YkpHUXdLODZjbF9wYlJROGYxXzNkVk5WcnZEU1diTFpaeUh2X0hwckZrVG9TdjBNTkpuOVVGb3liNS1PX2QwQm9vLUFxczRvdkx2QlF3Wnl4SmJwSndXU2pEcFZVVEZGb2R0OUNRemt5cEJDcmF5dnpiRjlvbkE5WTJ6bjNtS29DaFpNOFh3UWxWd9IBxwFBVV95cUxPRW5zNlNETlJVUW5MX2R5VzhQNHd2aWFPV056eUllaUZZa2JhU0xMU0Q3bXZ2aHpERFJQWWo2TjViRGJHMnFLUFJORE00MXNZd2g0Yk8zRTJudU91QW1KR2NxSXpHRlEyVVFOclh0NzlhSi1CZm5NZUtUQ1JtcDRRNG9Oa1hFQnc4MmJtQ0tQUzRoeHl1aWdNclZKV0hFc1J4ZHV3YXQ1ZFJNTHFXX09BT3kzZ2Q5UEYxNk5Uck94YW94R2todC1J?oc=5"
+---
+
+Delhi High Court Directs Union Government To Constitute National Sports Tribunal Within Four Weeks Verdictum
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPS3BRdU9hMGcyT3p0cHFUUUNvZ1FEbjJpSVJpLXVnT280LVlEeHR2T3QxYVFQeDE3YkpHUXdLODZjbF9wYlJROGYxXzNkVk5WcnZEU1diTFpaeUh2X0hwckZrVG9TdjBNTkpuOVVGb3liNS1PX2QwQm9vLUFxczRvdkx2QlF3Wnl4SmJwSndXU2pEcFZVVEZGb2R0OUNRemt5cEJDcmF5dnpiRjlvbkE5WTJ6bjNtS29DaFpNOFh3UWxWd9IBxwFBVV95cUxPRW5zNlNETlJVUW5MX2R5VzhQNHd2aWFPV056eUllaUZZa2JhU0xMU0Q3bXZ2aHpERFJQWWo2TjViRGJHMnFLUFJORE00MXNZd2g0Yk8zRTJudU91QW1KR2NxSXpHRlEyVVFOclh0NzlhSi1CZm5NZUtUQ1JtcDRRNG9Oa1hFQnc4MmJtQ0tQUzRoeHl1aWdNclZKV0hFc1J4ZHV3YXQ1ZFJNTHFXX09BT3kzZ2Q5UEYxNk5Uck94YW94R2todC1J?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

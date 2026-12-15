@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Mizoram's EMS Initiative Nurtures Olympic Talent - Rediff.com"
+date: 2026-12-15 16:42:02 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWVRVaFJkSXhvZHdROUZma2xhVmpLLUQxUjd4MVIydEdoTmtCOGVDRDB1dWxTaHI3RTh6ZEtuVG5KNzhvamF0TTZ2dnpiSU1xM084OEY4MEI3WlJwbm8zMzU5dnY4U3ZMY2lWS3haVDJ3YlpqYk5JcFFIWldHYVNUczhpc2c0UnI3dkU4Y25QVTN6NmRPVE5ucW1OeUNETHo1SWM5ZtIBpwFBVV95cUxQX25KX3UtbUlvQlRoZVJCRkQxblk1cWJ4NFFFYXdTYlFlY19BWFlLX09xamtyXzBlUXFEaFFZT1k0OUdpMU01eFdKTE1rMWlYb1dLZnBWUGxnWHo0bDByd1NlNFczSTRPR1oxT3pXUkdlM1hlN1NTQVBYM1RPT3RQdGhQTy0yX2o0aVVoRHQ5VTlPM0F5cEp0TXU3N2pCdGwwQjJsbFRyTQ?oc=5"
+---
+
+Mizoram's EMS Initiative Nurtures Olympic Talent Rediff.com
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMipAFBVV95cUxNWVRVaFJkSXhvZHdROUZma2xhVmpLLUQxUjd4MVIydEdoTmtCOGVDRDB1dWxTaHI3RTh6ZEtuVG5KNzhvamF0TTZ2dnpiSU1xM084OEY4MEI3WlJwbm8zMzU5dnY4U3ZMY2lWS3haVDJ3YlpqYk5JcFFIWldHYVNUczhpc2c0UnI3dkU4Y25QVTN6NmRPVE5ucW1OeUNETHo1SWM5ZtIBpwFBVV95cUxQX25KX3UtbUlvQlRoZVJCRkQxblk1cWJ4NFFFYXdTYlFlY19BWFlLX09xamtyXzBlUXFEaFFZT1k0OUdpMU01eFdKTE1rMWlYb1dLZnBWUGxnWHo0bDByd1NlNFczSTRPR1oxT3pXUkdlM1hlN1NTQVBYM1RPT3RQdGhQTy0yX2o0aVVoRHQ5VTlPM0F5cEp0TXU3N2pCdGwwQjJsbFRyTQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
