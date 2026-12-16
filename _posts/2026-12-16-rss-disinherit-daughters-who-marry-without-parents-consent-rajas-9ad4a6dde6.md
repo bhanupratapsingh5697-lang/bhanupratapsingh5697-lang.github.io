@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Disinherit Daughters Who Marry Without Parents' Consent: Rajasthan MLA - NDTV"
+date: 2026-12-16 10:39:52 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRUJ3eGdaUGxoSC1ZWmVfd3NsV0ZieWhHVnpIR2xMM2VqMVpTakN4OENkbGd2aHdfTzltSFJIQ3BBVjlfbXNBcG5LaDJ2T2k5eE11VFRMb1FMalo5cnhqVGlVSm1VMmJoamZ3UWxZM3BlUWRSWVBqRVJ0UDlpb2lsTXhkZTNkby1BZWt1TnZpZUNHdFpLUkVoMXVzMjZsTjBHTXRqd3dvcktLcFg0bWxPZTNmNlhuOUpZWEtxeHFOZDQxSzZqTVhoWUxn0gHSAUFVX3lxTFBMTTJjUFJYM3RjUHpvUDZjX2VncG1kTWRwMHlyT3F5dFVUa0dEdnR2OW5HVkc1MUFxcDVINmkzNUZtcm4wMlFOXzM2bUxIWmxyamZuQ2xzOXdCR3dtYjRKLWQ1Wnp6SjZmQy1uZ1hWbHFrRW1mNjhFU2lkQWttc0lRakVrY3hLdTJoTHBmVEhxakNIWFhGR3QzQ0ZkcmFSa3ZTTUVnMzVITjk0WUJsTkZ3aGNZeURrT3ZrZHM2eW9RMnY2ak1uWGx6Sk13cnZkQ0pxZw?oc=5"
+---
+
+Disinherit Daughters Who Marry Without Parents' Consent: Rajasthan MLA NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiygFBVV95cUxQRUJ3eGdaUGxoSC1ZWmVfd3NsV0ZieWhHVnpIR2xMM2VqMVpTakN4OENkbGd2aHdfTzltSFJIQ3BBVjlfbXNBcG5LaDJ2T2k5eE11VFRMb1FMalo5cnhqVGlVSm1VMmJoamZ3UWxZM3BlUWRSWVBqRVJ0UDlpb2lsTXhkZTNkby1BZWt1TnZpZUNHdFpLUkVoMXVzMjZsTjBHTXRqd3dvcktLcFg0bWxPZTNmNlhuOUpZWEtxeHFOZDQxSzZqTVhoWUxn0gHSAUFVX3lxTFBMTTJjUFJYM3RjUHpvUDZjX2VncG1kTWRwMHlyT3F5dFVUa0dEdnR2OW5HVkc1MUFxcDVINmkzNUZtcm4wMlFOXzM2bUxIWmxyamZuQ2xzOXdCR3dtYjRKLWQ1Wnp6SjZmQy1uZ1hWbHFrRW1mNjhFU2lkQWttc0lRakVrY3hLdTJoTHBmVEhxakNIWFhGR3QzQ0ZkcmFSa3ZTTUVnMzVITjk0WUJsTkZ3aGNZeURrT3ZrZHM2eW9RMnY2ak1uWGx6Sk13cnZkQ0pxZw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

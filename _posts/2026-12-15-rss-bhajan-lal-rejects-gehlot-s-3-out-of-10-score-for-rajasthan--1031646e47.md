@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Bhajan Lal rejects Gehlot’s ‘3 out of 10’ score for Rajasthan BJP Govt - The New Indian Express"
+date: 2026-12-15 21:56:48 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRVNSZk5XNEhKMUNuYTlHYXNUQnNlYlVHUVJPNkJJbkpEZHhfak83akhHS3hZRHlYeDZMOE15RFMyNlJKTzFMY2Fwa2w3WEdLaEZYbEs4dlJLVnRsajJNY2RiUEZ1bXJDeDd0X1hYemc3YmhzLVRGVHdQd2l5cERxUWxLaDkxSjVDcDJXMFl4bmhwWXV1enc0T1VNS2FlWjdvZ3gzcGZ3Z09yTlFVdEkwck5oX2E4QndRX3BsRVhiZzJ4UE5DYWhEStIB1gFBVV95cUxQV2RTazc3LWlKV1BJNEtjNlpDRi1uUDlydzhhWk5tQjlnTVlyMkZBVnNJZ0NRcUpBR3h2OWRHZjRXQkZwZkVDakQ0RExzQWd1UEdRcVViMXJoRzBhcS1Ea3QxQ1VQVGFORXZqNUhFdzVIbDA0ai1wNWg2REMybGFmYS1TT0ptQmZSbnlhQ2d5c1libWV6bXBlbnFRajE3ZFByTGF3V0dMS2hLbV9PTy1NbVlYZGlUamRSV0hwa3JobFVCR1pPdjUwUlJjYmZnNGFCbWxmZE13?oc=5"
+---
+
+Bhajan Lal rejects Gehlot’s ‘3 out of 10’ score for Rajasthan BJP Govt The New Indian Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRVNSZk5XNEhKMUNuYTlHYXNUQnNlYlVHUVJPNkJJbkpEZHhfak83akhHS3hZRHlYeDZMOE15RFMyNlJKTzFMY2Fwa2w3WEdLaEZYbEs4dlJLVnRsajJNY2RiUEZ1bXJDeDd0X1hYemc3YmhzLVRGVHdQd2l5cERxUWxLaDkxSjVDcDJXMFl4bmhwWXV1enc0T1VNS2FlWjdvZ3gzcGZ3Z09yTlFVdEkwck5oX2E4QndRX3BsRVhiZzJ4UE5DYWhEStIB1gFBVV95cUxQV2RTazc3LWlKV1BJNEtjNlpDRi1uUDlydzhhWk5tQjlnTVlyMkZBVnNJZ0NRcUpBR3h2OWRHZjRXQkZwZkVDakQ0RExzQWd1UEdRcVViMXJoRzBhcS1Ea3QxQ1VQVGFORXZqNUhFdzVIbDA0ai1wNWg2REMybGFmYS1TT0ptQmZSbnlhQ2d5c1libWV6bXBlbnFRajE3ZFByTGF3V0dMS2hLbV9PTy1NbVlYZGlUamRSV0hwa3JobFVCR1pPdjUwUlJjYmZnNGFCbWxmZE13?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

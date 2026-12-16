@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rajasthan Board Timetable 2027 LIVE: Class 10, 12 Date Sheet PDF Download Link, Exam Day Rules - NDTV"
+date: 2026-12-16 13:53:33 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMiywFBVV95cUxORVhPbVVsQXozdzRjd1BpQVoyUGx1SVdyTTZqTU81SkpWZGMtZjlENllxZk1LWGQ3RER6UTQzZmxSMnFTazNRMUEzRkJ6Ni01MnFMRUk3Nk84dG15dUkxX1pmUWMwbG5qQWtpeFgwSUZ0REQyMjM4T2g5NmFkMExfak1UUmJHWWM5czl1Vl9VTG5xTzNiSnNabWcyeGxtTkQxSFY4aHRscktsT2k2cXBheFRGdjQxVTJlWXdlYmQ2UDI2MldPb2dPTElkc9IB0wFBVV95cUxQU1dyRW81dTF5aVBESmlodlVSR083N19uQUJISGgtNmVMUzVwekFyRmFkeUVBTWdtSG9ubHVsT3pSNC1IRE1TMjgxMDRQbkt5ZHkwLXFjbEpTREJYS0dnVE53QXVCX3BiT1FkZFgyZHZPQ0NobkVyTDRVVmphUEJSR0F2NzU4ZlliM2VKN1VNQ0p0UzNKQU5zTlpiSEt4ZElVbTRqNkp6TDBXRVNLUHh6RHg0LTU3cFdqa2RqZmx3dkZ6NC1jVkpUTEFpRDBlOUx4M2ZN?oc=5"
+---
+
+Rajasthan Board Timetable 2027 LIVE: Class 10, 12 Date Sheet PDF Download Link, Exam Day Rules NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiywFBVV95cUxORVhPbVVsQXozdzRjd1BpQVoyUGx1SVdyTTZqTU81SkpWZGMtZjlENllxZk1LWGQ3RER6UTQzZmxSMnFTazNRMUEzRkJ6Ni01MnFMRUk3Nk84dG15dUkxX1pmUWMwbG5qQWtpeFgwSUZ0REQyMjM4T2g5NmFkMExfak1UUmJHWWM5czl1Vl9VTG5xTzNiSnNabWcyeGxtTkQxSFY4aHRscktsT2k2cXBheFRGdjQxVTJlWXdlYmQ2UDI2MldPb2dPTElkc9IB0wFBVV95cUxQU1dyRW81dTF5aVBESmlodlVSR083N19uQUJISGgtNmVMUzVwekFyRmFkeUVBTWdtSG9ubHVsT3pSNC1IRE1TMjgxMDRQbkt5ZHkwLXFjbEpTREJYS0dnVE53QXVCX3BiT1FkZFgyZHZPQ0NobkVyTDRVVmphUEJSR0F2NzU4ZlliM2VKN1VNQ0p0UzNKQU5zTlpiSEt4ZElVbTRqNkp6TDBXRVNLUHh6RHg0LTU3cFdqa2RqZmx3dkZ6NC1jVkpUTEFpRDBlOUx4M2ZN?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

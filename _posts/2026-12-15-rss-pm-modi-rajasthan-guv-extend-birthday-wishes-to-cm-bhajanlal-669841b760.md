@@ -1,0 +1,17 @@
+---
+layout: post
+title: "PM Modi Rajasthan Guv extend birthday wishes to CM Bhajanlal Sharma - The Week"
+date: 2026-12-15 14:30:13 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQzE3T09wZWF4M0VkLUNYeGNnblhkaTl0Z1ZySzBQTFRpdWJ6SnVYRDNhMmo4Z1J2Yi1uVWlqVmRYNVFjY1pieG5nbXhhMDc2VWdrR2JfdTF2UFFEZTlpcHBTbjl0OG1IOXdJWm9xcUY0WHRIdTBEU1AwZVZBdEdUT0xIMzVmQ190emtpdkJoU3hlMkFObHUtXzA0Q3l0Umdsd3RCSFQ1QnBBc3FaSC1nSGNOOGkzS1dXMHpXS3daTkFCRDdOM3dV0gHMAUFVX3lxTE0yRDhwNGxLbDRacWg4YlJqMF9KVzVGcEVHeFFGczZDeE5MNmxNNWM3REVtamZ4WGpYOE1sS0U4LVZERTJteTl3OHJOYm41Zno3MC1LZHhZX2xtT0NLQlJyRW1MMm5OaVUwcXZ5Zjliamt2RUJKMVdNU203bFBpOEdVdXk0eDdEMDJadVdKdDB4LVpCV1F5ZFRWUDRrNkFoVEdVdklMcFNwbWVSbnk1ZnZxV1BQQTJ5RWNPS1lhdlEyaW1KeEROd09MR2JXcw?oc=5"
+---
+
+PM Modi Rajasthan Guv extend birthday wishes to CM Bhajanlal Sharma The Week
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMixwFBVV95cUxOQzE3T09wZWF4M0VkLUNYeGNnblhkaTl0Z1ZySzBQTFRpdWJ6SnVYRDNhMmo4Z1J2Yi1uVWlqVmRYNVFjY1pieG5nbXhhMDc2VWdrR2JfdTF2UFFEZTlpcHBTbjl0OG1IOXdJWm9xcUY0WHRIdTBEU1AwZVZBdEdUT0xIMzVmQ190emtpdkJoU3hlMkFObHUtXzA0Q3l0Umdsd3RCSFQ1QnBBc3FaSC1nSGNOOGkzS1dXMHpXS3daTkFCRDdOM3dV0gHMAUFVX3lxTE0yRDhwNGxLbDRacWg4YlJqMF9KVzVGcEVHeFFGczZDeE5MNmxNNWM3REVtamZ4WGpYOE1sS0U4LVZERTJteTl3OHJOYm41Zno3MC1LZHhZX2xtT0NLQlJyRW1MMm5OaVUwcXZ5Zjliamt2RUJKMVdNU203bFBpOEdVdXk0eDdEMDJadVdKdDB4LVpCV1F5ZFRWUDRrNkFoVEdVdklMcFNwbWVSbnk1ZnZxV1BQQTJ5RWNPS1lhdlEyaW1KeEROd09MR2JXcw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

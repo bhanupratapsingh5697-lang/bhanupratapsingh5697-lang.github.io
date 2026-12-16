@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Kalshi asks Supreme Court to send rulings on sports contracts back to appeals courts - CNBC"
+date: 2026-12-16 03:45:51 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMivgFBVV95cUxNcTFkQm9SbTJvb0NrOGp5UnhvMVc2RUFrV210VjYzU25PUExqZVdOa28xaTY1TkVScnNLZDc1TlU0anQxdkM4bmtBbjlSODFXRHI5NjRzNDA1ODdtX3MydTVCdERQOFU1RkRNX2tjWW1FUE0zMWExdFJvdnJLMEg3N2hCWHg2M3lzZWtDbWlmMUNuMmdRS0pNRjJabHprNWV0alNMcE1oY090MkE1dGhXZms3UnZGWFBIY0F6SmtR0gHDAUFVX3lxTE5lSDJpQnZheGV0TV9mSVpOYlNmcXJtNHpoeTU0NzJVejRNakdfWEE2Wk9yYVJBakhDVDRSUDdUY1hZaDlzTGtOakJoMkZ4X1RjRDA3WXVqRHNsUkFqWVdpRWZ0ZUFjT1FMZ19iaWs2bGZqZ0JBMUZGSTBpWG1xeHdaNUJ0MThwZWxHcXphN0R2YkNUMkVqbmw2cUpkYURKVlozdmJzSXNkbHFzOGFMRWx5ZXhubm9vRTU3M3FIcUlVSEs0UQ?oc=5"
+---
+
+Kalshi asks Supreme Court to send rulings on sports contracts back to appeals courts CNBC
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxNcTFkQm9SbTJvb0NrOGp5UnhvMVc2RUFrV210VjYzU25PUExqZVdOa28xaTY1TkVScnNLZDc1TlU0anQxdkM4bmtBbjlSODFXRHI5NjRzNDA1ODdtX3MydTVCdERQOFU1RkRNX2tjWW1FUE0zMWExdFJvdnJLMEg3N2hCWHg2M3lzZWtDbWlmMUNuMmdRS0pNRjJabHprNWV0alNMcE1oY090MkE1dGhXZms3UnZGWFBIY0F6SmtR0gHDAUFVX3lxTE5lSDJpQnZheGV0TV9mSVpOYlNmcXJtNHpoeTU0NzJVejRNakdfWEE2Wk9yYVJBakhDVDRSUDdUY1hZaDlzTGtOakJoMkZ4X1RjRDA3WXVqRHNsUkFqWVdpRWZ0ZUFjT1FMZ19iaWs2bGZqZ0JBMUZGSTBpWG1xeHdaNUJ0MThwZWxHcXphN0R2YkNUMkVqbmw2cUpkYURKVlozdmJzSXNkbHFzOGFMRWx5ZXhubm9vRTU3M3FIcUlVSEs0UQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
