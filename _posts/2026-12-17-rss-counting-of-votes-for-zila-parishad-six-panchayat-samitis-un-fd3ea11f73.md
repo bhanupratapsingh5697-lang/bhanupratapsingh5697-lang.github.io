@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Counting of votes for Zila Parishad, six Panchayat Samitis underway in Rajasthan’s Kota - ThePrint"
+date: 2026-12-17 11:18:44 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMivAFBVV95cUxOM0lFai1HZTZXT3YwV3JGbWxMMmh5ZVlwNW5lMzhwdHpnRUFCRklzQnNNX1p0Z25BQll3di1vZlBYS2xhY3E4RVNvWGRjaVNIMGR6d3NkV0stMVgxUWVCWDFnWU9kS3hZck5UdzQ1ZmNsamgyaHRGdDNKNTVRS1pUVVZvcllPMWpkZGIxLXlpSHpQZHVyOFRpeE90eVpzdFB2ZG8wRXBpVnlCVmRPMDA5LUFnbGNpSFA4dFA1VdIBwgFBVV95cUxNWnhUOXI5VGs2d0ExcEpnU05lR0dDTjl2dE1fZjF5MGpxTE01RURVakx0LVpYdXkxVjFadm1KbUo0UW51LU5KX09DWTh5NDJ0SWN5NE1vNXNFYTd6d0s3VHZzbGFSSXFPanBhQW9Zdm16eXBrQXRCTlpiY0FGbG9Ub09oOFBvUTFfYWE3cHpfVnFsNTNtZGtza19SQ1MzSTVYMV9fdjBiME94enhQQ1FzMFRVRG8xS2E5U01VMzlSOEdDZw?oc=5"
+---
+
+Counting of votes for Zila Parishad, six Panchayat Samitis underway in Rajasthan’s Kota ThePrint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxOM0lFai1HZTZXT3YwV3JGbWxMMmh5ZVlwNW5lMzhwdHpnRUFCRklzQnNNX1p0Z25BQll3di1vZlBYS2xhY3E4RVNvWGRjaVNIMGR6d3NkV0stMVgxUWVCWDFnWU9kS3hZck5UdzQ1ZmNsamgyaHRGdDNKNTVRS1pUVVZvcllPMWpkZGIxLXlpSHpQZHVyOFRpeE90eVpzdFB2ZG8wRXBpVnlCVmRPMDA5LUFnbGNpSFA4dFA1VdIBwgFBVV95cUxNWnhUOXI5VGs2d0ExcEpnU05lR0dDTjl2dE1fZjF5MGpxTE01RURVakx0LVpYdXkxVjFadm1KbUo0UW51LU5KX09DWTh5NDJ0SWN5NE1vNXNFYTd6d0s3VHZzbGFSSXFPanBhQW9Zdm16eXBrQXRCTlpiY0FGbG9Ub09oOFBvUTFfYWE3cHpfVnFsNTNtZGtza19SQ1MzSTVYMV9fdjBiME94enhQQ1FzMFRVRG8xS2E5U01VMzlSOEdDZw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

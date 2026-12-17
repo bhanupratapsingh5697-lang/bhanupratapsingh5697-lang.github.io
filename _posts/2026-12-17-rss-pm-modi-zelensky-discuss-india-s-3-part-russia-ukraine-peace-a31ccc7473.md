@@ -1,0 +1,17 @@
+---
+layout: post
+title: "PM Modi, Zelensky Discuss India's 3-Part Russia-Ukraine Peace Proposal: Sources - NDTV"
+date: 2026-12-17 16:16:51 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUTZtZnowaE9NTE52c2ZTTWFHSnhKdUJEWlJ4YXJZODJMcDJQZFl3SHdSYVZXQ21LX0h2eXFDZnNVQ1FCb0VSTnZNRkNFNU5FeVR0dklzWXdEWFlWOWI0Y1QwLUQxT1pUZDY2azVBRVVCd3FmeFV2ZEhhazY0SE1zZWl5RHZha2ZGWXRJWm85WUZ0OGFJNGRsQjhoQVE3dHNSZU9yTVA5X2djR3JlM0ZObHM1TnrSAbwBQVVfeXFMTmh0aFZFN01rMUE2TG13OFF3T240Ui10anh4ZzVzVTBkd0w1dm5XTVlCMVFVMDdRS2J6S2JOYVJqM1ZrUTBYYWIzdllFNk0xdlVDS1JCb3B3eXBrVndnSE9UT3lBemtZR1BOSFN0QmhlYzQ4dWpjZUZ6TGN5Q2NnaVRTZVU3dXVRY0hvYkpXcVgtbVNGNVdIZXFFREIxbnhBYjJGT0ZvOWI2MUVKRFhnLUdOMnJtWmZrYkhJNDE?oc=5"
+---
+
+PM Modi, Zelensky Discuss India's 3-Part Russia-Ukraine Peace Proposal: Sources NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMitAFBVV95cUxOUTZtZnowaE9NTE52c2ZTTWFHSnhKdUJEWlJ4YXJZODJMcDJQZFl3SHdSYVZXQ21LX0h2eXFDZnNVQ1FCb0VSTnZNRkNFNU5FeVR0dklzWXdEWFlWOWI0Y1QwLUQxT1pUZDY2azVBRVVCd3FmeFV2ZEhhazY0SE1zZWl5RHZha2ZGWXRJWm85WUZ0OGFJNGRsQjhoQVE3dHNSZU9yTVA5X2djR3JlM0ZObHM1TnrSAbwBQVVfeXFMTmh0aFZFN01rMUE2TG13OFF3T240Ui10anh4ZzVzVTBkd0w1dm5XTVlCMVFVMDdRS2J6S2JOYVJqM1ZrUTBYYWIzdllFNk0xdlVDS1JCb3B3eXBrVndnSE9UT3lBemtZR1BOSFN0QmhlYzQ4dWpjZUZ6TGN5Q2NnaVRTZVU3dXVRY0hvYkpXcVgtbVNGNVdIZXFFREIxbnhBYjJGT0ZvOWI2MUVKRFhnLUdOMnJtWmZrYkhJNDE?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

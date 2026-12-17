@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rajasthan Panchayat Polls: Congress sweeps 3 districts as BJP suffers rural rout - India Today"
+date: 2026-12-17 16:13:59 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdTMyRElMbklFU1labExHRGo3dUNwdEpPOHFUQXZoNTlnMjA4Y2JTYkNNcmtZWG1xQXNHUGZpeGJlSURHX3Y1UDJ3QnctMmpjOEpjejJZVkdSOTQxWnhXWFhOazUwTmxFbHZKaVVLaUd4TWtLTGhOMTFqYmpNTFRHR245RExDamxjaE95alNURkZ2dWl3VGpjRENOMmg4N25iMEQtOGNXeXd6REw3S3ZxVl9MSXdGTURjbDVzVHRaUFdMM3hJWjh3N2hraHJRd9IB0wFBVV95cUxNSTBsNzZxTW1hSldmMFRTMmRsWGdTOV94TUFkSExrRnd5b3RwLTk1T3NPblVLYWNHWF9YWV84VUhfaldOOVlDNWJ3LVZzNzlYa0JyRVJuQ05ncUdXSWctS3ZwWHlpQUNnNG13bE43a2hEeFlmOFhna0s4WVZ0NS1fUDRXVUVmWTJaRllneDFNbmlEbWR6WEE4dUh3S0ZIZHJDc2FfMVhsbnAzWTlKMExxTXlBalZqcmZ1OW01LW9vTVZRenRHeEZaT2JpdU5NOG8yc1hF?oc=5"
+---
+
+Rajasthan Panchayat Polls: Congress sweeps 3 districts as BJP suffers rural rout India Today
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxQdTMyRElMbklFU1labExHRGo3dUNwdEpPOHFUQXZoNTlnMjA4Y2JTYkNNcmtZWG1xQXNHUGZpeGJlSURHX3Y1UDJ3QnctMmpjOEpjejJZVkdSOTQxWnhXWFhOazUwTmxFbHZKaVVLaUd4TWtLTGhOMTFqYmpNTFRHR245RExDamxjaE95alNURkZ2dWl3VGpjRENOMmg4N25iMEQtOGNXeXd6REw3S3ZxVl9MSXdGTURjbDVzVHRaUFdMM3hJWjh3N2hraHJRd9IB0wFBVV95cUxNSTBsNzZxTW1hSldmMFRTMmRsWGdTOV94TUFkSExrRnd5b3RwLTk1T3NPblVLYWNHWF9YWV84VUhfaldOOVlDNWJ3LVZzNzlYa0JyRVJuQ05ncUdXSWctS3ZwWHlpQUNnNG13bE43a2hEeFlmOFhna0s4WVZ0NS1fUDRXVUVmWTJaRllneDFNbmlEbWR6WEE4dUh3S0ZIZHJDc2FfMVhsbnAzWTlKMExxTXlBalZqcmZ1OW01LW9vTVZRenRHeEZaT2JpdU5NOG8yc1hF?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Anger in Kashmir as India appoints 5 unelected members to regional assembly - Al Jazeera"
+date: 2026-12-17 16:16:03 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeDM2U1RjVWlMRXV6bFZiZ3BfVkhaQVl6T3lrMDVOZHVoT3IzWTRIc3dtbHptd1lnc1NRLXZFelkxNHJTM1Y1UlB0blBBR2Q2TGhKM1dMd0tGQTJYa2lhMjNmNHFoNmZpMEp6R1hqeG80bnljVHBhTWVOSjZGTHZGWkRUT0MyOHI3YU9WaDJ5ak42LVpnQnFMTzNvaVZOUHNrTVpDU0VseVc2aFBnNXBiWVlNWkNNZUVt0gG-AUFVX3lxTE9FSzdkejh0Qld5bTI2cy1HNm1GdmlpLXpINUZaNHFsTFloSVpJdnJRYm1Cbm1Ka1hYNFlJejBtalhfZDVDYjA1UDdMSklTWlkyNldOMVRKMGNFTU1WNkhHZWFfc192bFhUd2hTcW96NGFfOWRYa3RIeUVkLXBjV215UzAzVWR3R0RPMmIyaGdvdUVIdEJ5dEowX28tOWt4MllzRUV1SjF0UlduaVZZTHZwXzJGMWxFSW9jcEFJR1E?oc=5"
+---
+
+Anger in Kashmir as India appoints 5 unelected members to regional assembly Al Jazeera
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeDM2U1RjVWlMRXV6bFZiZ3BfVkhaQVl6T3lrMDVOZHVoT3IzWTRIc3dtbHptd1lnc1NRLXZFelkxNHJTM1Y1UlB0blBBR2Q2TGhKM1dMd0tGQTJYa2lhMjNmNHFoNmZpMEp6R1hqeG80bnljVHBhTWVOSjZGTHZGWkRUT0MyOHI3YU9WaDJ5ak42LVpnQnFMTzNvaVZOUHNrTVpDU0VseVc2aFBnNXBiWVlNWkNNZUVt0gG-AUFVX3lxTE9FSzdkejh0Qld5bTI2cy1HNm1GdmlpLXpINUZaNHFsTFloSVpJdnJRYm1Cbm1Ka1hYNFlJejBtalhfZDVDYjA1UDdMSklTWlkyNldOMVRKMGNFTU1WNkhHZWFfc192bFhUd2hTcW96NGFfOWRYa3RIeUVkLXBjV215UzAzVWR3R0RPMmIyaGdvdUVIdEJ5dEowX28tOWt4MllzRUV1SjF0UlduaVZZTHZwXzJGMWxFSW9jcEFJR1E?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

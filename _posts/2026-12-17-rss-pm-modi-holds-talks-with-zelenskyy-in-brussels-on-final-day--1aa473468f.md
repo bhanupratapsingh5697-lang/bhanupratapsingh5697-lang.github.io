@@ -1,0 +1,17 @@
+---
+layout: post
+title: "PM Modi holds talks with Zelenskyy in Brussels on final day of Belgium visit - The Times of India"
+date: 2026-12-17 17:20:00 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbjJiczFHZFp4M3AwMjJZNEdLU1VnZ2JSOVg3V1ZsYlN4TGhVeWNtZHVrbEU4RzJhZzFFWGVYbjZZYjA2OTF6QW9RdWM4VXpoeFYxZFpxU3Q1RW5JeVNFQzNoOTBseGhwbm9uN2VLRS1oeGE2ZnFvRk9zaFZVQm50TktGZGZ0UVk0cXNiYlJiU0tUT3BLaE1teVN5QXMxVnZpTXVZQWFVeVhsSzhlWkNqV2lIcDc0eFFla193ajFRRnJnZTdnX0Y4cm1ESXRzRVlBMlBoajdSSTNuZUFf0gHiAUFVX3lxTE9BSkhfLVBCSS1DWF9PUl9QNmVjLXJKakw1NTlzMWloUGR6WW9pUld6Vk4wa3ZnVGQ3VVRZWXNfcHVPOVh4LUQ5WElSWnRTUTEwNlVXc0ljTHV1S19CNmZrNXNPV255U1BLUGJyVy1TbHZ1QzU2eFBQUUVRN0FyWXFJY3VXdlRYWG9CUGM4SHI1d0ZWUDJNd2sxQWw1N2s4eEFWTTkyR25tX1lmRjVBR19OM2pYNTZIVzJfZ0Y4UkV4cjZyTVlsWXRlRDNfQm1MLWVhc3RVMjZoZG1HQnpUX2pOSUE?oc=5"
+---
+
+PM Modi holds talks with Zelenskyy in Brussels on final day of Belgium visit The Times of India
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbjJiczFHZFp4M3AwMjJZNEdLU1VnZ2JSOVg3V1ZsYlN4TGhVeWNtZHVrbEU4RzJhZzFFWGVYbjZZYjA2OTF6QW9RdWM4VXpoeFYxZFpxU3Q1RW5JeVNFQzNoOTBseGhwbm9uN2VLRS1oeGE2ZnFvRk9zaFZVQm50TktGZGZ0UVk0cXNiYlJiU0tUT3BLaE1teVN5QXMxVnZpTXVZQWFVeVhsSzhlWkNqV2lIcDc0eFFla193ajFRRnJnZTdnX0Y4cm1ESXRzRVlBMlBoajdSSTNuZUFf0gHiAUFVX3lxTE9BSkhfLVBCSS1DWF9PUl9QNmVjLXJKakw1NTlzMWloUGR6WW9pUld6Vk4wa3ZnVGQ3VVRZWXNfcHVPOVh4LUQ5WElSWnRTUTEwNlVXc0ljTHV1S19CNmZrNXNPV255U1BLUGJyVy1TbHZ1QzU2eFBQUUVRN0FyWXFJY3VXdlRYWG9CUGM4SHI1d0ZWUDJNd2sxQWw1N2s4eEFWTTkyR25tX1lmRjVBR19OM2pYNTZIVzJfZ0Y4UkV4cjZyTVlsWXRlRDNfQm1MLWVhc3RVMjZoZG1HQnpUX2pOSUE?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

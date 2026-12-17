@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rare Swan Goose Spotted In India At Rajasthan's Mukundara Hills Tiger Reserve - Asianet Newsable"
+date: 2026-12-17 12:28:25 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMizwFBVV95cUxPWFRFQmc5OHRfUGZaZ19VV3VtNlJWUEpOd2lYeVJJazY5M0dreHotS3piNlVNUmtRcldQZGxfMkJRSjRHdFZ4RzEyS09XRG4xNEJhYVlfTWRjOHp1MHVTMW9Bd3FKeFJjSmRaMDFPSFFqVVRveE1oVFprS3B5Y0ljTFlUaVR2b0gycUNhM0tfRGN0ZEt1NGlWVDV5WFBVbVF4bUttclJYaFRyNzNYdWE1Tm9WM3F0N29tTVFpQTZCV01FaEUxcDlKS0hHbzhNanfSAdQBQVVfeXFMTlNpcFYwNGktT09KZGdVTGtmY1NDRE9HSjNqdGlhbHBDcXFGWEtra1hUbXpWXzlVUVF1NTE4WnNNY3ByT1kwQVNZdTFmU3pBMjNCcTF6eWNpS3BfNHhhT1ZsS2dRQnI1aG9KSTRER0k4ZXZwbFBXYmRqSng4anhSc3BUVll2WkswV19qZ21kZjMxY2l2UGFvWHdueUdrLXpHbEhPRVFseGstMHEtYW9wRjRlSV9SSUtlS3RQTVIwTWF1V1pMMUN3bElMQzIzcVhQWnVvRzM?oc=5"
+---
+
+Rare Swan Goose Spotted In India At Rajasthan's Mukundara Hills Tiger Reserve Asianet Newsable
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMizwFBVV95cUxPWFRFQmc5OHRfUGZaZ19VV3VtNlJWUEpOd2lYeVJJazY5M0dreHotS3piNlVNUmtRcldQZGxfMkJRSjRHdFZ4RzEyS09XRG4xNEJhYVlfTWRjOHp1MHVTMW9Bd3FKeFJjSmRaMDFPSFFqVVRveE1oVFprS3B5Y0ljTFlUaVR2b0gycUNhM0tfRGN0ZEt1NGlWVDV5WFBVbVF4bUttclJYaFRyNzNYdWE1Tm9WM3F0N29tTVFpQTZCV01FaEUxcDlKS0hHbzhNanfSAdQBQVVfeXFMTlNpcFYwNGktT09KZGdVTGtmY1NDRE9HSjNqdGlhbHBDcXFGWEtra1hUbXpWXzlVUVF1NTE4WnNNY3ByT1kwQVNZdTFmU3pBMjNCcTF6eWNpS3BfNHhhT1ZsS2dRQnI1aG9KSTRER0k4ZXZwbFBXYmRqSng4anhSc3BUVll2WkswV19qZ21kZjMxY2l2UGFvWHdueUdrLXpHbEhPRVFseGstMHEtYW9wRjRlSV9SSUtlS3RQTVIwTWF1V1pMMUN3bElMQzIzcVhQWnVvRzM?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Modi meets Zelenskyy in Brussels amid Ukraine peace push - Rediff.com"
+date: 2026-12-17 17:51:32 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUU5nSHYxWnpsS0lXdWk3UlhtdmktWVdXSl9HYTVfR2JZQzdSZ0ZINlhGVGhJQl9Ua3g0SGZMY1lJQndQMGh0clRJXzNyaTlqMUxzdk4tU2l5MllMODdCOEhidmlhMHZwSFBRd3REcXJRLTU5VnFwTUY2QUZnSUc0V2RTMG1Bd2RPeW80LU9oWjk2dC1aelRsdWZxM1lTQmsyM1hQclZ1VdIBqgFBVV95cUxNUnJpZHRrUm1jOUxNWTM3ZFZ0UTEzM2FVNUJZLWZCc2lBaEc0a0UzZmJsZDdMWFJNenNnalBtMUJ2dE9JaHRSbjU5SEdIaUgxcXlWRkpiVVBYc2REOUowNFcwTE5rejhyQVZ4UW82QTd1ajhEamgwZG5KeWNzT1ZEWERfVWlVMkllczU3V0JRTVN4ZVQ2MmU5SnZfZlowNmdrQ3B4Zy1EZ3o0Zw?oc=5"
+---
+
+Modi meets Zelenskyy in Brussels amid Ukraine peace push Rediff.com
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMipwFBVV95cUxPUU5nSHYxWnpsS0lXdWk3UlhtdmktWVdXSl9HYTVfR2JZQzdSZ0ZINlhGVGhJQl9Ua3g0SGZMY1lJQndQMGh0clRJXzNyaTlqMUxzdk4tU2l5MllMODdCOEhidmlhMHZwSFBRd3REcXJRLTU5VnFwTUY2QUZnSUc0V2RTMG1Bd2RPeW80LU9oWjk2dC1aelRsdWZxM1lTQmsyM1hQclZ1VdIBqgFBVV95cUxNUnJpZHRrUm1jOUxNWTM3ZFZ0UTEzM2FVNUJZLWZCc2lBaEc0a0UzZmJsZDdMWFJNenNnalBtMUJ2dE9JaHRSbjU5SEdIaUgxcXlWRkpiVVBYc2REOUowNFcwTE5rejhyQVZ4UW82QTd1ajhEamgwZG5KeWNzT1ZEWERfVWlVMkllczU3V0JRTVN4ZVQ2MmU5SnZfZlowNmdrQ3B4Zy1EZ3o0Zw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
