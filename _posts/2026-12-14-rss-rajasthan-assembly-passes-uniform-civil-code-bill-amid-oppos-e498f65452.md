@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rajasthan Assembly passes Uniform Civil Code Bill amid Opposition boycott - The Hindu"
+date: 2026-12-14 14:41:42 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbHd0bVhTaGF0SFB3Mm5qWTc2YTFTcGt1bUI4YjM2N01tVGZISUdLWERFSnFOa3hSbHJoT2E1cFdDY0tlREYxdkEyTlpWVFdncVp5OW9PM1Q4dzVMYkFzZzRJM1ExOG1Pa29saEZYTW1jaTBkblFkbjVsdmlXQkd4MGdJbWlCeTVVME9wU3RaTTQ3YXUtRFRISUZhZHNZRHo2dDhkS25kNGFISzVEVU8tMlpfVTJFWXZhMXFkQ2htZlhoWEl5RFHSAcwBQVVfeXFMTk9NeUpqNWVFYXVyem94SXd0WFliaTBWNzloTy1xazQxamRvTWM5R1gtSHJJamdSX09BNklNQ2pjX0lHVDk1YTl3WWdmMFA3RW5LU1BjcjdBVmVtTEU3SnB0dHgwWHJJM1R4Z3NXZnlfSWlSSFVrX0tEM2VXdWVkSkk4UFFLSjlXVU5FQXdDeXNKQjVOUzMtSlFzNFNnYUFyREN1NGFvdzNGQ2o5RFhhMGFMaUN0eTJvSWEyeGJfQTlMelRiNjFFZXF4blRn?oc=5"
+---
+
+Rajasthan Assembly passes Uniform Civil Code Bill amid Opposition boycott The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMixgFBVV95cUxPbHd0bVhTaGF0SFB3Mm5qWTc2YTFTcGt1bUI4YjM2N01tVGZISUdLWERFSnFOa3hSbHJoT2E1cFdDY0tlREYxdkEyTlpWVFdncVp5OW9PM1Q4dzVMYkFzZzRJM1ExOG1Pa29saEZYTW1jaTBkblFkbjVsdmlXQkd4MGdJbWlCeTVVME9wU3RaTTQ3YXUtRFRISUZhZHNZRHo2dDhkS25kNGFISzVEVU8tMlpfVTJFWXZhMXFkQ2htZlhoWEl5RFHSAcwBQVVfeXFMTk9NeUpqNWVFYXVyem94SXd0WFliaTBWNzloTy1xazQxamRvTWM5R1gtSHJJamdSX09BNklNQ2pjX0lHVDk1YTl3WWdmMFA3RW5LU1BjcjdBVmVtTEU3SnB0dHgwWHJJM1R4Z3NXZnlfSWlSSFVrX0tEM2VXdWVkSkk4UFFLSjlXVU5FQXdDeXNKQjVOUzMtSlFzNFNnYUFyREN1NGFvdzNGQ2o5RFhhMGFMaUN0eTJvSWEyeGJfQTlMelRiNjFFZXF4blRn?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rajasthan Royals squad, IPL 2027 Auction: List of players bought, retained, and more - The Hindu"
+date: 2026-12-16 19:48:34 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOV9mSzdRN0U2VWU1VWlvbWlQVEF4NEx5c2RVU1IwZmNKUXlTYU5LQkx6Nk9kQ212RWd3Q2xzM183V1F3NjFQWmRuSnR3T3E5MEJ1VjE3REtEcUp1WDJlakJCU3QxR1otUUdyV1psVEM4dzg5c0FNTlNtcmpSYlVmYTFubkxPdjhMVnFRWUhqNEo3MEZWSUhYcVhSLU9kY05MZHBUS3FuZ1Y3UktERERrWGlBejZWUl9Iakp1bVFfdlpaQ3JmckxwRXZUYWprVEtBYnFnOThB0gHcAUFVX3lxTE9YNXpFRG9LRlBrMGZFMHhTMk50ZHBlMzd4ZnpYODdMa0k0TkJZOV81UlpFRzdfNDBBUDNKZEdLNF82N1dZMFNOUWtZaU5wa1o2UGsxRGZoMUl5ZElELXBGMURJWnpvVDVJalV0eXRQNkljU0xvUTdmRFVuT3VVQWlwUmRkbW9EUlBoV1JCUjZfa3ZGLUp6WHhRLXlzcEt0MC1ZWlBIaXU4Zmc0MnBtajNqYW9HMS1OVHAzbndnY0owaHlqTjZzRW5SWl9acS0yaGZaVmpTRXB5UW5lNDI?oc=5"
+---
+
+Rajasthan Royals squad, IPL 2027 Auction: List of players bought, retained, and more The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOV9mSzdRN0U2VWU1VWlvbWlQVEF4NEx5c2RVU1IwZmNKUXlTYU5LQkx6Nk9kQ212RWd3Q2xzM183V1F3NjFQWmRuSnR3T3E5MEJ1VjE3REtEcUp1WDJlakJCU3QxR1otUUdyV1psVEM4dzg5c0FNTlNtcmpSYlVmYTFubkxPdjhMVnFRWUhqNEo3MEZWSUhYcVhSLU9kY05MZHBUS3FuZ1Y3UktERERrWGlBejZWUl9Iakp1bVFfdlpaQ3JmckxwRXZUYWprVEtBYnFnOThB0gHcAUFVX3lxTE9YNXpFRG9LRlBrMGZFMHhTMk50ZHBlMzd4ZnpYODdMa0k0TkJZOV81UlpFRzdfNDBBUDNKZEdLNF82N1dZMFNOUWtZaU5wa1o2UGsxRGZoMUl5ZElELXBGMURJWnpvVDVJalV0eXRQNkljU0xvUTdmRFVuT3VVQWlwUmRkbW9EUlBoV1JCUjZfa3ZGLUp6WHhRLXlzcEt0MC1ZWlBIaXU4Zmc0MnBtajNqYW9HMS1OVHAzbndnY0owaHlqTjZzRW5SWl9acS0yaGZaVmpTRXB5UW5lNDI?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

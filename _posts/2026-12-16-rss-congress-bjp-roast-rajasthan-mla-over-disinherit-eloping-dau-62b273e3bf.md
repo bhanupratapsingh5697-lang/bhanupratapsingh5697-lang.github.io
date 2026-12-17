@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Congress, BJP Roast Rajasthan MLA Over \"Disinherit Eloping Daughters\" Call - NDTV"
+date: 2026-12-16 18:36:59 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbnBCc3VwVkIwOU1UdEx2TURabkJZdFJETVYydG5IU21Ga0gtM3RGMF9VeDlUX0RHQ3lMUTRCY2IydUU3dHpjRzIxTHhiRnJma2dXSDd4OG1HUFBJZk5zTHpNTks5cjMzdzFocXBJQUtNai1Ic3dPQnp1SHluOVNVcjdXMEs0RFo3QlZkSjRrVkdnLTA2cWpnNXhHMW9mejNJSFV3bFlBRlM3UUJEc28tTVV30gG6AUFVX3lxTE92VVN3LXc0QjI4aGVjMlM2OXpFdFNvYWtraDNjTkQ5WDdjcGlPZzA2c3lxSjBlSS0zVURfak5BTERiTDNBdU9JU2p4ZGVxTUFYYk1lMjJ1V1F4dFh6TEtiTEp1QVFGaFBnanQ4ZWUxYmVudHpNS003REhNVFlGbFlOckpWYTdmeDNmYXctS1BLLThLQUFVTmJDangtT3VGVU1rYWpob3BQeHRXNWJDcUlWbG44UkxKUWhrdw?oc=5"
+---
+
+Congress, BJP Roast Rajasthan MLA Over "Disinherit Eloping Daughters" Call NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxQbnBCc3VwVkIwOU1UdEx2TURabkJZdFJETVYydG5IU21Ga0gtM3RGMF9VeDlUX0RHQ3lMUTRCY2IydUU3dHpjRzIxTHhiRnJma2dXSDd4OG1HUFBJZk5zTHpNTks5cjMzdzFocXBJQUtNai1Ic3dPQnp1SHluOVNVcjdXMEs0RFo3QlZkSjRrVkdnLTA2cWpnNXhHMW9mejNJSFV3bFlBRlM3UUJEc28tTVV30gG6AUFVX3lxTE92VVN3LXc0QjI4aGVjMlM2OXpFdFNvYWtraDNjTkQ5WDdjcGlPZzA2c3lxSjBlSS0zVURfak5BTERiTDNBdU9JU2p4ZGVxTUFYYk1lMjJ1V1F4dFh6TEtiTEp1QVFGaFBnanQ4ZWUxYmVudHpNS003REhNVFlGbFlOckpWYTdmeDNmYXctS1BLLThLQUFVTmJDangtT3VGVU1rYWpob3BQeHRXNWJDcUlWbG44UkxKUWhrdw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

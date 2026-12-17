@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Sangakkara: Jaiswal 'wanted to explore some options' but is 'fully committed' to Rajasthan Royals - Cricinfo"
+date: 2026-12-17 10:07:00 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYmY0Tll3dzc0R2RGTTZMRHhsZ1lRU3NFaUsweVhFNVZQQ3M1WGlWWVhJM1pkVnNmNWRNZWVTd19RRlU1TGxwRFJUNU1FYjVaNzduaDE2S3BDMFlhX2llSDA3ZEtMclJ3VlRoMWp6aHZYWXI1aXUwa1Z2RUJWLXJzMk5xQlgxbkhLSWJSRWhNcWQ1OHdIeWZyNFVZRk1EMGFMQl95eEpXMlVrS0tINHRiUEE0ZGJvdHVIdVl0U0xsSdIB0AFBVV95cUxPMkExNG91b3F1NktjcVh6ZmZHbTVYUkdVMWFFSzZXVndRbk1pNkp2alpsNlJpVloxdENUT0RkUmNURnRjdUo1Q3pLdXFjSHZXNnE4eG5vSzBPaWNzcEtYOEpIQm0zaEhBSS1xU09WV3NJZFNLOEstSnVEZkN2R255RGFXX2J6NTR0dkNqVjdFQTM3a3l2TEtSSnZjc2pYMDE2YkVkbU9KUGRqLXh1SU5kYW5oQVlIQ1Q2bDRMMDhXYXZZWjRYb0xJeFpVM1BUcC1O?oc=5"
+---
+
+Sangakkara: Jaiswal 'wanted to explore some options' but is 'fully committed' to Rajasthan Royals Cricinfo
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMivwFBVV95cUxNYmY0Tll3dzc0R2RGTTZMRHhsZ1lRU3NFaUsweVhFNVZQQ3M1WGlWWVhJM1pkVnNmNWRNZWVTd19RRlU1TGxwRFJUNU1FYjVaNzduaDE2S3BDMFlhX2llSDA3ZEtMclJ3VlRoMWp6aHZYWXI1aXUwa1Z2RUJWLXJzMk5xQlgxbkhLSWJSRWhNcWQ1OHdIeWZyNFVZRk1EMGFMQl95eEpXMlVrS0tINHRiUEE0ZGJvdHVIdVl0U0xsSdIB0AFBVV95cUxPMkExNG91b3F1NktjcVh6ZmZHbTVYUkdVMWFFSzZXVndRbk1pNkp2alpsNlJpVloxdENUT0RkUmNURnRjdUo1Q3pLdXFjSHZXNnE4eG5vSzBPaWNzcEtYOEpIQm0zaEhBSS1xU09WV3NJZFNLOEstSnVEZkN2R255RGFXX2J6NTR0dkNqVjdFQTM3a3l2TEtSSnZjc2pYMDE2YkVkbU9KUGRqLXh1SU5kYW5oQVlIQ1Q2bDRMMDhXYXZZWjRYb0xJeFpVM1BUcC1O?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

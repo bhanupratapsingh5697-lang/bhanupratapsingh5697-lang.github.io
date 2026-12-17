@@ -1,0 +1,17 @@
+---
+layout: post
+title: "ED conducts searches in Keralam against news channel, ex-sports minister in Messi event case - ThePrint"
+date: 2026-12-17 09:15:17 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMixAFBVV95cUxOS3k0Ym5ZYU5KV1JZQ05uYmJLaGNKRlZRcUY3RE1FUFhxWHRtRWY1dWRrbFAzSFVvUmtHU29lZ1pFek5HRWQ0X09YbFR1V2cyV1czRlFZYjFIUmZhNENTLVJxLUlyMmYtd3I5TlNlcEZiRnc1Mzc5WEJGc2l2RFBsUnpFcURZV1FHdUJLVlFJYTJSYVFGOTlVN2hqOFA1RTlvUGJwYkRKSXZ5VnFPalowTlp5SUxHcktSRHBBRVNSeFRxX3ZY0gHKAUFVX3lxTFBieU5uMkxVLXdtZ01veHgyaExWbzIzcm9BQVAxOU54TkN1SmliVmlxX2hFckJXQ0xIWFIxUHg4Q2F1MjlPbVBRc3NTZlpRSjdFU1ZjbE5icTgyU2V5SW5KOU9fc1FyN0JjNHVaUExkVENmaDVIRTVBV3E1RnJ4TEJneHdyc1VtM0ZsT1k5MnB1OUZxdTdrNmd0NjFncksycXd4M01zY1NxR0ZGNTVXUHlIa1ZrY0wwRkZEX3VabzUzU0hXWWctbXRDeGc?oc=5"
+---
+
+ED conducts searches in Keralam against news channel, ex-sports minister in Messi event case ThePrint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxOS3k0Ym5ZYU5KV1JZQ05uYmJLaGNKRlZRcUY3RE1FUFhxWHRtRWY1dWRrbFAzSFVvUmtHU29lZ1pFek5HRWQ0X09YbFR1V2cyV1czRlFZYjFIUmZhNENTLVJxLUlyMmYtd3I5TlNlcEZiRnc1Mzc5WEJGc2l2RFBsUnpFcURZV1FHdUJLVlFJYTJSYVFGOTlVN2hqOFA1RTlvUGJwYkRKSXZ5VnFPalowTlp5SUxHcktSRHBBRVNSeFRxX3ZY0gHKAUFVX3lxTFBieU5uMkxVLXdtZ01veHgyaExWbzIzcm9BQVAxOU54TkN1SmliVmlxX2hFckJXQ0xIWFIxUHg4Q2F1MjlPbVBRc3NTZlpRSjdFU1ZjbE5icTgyU2V5SW5KOU9fc1FyN0JjNHVaUExkVENmaDVIRTVBV3E1RnJ4TEJneHdyc1VtM0ZsT1k5MnB1OUZxdTdrNmd0NjFncksycXd4M01zY1NxR0ZGNTVXUHlIa1ZrY0wwRkZEX3VabzUzU0hXWWctbXRDeGc?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
