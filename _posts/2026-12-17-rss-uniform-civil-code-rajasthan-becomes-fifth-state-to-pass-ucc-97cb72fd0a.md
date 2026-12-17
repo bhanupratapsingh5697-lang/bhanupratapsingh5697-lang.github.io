@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Uniform Civil Code: Rajasthan Becomes Fifth State To Pass UCC Bill; Key Provisions Explained - LawBeat"
+date: 2026-12-17 14:35:48 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQW5KOXc0eEd1bzduTW5KV0tyTUdFb2xqVGxIR3JUX1VkZUpYc0NpUFR3d3Z6ZmQ3N3lRN0VJTk5lbmJnVjFpY2pXbnJtRkJZclFaWHlTbjRKSEhsUFlMVHNDc053WktLWkdTUUJiRk9sS2d2NTBvdHFreFRxODlSY2xpdDl0SWdyTU1aeEVsQkdISzA4ZVZrb0Vac3I1cFlmeGdDWE52VWpfdHdHSDZoTVNTY2xpNlhrWnZ2STRnT2otTkc2LUk2dtIBzgFBVV95cUxPUTdBSVVuZS1KWXpxRmZhUmE4cXE5Q1ZHOFJ3a1lzcHFuOWw0QWhFY2xud1k1U0dtcTA2OW9SbEtLQWdSZ3doNHdxbG9DZUpJUVJGX3lfRjFxNHVvVTdMVWZGYlM4QUV1WE95N0xaalJYVGhTbEdadmU4OG1BSlhISmZPdHYwc25NTGh2ejRFcFM2bkFiemEwNVdwV0g4cnNXZVBWMF93ekRoU3cyblZtZmVOUFV1YWgxV0JhQ1BiSjNBc0ptS0JYRUdEUV9fZw?oc=5"
+---
+
+Uniform Civil Code: Rajasthan Becomes Fifth State To Pass UCC Bill; Key Provisions Explained LawBeat
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQW5KOXc0eEd1bzduTW5KV0tyTUdFb2xqVGxIR3JUX1VkZUpYc0NpUFR3d3Z6ZmQ3N3lRN0VJTk5lbmJnVjFpY2pXbnJtRkJZclFaWHlTbjRKSEhsUFlMVHNDc053WktLWkdTUUJiRk9sS2d2NTBvdHFreFRxODlSY2xpdDl0SWdyTU1aeEVsQkdISzA4ZVZrb0Vac3I1cFlmeGdDWE52VWpfdHdHSDZoTVNTY2xpNlhrWnZ2STRnT2otTkc2LUk2dtIBzgFBVV95cUxPUTdBSVVuZS1KWXpxRmZhUmE4cXE5Q1ZHOFJ3a1lzcHFuOWw0QWhFY2xud1k1U0dtcTA2OW9SbEtLQWdSZ3doNHdxbG9DZUpJUVJGX3lfRjFxNHVvVTdMVWZGYlM4QUV1WE95N0xaalJYVGhTbEdadmU4OG1BSlhISmZPdHYwc25NTGh2ejRFcFM2bkFiemEwNVdwV0g4cnNXZVBWMF93ekRoU3cyblZtZmVOUFV1YWgxV0JhQ1BiSjNBc0ptS0JYRUdEUV9fZw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

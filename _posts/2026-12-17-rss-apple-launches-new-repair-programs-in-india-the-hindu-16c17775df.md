@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Apple launches new repair programs in India - The Hindu"
+date: 2026-12-17 21:23:35 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeDdpdmtibGwxT2k0dG4wZGJFM0Q3dXlvSXRVUkZsellGenhzTTRFdnN3QS1UdGVmSFNVeXVBZXBHcUttRzJpdnU1VVlzQ2tMQlhZMDdwalc5UEN2eHZqdkVBamtjV1VjS0ozTFRpLVNNbGJZa0hnWXpiZjFjVVhoV0dSZTgwS2JEUDlrSF93MHNTS1c1M2VMd2FBYmVLb0puZWpGaWhsZ2ZYZndD0gGzAUFVX3lxTFA5eUZ3SmMzWFVlb25GVkd5WEx4NzdjOFFOSFZMQzhGQWRBVEZXcC1IMEZYS01qbWQ0WlBaRFRTUnd5ZG9UWG5BWlVfVnhkRWlkTjZsS3llVlpFeEsxM01QS1pjekx3VVVaUzZtZFB3amdaR1UtSXN4RkZhSXNoUW50S2RKWFluRlpjNkQ5MkdhZGZqWV9uUkFlYkF0MmNzTTZDQ1EyZUUxcF9YSC1tLV9YeWZV?oc=5"
+---
+
+Apple launches new repair programs in India The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxPeDdpdmtibGwxT2k0dG4wZGJFM0Q3dXlvSXRVUkZsellGenhzTTRFdnN3QS1UdGVmSFNVeXVBZXBHcUttRzJpdnU1VVlzQ2tMQlhZMDdwalc5UEN2eHZqdkVBamtjV1VjS0ozTFRpLVNNbGJZa0hnWXpiZjFjVVhoV0dSZTgwS2JEUDlrSF93MHNTS1c1M2VMd2FBYmVLb0puZWpGaWhsZ2ZYZndD0gGzAUFVX3lxTFA5eUZ3SmMzWFVlb25GVkd5WEx4NzdjOFFOSFZMQzhGQWRBVEZXcC1IMEZYS01qbWQ0WlBaRFRTUnd5ZG9UWG5BWlVfVnhkRWlkTjZsS3llVlpFeEsxM01QS1pjekx3VVVaUzZtZFB3amdaR1UtSXN4RkZhSXNoUW50S2RKWFluRlpjNkQ5MkdhZGZqWV9uUkFlYkF0MmNzTTZDQ1EyZUUxcF9YSC1tLV9YeWZV?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

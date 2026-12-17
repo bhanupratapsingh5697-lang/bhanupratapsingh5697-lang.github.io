@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Two held in Rajasthan over firing at Ekta Kapoor’s Balaji Telefilms office in Mumbai - ThePrint"
+date: 2026-12-17 22:19:47 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRWpYUGluY2gycFhpOVJ2TFNBUFgxNU02V3BvckUxS1h3N043aUhKYmlZZWFSRTkyeVFhMXMxamk4NGNwNTF6eGp6b3dqT054SmNzN1VzWVVJVGptSHVhZHNmSklxcmZnbDJKYkRWS3R0b2hBRjE3YVN0S0F3QTdjLTVCeWswUG9ST21qc1h1SFF2bUhSQ3JMYXZCMnNGY2RsV0laUWgtdlZRakYySV9weENOR2k5d3JCMmfSAb8BQVVfeXFMTmxEd0hpTmtlVHh5QU5wNHF6LVZtT2JEVmNKMGJRdG94WDBMVmJ2V2llbDdhajR1VUx6YWtBNnFsX3hwbzRNazVWdEpKV002RC1FQV9TWTE0aWZsZlpxZXJ4MnNkQ1hsd3ZCYVg5LUY0Z0hobmd3QS1URTRuMzYtVTltNU52SVFwNVVrQW9tUHFSeEN4VzZxck1CU2E3VEtsVmx3cUo2Q1dnNkdxSmNOTmxoSl9acW5HYlp6UWRZUVk?oc=5"
+---
+
+Two held in Rajasthan over firing at Ekta Kapoor’s Balaji Telefilms office in Mumbai ThePrint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiugFBVV95cUxNRWpYUGluY2gycFhpOVJ2TFNBUFgxNU02V3BvckUxS1h3N043aUhKYmlZZWFSRTkyeVFhMXMxamk4NGNwNTF6eGp6b3dqT054SmNzN1VzWVVJVGptSHVhZHNmSklxcmZnbDJKYkRWS3R0b2hBRjE3YVN0S0F3QTdjLTVCeWswUG9ST21qc1h1SFF2bUhSQ3JMYXZCMnNGY2RsV0laUWgtdlZRakYySV9weENOR2k5d3JCMmfSAb8BQVVfeXFMTmxEd0hpTmtlVHh5QU5wNHF6LVZtT2JEVmNKMGJRdG94WDBMVmJ2V2llbDdhajR1VUx6YWtBNnFsX3hwbzRNazVWdEpKV002RC1FQV9TWTE0aWZsZlpxZXJ4MnNkQ1hsd3ZCYVg5LUY0Z0hobmd3QS1URTRuMzYtVTltNU52SVFwNVVrQW9tUHFSeEN4VzZxck1CU2E3VEtsVmx3cUo2Q1dnNkdxSmNOTmxoSl9acW5HYlp6UWRZUVk?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

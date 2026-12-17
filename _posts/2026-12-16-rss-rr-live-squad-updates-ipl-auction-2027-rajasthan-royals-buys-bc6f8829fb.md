@@ -1,0 +1,17 @@
+---
+layout: post
+title: "RR LIVE Squad updates, IPL Auction 2027: Rajasthan Royals buys Bangladesh pacer Rana for Rs. 15 crore; full list of players - Sportstar"
+date: 2026-12-16 10:30:09 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOYzFsTlMxSHNxckZIZHgzZVhNSXdXd0JNVXhsTS0zQVRIV0NMMks3VGZhemQzS1VJTng1ZE11a3hramJjYkxwaGtYVWtYdEYxYW9ONEZGdWhZeDcyeGduQTNvc3FCSnFrNWp2a2liSVhxcEVEUDJZQ0VrYjBZTTBtWnkxVnprV3lqbDQxdEE0Q1UzMjc3VTFYT09Gb0hqLUc5QURTTW44eFdDbmM0cWlYM2VzSXZsR05pWU04Q0xGLVd4cWhoQzhwNlhTVDRvMk0yaDU3bHRqTGxiUzYtMU5xb1NFY9IB6gFBVV95cUxOeUQza3U3aVZ3MmtKN1hQWmU3T2pMM25USFJ6d21UR082YnFfR1BCTnhfUjhxS0lVVmhZU2lRNWY4MTR4bkw5ck44NjRpUDZZTHh2N0xJb2ZmR1A4M0xPSkRRRXRUOEVlRlhDOHV5ZVRZX1JhU19ld2RDVW9iT1JEdk5UdlpYMG5NZXY0c3l2VGNzNTRZd05ORm9qSkpOcWlKU3NfWEV3d0NfTHdGMEpFV29vSDJQbTBULXR4WWpEc1QzOWJUQUYydmJ6WWFIbzRBX1VobkpEaE12RXhCVlYxRl93M2JKWDNhYUE?oc=5"
+---
+
+RR LIVE Squad updates, IPL Auction 2027: Rajasthan Royals buys Bangladesh pacer Rana for Rs. 15 crore; full list of players Sportstar
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOYzFsTlMxSHNxckZIZHgzZVhNSXdXd0JNVXhsTS0zQVRIV0NMMks3VGZhemQzS1VJTng1ZE11a3hramJjYkxwaGtYVWtYdEYxYW9ONEZGdWhZeDcyeGduQTNvc3FCSnFrNWp2a2liSVhxcEVEUDJZQ0VrYjBZTTBtWnkxVnprV3lqbDQxdEE0Q1UzMjc3VTFYT09Gb0hqLUc5QURTTW44eFdDbmM0cWlYM2VzSXZsR05pWU04Q0xGLVd4cWhoQzhwNlhTVDRvMk0yaDU3bHRqTGxiUzYtMU5xb1NFY9IB6gFBVV95cUxOeUQza3U3aVZ3MmtKN1hQWmU3T2pMM25USFJ6d21UR082YnFfR1BCTnhfUjhxS0lVVmhZU2lRNWY4MTR4bkw5ck44NjRpUDZZTHh2N0xJb2ZmR1A4M0xPSkRRRXRUOEVlRlhDOHV5ZVRZX1JhU19ld2RDVW9iT1JEdk5UdlpYMG5NZXY0c3l2VGNzNTRZd05ORm9qSkpOcWlKU3NfWEV3d0NfTHdGMEpFV29vSDJQbTBULXR4WWpEc1QzOWJUQUYydmJ6WWFIbzRBX1VobkpEaE12RXhCVlYxRl93M2JKWDNhYUE?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

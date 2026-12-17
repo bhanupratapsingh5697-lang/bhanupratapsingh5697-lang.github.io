@@ -1,0 +1,17 @@
+---
+layout: post
+title: "KV Golconda Annual Sports Day: Tagore House lifts overall trophy - The Hans India"
+date: 2026-12-18 02:36:07 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOY3ppVzZCWXMyMXl1eVkxZzBqMGVUVjhjM1huaHFJYnNSdHJtY2s1X0Y0TExoaUtfc1dCd3AyQ2tTR2d5YVBSdlpHR2JVdnNWZHBYTmRPNldaa0FnTnNEQUdEUlRCVVlPZjBmbXFQS1ZtVnNVOEt2NUlSa2hOVXdtdGxYZ0RGdGhFbEtVZzdVdHpYTGo3dW9ta3JuLXZVODI1Qi0ycGlITmNFRlHSAbABQVVfeXFMTTdzNXllY29jTno4elNxOFlxV3FYaXdqMFJIUGxwRWNoQ3JHUkN5V2lUd1ZMTk01QVp4c0VlRE9uRWg5eURFYzRLcFFwUGd0RnY2WG8xd0pqUkJQUG9jaXVjczJZeHptSkJMSkN2ZG14anpmM1lSZlJaQTgtUF9zWTZBVWh5eTl6Zng5eVBSRy1QbkFxcTI4bllnZVdxNUxKb1FhZW9LVmx3Z2NkTjhsRW0?oc=5"
+---
+
+KV Golconda Annual Sports Day: Tagore House lifts overall trophy The Hans India
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOY3ppVzZCWXMyMXl1eVkxZzBqMGVUVjhjM1huaHFJYnNSdHJtY2s1X0Y0TExoaUtfc1dCd3AyQ2tTR2d5YVBSdlpHR2JVdnNWZHBYTmRPNldaa0FnTnNEQUdEUlRCVVlPZjBmbXFQS1ZtVnNVOEt2NUlSa2hOVXdtdGxYZ0RGdGhFbEtVZzdVdHpYTGo3dW9ta3JuLXZVODI1Qi0ycGlITmNFRlHSAbABQVVfeXFMTTdzNXllY29jTno4elNxOFlxV3FYaXdqMFJIUGxwRWNoQ3JHUkN5V2lUd1ZMTk01QVp4c0VlRE9uRWg5eURFYzRLcFFwUGd0RnY2WG8xd0pqUkJQUG9jaXVjczJZeHptSkJMSkN2ZG14anpmM1lSZlJaQTgtUF9zWTZBVWh5eTl6Zng5eVBSRy1QbkFxcTI4bllnZVdxNUxKb1FhZW9LVmx3Z2NkTjhsRW0?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
