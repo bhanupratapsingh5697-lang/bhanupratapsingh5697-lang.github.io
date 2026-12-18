@@ -1,0 +1,17 @@
+---
+layout: post
+title: "India like North Korea: Rahul accuses Modi, Shah of hijacking democracy, warns Meta against curbs - Telegraph India"
+date: 2026-12-18 17:38:05 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVG9wOTZfb0hHanpPaExpeWd1dXR2MDJsS1c0eVowejBESUJWWGE4Ujl4MEpMQ2lVVWc1ekFzSG13ci1xVHlWQXlMR2ZCWkVmLWNIRllQQkV6NzB2WXFTelgyV214VXBZcklMaFNhTDY3X2JQY3NWMzkyblg5QXlqM20ydU5EQmlLaTBRVWxXbDROMW1va1kyNTdTWGJaUm4yYTQ0YUlnQlVhR3UzRWI0WWR0M1A1SG1lM050SHJSTUxXNDVWaXpXOG9Od09MYURmTnFQZlF2TFBxOFHSAeABQVVfeXFMTWtDeVdYYUhuVHNHZ0hvLU5hU1ZzVEdKbzZ3RXVGQVotUEgya2hlNEhlZTFDOF80Tm54a3I4WFdibW1HUVNyVFNzVG9DTnlDcDRKaEdiaDNEZHZtMWVzVFhnUmt0aWp1VFRwTl91TkpsR0RyQTJiclRmNm5Fb3VBUW82Zks2dzZFYnlxc0JrYWxvVHgzcWw5V2FIQWF0a2RldzIzVjVaY25JV2VDVU5vYjV0YkV2RUtsbWVRaXpmbmdaYTNYN1JUV1ZYSUpwS0xqaC00V1NNdU1lNDloQnBkV2k?oc=5"
+---
+
+India like North Korea: Rahul accuses Modi, Shah of hijacking democracy, warns Meta against curbs Telegraph India
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVG9wOTZfb0hHanpPaExpeWd1dXR2MDJsS1c0eVowejBESUJWWGE4Ujl4MEpMQ2lVVWc1ekFzSG13ci1xVHlWQXlMR2ZCWkVmLWNIRllQQkV6NzB2WXFTelgyV214VXBZcklMaFNhTDY3X2JQY3NWMzkyblg5QXlqM20ydU5EQmlLaTBRVWxXbDROMW1va1kyNTdTWGJaUm4yYTQ0YUlnQlVhR3UzRWI0WWR0M1A1SG1lM050SHJSTUxXNDVWaXpXOG9Od09MYURmTnFQZlF2TFBxOFHSAeABQVVfeXFMTWtDeVdYYUhuVHNHZ0hvLU5hU1ZzVEdKbzZ3RXVGQVotUEgya2hlNEhlZTFDOF80Tm54a3I4WFdibW1HUVNyVFNzVG9DTnlDcDRKaEdiaDNEZHZtMWVzVFhnUmt0aWp1VFRwTl91TkpsR0RyQTJiclRmNm5Fb3VBUW82Zks2dzZFYnlxc0JrYWxvVHgzcWw5V2FIQWF0a2RldzIzVjVaY25JV2VDVU5vYjV0YkV2RUtsbWVRaXpmbmdaYTNYN1JUV1ZYSUpwS0xqaC00V1NNdU1lNDloQnBkV2k?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Why Real Madrid Forward Endrick Is Seeking a January Exit - Rediff.com"
+date: 2026-12-18 17:23:34 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc3BuQnlPSjZhOGdPa3dOWUFpWXRZTy1vYUtpbnh0NFlTLWpxVHUtd3E1RkRPYVZtN1F4TzFuVmFEX0duTXFJb3E2bktOXzRSMDhNdzB1NGEyWXIxYXk2VjRqYTFsXzJSVXk5VFdGLS1pNmw5RjF6U2dVRmhfZkRtSlhma1N5SHc2NmRKdWNDWlN3N1RpX3ZlTGxCOU5UUWVSeWRUTWJYbUdvMFFhbHhZRkkyY9IBtgFBVV95cUxONm5LeG9haVZPX3hfY1JKTVdOZEMyZzJVeVV4a1ZyNEJuaFpoRkRDNTJGSE5YSVgyczNCVEg1QUZwekhvVTg5NVdWcXNNZnR2Tm4zbWhDVEZ3N1oxUS1EcHVFVFVzNGpVY1VhdWgxdFRKRTFzVlYyOGhDaUpnUzE3bWN2bDJNMWg2N1hqbC0yekpZeUNaTEtlNjBMbTZlY2FWOXE1aU5mekstZW5FS3d6U1dWRWtndw?oc=5"
+---
+
+Why Real Madrid Forward Endrick Is Seeking a January Exit Rediff.com
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxOc3BuQnlPSjZhOGdPa3dOWUFpWXRZTy1vYUtpbnh0NFlTLWpxVHUtd3E1RkRPYVZtN1F4TzFuVmFEX0duTXFJb3E2bktOXzRSMDhNdzB1NGEyWXIxYXk2VjRqYTFsXzJSVXk5VFdGLS1pNmw5RjF6U2dVRmhfZkRtSlhma1N5SHc2NmRKdWNDWlN3N1RpX3ZlTGxCOU5UUWVSeWRUTWJYbUdvMFFhbHhZRkkyY9IBtgFBVV95cUxONm5LeG9haVZPX3hfY1JKTVdOZEMyZzJVeVV4a1ZyNEJuaFpoRkRDNTJGSE5YSVgyczNCVEg1QUZwekhvVTg5NVdWcXNNZnR2Tm4zbWhDVEZ3N1oxUS1EcHVFVFVzNGpVY1VhdWgxdFRKRTFzVlYyOGhDaUpnUzE3bWN2bDJNMWg2N1hqbC0yekpZeUNaTEtlNjBMbTZlY2FWOXE1aU5mekstZW5FS3d6U1dWRWtndw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
