@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rajasthan government transfers 32 IAS officers, places 12 RAS officers on APO - ThePrint"
+date: 2026-12-18 09:16:32 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMWt5aWRvR3F2XzBfN1FVVjlpWGp4SzdiUzdZc3ljRGRJQnR2T01HSkxMdG53bDZPb3VYWGJhMXQ1dDlLa0tPSm41VkQ1bWxEUWRSVnk4M3JLMWpqeEhXb2R0d2lmNUlURWJXRVg1RUJ1NTZQNGF5RFZ5Z1pUZmNLVzBrU3huNzB5eGNBb2hnQ3FIWmJuLUtValNUQm1VTk1qUmxYdE9wMjBGa2c4WjhwM9IBtgFBVV95cUxQeFRFQXkwS05qbndfN1dKWF9Zalo1blBCZDNvVGNDR3JmOHVOVW14MFV3bjNQT2UxMVFLdV9zYkVEOWdVV3dHb3FaWHFiVmU4Wk9YZng5NG1OSGFYVzJRRmxlS1dCalF4dnFFTEVUYnUwRjZfa3J1UGx3MjctNVhfbkJKQ210ODJ2cTJXajRfY1NIblZlU21TNk56M2E1amctN19aTmlFUTRDbVgxTG1FSVdrQk5qZw?oc=5"
+---
+
+Rajasthan government transfers 32 IAS officers, places 12 RAS officers on APO ThePrint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMisAFBVV95cUxNMWt5aWRvR3F2XzBfN1FVVjlpWGp4SzdiUzdZc3ljRGRJQnR2T01HSkxMdG53bDZPb3VYWGJhMXQ1dDlLa0tPSm41VkQ1bWxEUWRSVnk4M3JLMWpqeEhXb2R0d2lmNUlURWJXRVg1RUJ1NTZQNGF5RFZ5Z1pUZmNLVzBrU3huNzB5eGNBb2hnQ3FIWmJuLUtValNUQm1VTk1qUmxYdE9wMjBGa2c4WjhwM9IBtgFBVV95cUxQeFRFQXkwS05qbndfN1dKWF9Zalo1blBCZDNvVGNDR3JmOHVOVW14MFV3bjNQT2UxMVFLdV9zYkVEOWdVV3dHb3FaWHFiVmU4Wk9YZng5NG1OSGFYVzJRRmxlS1dCalF4dnFFTEVUYnUwRjZfa3J1UGx3MjctNVhfbkJKQ210ODJ2cTJXajRfY1NIblZlU21TNk56M2E1amctN19aTmlFUTRDbVgxTG1FSVdrQk5qZw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rajasthan High Court Directs Jaipur Authorities To Consider Representation Against Constructions... - Live Law"
+date: 2026-12-18 20:53:47 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOFp1WDI3X2lmXy1peHYxRjF2aVNSSWtYNFhNdmxYQ0VIai1SUUFmYlhWMmlhZEhsZG9sdVM0cHl5dlJjRjVPQ2NSUTlFczg3cUpad1AzUGZCMUVGUG05VTg2TEhpRHpUb0ZvdEYzbU83aWp0U3llRWgxTGJWaHhfanVFQmYxaHBqVmVWMkpobTJYQVFEVFNicmdZSWdQWDA0YTl1QkN2NTZrR0tZODA1OGNVYlZ1dm_SAbwBQVVfeXFMT3lnbTdZalhUS0FMM25ldWVhdFN6T0plRzBFMnNITDdEcGNoNkFzaFNBWnlvMGM4X1BGS25leEtHRi1Iem51b1lEQXNmcV9yUVZDSEc2QTlUY1hhbDd5dDZUdUZhaXhqb09pcEd5cUNvcmhuM0Z4aE9pNTBaTkdHaTVvZ294dHNTV2Z6OUFLRUo5QUZEeGwwbEpRVGR6YTNSd284d3JPazlheXFxMjdQcjNHNENkVk5SNUFfOVo?oc=5"
+---
+
+Rajasthan High Court Directs Jaipur Authorities To Consider Representation Against Constructions... Live Law
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMitwFBVV95cUxPOFp1WDI3X2lmXy1peHYxRjF2aVNSSWtYNFhNdmxYQ0VIai1SUUFmYlhWMmlhZEhsZG9sdVM0cHl5dlJjRjVPQ2NSUTlFczg3cUpad1AzUGZCMUVGUG05VTg2TEhpRHpUb0ZvdEYzbU83aWp0U3llRWgxTGJWaHhfanVFQmYxaHBqVmVWMkpobTJYQVFEVFNicmdZSWdQWDA0YTl1QkN2NTZrR0tZODA1OGNVYlZ1dm_SAbwBQVVfeXFMT3lnbTdZalhUS0FMM25ldWVhdFN6T0plRzBFMnNITDdEcGNoNkFzaFNBWnlvMGM4X1BGS25leEtHRi1Iem51b1lEQXNmcV9yUVZDSEc2QTlUY1hhbDd5dDZUdUZhaXhqb09pcEd5cUNvcmhuM0Z4aE9pNTBaTkdHaTVvZ294dHNTV2Z6OUFLRUo5QUZEeGwwbEpRVGR6YTNSd284d3JPazlheXFxMjdQcjNHNENkVk5SNUFfOVo?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

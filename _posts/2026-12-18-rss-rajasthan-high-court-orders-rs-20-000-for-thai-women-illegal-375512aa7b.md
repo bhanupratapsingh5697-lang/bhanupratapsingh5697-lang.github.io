@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rajasthan High Court orders Rs 20,000 for Thai women illegally held after spa raid - The Indian Express"
+date: 2026-12-18 11:14:09 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMitAFBVV95cUxOd0poWkF6bzhDblNMdGRONmlZQXAzQlhtaGRDM0JibEVrcGxjaS1WZERNa0tnd3JfX2RGZzVBVjZlaTBpdkRoQV9kUU16cHFEMlhwMV92eEFhUGp2MmFlLXpqMTNmNHNJb25iS1ZmMzkzVnRiV0UxOGdFZHA1YmFCY09OakY0WG9kdHg1TXFWNDN4V1lLWEk2U0RrYTNjSFpsV2pweVU5UFZBUldjSEI1djlDc1fSAbsBQVVfeXFMUGFiT2JRcU1FV2VOcnpDNnE5RVhuVXh6S1BpVTdzd3c5T091TEl2MWdtUWNsc0NRb2ZnT3JtM1FVN1d1VGw4bExRQ0dGR0R0UFdTSk80YnczV05LbFNYMUxiOTR2ZUVEUzJPbXRyODRvTzdMOC1IVVpGTlhqanR3Q1oxR1otVlRhZmdZRFphcjVOUHJaNzZ3ZDBkUVE1Yi1fVlRpcks0d01ob0RBbTZ3SndhQVBCT1lSd1F4UQ?oc=5"
+---
+
+Rajasthan High Court orders Rs 20,000 for Thai women illegally held after spa raid The Indian Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMitAFBVV95cUxOd0poWkF6bzhDblNMdGRONmlZQXAzQlhtaGRDM0JibEVrcGxjaS1WZERNa0tnd3JfX2RGZzVBVjZlaTBpdkRoQV9kUU16cHFEMlhwMV92eEFhUGp2MmFlLXpqMTNmNHNJb25iS1ZmMzkzVnRiV0UxOGdFZHA1YmFCY09OakY0WG9kdHg1TXFWNDN4V1lLWEk2U0RrYTNjSFpsV2pweVU5UFZBUldjSEI1djlDc1fSAbsBQVVfeXFMUGFiT2JRcU1FV2VOcnpDNnE5RVhuVXh6S1BpVTdzd3c5T091TEl2MWdtUWNsc0NRb2ZnT3JtM1FVN1d1VGw4bExRQ0dGR0R0UFdTSk80YnczV05LbFNYMUxiOTR2ZUVEUzJPbXRyODRvTzdMOC1IVVpGTlhqanR3Q1oxR1otVlRhZmdZRFphcjVOUHJaNzZ3ZDBkUVE1Yi1fVlRpcks0d01ob0RBbTZ3SndhQVBCT1lSd1F4UQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

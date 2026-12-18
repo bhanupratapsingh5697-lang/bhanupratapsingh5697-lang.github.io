@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Debt, visas and a ticket home: India’s study-abroad graduates return home - The Hindu"
+date: 2026-12-18 08:00:00 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOamJva3JUVE1OclBFa1g4dnpWUFhDc2NBTk5qYjdYRVI1eUQ4Y1pCV3NxbTBCcWdrbjFrZjcxOTFRMEVRN1pQdXphZEUwaU5uZTRiLUp4b0s0OFZWdDg3S25IV1d2Z1RkUWVFd2NxYWdYdjYwd250YkoxeG5DcnJZY0FUWGJINGZSekM5VV9ra2VORXlPT0pnaXlTRVRDSG85bU1udGxpNE5rcGJnWVVEOGpCYzNpRDVDZWlKM1pWc3FvY0HSAcoBQVVfeXFMTTJKR1dQYkVuWGtUT21HY2dBU29RbVNSR0dyM0Fna29hX0ZCMVR3WDdod3Rld290Q0d0SGtJYUNVNll4b0N2WkdfOXh6MlQ0UVFLeXFTNjBBd1QxVDdGUGVjUDBvUWRIV3JHNTJyU3RHU0FXNlFIVzR2THh2cHVPTjFEWmlWQ3ViX1liSWJ5TE1Hcm13aHZZSlN5VjNoSXZ6UWNsRHRsQzNyUXRkeXZKR29oQ2ptMHExazd0NUM1X1FTaC1wSTMwX1V3dw?oc=5"
+---
+
+Debt, visas and a ticket home: India’s study-abroad graduates return home The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOamJva3JUVE1OclBFa1g4dnpWUFhDc2NBTk5qYjdYRVI1eUQ4Y1pCV3NxbTBCcWdrbjFrZjcxOTFRMEVRN1pQdXphZEUwaU5uZTRiLUp4b0s0OFZWdDg3S25IV1d2Z1RkUWVFd2NxYWdYdjYwd250YkoxeG5DcnJZY0FUWGJINGZSekM5VV9ra2VORXlPT0pnaXlTRVRDSG85bU1udGxpNE5rcGJnWVVEOGpCYzNpRDVDZWlKM1pWc3FvY0HSAcoBQVVfeXFMTTJKR1dQYkVuWGtUT21HY2dBU29RbVNSR0dyM0Fna29hX0ZCMVR3WDdod3Rld290Q0d0SGtJYUNVNll4b0N2WkdfOXh6MlQ0UVFLeXFTNjBBd1QxVDdGUGVjUDBvUWRIV3JHNTJyU3RHU0FXNlFIVzR2THh2cHVPTjFEWmlWQ3ViX1liSWJ5TE1Hcm13aHZZSlN5VjNoSXZ6UWNsRHRsQzNyUXRkeXZKR29oQ2ptMHExazd0NUM1X1FTaC1wSTMwX1V3dw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

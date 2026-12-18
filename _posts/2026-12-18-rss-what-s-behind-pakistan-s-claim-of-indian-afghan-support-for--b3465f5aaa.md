@@ -1,0 +1,17 @@
+---
+layout: post
+title: "What’s behind Pakistan’s claim of Indian, Afghan support for Baloch rebels? - Al Jazeera"
+date: 2026-12-18 12:54:32 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX3Exb1c3WXJ5Tk9fRDdIb1NVRDdidDdqLUlNQ0hMOTJNWjc2Nm15Z1MtNWlXd2c3MlVTaWxhV0I1WUxHd2tQdnUtSlVWSEFZVzE4NFNwdWRDdkVhejV5M1lQeVl0Uzl6OVhZdjlrc05tdFNVYWNKNkNiNTFrZFVvT0Q5TTN1eW5nNGZrUmJkQkREQnBIQnc0RjRnMll0SUVyXzNnSHg4NkpFZ1lvQzhaTTl1LTBuZXhObUdoejFha9IBxAFBVV95cUxON3daYWpuaUZKRk1mRG92WjcyMjlPcE9vTkViaTUzV1VuZHo4VFBSX3QteW9XVElMdi1EWHBLSU9ob1RtU3lVWjJSOS1HZW1OUnhpaFRsZTdDaDdJU1Vsc1MtZWNreGJPeWNGT2pqdzFvaDc1S1hEZlVDV19wVlZHLVR6R1lMbGhGOUdVcmxKVHdOQ2Nrbkg5cDZGWFBkdzNhUlV1d3ROVVRZV2RXM1hFS1UzV21zRUh1LVlmQkNvUjBSQnpP?oc=5"
+---
+
+What’s behind Pakistan’s claim of Indian, Afghan support for Baloch rebels? Al Jazeera
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMivwFBVV95cUxNX3Exb1c3WXJ5Tk9fRDdIb1NVRDdidDdqLUlNQ0hMOTJNWjc2Nm15Z1MtNWlXd2c3MlVTaWxhV0I1WUxHd2tQdnUtSlVWSEFZVzE4NFNwdWRDdkVhejV5M1lQeVl0Uzl6OVhZdjlrc05tdFNVYWNKNkNiNTFrZFVvT0Q5TTN1eW5nNGZrUmJkQkREQnBIQnc0RjRnMll0SUVyXzNnSHg4NkpFZ1lvQzhaTTl1LTBuZXhObUdoejFha9IBxAFBVV95cUxON3daYWpuaUZKRk1mRG92WjcyMjlPcE9vTkViaTUzV1VuZHo4VFBSX3QteW9XVElMdi1EWHBLSU9ob1RtU3lVWjJSOS1HZW1OUnhpaFRsZTdDaDdJU1Vsc1MtZWNreGJPeWNGT2pqdzFvaDc1S1hEZlVDV19wVlZHLVR6R1lMbGhGOUdVcmxKVHdOQ2Nrbkg5cDZGWFBkdzNhUlV1d3ROVVRZV2RXM1hFS1UzV21zRUh1LVlmQkNvUjBSQnpP?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Congress Wins Big In Rajasthan Panchayat Polls As BJP Slides Further - NDTV"
+date: 2026-12-18 17:57:03 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMirgFBVV95cUxORmdRNkJtM0VaTGo1R3MzY1JOMzIyZTZuR0J1eVA4anZ1T2dNMDEyR0tUZDZMYzBhMGE2dHVFb3BPSVk1OG5EZjNxZWExWlJUaFE1d2NZc1NFdFRtdDdHcDhPMEtHNkNrMEpfc3RlWUkwY3RyTUVFNHdselpwQ2lQaWw4ZnQ0VU5vc0cxSE5lRVVGdF85TVpuaHlVZkRHTG5Ta09rX21FX1Rhd1ZNZXfSAbYBQVVfeXFMT2pMR05sbS1XUEl6eDIwMkJnUnlEVVBfYnAzU2ljYjhuaG5FN0NaYnBBZG1aVHBqRVVYZHp1QmlLTmtZMlpWOFFGSnpQU3lzYmpVRnV5aWZjclBrUUM0VFVfZ25NSGpKN19wY1oxb1VXRmdYM1hzZ1Q5RlBmT1lWY3BIem5GaU5UOEpuRGYtNEtaTEZPZlROMXRydUNUQ0x0MnFpQ1V0bHMycUNud3JVT2RvaFZWVlE?oc=5"
+---
+
+Congress Wins Big In Rajasthan Panchayat Polls As BJP Slides Further NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMirgFBVV95cUxORmdRNkJtM0VaTGo1R3MzY1JOMzIyZTZuR0J1eVA4anZ1T2dNMDEyR0tUZDZMYzBhMGE2dHVFb3BPSVk1OG5EZjNxZWExWlJUaFE1d2NZc1NFdFRtdDdHcDhPMEtHNkNrMEpfc3RlWUkwY3RyTUVFNHdselpwQ2lQaWw4ZnQ0VU5vc0cxSE5lRVVGdF85TVpuaHlVZkRHTG5Ta09rX21FX1Rhd1ZNZXfSAbYBQVVfeXFMT2pMR05sbS1XUEl6eDIwMkJnUnlEVVBfYnAzU2ljYjhuaG5FN0NaYnBBZG1aVHBqRVVYZHp1QmlLTmtZMlpWOFFGSnpQU3lzYmpVRnV5aWZjclBrUUM0VFVfZ25NSGpKN19wY1oxb1VXRmdYM1hzZ1Q5RlBmT1lWY3BIem5GaU5UOEpuRGYtNEtaTEZPZlROMXRydUNUQ0x0MnFpQ1V0bHMycUNud3JVT2RvaFZWVlE?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

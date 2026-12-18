@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Instead of making reels, explore space tech, AI content creation: Yogi Adityanath - India Today"
+date: 2026-12-18 23:00:38 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUzNkUi13ZnpRN2FteEU0OUs5VnQ2bzVCazNJeXZtamlIQm8ybnVuR1pMUUsxbE5qY2dUMG82VjM0TG9Ha0o3ek9SNnduOFhKbmR1R2VBdkJwZXhva1hMdjd3X2R2T1dacDVKYzVZTndaSXZCVHFVcENyeGNDal9GR2JVSk5ldTlXbEFuck83Y05XUlphTjQxNTdyQzVkQ1FHUDFvVGJEX2dEUGVhb2V5QkpMX21fNXZ2bHpHUFZ5RXVxUGJY0gHKAUFVX3lxTE8xd1pxQ0JaaFBWTmtGeENidWdubzdUcFRhSTBObkRwWVdoSF9vaHlWVWRzakJ5ZUdWUm50UDVIdlJNTVFEUEpCRzVTbE9VelZOaHQ5eVdUdUZTZDgxYjdGRFR0NHN3b2tXbHJwTnlkMjRzZGxaalk3clUwTk1qNXJiMGNZRDJ4Z1ZQbzhyYzkxUDd0NTBzYUlUYUE2WGpXQURPdVdXS2hNVVRUTE9zT2plT1VCcmlSUTBwbGxvVE50UkFUajc1U0tZVEE?oc=5"
+---
+
+Instead of making reels, explore space tech, AI content creation: Yogi Adityanath India Today
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxOUzNkUi13ZnpRN2FteEU0OUs5VnQ2bzVCazNJeXZtamlIQm8ybnVuR1pMUUsxbE5qY2dUMG82VjM0TG9Ha0o3ek9SNnduOFhKbmR1R2VBdkJwZXhva1hMdjd3X2R2T1dacDVKYzVZTndaSXZCVHFVcENyeGNDal9GR2JVSk5ldTlXbEFuck83Y05XUlphTjQxNTdyQzVkQ1FHUDFvVGJEX2dEUGVhb2V5QkpMX21fNXZ2bHpHUFZ5RXVxUGJY0gHKAUFVX3lxTE8xd1pxQ0JaaFBWTmtGeENidWdubzdUcFRhSTBObkRwWVdoSF9vaHlWVWRzakJ5ZUdWUm50UDVIdlJNTVFEUEpCRzVTbE9VelZOaHQ5eVdUdUZTZDgxYjdGRFR0NHN3b2tXbHJwTnlkMjRzZGxaalk3clUwTk1qNXJiMGNZRDJ4Z1ZQbzhyYzkxUDd0NTBzYUlUYUE2WGpXQURPdVdXS2hNVVRUTE9zT2plT1VCcmlSUTBwbGxvVE50UkFUajc1U0tZVEE?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

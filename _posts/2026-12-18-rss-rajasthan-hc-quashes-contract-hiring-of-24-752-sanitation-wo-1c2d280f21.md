@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rajasthan HC quashes contract hiring of 24,752 sanitation workers - The New Indian Express"
+date: 2026-12-18 21:41:41 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYXFqaUxOYUwtZC1tV0hBS0NnYlNwN1IwVm55clVsdW9DU3RHVlhxODFhZTBIRzFZczlKTDdrMmI2UWd1MWQ2bmFxQnVEcDNFWklpb3cyZ1F4MndlQ3hWckpiVHBrM1pGNl9TVk1yOVVUWWVmMFV4NlVsTDR3OFZFSGdEMnV4XzQtYnhETVhyck41aXZQcURBZTZnZ3h3UGNsQU9CRV85QjFhd2FtZHNhRWRtcWVtYm5ySjhjR3NGQjhSdmM30gHSAUFVX3lxTFBzVlNPSWU1OHRuSlZCTG1CV1c5Y2NiNDJUeUxJdi1pTkNNcm8zel84bzAzZFhpNUNkZkZuU2Q4cUlCNmNoZ2x4enJzLUxYcE13YmtpS0QzQ1FPdDRxdzFPZHQ4cUhSbm1nQ05EZ1NKZFNVbmVaYkg5YWphNnB6bkxSZGxaLWlpSWZYeWlHY2xwVXQwOU5aNWI3V09ZRERyc1A5SDhpQWZFTXVWWGxWSmpLSzUyWmpUaDRDUUJnaExVOTUxNWZzMmhBNl9tRTBKdmxrZw?oc=5"
+---
+
+Rajasthan HC quashes contract hiring of 24,752 sanitation workers The New Indian Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxNYXFqaUxOYUwtZC1tV0hBS0NnYlNwN1IwVm55clVsdW9DU3RHVlhxODFhZTBIRzFZczlKTDdrMmI2UWd1MWQ2bmFxQnVEcDNFWklpb3cyZ1F4MndlQ3hWckpiVHBrM1pGNl9TVk1yOVVUWWVmMFV4NlVsTDR3OFZFSGdEMnV4XzQtYnhETVhyck41aXZQcURBZTZnZ3h3UGNsQU9CRV85QjFhd2FtZHNhRWRtcWVtYm5ySjhjR3NGQjhSdmM30gHSAUFVX3lxTFBzVlNPSWU1OHRuSlZCTG1CV1c5Y2NiNDJUeUxJdi1pTkNNcm8zel84bzAzZFhpNUNkZkZuU2Q4cUlCNmNoZ2x4enJzLUxYcE13YmtpS0QzQ1FPdDRxdzFPZHQ4cUhSbm1nQ05EZ1NKZFNVbmVaYkg5YWphNnB6bkxSZGxaLWlpSWZYeWlHY2xwVXQwOU5aNWI3V09ZRERyc1A5SDhpQWZFTXVWWGxWSmpLSzUyWmpUaDRDUUJnaExVOTUxNWZzMmhBNl9tRTBKdmxrZw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

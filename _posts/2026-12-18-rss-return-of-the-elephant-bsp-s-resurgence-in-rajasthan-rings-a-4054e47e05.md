@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Return of the elephant: BSP’s resurgence in Rajasthan rings alarm bells for Congress - The New Indian Express"
+date: 2026-12-18 18:28:07 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYmNiYldRUXYxWEh1MUMyVTNJTERMS1lUdUZSeVQ4RVl3UENtb0FiWXRXYWZLbFNrV2ZiODhoRzRvc3RjNDloekdFRDFndFJKRy1kVEcweklFdlBkaXNPMTlaYklod1Jkbm1kbGZMcTVvV1hORF9mUzRsYWVxb21YZ3NoaWx3MlFuYWg4c1VuNEFZY1MweFN6OTF1M2RzamZVSWJqNGNiLUZDQ0pKZWlRNFZEYXl1M29DWGRKWGZSdG5uZ0t4WGZmek1nTy04NDdya3ZESnMyTVcxN1ZN0gHqAUFVX3lxTE1kNEkxQjY4Y3lVVUR4VWg1cVpvUnM0WFpDdjV0LVk1QXBZb3BlY2oyOHlHb1NQRXp3SndwU2Q0YXZZc2djbnhWZTF6Z19kRmZabjV3SV9iM2VPRllaWF9wckZTMEc3bUFibkJXMjBybkUyZWc2YW1GQVJhYTFydFRaUGZrWUJWeEVSeUtuN1NnbWllc2xyb0pFNzVLY1dwMVlsODBJa21vSGhUak5jRDliaFl6TG9adDNYdEMwUzVZOUV2WFpoY0czeFg2VUlUUVdoUHo0blJndTRrS3B3SERrZmpCekFPdnFBUQ?oc=5"
+---
+
+Return of the elephant: BSP’s resurgence in Rajasthan rings alarm bells for Congress The New Indian Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi3AFBVV95cUxPYmNiYldRUXYxWEh1MUMyVTNJTERMS1lUdUZSeVQ4RVl3UENtb0FiWXRXYWZLbFNrV2ZiODhoRzRvc3RjNDloekdFRDFndFJKRy1kVEcweklFdlBkaXNPMTlaYklod1Jkbm1kbGZMcTVvV1hORF9mUzRsYWVxb21YZ3NoaWx3MlFuYWg4c1VuNEFZY1MweFN6OTF1M2RzamZVSWJqNGNiLUZDQ0pKZWlRNFZEYXl1M29DWGRKWGZSdG5uZ0t4WGZmek1nTy04NDdya3ZESnMyTVcxN1ZN0gHqAUFVX3lxTE1kNEkxQjY4Y3lVVUR4VWg1cVpvUnM0WFpDdjV0LVk1QXBZb3BlY2oyOHlHb1NQRXp3SndwU2Q0YXZZc2djbnhWZTF6Z19kRmZabjV3SV9iM2VPRllaWF9wckZTMEc3bUFibkJXMjBybkUyZWc2YW1GQVJhYTFydFRaUGZrWUJWeEVSeUtuN1NnbWllc2xyb0pFNzVLY1dwMVlsODBJa21vSGhUak5jRDliaFl6TG9adDNYdEMwUzVZOUV2WFpoY0czeFg2VUlUUVdoUHo0blJndTRrS3B3SERrZmpCekFPdnFBUQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
