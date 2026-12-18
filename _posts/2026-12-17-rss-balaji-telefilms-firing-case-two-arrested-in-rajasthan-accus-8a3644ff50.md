@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Balaji Telefilms firing case: Two arrested in Rajasthan, accused promised ₹2 lakh each - The Hindu"
+date: 2026-12-17 14:44:44 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVm9wcEFvSnJFTUR1YzNYN2J2SDVBdFMtQnRyTVhha1ZGc3FuU2xYUDI5VGItMDRnNTliNWd6aFJpeFNCN1JwMXBrdWRYZnBSemNBWWJwQWQzdEtKT0RpTmV2UTRuSVFiOFFFTW1Ta3NGY3R4ZzBTbGdMdFhaSkJMN053Z0gwejEwelBJY3EtYnE2d1dNXzFScS0yWTlzUHY0Ny1aSnQ2WjJ0d3BwNndZdUgyR3RDYmtWLWh6RGJrbmlFZ2VfdlNjbTJ3OGVodEYtNjFsVXVn0gHcAUFVX3lxTFBWSjgyS2JGMGxXVkdlMW45UjVxcmVsQy1Rd192VEJEYUJBWE93YXJHTDNxcEJuTDJRMkdPZlNFV2YyeWhNTHp5ZW9Eejkyb0RrSHk5SV84UXhTMHFqNVJ3dWc4S3BRYWtWQS1XZXJqTklBb3lVbks0a1NLOFBRZk5nNmhoQ1Vtd2gzVmNNNV9ocWlkMm5CMHpzZ2ZzbDFZczUyRmlWdTJuYkpSUjVKRkVfRy1NSzRCOGgyNmtZU2xkX0ZsVm5QTU43b2lXLWVlMzF1MnM1UDY5M1RqT1M?oc=5"
+---
+
+Balaji Telefilms firing case: Two arrested in Rajasthan, accused promised ₹2 lakh each The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVm9wcEFvSnJFTUR1YzNYN2J2SDVBdFMtQnRyTVhha1ZGc3FuU2xYUDI5VGItMDRnNTliNWd6aFJpeFNCN1JwMXBrdWRYZnBSemNBWWJwQWQzdEtKT0RpTmV2UTRuSVFiOFFFTW1Ta3NGY3R4ZzBTbGdMdFhaSkJMN053Z0gwejEwelBJY3EtYnE2d1dNXzFScS0yWTlzUHY0Ny1aSnQ2WjJ0d3BwNndZdUgyR3RDYmtWLWh6RGJrbmlFZ2VfdlNjbTJ3OGVodEYtNjFsVXVn0gHcAUFVX3lxTFBWSjgyS2JGMGxXVkdlMW45UjVxcmVsQy1Rd192VEJEYUJBWE93YXJHTDNxcEJuTDJRMkdPZlNFV2YyeWhNTHp5ZW9Eejkyb0RrSHk5SV84UXhTMHFqNVJ3dWc4S3BRYWtWQS1XZXJqTklBb3lVbks0a1NLOFBRZk5nNmhoQ1Vtd2gzVmNNNV9ocWlkMm5CMHpzZ2ZzbDFZczUyRmlWdTJuYkpSUjVKRkVfRy1NSzRCOGgyNmtZU2xkX0ZsVm5QTU43b2lXLWVlMzF1MnM1UDY5M1RqT1M?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

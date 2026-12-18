@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Nike posts another sales miss after softness extends to sports - Moneycontrol.com"
+date: 2026-12-18 07:14:58 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWHVHa09FZThGeGZ4d2dTWHNSZXl0SVRMc3pObGVMMjFNcUQ4VV9RY2RDTW55U2tlMmhVQXFSY2UxNWltMGhmVnJKaU43QzEycGt6OVBBejZZa0h6RFB0R25jdHltUHU3R0gwaGQtZnVKRk1nbW1qa1hERHdIb2YzaVoycG83ZUw1eGl4dkRxR3ZrRzZXcDlnZXVOSjhpOFJyWW9hQ0dCSUZ0dXliUUVBZmRSLWxxZmtENnFB0gHAAUFVX3lxTFBPcGNZdzVab2N3WFZNOXlQajcza2s0WG1nQ0ZnWkdxMExxbnlUM2I1NVdHM09rb0YzSlZteGp2dEVNYU5lT0duLXZYQ1l3cUY2ZUpJR3JteUlEOWVhbGd4TVhGWFpJVUNCRTFkX3NmU0JaeXNWemVzclpxS3NTZF92ZXlUc2pLOTdHV0hFZ3IwNHZrZEhqQW1ocFdiQ3NZUURmNjE2ZVZ1cUdralIwR3ZEYUVUMTJqUjlQV2hIc0xuSA?oc=5"
+---
+
+Nike posts another sales miss after softness extends to sports Moneycontrol.com
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWHVHa09FZThGeGZ4d2dTWHNSZXl0SVRMc3pObGVMMjFNcUQ4VV9RY2RDTW55U2tlMmhVQXFSY2UxNWltMGhmVnJKaU43QzEycGt6OVBBejZZa0h6RFB0R25jdHltUHU3R0gwaGQtZnVKRk1nbW1qa1hERHdIb2YzaVoycG83ZUw1eGl4dkRxR3ZrRzZXcDlnZXVOSjhpOFJyWW9hQ0dCSUZ0dXliUUVBZmRSLWxxZmtENnFB0gHAAUFVX3lxTFBPcGNZdzVab2N3WFZNOXlQajcza2s0WG1nQ0ZnWkdxMExxbnlUM2I1NVdHM09rb0YzSlZteGp2dEVNYU5lT0duLXZYQ1l3cUY2ZUpJR3JteUlEOWVhbGd4TVhGWFpJVUNCRTFkX3NmU0JaeXNWemVzclpxS3NTZF92ZXlUc2pLOTdHV0hFZ3IwNHZrZEhqQW1ocFdiQ3NZUURmNjE2ZVZ1cUdralIwR3ZEYUVUMTJqUjlQV2hIc0xuSA?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
