@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Series on the line, bowling attack on trial as India gear up for Ahmedabad clash - Telegraph India"
+date: 2026-12-19 09:53:39 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPb09uWERpeWtqQWRWQ3JrMlBtVVd2ZF85VHFIYVpIczBfTWotM085bVVxbE12dVNsQWdwdTVHa0tMNDdIaWpTckg2X1o5N1g4MnBsWlUzU0hPOUpOUVdZQ0VnMURyQkxhQ0NDNTBsbEMtdHVvTE44RHVhSkxvOHNxd3BkQ0x2c0J4eUg3WmVpc1pHeDZna1V5ZWM0YVpYcmZwT0ZfMFgzVTdITHM1bWQ5NVlpZ1dnc3Q2NVcxU2lfNUdSeXNYNGdueW16NnJKUnZQd2NaOHJ2SXJwQdIB3wFBVV95cUxQLTJJWC11cmNQMmNfTzBIdjlUNnM1Z1hBLVJRa0stNkhZWmFOVTZGcFFjSHV1UGs0bU4xVVFrR1lCcmdJeXgwRVlQaklsLTdGWlYzeDNFc2NsQnVyNl9tMXVmUlZIVXVZVWZRdWxyOGNyUDV5Mm84VXBocVg2Q1lDOF9jQ2lqdEFlckNjVVNtTzhYVHF1UEdYNnNGWEVpS3hFUFphSml2NEtCcmR1RmhZS2pIQVVJcTNWTC16cHZEZDBaZzZucXJfak5rR1JBTnc5U3N1dG5ZdjY3cXFwNTlF?oc=5"
+---
+
+Series on the line, bowling attack on trial as India gear up for Ahmedabad clash Telegraph India
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPb09uWERpeWtqQWRWQ3JrMlBtVVd2ZF85VHFIYVpIczBfTWotM085bVVxbE12dVNsQWdwdTVHa0tMNDdIaWpTckg2X1o5N1g4MnBsWlUzU0hPOUpOUVdZQ0VnMURyQkxhQ0NDNTBsbEMtdHVvTE44RHVhSkxvOHNxd3BkQ0x2c0J4eUg3WmVpc1pHeDZna1V5ZWM0YVpYcmZwT0ZfMFgzVTdITHM1bWQ5NVlpZ1dnc3Q2NVcxU2lfNUdSeXNYNGdueW16NnJKUnZQd2NaOHJ2SXJwQdIB3wFBVV95cUxQLTJJWC11cmNQMmNfTzBIdjlUNnM1Z1hBLVJRa0stNkhZWmFOVTZGcFFjSHV1UGs0bU4xVVFrR1lCcmdJeXgwRVlQaklsLTdGWlYzeDNFc2NsQnVyNl9tMXVmUlZIVXVZVWZRdWxyOGNyUDV5Mm84VXBocVg2Q1lDOF9jQ2lqdEFlckNjVVNtTzhYVHF1UEdYNnNGWEVpS3hFUFphSml2NEtCcmR1RmhZS2pIQVVJcTNWTC16cHZEZDBaZzZucXJfak5rR1JBTnc5U3N1dG5ZdjY3cXFwNTlF?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

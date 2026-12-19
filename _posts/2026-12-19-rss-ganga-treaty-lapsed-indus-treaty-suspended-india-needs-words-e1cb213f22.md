@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Ganga treaty lapsed, Indus treaty suspended. India needs words on one, works on the other - ThePrint"
+date: 2026-12-19 10:02:59 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOVBYSlRhbnYwYlh1bUt6UzBvSVpGR2pjbFRnMEJaZnkzUDlqNExSY1FIS3VTWU9IRTB1QUpqbEttTEM2TFB6WEF3ekdBUXpFaG5GTGQ1Nm1qc25BODAwTGx3aU14SDNlOWtBM0xoUjBRdmhobWV1cjdZSWJISjFua2h2UjJVcHpDSXkzZjR1eC1VNVlRa3BrcmpTX19hN3lXWExSZGt5YXRIc25nX21pTzRkaFhZdGpJdWhtRHdUSljSAcYBQVVfeXFMTUpGcXZVZFVMVnVnQzFzN3N2RkNuVm5IQk4tMktKN1FITDlTMklhU0VzaWZpQWdDSUx2NU51UzI3OWhzeEFTTFB4WjlBckM1RFFRNkcydlppNHh2UG1FSW5aNnlDWXBZa1J5V3p1bE1WdmFtdG9MYzVwOEZSM2RUNmNLZ0pobmVEUmMyQjRUMWhDSmZEekF3ejJ2WUNrZnZ6elM0bElWMzVFX2xzMTJmUUZKc2JlM3RMaEQ3SlBTS3BOaVRFdjBB?oc=5"
+---
+
+Ganga treaty lapsed, Indus treaty suspended. India needs words on one, works on the other ThePrint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOVBYSlRhbnYwYlh1bUt6UzBvSVpGR2pjbFRnMEJaZnkzUDlqNExSY1FIS3VTWU9IRTB1QUpqbEttTEM2TFB6WEF3ekdBUXpFaG5GTGQ1Nm1qc25BODAwTGx3aU14SDNlOWtBM0xoUjBRdmhobWV1cjdZSWJISjFua2h2UjJVcHpDSXkzZjR1eC1VNVlRa3BrcmpTX19hN3lXWExSZGt5YXRIc25nX21pTzRkaFhZdGpJdWhtRHdUSljSAcYBQVVfeXFMTUpGcXZVZFVMVnVnQzFzN3N2RkNuVm5IQk4tMktKN1FITDlTMklhU0VzaWZpQWdDSUx2NU51UzI3OWhzeEFTTFB4WjlBckM1RFFRNkcydlppNHh2UG1FSW5aNnlDWXBZa1J5V3p1bE1WdmFtdG9MYzVwOEZSM2RUNmNLZ0pobmVEUmMyQjRUMWhDSmZEekF3ejJ2WUNrZnZ6elM0bElWMzVFX2xzMTJmUUZKc2JlM3RMaEQ3SlBTS3BOaVRFdjBB?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Two arrested from Rajasthan in Ekta Kapoor office firing case - The Times of India"
+date: 2026-12-17 21:27:00 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUnZFb3IzeUJWSEtkaE9FLV9RU2c5U1dEWElQbXRoNTczckFXUnVLSkFncjFJYzg4a0U1c2ZpWkVvWUdmT2FOOTBkTWQ5WTYzMlNDT2VfNkFXQUdmTFdQNUhVcm5nd1cxOVRydUFSaW5LUVRZYnNDcnhWeEJFSEpNZFlfMHhra00tWFBDS0NXcVZWVDMwRUZzUGUxS0JYNDh1YXIyQm81czJ1eWc3YWN1a0JBSjlheDFscGtxMUxUYmJpVl9idWlvdlJQV1R3LXJa0gHWAUFVX3lxTE1LQkp1dXo0b0FROWhlNlRDSDBLTHhlODdkZWt0Q08wTXl6enI4TlVWd2M2S240cE5wc3VWdzNLU2xjY3V5ZFgtRTZGSVJ2cXF1OGhSRnEwU3J6QmZtLXQxbUxEeHNRanBqTm1iVXR2cGNkbjViT0licHdRMFA4UDRvalNOTl9LbUg2blhud3JaUW1HXy1SeHYzMGJtWWdvNERjS2x2ZS1icXBUT1Fxc09NaWd1TWgyUGRiTGQyM29ZUl9IRTRDZjBQSnJQM0lCbGIybFkwNnc?oc=5"
+---
+
+Two arrested from Rajasthan in Ekta Kapoor office firing case The Times of India
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUnZFb3IzeUJWSEtkaE9FLV9RU2c5U1dEWElQbXRoNTczckFXUnVLSkFncjFJYzg4a0U1c2ZpWkVvWUdmT2FOOTBkTWQ5WTYzMlNDT2VfNkFXQUdmTFdQNUhVcm5nd1cxOVRydUFSaW5LUVRZYnNDcnhWeEJFSEpNZFlfMHhra00tWFBDS0NXcVZWVDMwRUZzUGUxS0JYNDh1YXIyQm81czJ1eWc3YWN1a0JBSjlheDFscGtxMUxUYmJpVl9idWlvdlJQV1R3LXJa0gHWAUFVX3lxTE1LQkp1dXo0b0FROWhlNlRDSDBLTHhlODdkZWt0Q08wTXl6enI4TlVWd2M2S240cE5wc3VWdzNLU2xjY3V5ZFgtRTZGSVJ2cXF1OGhSRnEwU3J6QmZtLXQxbUxEeHNRanBqTm1iVXR2cGNkbjViT0licHdRMFA4UDRvalNOTl9LbUg2blhud3JaUW1HXy1SeHYzMGJtWWdvNERjS2x2ZS1icXBUT1Fxc09NaWd1TWgyUGRiTGQyM29ZUl9IRTRDZjBQSnJQM0lCbGIybFkwNnc?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

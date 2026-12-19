@@ -1,0 +1,17 @@
+---
+layout: post
+title: "US sanctions two Indian firms, three executives over Iran oil trade - Rediff.com"
+date: 2026-12-19 09:41:03 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNkZGZXdveFQyRmplQzVjRE44U3k1Rjd1X2Q5WnRWaXpLNmxtSHVLTDFkUGRVV0lvVDRPSWtLNFA4U29mNnlkUndvSDViRGdYVDFZdDZMRXRXQXQzR0ljVm1kdTJhRjJyWElQYmFoc1JDMVZXdmNWMTB1NVdoUWN1M3VJNlJnMTlmOS1jU1RlRzVMRWVwTHNRajNhRURnQmh1SGEyUVAtWW1kdlZ0Rk0wTDdTN0nSAbcBQVVfeXFMTjdWN1QzRUNXZ3F1QmFhRHk5X0s5WGF0MERvazUzXzBDQ3NBOXlpbjJ6QXctd0dEU2U4emg1V2oxcEpRdWs2TGpFSVByWlhGRlhKNWRpSU0ybUdUc3R4U3lVWThuQU8zWWhRaGlVdUhRZlgzQWpGLTl3aFQxNllJOHhZRFEwTWVYVVUteWtrZnBuOE1HczNhMjVBS3NsaGFJemo2b05Rem9DMEFSUGcyVDBFSEtwNjBr?oc=5"
+---
+
+US sanctions two Indian firms, three executives over Iran oil trade Rediff.com
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMitAFBVV95cUxNNkZGZXdveFQyRmplQzVjRE44U3k1Rjd1X2Q5WnRWaXpLNmxtSHVLTDFkUGRVV0lvVDRPSWtLNFA4U29mNnlkUndvSDViRGdYVDFZdDZMRXRXQXQzR0ljVm1kdTJhRjJyWElQYmFoc1JDMVZXdmNWMTB1NVdoUWN1M3VJNlJnMTlmOS1jU1RlRzVMRWVwTHNRajNhRURnQmh1SGEyUVAtWW1kdlZ0Rk0wTDdTN0nSAbcBQVVfeXFMTjdWN1QzRUNXZ3F1QmFhRHk5X0s5WGF0MERvazUzXzBDQ3NBOXlpbjJ6QXctd0dEU2U4emg1V2oxcEpRdWs2TGpFSVByWlhGRlhKNWRpSU0ybUdUc3R4U3lVWThuQU8zWWhRaGlVdUhRZlgzQWpGLTl3aFQxNllJOHhZRFEwTWVYVVUteWtrZnBuOE1HczNhMjVBS3NsaGFJemo2b05Rem9DMEFSUGcyVDBFSEtwNjBr?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Sealed cover-up: on the Court and the 2025 Air India crash investigation - The Hindu"
+date: 2026-12-19 00:10:00 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMizwFBVV95cUxQa3d2TmVmZ05zelNHNkhYQU01UGFkdGVGNHJGU2k4NnAxRmZHNGZKbmtCUDZlYlBYSFNBWURkTkJDNjJjUERYYWdPZmVyZEtmZXppSG1PYzJpLUlQWW0zeDMxWm1rS0E3cHN6TUhhdTc2THVUdnMyLXI0TS1CUzJ0a1dXS3JuOGlRcVdqb1AwOHR3ZnR3ZWlaYUc2Q09mR3AzQ001OC1MT3VMRkxSdzFFNkFUSy1lZVlLV3FleVhRZHJxV1FUSGhNakZFSFJfUnfSAdYBQVVfeXFMTWhmdzNxMWtUaWRYVjVRZnBhZEhMUnloR2haQzRHVVJUdmo0ZWtHalk5SjdHVk9qYjdDemlKMWhZTkNEMjM4TDJFWWJtTXhMbUJlSEU3MnNzNEdVXzlBYUw1S2VXaHBPaGZOdTNBLVp5Qnh4UEdZU0dPWnRhMU5vd1AzQ2kzMzVyQlFSZXdYeURJUlV1a2dEVVdZQWRwZHVlVlNIVldDc2pDV0lDZEd3Y1V5YlcxVklFSUZNTXA1a2tNNEt2dmtncFNrS3Y5MGFsTWNvdkJPZw?oc=5"
+---
+
+Sealed cover-up: on the Court and the 2025 Air India crash investigation The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMizwFBVV95cUxQa3d2TmVmZ05zelNHNkhYQU01UGFkdGVGNHJGU2k4NnAxRmZHNGZKbmtCUDZlYlBYSFNBWURkTkJDNjJjUERYYWdPZmVyZEtmZXppSG1PYzJpLUlQWW0zeDMxWm1rS0E3cHN6TUhhdTc2THVUdnMyLXI0TS1CUzJ0a1dXS3JuOGlRcVdqb1AwOHR3ZnR3ZWlaYUc2Q09mR3AzQ001OC1MT3VMRkxSdzFFNkFUSy1lZVlLV3FleVhRZHJxV1FUSGhNakZFSFJfUnfSAdYBQVVfeXFMTWhmdzNxMWtUaWRYVjVRZnBhZEhMUnloR2haQzRHVVJUdmo0ZWtHalk5SjdHVk9qYjdDemlKMWhZTkNEMjM4TDJFWWJtTXhMbUJlSEU3MnNzNEdVXzlBYUw1S2VXaHBPaGZOdTNBLVp5Qnh4UEdZU0dPWnRhMU5vd1AzQ2kzMzVyQlFSZXdYeURJUlV1a2dEVVdZQWRwZHVlVlNIVldDc2pDV0lDZEd3Y1V5YlcxVklFSUZNTXA1a2tNNEt2dmtncFNrS3Y5MGFsTWNvdkJPZw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
