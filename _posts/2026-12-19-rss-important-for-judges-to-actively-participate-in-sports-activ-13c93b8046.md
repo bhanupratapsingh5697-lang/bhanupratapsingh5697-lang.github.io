@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Important for judges to actively participate in sports activities: CJI Surya Kant - ThePrint"
+date: 2026-12-19 15:15:22 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdVI4S1NHZUM1eWdCc2FVd3VyczhMVTh1ajB3cm5HRTBhMW5zTVpTOG92SGQ1MXlhejR5bVd5bnF6WXVRSzVYTnBQM0szYng4RmtDSDR2NUxidUNpeFFrTXFVejhlbTBvLTZLRHgwUVhGMFdTTERrMVJPQ1RlcnNHU2RFYUdoamhHRTNyLUtaNklsbWpua0ItWEdZMlFpZkRaSWtPN2J4NmFsc3A4YUZZSnE0R0dQZ9IBuwFBVV95cUxNNjB6aHZ2bjFjN1A5Z2NITTJITFRBNFd5MnBhSmh4aG9rb0huOHNJTTdRMmdZVko2SVJoa1B3QnZtVHdYRE5OYldDOVFvSDJ2ekFFVFJKZG85dFA0MmJId083cTRFOXF4ekFaVUp2R0JyOUtKQmw3TVc3ZXNPV3hxS05FeDhzTWFUZGdPLXl4eFhnRHhGbkN3bkMwR09vaGdTUDJqUHJDRHZZVDAzc2ZGLW9OQ2tSUmlQamVn?oc=5"
+---
+
+Important for judges to actively participate in sports activities: CJI Surya Kant ThePrint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMitgFBVV95cUxOdVI4S1NHZUM1eWdCc2FVd3VyczhMVTh1ajB3cm5HRTBhMW5zTVpTOG92SGQ1MXlhejR5bVd5bnF6WXVRSzVYTnBQM0szYng4RmtDSDR2NUxidUNpeFFrTXFVejhlbTBvLTZLRHgwUVhGMFdTTERrMVJPQ1RlcnNHU2RFYUdoamhHRTNyLUtaNklsbWpua0ItWEdZMlFpZkRaSWtPN2J4NmFsc3A4YUZZSnE0R0dQZ9IBuwFBVV95cUxNNjB6aHZ2bjFjN1A5Z2NITTJITFRBNFd5MnBhSmh4aG9rb0huOHNJTTdRMmdZVko2SVJoa1B3QnZtVHdYRE5OYldDOVFvSDJ2ekFFVFJKZG85dFA0MmJId083cTRFOXF4ekFaVUp2R0JyOUtKQmw3TVc3ZXNPV3hxS05FeDhzTWFUZGdPLXl4eFhnRHhGbkN3bkMwR09vaGdTUDJqUHJDRHZZVDAzc2ZGLW9OQ2tSUmlQamVn?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

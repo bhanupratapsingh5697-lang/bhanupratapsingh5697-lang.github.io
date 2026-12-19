@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Alexander Bublik Aims For Consistent Top 20 ATP Ranking - Rediff.com"
+date: 2026-12-19 15:30:12 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVkNNNE1kclFyZm82Y0Rfem9SQ1E4UmNTTnBUR3hRb1ZPeW43d2lBU2JYbFhWMmZzZnlERXVFRDdTOFNjQVVlOVlDbEtPVGNlNVRzTFJYVW9ha240Q29SRlZwTDFtd3BJdFFDT0NQRWlrbWVyMTMzT1JtMW5IcFRORXBiQkJxNU5WUE9NYXgxRE1CMkRMdjNDYXczekpEdTQ4S2VZQ2swcno2UdIBrAFBVV95cUxNWlV3ZHUxTFlsM0J1MGp6a2VtczhWQ2RVcE81T3FYcFhXM25XYUxjWVRPT3V4TTc2OWVrbDgyb21kQlhibEpEbHZOUnFSNlJla2VNUHd2Y2hHa2VaSU1PWTZiRjNQUXduQnNETDVjUjEteERRTVJDUHBDOXBIbE1oOUJtdDJwemNWaXpIRHVMbzRLQ2xnZkhfMG1CczZ1aHFzUE8yUTByUzVlRzQ2?oc=5"
+---
+
+Alexander Bublik Aims For Consistent Top 20 ATP Ranking Rediff.com
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVkNNNE1kclFyZm82Y0Rfem9SQ1E4UmNTTnBUR3hRb1ZPeW43d2lBU2JYbFhWMmZzZnlERXVFRDdTOFNjQVVlOVlDbEtPVGNlNVRzTFJYVW9ha240Q29SRlZwTDFtd3BJdFFDT0NQRWlrbWVyMTMzT1JtMW5IcFRORXBiQkJxNU5WUE9NYXgxRE1CMkRMdjNDYXczekpEdTQ4S2VZQ2swcno2UdIBrAFBVV95cUxNWlV3ZHUxTFlsM0J1MGp6a2VtczhWQ2RVcE81T3FYcFhXM25XYUxjWVRPT3V4TTc2OWVrbDgyb21kQlhibEpEbHZOUnFSNlJla2VNUHd2Y2hHa2VaSU1PWTZiRjNQUXduQnNETDVjUjEteERRTVJDUHBDOXBIbE1oOUJtdDJwemNWaXpIRHVMbzRLQ2xnZkhfMG1CczZ1aHFzUE8yUTByUzVlRzQ2?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
