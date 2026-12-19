@@ -1,0 +1,17 @@
+---
+layout: post
+title: "After FIR, Beniwal threatens agitation 'bigger than Chhattisgarh' - The New Indian Express"
+date: 2026-12-19 22:22:45 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTnpJRWRjREpXTjFjRVlrYXIyUXF0UlFmMS15T0dnQ3UtWUFkdDVjQ2cwQ0E0c1hmU191YzN6X2txbmdseFlmYnp0UV90czg1UTFndHhlRk1KOEl5N20zUTQ4OE5GUS0tRmJMWTNIeFNrZG9NbW1mdmNXcDNERnRpRERUR19nTzFhcmdMSzZ2cEJLY0R5QjlETzZadUxuNmpfZFRUVVFwMVpTVUxPVXUzcmhRaEVqY3dQRmxzNHhwdk_SAc4BQVVfeXFMTVdWZjluWlZ2Z2NyTHRJU2prTmNiZzBwRGp0cmlIZHlwdTdUeFpzVUFodzAxb1NzUmdHWjFtZTJDMjBXV2xGMnI3a3pOQ2dlTkg2eEJMY2lzZE1xZWRVVFVfUEk5ZFVPbHRtbmZVVk5GajhPTU9yV3pnMFpKLVd4RUVabFZFdHpUakRpalQ2OFY3SkRLNkZteUdnVTd2V1NVbU9MNDFHeHpDNmF6dGZKb3hDWFhGejBnd1hjSWVJazcyTXlYeXBaa1g5LVF3NEE?oc=5"
+---
+
+After FIR, Beniwal threatens agitation 'bigger than Chhattisgarh' The New Indian Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTnpJRWRjREpXTjFjRVlrYXIyUXF0UlFmMS15T0dnQ3UtWUFkdDVjQ2cwQ0E0c1hmU191YzN6X2txbmdseFlmYnp0UV90czg1UTFndHhlRk1KOEl5N20zUTQ4OE5GUS0tRmJMWTNIeFNrZG9NbW1mdmNXcDNERnRpRERUR19nTzFhcmdMSzZ2cEJLY0R5QjlETzZadUxuNmpfZFRUVVFwMVpTVUxPVXUzcmhRaEVqY3dQRmxzNHhwdk_SAc4BQVVfeXFMTVdWZjluWlZ2Z2NyTHRJU2prTmNiZzBwRGp0cmlIZHlwdTdUeFpzVUFodzAxb1NzUmdHWjFtZTJDMjBXV2xGMnI3a3pOQ2dlTkg2eEJMY2lzZE1xZWRVVFVfUEk5ZFVPbHRtbmZVVk5GajhPTU9yV3pnMFpKLVd4RUVabFZFdHpUakRpalQ2OFY3SkRLNkZteUdnVTd2V1NVbU9MNDFHeHpDNmF6dGZKb3hDWFhGejBnd1hjSWVJazcyTXlYeXBaa1g5LVF3NEE?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

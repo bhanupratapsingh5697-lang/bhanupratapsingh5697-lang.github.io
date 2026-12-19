@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rajasthan MP Hanuman Beniwal Faces FIR As He Abuses His Security Officer - NDTV"
+date: 2026-12-19 23:42:22 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxON0ZuN0JsQVE4dFJxbEYzd1Y5RUxlOG9sdURiNGVaYzdnQXBtb0hVMGo1WDJ3TUFLUndFdGlBMDVpOFFPTUhoaDM2ZjUwcDZjSWllbE92WEw1SFl1R05HQlhET1ZyN2NucURYM1hwbjZlTXdZX3dUM19ZLXJWZVpmcnpDTjE5cjFmbFN0eEgyR2phR1NkdGVTbUtUckpJZUFYMlF4WHhiWlJNektSb29SUS1YZ9IBuwFBVV95cUxNLWhmRWRWWnNuX3d2eF9hLWhtRmJLMkVibUtkbTZfcnBBWnFrWHVQa2Z6U0ZfNmZCbUNzNTY1Y3dCeFZ6Q2hIQXh1UG5uX3hqekdCT251N0RHOXpQQUF0SDhMZXdPR2l0UW15LU1tSm9Eem5QaVVaVTJ3d3g3aWVWOWhrZTNLeGhXeVY3YTZlQ0E4NjdmSmh0N2F6YXBCVThocGRjenNfbUhNNTBYV29WdGhaMnNncG9ELTJr?oc=5"
+---
+
+Rajasthan MP Hanuman Beniwal Faces FIR As He Abuses His Security Officer NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxON0ZuN0JsQVE4dFJxbEYzd1Y5RUxlOG9sdURiNGVaYzdnQXBtb0hVMGo1WDJ3TUFLUndFdGlBMDVpOFFPTUhoaDM2ZjUwcDZjSWllbE92WEw1SFl1R05HQlhET1ZyN2NucURYM1hwbjZlTXdZX3dUM19ZLXJWZVpmcnpDTjE5cjFmbFN0eEgyR2phR1NkdGVTbUtUckpJZUFYMlF4WHhiWlJNektSb29SUS1YZ9IBuwFBVV95cUxNLWhmRWRWWnNuX3d2eF9hLWhtRmJLMkVibUtkbTZfcnBBWnFrWHVQa2Z6U0ZfNmZCbUNzNTY1Y3dCeFZ6Q2hIQXh1UG5uX3hqekdCT251N0RHOXpQQUF0SDhMZXdPR2l0UW15LU1tSm9Eem5QaVVaVTJ3d3g3aWVWOWhrZTNLeGhXeVY3YTZlQ0E4NjdmSmh0N2F6YXBCVThocGRjenNfbUhNNTBYV29WdGhaMnNncG9ELTJr?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

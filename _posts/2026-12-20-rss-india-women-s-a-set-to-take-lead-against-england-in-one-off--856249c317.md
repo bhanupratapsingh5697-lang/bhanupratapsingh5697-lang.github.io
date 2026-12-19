@@ -1,0 +1,17 @@
+---
+layout: post
+title: "India Women’s A set to take lead against England in one-off Test - The Hindu"
+date: 2026-12-20 02:15:40 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMivwFBVV95cUxOT2VVcnBjX2I5c1M2MUd0eERKNmFRd2RicUh0d0VXaXJzdGZ0SUpaSkJPdVNIOE9TRnBCUHVuaDBJS0VFZDJ4TTdVY2RVVjRDa2NCckhWVGdfd1RUSkFlYWhoeWlJZmpTN2ZtOGlDTGlpcEY4aENiVDNKcndmZWJDdVA2TGduNFB5VUFSOWo4TnhielR2bDQ1Q1BEdjhMWW14LWYwUEM5YnFJQk9XT1ZyMEltUm9VSWJkd2xMQzI4RdIBxgFBVV95cUxNeWU1T3pxbnN3U2lHZ3BtcnIzRjdEMzYtR1NjTl9lb2lmc0t4RVRoZnYwQmRsR004THhEblZjNjBKOTg2aWZ0bDVmUGlwS0wzbTVwdE54c1JiUzBnVXZBUnN6STBvQ29kSWNKeUJrRWNtbDhNbnVuYjh3NHc4U19vang5dEEtMnZoTDhjZjEzM29sMXd1VXRaejM4dGtteVpPY3dzYlhJZURCcVVRQzRNejN4YXB2dTktT3FIeWxROFpCRTlqU0E?oc=5"
+---
+
+India Women’s A set to take lead against England in one-off Test The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMivwFBVV95cUxOT2VVcnBjX2I5c1M2MUd0eERKNmFRd2RicUh0d0VXaXJzdGZ0SUpaSkJPdVNIOE9TRnBCUHVuaDBJS0VFZDJ4TTdVY2RVVjRDa2NCckhWVGdfd1RUSkFlYWhoeWlJZmpTN2ZtOGlDTGlpcEY4aENiVDNKcndmZWJDdVA2TGduNFB5VUFSOWo4TnhielR2bDQ1Q1BEdjhMWW14LWYwUEM5YnFJQk9XT1ZyMEltUm9VSWJkd2xMQzI4RdIBxgFBVV95cUxNeWU1T3pxbnN3U2lHZ3BtcnIzRjdEMzYtR1NjTl9lb2lmc0t4RVRoZnYwQmRsR004THhEblZjNjBKOTg2aWZ0bDVmUGlwS0wzbTVwdE54c1JiUzBnVXZBUnN6STBvQ29kSWNKeUJrRWNtbDhNbnVuYjh3NHc4U19vang5dEEtMnZoTDhjZjEzM29sMXd1VXRaejM4dGtteVpPY3dzYlhJZURCcVVRQzRNejN4YXB2dTktT3FIeWxROFpCRTlqU0E?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

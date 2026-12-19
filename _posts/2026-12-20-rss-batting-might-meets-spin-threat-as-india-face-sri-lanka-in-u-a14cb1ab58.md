@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Batting might meets spin threat as India face Sri Lanka in U19 Women's Asia Cup final - The Hindu"
+date: 2026-12-20 02:11:40 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPenpFY1lobzBnc0V3N3V6QWFqNDdfQnl3enV6V041TEllNUVzenBGaGlibXR4bTJvdFI3UFJnNXphVjJvMUc2T0NRZExhVTJETEpKVmk3YmVxNEJ6YWxWLS1JM1E1OXVBZEdjYzZraEZLOURnamdJYUY1OU8tRnh0dWc0blpoMkRzeWpVVUV4aVJxRV9jUUVVeDVyOUVtQXZwRHFza245RkkyZ0hqS1dXMGc5SV9keDFJVlBTMVhXN3E2aDRDb3hQS2FyOTZoQzJ2bHV2VDV5VzIydk3SAeIBQVVfeXFMTktUMmFDeElMZGpTbzBodGJlWkV0MDdLcFo5YXRWVS02M1JEYVlvbWpzU3RHV3pUaGxVQm5LWmpoY2hGQnNHOHRsVWk3ZzVNdTJ6SE9SZDBULU5VTElhUFRQaEw1MkZBcFVzUFhjSE5vSGMtd19SWktHWjVnQzJpQTU4S01rSjlqeURVNUdZQWFqTEtnUS03WnNMSWFFTDhCclR5UjNZQmxMb0EzMnNsNmNmcjdia2U5WjZ2MW9XT1ZMdVJ1dTduTmRCdWtYX01ZV0xES2lkdnp0ZzNrbWFMRndjQQ?oc=5"
+---
+
+Batting might meets spin threat as India face Sri Lanka in U19 Women's Asia Cup final The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi2wFBVV95cUxPenpFY1lobzBnc0V3N3V6QWFqNDdfQnl3enV6V041TEllNUVzenBGaGlibXR4bTJvdFI3UFJnNXphVjJvMUc2T0NRZExhVTJETEpKVmk3YmVxNEJ6YWxWLS1JM1E1OXVBZEdjYzZraEZLOURnamdJYUY1OU8tRnh0dWc0blpoMkRzeWpVVUV4aVJxRV9jUUVVeDVyOUVtQXZwRHFza245RkkyZ0hqS1dXMGc5SV9keDFJVlBTMVhXN3E2aDRDb3hQS2FyOTZoQzJ2bHV2VDV5VzIydk3SAeIBQVVfeXFMTktUMmFDeElMZGpTbzBodGJlWkV0MDdLcFo5YXRWVS02M1JEYVlvbWpzU3RHV3pUaGxVQm5LWmpoY2hGQnNHOHRsVWk3ZzVNdTJ6SE9SZDBULU5VTElhUFRQaEw1MkZBcFVzUFhjSE5vSGMtd19SWktHWjVnQzJpQTU4S01rSjlqeURVNUdZQWFqTEtnUS03WnNMSWFFTDhCclR5UjNZQmxMb0EzMnNsNmNmcjdia2U5WjZ2MW9XT1ZMdVJ1dTduTmRCdWtYX01ZV0xES2lkdnp0ZzNrbWFMRndjQQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
