@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rajasthan govt to procure 50,000 tonnes of fodder to tackle drought - The Hans India"
+date: 2026-12-19 21:41:18 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT18wWnYyN2c3cWdXTVN6VXA4UFJpSmJtajZkTjJrZ1llbDZ4OENPYzV6dHRUYkZDNXdsZkZlLXh2WHRoWmVWdDBSbHpYd3lWb0VmVHNIdWR1c09XMGhaR3JQTFJSdzRxLXY3OFBtempBQ1FtR041NG1Tdk14cm9WcmRqdEZ0a2dqeXBIVTItU1NzOFRYY09qLW9UQXcwWlQ4eU5WUkE5cklud0oyWHhfMnZ6bHRjNkNZ0gG-AUFVX3lxTE5UQ0tCa2VzNGU3R0paWVh4eEJTeWNHT0RVSEgxaUlvSnZvV1VfeFlFeEpyVmVvd1Q2Vk52bkQ0Uy0yNTBQV3g3YTU1NmFLd2J1YXN2SnZvV1oyQzFrUXFOd2NLR1Nhd0J1RHdibWJ4YlFQQlRFZm1BVmx2YkRhOVdUd1ZqX0hLRkxKbU41VElSRFJxRXdtUGhvbE9Sa1phQW5uS1JRQlc2OGt5ZmVqSjhnZ0trc2VUMHN3Y01NX0E?oc=5"
+---
+
+Rajasthan govt to procure 50,000 tonnes of fodder to tackle drought The Hans India
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNT18wWnYyN2c3cWdXTVN6VXA4UFJpSmJtajZkTjJrZ1llbDZ4OENPYzV6dHRUYkZDNXdsZkZlLXh2WHRoWmVWdDBSbHpYd3lWb0VmVHNIdWR1c09XMGhaR3JQTFJSdzRxLXY3OFBtempBQ1FtR041NG1Tdk14cm9WcmRqdEZ0a2dqeXBIVTItU1NzOFRYY09qLW9UQXcwWlQ4eU5WUkE5cklud0oyWHhfMnZ6bHRjNkNZ0gG-AUFVX3lxTE5UQ0tCa2VzNGU3R0paWVh4eEJTeWNHT0RVSEgxaUlvSnZvV1VfeFlFeEpyVmVvd1Q2Vk52bkQ0Uy0yNTBQV3g3YTU1NmFLd2J1YXN2SnZvV1oyQzFrUXFOd2NLR1Nhd0J1RHdibWJ4YlFQQlRFZm1BVmx2YkRhOVdUd1ZqX0hLRkxKbU41VElSRFJxRXdtUGhvbE9Sa1phQW5uS1JRQlc2OGt5ZmVqSjhnZ0trc2VUMHN3Y01NX0E?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

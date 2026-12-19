@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Zareen And Pawar To Clash In National Boxing Final - Rediff.com"
+date: 2026-12-19 19:40:08 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ2M2cHYtTzFNdFpFZkcxNkNGNTA0YkNtb0prRmNzWnMtTENZTm8zM3pKekt3c1Z5aFN1MnN4SkxFdXoydi0wbk9NczZEWURrSlZTM2VWUURPR2p5dFItRDFRa2VPbmhqZmtXMFcwR0lnQUNhNzYwek5xMU9CVExpN1ZfbTRsSDY2VHZpb0VadElZdHI5T25lMlkzTjFveU9ZazJ1SVpjSFN2SEN2b2tjdXBWWjnSAbcBQVVfeXFMTmxnVVAybzBmVjJjTXNPVzV1b3FxanRjalFDWGFLdTJSQlVYc0I2LXRmSmdpbG50ejlFVW1LWUk5TEIzN1hiclIxNG11ZFlzOUZhR0RGbjNVeUZEM0hHeW5seTg2amFmZzBUMXhLcFA2R1pCb1J6MGZjcTRlTUd5UnhYMWhRaHhRd2tudUZTRnVPS3ZVMnhWcXRUN0dOWEdscm44cWFpYUtpWDZ4YUUyenI4UkZ3M0hV?oc=5"
+---
+
+Zareen And Pawar To Clash In National Boxing Final Rediff.com
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ2M2cHYtTzFNdFpFZkcxNkNGNTA0YkNtb0prRmNzWnMtTENZTm8zM3pKekt3c1Z5aFN1MnN4SkxFdXoydi0wbk9NczZEWURrSlZTM2VWUURPR2p5dFItRDFRa2VPbmhqZmtXMFcwR0lnQUNhNzYwek5xMU9CVExpN1ZfbTRsSDY2VHZpb0VadElZdHI5T25lMlkzTjFveU9ZazJ1SVpjSFN2SEN2b2tjdXBWWjnSAbcBQVVfeXFMTmxnVVAybzBmVjJjTXNPVzV1b3FxanRjalFDWGFLdTJSQlVYc0I2LXRmSmdpbG50ejlFVW1LWUk5TEIzN1hiclIxNG11ZFlzOUZhR0RGbjNVeUZEM0hHeW5seTg2amFmZzBUMXhLcFA2R1pCb1J6MGZjcTRlTUd5UnhYMWhRaHhRd2tudUZTRnVPS3ZVMnhWcXRUN0dOWEdscm44cWFpYUtpWDZ4YUUyenI4UkZ3M0hV?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

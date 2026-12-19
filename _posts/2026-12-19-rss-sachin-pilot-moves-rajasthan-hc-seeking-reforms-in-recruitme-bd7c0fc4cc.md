@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Sachin Pilot moves Rajasthan HC seeking reforms in recruitment, exam system - The Hans India"
+date: 2026-12-19 21:54:35 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTjJ3am9tM0RhcjNZblB4c1Z4LWZteG5jZm14LXlWRV9zZnNJNmNwUUhVMUlFV28tOTdMYXpnNHFkZDF0QjhsYm05OHA5NkJHNkVSSlBUYkJLeHYxb0NfUGJPejM2enhJRkJRSW9ESTNsWlFBWEhBQkJHZnJGcG1QVHhIRmtQS3pwNjFxNXBsbU54VVRVUEdPZHpNZUw3TDNtckwwbTd0d1Rhd0kweG1BVzVjUkkxYVpnTm5BZWIxZUg1dkXSAcgBQVVfeXFMUDRZbWdmbnZjWktfNzQ1LTVNaE0tdWZwMG5WaTVIa185T3d4ZTk2YjZ5VVA3ZmQ0U1h1OTc0QUVUdlZNVEZqNGZlNm9vaVR1OGZJUjlrTjJwYWxleWtRNGJkODFWMHY5dWdiY2xrek5vQlc0WUxTaURRQXluZHNlcFF6aVpkNDV5dG9Ua1dIVHFNQmZGNGlZQmhOM1hkQkxCcG9MQlI1NDdhdHk4ZjQxaGswcjhYWnJCTmUwakxPNnJJSmtGaURmV0Y?oc=5"
+---
+
+Sachin Pilot moves Rajasthan HC seeking reforms in recruitment, exam system The Hans India
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTjJ3am9tM0RhcjNZblB4c1Z4LWZteG5jZm14LXlWRV9zZnNJNmNwUUhVMUlFV28tOTdMYXpnNHFkZDF0QjhsYm05OHA5NkJHNkVSSlBUYkJLeHYxb0NfUGJPejM2enhJRkJRSW9ESTNsWlFBWEhBQkJHZnJGcG1QVHhIRmtQS3pwNjFxNXBsbU54VVRVUEdPZHpNZUw3TDNtckwwbTd0d1Rhd0kweG1BVzVjUkkxYVpnTm5BZWIxZUg1dkXSAcgBQVVfeXFMUDRZbWdmbnZjWktfNzQ1LTVNaE0tdWZwMG5WaTVIa185T3d4ZTk2YjZ5VVA3ZmQ0U1h1OTc0QUVUdlZNVEZqNGZlNm9vaVR1OGZJUjlrTjJwYWxleWtRNGJkODFWMHY5dWdiY2xrek5vQlc0WUxTaURRQXluZHNlcFF6aVpkNDV5dG9Ua1dIVHFNQmZGNGlZQmhOM1hkQkxCcG9MQlI1NDdhdHk4ZjQxaGswcjhYWnJCTmUwakxPNnJJSmtGaURmV0Y?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

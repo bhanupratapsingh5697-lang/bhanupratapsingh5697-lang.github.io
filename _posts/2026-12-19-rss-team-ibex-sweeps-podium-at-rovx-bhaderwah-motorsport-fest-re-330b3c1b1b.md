@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Team IBEX Sweeps Podium At ROVX Bhaderwah Motorsport Fest - Rediff.com"
+date: 2026-12-19 20:04:03 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcWlTbGF5X3J4akhkWkpyWDdBLUQxSktRUk0tWG5DeWpkbGpCVFplVlVnSVVma0h1TURqY3prN0V2d3Q1UWtBaHZqYVdKN3E1Ujd6ZHIzSHJIc0NtXzRrVkNzc1pmMkhEZ3BWRmxfR2x1YzdVQW8zUFlGSEg3X3VKTDZCNEU2dUhLT1YycDRRRkR5QlMwemNSNmJ4THpBZEhuckw0Y2xEcGxWMXZ1dnpwStIBswFBVV95cUxNSFIxNWp3UkVLczdYV2JpM1FDYnZqVFpqZm1yY0dtNHY2c1lzNXMtcG1GRzJDcTlmNDB1R09sQmZuV3RvRDJaaXg2aTllY01mX2R4QmY5NWtIR0c0azJnWTYyS3Yxclo4YU5Fa3cyS1dwdHlQWEhlR2E3SDd2TlpHR3pyQkFKc0lnTFBsbXM2VG9ISVVROGx6YUpVZnJDQmw3X2VQNnZ2S09qNFQxaEVxOTFUNA?oc=5"
+---
+
+Team IBEX Sweeps Podium At ROVX Bhaderwah Motorsport Fest Rediff.com
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMisAFBVV95cUxQcWlTbGF5X3J4akhkWkpyWDdBLUQxSktRUk0tWG5DeWpkbGpCVFplVlVnSVVma0h1TURqY3prN0V2d3Q1UWtBaHZqYVdKN3E1Ujd6ZHIzSHJIc0NtXzRrVkNzc1pmMkhEZ3BWRmxfR2x1YzdVQW8zUFlGSEg3X3VKTDZCNEU2dUhLT1YycDRRRkR5QlMwemNSNmJ4THpBZEhuckw0Y2xEcGxWMXZ1dnpwStIBswFBVV95cUxNSFIxNWp3UkVLczdYV2JpM1FDYnZqVFpqZm1yY0dtNHY2c1lzNXMtcG1GRzJDcTlmNDB1R09sQmZuV3RvRDJaaXg2aTllY01mX2R4QmY5NWtIR0c0azJnWTYyS3Yxclo4YU5Fa3cyS1dwdHlQWEhlR2E3SDd2TlpHR3pyQkFKc0lnTFBsbXM2VG9ISVVROGx6YUpVZnJDQmw3X2VQNnZ2S09qNFQxaEVxOTFUNA?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

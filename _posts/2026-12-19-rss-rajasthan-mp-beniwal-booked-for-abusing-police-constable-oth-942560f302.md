@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rajasthan: MP Beniwal booked for abusing police constable, others at protest - ThePrint"
+date: 2026-12-19 13:16:37 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMirgFBVV95cUxOS3pwd0lOa1R4SnZvTTBnV1U5ZWZIQXRiZkRoUXd2NlRxRElXODM0WU9nYkFhSXhnVTFRQllpeERYUG5IQmdiNVhpV2huWFZ3Qzc1X2NvNzNFZXFTZ0pjblljWW9fSFlUZThDaTd1OC0wWXpnTVQtdnVrbkNnMzFsc3lSZDR5TUlaSlZRRG1zR3I3MnpiU1NTMzVwbmpiRVA0SzF6dWVpbk4yX2ZlUnfSAbMBQVVfeXFMT3BPbktFX0RoZDZfcUt0WTg5MjRtb3NGUVM0SlJmdEh1T2laLUZTLWpmWm04SFlZSkxIbTlWdkdQSkJlUUdWbnh1ZEtqaTlJOHpPN3pSdFRWNlFXTjVLQ214SXRXNE1Vc3FmRVludExSVC1HeElmb2lESDd3d1QxOF9SUFhjdU93N1hZRnpvVlpWbGIyUG5xdGQ4Q0k0TUJZUHhPRDA4bmJ6NlJ2T2k2cFotNm8?oc=5"
+---
+
+Rajasthan: MP Beniwal booked for abusing police constable, others at protest ThePrint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMirgFBVV95cUxOS3pwd0lOa1R4SnZvTTBnV1U5ZWZIQXRiZkRoUXd2NlRxRElXODM0WU9nYkFhSXhnVTFRQllpeERYUG5IQmdiNVhpV2huWFZ3Qzc1X2NvNzNFZXFTZ0pjblljWW9fSFlUZThDaTd1OC0wWXpnTVQtdnVrbkNnMzFsc3lSZDR5TUlaSlZRRG1zR3I3MnpiU1NTMzVwbmpiRVA0SzF6dWVpbk4yX2ZlUnfSAbMBQVVfeXFMT3BPbktFX0RoZDZfcUt0WTg5MjRtb3NGUVM0SlJmdEh1T2laLUZTLWpmWm04SFlZSkxIbTlWdkdQSkJlUUdWbnh1ZEtqaTlJOHpPN3pSdFRWNlFXTjVLQ214SXRXNE1Vc3FmRVludExSVC1HeElmb2lESDd3d1QxOF9SUFhjdU93N1hZRnpvVlpWbGIyUG5xdGQ4Q0k0TUJZUHhPRDA4bmJ6NlJ2T2k2cFotNm8?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
