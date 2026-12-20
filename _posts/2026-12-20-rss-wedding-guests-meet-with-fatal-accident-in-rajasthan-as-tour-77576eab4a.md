@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Wedding Guests Meet With Fatal Accident In Rajasthan As Tourist Bus Collides With Tanker; 4 Dead, 27 Injured - Free Press Journal"
+date: 2026-12-20 10:05:25 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMi3AFBVV95cUxORzhKNnpDVG1LWUh3X0w1YWFGSXlSZWthT28tYl9iX0lLRldBcDBMdjBEQVQyWWNpekc2aEhfRTFrREx2Xy1PZy11LXpwY01pa1dwTnJFaWh2V2ZHN0JCTjJJcG1Oek42YVBSSTV6NXQtczJiWVdpMDBkNlA4dWxzc3Z5VXRDRGlsZnl3dzQwaGYxTTRTb1FFZHhSOWZpeGltS2hzbDd6X0UzRHRXTVJ0cVZqWWZGV29ZUWVLdTdSVU1iQWZ4dEhEUWZDalRSeUNfVlFmaTI4YkNuQVBH0gHiAUFVX3lxTE9rSkdrQW9wQXlKVmVlSjI5cTYxVzVuYXZuWjZuZzl4OU85VURWdDdGZmVtejRjUXZHelRjUFh3R1ZoNlBnYWRrVVZRZ2pxd2ZnaTZ2aGpkUnJRTWJraEdmTkxSc0RSaWt0dUpHLWVvYmpXcVJFS3hJT0hSRUFtbE1VbmpPS2FUd01SRV9XWUgwOXVKRUNTTUc5b1NLWnFQNndwN2JyalBDN3g2TEpibGlwMkNjS2x6bFZhSFhZYlByd3RnLXpzNkN4dXNUN1hkNVYtXy1pNnRoaFl4R0pzUnN6S1E?oc=5"
+---
+
+Wedding Guests Meet With Fatal Accident In Rajasthan As Tourist Bus Collides With Tanker; 4 Dead, 27 Injured Free Press Journal
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi3AFBVV95cUxORzhKNnpDVG1LWUh3X0w1YWFGSXlSZWthT28tYl9iX0lLRldBcDBMdjBEQVQyWWNpekc2aEhfRTFrREx2Xy1PZy11LXpwY01pa1dwTnJFaWh2V2ZHN0JCTjJJcG1Oek42YVBSSTV6NXQtczJiWVdpMDBkNlA4dWxzc3Z5VXRDRGlsZnl3dzQwaGYxTTRTb1FFZHhSOWZpeGltS2hzbDd6X0UzRHRXTVJ0cVZqWWZGV29ZUWVLdTdSVU1iQWZ4dEhEUWZDalRSeUNfVlFmaTI4YkNuQVBH0gHiAUFVX3lxTE9rSkdrQW9wQXlKVmVlSjI5cTYxVzVuYXZuWjZuZzl4OU85VURWdDdGZmVtejRjUXZHelRjUFh3R1ZoNlBnYWRrVVZRZ2pxd2ZnaTZ2aGpkUnJRTWJraEdmTkxSc0RSaWt0dUpHLWVvYmpXcVJFS3hJT0hSRUFtbE1VbmpPS2FUd01SRV9XWUgwOXVKRUNTTUc5b1NLWnFQNndwN2JyalBDN3g2TEpibGlwMkNjS2x6bFZhSFhZYlByd3RnLXpzNkN4dXNUN1hkNVYtXy1pNnRoaFl4R0pzUnN6S1E?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Thrilling Finishes Mark Tata Steel World 25K Kolkata - Rediff.com"
+date: 2026-12-20 09:08:12 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWkljcFZJYmdIM1dITWRZUDJVSW9nUDVxM1UtMm40TjlVb01CVDFLWVlZVEdTRHBFREJaMHZ4TU1HT3dMMVp4Q1JmcmdUNnNMU2F4VU9NLTE1a21rRUVFRV95RWVFS1h6VUxQS2JLRHgyREd5MFcyNUVhV2kteHZ0eEdvZjUwbVNYTEhqQ2V2aFFROEdRMTZCTkZIVmJHcko0OHlOWE5Dakk1UdIBrAFBVV95cUxQS0dpWDZkaXU4RVJmRURsMWQwQ2dTQmY4N3YwUW1oanc5clA2WWpSRWFPNEhLSUhVMDN2R1lhSjNZUHNjV3JZcnd6WFhMNXE0TE9NLVdZMERRbTlrd1J2Nl9VVm8xSk5wTFFrOGE4QkdjbzRMV0ktUXVUYVFCbHJMRWxGZ0hhNW9RUUN5SlR5YnlxQ1U2RXFmT3NzWF9rNVdfMDNLNm9wV1Zld2RQ?oc=5"
+---
+
+Thrilling Finishes Mark Tata Steel World 25K Kolkata Rediff.com
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWkljcFZJYmdIM1dITWRZUDJVSW9nUDVxM1UtMm40TjlVb01CVDFLWVlZVEdTRHBFREJaMHZ4TU1HT3dMMVp4Q1JmcmdUNnNMU2F4VU9NLTE1a21rRUVFRV95RWVFS1h6VUxQS2JLRHgyREd5MFcyNUVhV2kteHZ0eEdvZjUwbVNYTEhqQ2V2aFFROEdRMTZCTkZIVmJHcko0OHlOWE5Dakk1UdIBrAFBVV95cUxQS0dpWDZkaXU4RVJmRURsMWQwQ2dTQmY4N3YwUW1oanc5clA2WWpSRWFPNEhLSUhVMDN2R1lhSjNZUHNjV3JZcnd6WFhMNXE0TE9NLVdZMERRbTlrd1J2Nl9VVm8xSk5wTFFrOGE4QkdjbzRMV0ktUXVUYVFCbHJMRWxGZ0hhNW9RUUN5SlR5YnlxQ1U2RXFmT3NzWF9rNVdfMDNLNm9wV1Zld2RQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

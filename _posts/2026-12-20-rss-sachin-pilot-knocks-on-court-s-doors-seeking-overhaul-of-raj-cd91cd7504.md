@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Sachin Pilot knocks on court’s doors seeking overhaul of Rajasthan’s exam bodies - The Indian Express"
+date: 2026-12-20 07:07:01 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWnFPc3dhZHAxS2kxSG02ODdSc0JmbUt3SlpNaXNSWFdfYzFPZE9POFByRGxiRl81b0RVcTRsSDViZVNYYzBXV2VXUXNURGNSTWFUS3M2Y280MmVSV0xNdkVQbnpOS2lpTDQzQ1RBQW56c3dNb1dHR1d2ZThvVTlPUUdJNUVWWWhXNFoydDJ5OXM3Q28wSVhkX0tjdW1pcVJrNWpUMjdXSzRoOTVlNXhEUFB6M09aQXJOX1hEdXV30gHEAUFVX3lxTE9QMkFaYXl4cUxJYjlBZnV2clc2VGswdF9PZWxIcEpEUWJwa0pYX01tR2t4cFNlcVZtcUJWZk1NRTlWSlR1dGVsRVBETlNlQ1VjSlJFRm1NYWp6TDI3QVJWbTktS0tkWHdXeTFWRUd0UzFpWkZOa29sNkV4Z25DNDl5eW1OLU5MS2RnWmgyNEhkRGNwemR4dnR1bXhmRUl1Q1ZvNjZSd1lDVTBoa0NOMHdYNF9TbC1iOHBKdXM1NGJrOGdKZ0k?oc=5"
+---
+
+Sachin Pilot knocks on court’s doors seeking overhaul of Rajasthan’s exam bodies The Indian Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxNWnFPc3dhZHAxS2kxSG02ODdSc0JmbUt3SlpNaXNSWFdfYzFPZE9POFByRGxiRl81b0RVcTRsSDViZVNYYzBXV2VXUXNURGNSTWFUS3M2Y280MmVSV0xNdkVQbnpOS2lpTDQzQ1RBQW56c3dNb1dHR1d2ZThvVTlPUUdJNUVWWWhXNFoydDJ5OXM3Q28wSVhkX0tjdW1pcVJrNWpUMjdXSzRoOTVlNXhEUFB6M09aQXJOX1hEdXV30gHEAUFVX3lxTE9QMkFaYXl4cUxJYjlBZnV2clc2VGswdF9PZWxIcEpEUWJwa0pYX01tR2t4cFNlcVZtcUJWZk1NRTlWSlR1dGVsRVBETlNlQ1VjSlJFRm1NYWp6TDI3QVJWbTktS0tkWHdXeTFWRUd0UzFpWkZOa29sNkV4Z25DNDl5eW1OLU5MS2RnWmgyNEhkRGNwemR4dnR1bXhmRUl1Q1ZvNjZSd1lDVTBoa0NOMHdYNF9TbC1iOHBKdXM1NGJrOGdKZ0k?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

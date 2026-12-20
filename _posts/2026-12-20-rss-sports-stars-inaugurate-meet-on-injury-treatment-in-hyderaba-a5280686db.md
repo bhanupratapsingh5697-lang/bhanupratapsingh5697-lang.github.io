@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Sports stars inaugurate meet on injury treatment in Hyderabad - The New Indian Express"
+date: 2026-12-20 09:42:31 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTEZ6R0dPWDBxQTZudkgydnhTRndYMmxiQWZISXdOMUJaQ0g0a2tKbjhXOXFwczVXTlo3QkF3TjA4cWV2U1J3aTdvcmt1VWsySG51RlpJWkowUnJDZ0NXc21Xb1JReVUwWW5jTUNUSGsxbWhWMW93LV9SZkxhNjhFb1hfRlRWTl9OcnJobUl2RGQ4b2g5YlZOZFZfQjk5aTBGOFQwU2YyYmNZcG9SN2RfSEF2c3RkbmE0TW0wMkZHTXHSAc4BQVVfeXFMTW9fZWt3X3Z2V2hfejRJVmFmekRYZkxMMkxmcEhOVDdtbENDRlA1dU1YWDYyckxKY2ZLbUVsVVpJNkV5MldfaDNyVDhwS1RxZEx0X2xHaWxfSks3MXk5cXpvT2s2N3FqVXU5RUQ2T0JVWS0tRURaTnFQS1g0MDk1Ym9ySVFnZ2V3ZXdZbjVPQjdUSVhwSVFwZnRldVhpWnZuMDJlUEtpMGFiMFhEd19CYkduS2M0ZF9WSXBzYXhYUVV4V0M1SlQxaGJVaFBVcnc?oc=5"
+---
+
+Sports stars inaugurate meet on injury treatment in Hyderabad The New Indian Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTEZ6R0dPWDBxQTZudkgydnhTRndYMmxiQWZISXdOMUJaQ0g0a2tKbjhXOXFwczVXTlo3QkF3TjA4cWV2U1J3aTdvcmt1VWsySG51RlpJWkowUnJDZ0NXc21Xb1JReVUwWW5jTUNUSGsxbWhWMW93LV9SZkxhNjhFb1hfRlRWTl9OcnJobUl2RGQ4b2g5YlZOZFZfQjk5aTBGOFQwU2YyYmNZcG9SN2RfSEF2c3RkbmE0TW0wMkZHTXHSAc4BQVVfeXFMTW9fZWt3X3Z2V2hfejRJVmFmekRYZkxMMkxmcEhOVDdtbENDRlA1dU1YWDYyckxKY2ZLbUVsVVpJNkV5MldfaDNyVDhwS1RxZEx0X2xHaWxfSks3MXk5cXpvT2s2N3FqVXU5RUQ2T0JVWS0tRURaTnFQS1g0MDk1Ym9ySVFnZ2V3ZXdZbjVPQjdUSVhwSVFwZnRldVhpWnZuMDJlUEtpMGFiMFhEd19CYkduS2M0ZF9WSXBzYXhYUVV4V0M1SlQxaGJVaFBVcnc?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

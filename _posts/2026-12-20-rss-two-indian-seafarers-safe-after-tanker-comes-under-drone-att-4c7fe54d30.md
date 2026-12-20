@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Two Indian seafarers safe after tanker comes under drone attack in Black Sea - The Hindu"
+date: 2026-12-20 09:48:50 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWFBOMHlOV1VXTnFEbzJ4WGFQU092WDVZeGdMLUtVT2V1cVdkLWFkRzBmM3RPRVFFRWV3X0lWdTBweC1GTzBCcFJJNjN2eWhNa1M4dm84NUZZSF9fQUUyekNXRjZvU0s2dFBKMVk4Z2plTkZaU1FvdTdxVWJ3dGhEWUVQdDFqVS1YVThHamRWdzJhRG9sYUNpSjBSdm94dWtBbnFlek5lY0FZVVdBUkRiTEd0THJKTE55TDZmSGRaUnF4Sms4cnpaYldVTzFmSjh40gHXAUFVX3lxTFB2azhWYy1zdElYMUY2RHZMSkFodFhxUWFKTDViLVJfd2ZhY2NkRmtSX3paY2ZDck5fUU10NmRxdUhMX3lnOUlQYTZZMjgtTXZQX3l5YkdKN0ZiNU5NN2ZwWXhibFNzTUoyNVN0NTZWMkdPbnpkRmtuVFVhb2Z2dG02OUlLOGRaSkFkN1lhSnpJTFF0Tm9fNnJsdE5Bb3FYRWxsR0pjZjZYdWl6dFRmS3F2ODZoOTF0Tm1yMFZBQkJPUUtlOGUwUVlyQ0UzRnl3a1oxVllmSWU4?oc=5"
+---
+
+Two Indian seafarers safe after tanker comes under drone attack in Black Sea The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOWFBOMHlOV1VXTnFEbzJ4WGFQU092WDVZeGdMLUtVT2V1cVdkLWFkRzBmM3RPRVFFRWV3X0lWdTBweC1GTzBCcFJJNjN2eWhNa1M4dm84NUZZSF9fQUUyekNXRjZvU0s2dFBKMVk4Z2plTkZaU1FvdTdxVWJ3dGhEWUVQdDFqVS1YVThHamRWdzJhRG9sYUNpSjBSdm94dWtBbnFlek5lY0FZVVdBUkRiTEd0THJKTE55TDZmSGRaUnF4Sms4cnpaYldVTzFmSjh40gHXAUFVX3lxTFB2azhWYy1zdElYMUY2RHZMSkFodFhxUWFKTDViLVJfd2ZhY2NkRmtSX3paY2ZDck5fUU10NmRxdUhMX3lnOUlQYTZZMjgtTXZQX3l5YkdKN0ZiNU5NN2ZwWXhibFNzTUoyNVN0NTZWMkdPbnpkRmtuVFVhb2Z2dG02OUlLOGRaSkFkN1lhSnpJTFF0Tm9fNnJsdE5Bb3FYRWxsR0pjZjZYdWl6dFRmS3F2ODZoOTF0Tm1yMFZBQkJPUUtlOGUwUVlyQ0UzRnl3a1oxVllmSWU4?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

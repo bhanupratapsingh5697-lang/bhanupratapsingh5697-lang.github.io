@@ -1,0 +1,17 @@
+---
+layout: post
+title: "The latest wedding flex? Getting a gorilla to embarrass the groom - India Today"
+date: 2026-12-20 09:56:10 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNnJkV3lYQW8zSFJjTl9DcnpORFRGQkNWaWstR1hfdldmajZTb0dIUFpPR2ZyVDgtQVU0NEtFeEhxemsySmRWWjRhOVZQclkweUFod1FpdTJBaTJuWkpuYlg1Q1pRWmRQc3BEb2hqUFhjbzdEbHNZcFE5dHZReF9UTk91U2d3MzJ5cm1KdTBvLUdBc3puVk85Rnp1ZzMwYkVBZzJPdHFJMnE4ZFVITVMxdFRLTHVaN180Zk5QUHh0bGxfR3RCS25hUUpzZVVFWVRBNVhua0hsaUV1d9IB3wFBVV95cUxPU1NzZE9QWmNTOHJoc0F2WlJWcEdWMWRpazhRRVR3aXJoSC02aEI5TEUzLURJb1FqS29JTjk1TS00TkhZQnVaQTYzeXNiZkZXOVExWlpROEp1NVlEcWpFUnJfSTR3LTVkMVhncVlBOV93TjNneF9hUTRtamYzX0pHaUtLcDZwWnhmcGlfVzRNMGhwSGFsNnJMTnlUODVJYXNLM21FcWhZdHBlZmR0Mk9kdnk1WW4tYVVLTDBmRzVLQ0NmQnlaQmJoTGZBUmg2Tm94eVVweGNjR29oM1dKOVA4?oc=5"
+---
+
+The latest wedding flex? Getting a gorilla to embarrass the groom India Today
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPNnJkV3lYQW8zSFJjTl9DcnpORFRGQkNWaWstR1hfdldmajZTb0dIUFpPR2ZyVDgtQVU0NEtFeEhxemsySmRWWjRhOVZQclkweUFod1FpdTJBaTJuWkpuYlg1Q1pRWmRQc3BEb2hqUFhjbzdEbHNZcFE5dHZReF9UTk91U2d3MzJ5cm1KdTBvLUdBc3puVk85Rnp1ZzMwYkVBZzJPdHFJMnE4ZFVITVMxdFRLTHVaN180Zk5QUHh0bGxfR3RCS25hUUpzZVVFWVRBNVhua0hsaUV1d9IB3wFBVV95cUxPU1NzZE9QWmNTOHJoc0F2WlJWcEdWMWRpazhRRVR3aXJoSC02aEI5TEUzLURJb1FqS29JTjk1TS00TkhZQnVaQTYzeXNiZkZXOVExWlpROEp1NVlEcWpFUnJfSTR3LTVkMVhncVlBOV93TjNneF9hUTRtamYzX0pHaUtLcDZwWnhmcGlfVzRNMGhwSGFsNnJMTnlUODVJYXNLM21FcWhZdHBlZmR0Mk9kdnk1WW4tYVVLTDBmRzVLQ0NmQnlaQmJoTGZBUmg2Tm94eVVweGNjR29oM1dKOVA4?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

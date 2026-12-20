@@ -1,0 +1,17 @@
+---
+layout: post
+title: "6 killed, 31 injured as bus carrying wedding guests hits trailer in Rajasthan - India Today"
+date: 2026-12-20 08:57:38 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTnpnXzlzYS0xNVBVd3EwQXBYSktCcUFVYXpBM0JzR29NY2VJb0ptTlBqa2toN0tpenBhM2hRdWFtRVFvc0toWGdzYlhtMXFuVk9JZmJsR2hlWGhzMWM4TDlnZ1hmQnFDMzlBZFRJdWp5a2Z1MklQMnFlRkZ0VW1BQWJOOEw5cm9vbG9WYXRYSGhsWlRKcmQtb1V4TW9TOTZkZFoxV2U1OEZFdGljZlZGd1VnQktsZlJfNjBrR0djUl85TDhCUG9mZThoTW5UZk1qeHZPTjRlb0zSAd4BQVVfeXFMTnhqZmxTRkVheW1jcWNpVkhlVEJQMXRsbDNwZGJ2MDVxbERzRWQxa0RnX2JDeVFvTTZhT08tVENnamlLVnU4R2F1Vm5RVzByb0NMemZqek5Wbkt1aGhQNmxOQkRESlZoYlhSaTdMUWxUaWJGdHZuU25xaFVMdmdRc0RtdV9zc2hCUGlYTl92UzdJTHc1VW1kTlQxcFY3OW9rU2RGUTJRSWMtWWhvX2FHeksyclJfSC1OTnlUM0R2ejh3dFM2cXNKdENiTkhZSjRKeHdUUXUyTFBmTFFoUEN3?oc=5"
+---
+
+6 killed, 31 injured as bus carrying wedding guests hits trailer in Rajasthan India Today
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPTnpnXzlzYS0xNVBVd3EwQXBYSktCcUFVYXpBM0JzR29NY2VJb0ptTlBqa2toN0tpenBhM2hRdWFtRVFvc0toWGdzYlhtMXFuVk9JZmJsR2hlWGhzMWM4TDlnZ1hmQnFDMzlBZFRJdWp5a2Z1MklQMnFlRkZ0VW1BQWJOOEw5cm9vbG9WYXRYSGhsWlRKcmQtb1V4TW9TOTZkZFoxV2U1OEZFdGljZlZGd1VnQktsZlJfNjBrR0djUl85TDhCUG9mZThoTW5UZk1qeHZPTjRlb0zSAd4BQVVfeXFMTnhqZmxTRkVheW1jcWNpVkhlVEJQMXRsbDNwZGJ2MDVxbERzRWQxa0RnX2JDeVFvTTZhT08tVENnamlLVnU4R2F1Vm5RVzByb0NMemZqek5Wbkt1aGhQNmxOQkRESlZoYlhSaTdMUWxUaWJGdHZuU25xaFVMdmdRc0RtdV9zc2hCUGlYTl92UzdJTHc1VW1kTlQxcFY3OW9rU2RGUTJRSWMtWWhvX2FHeksyclJfSC1OTnlUM0R2ejh3dFM2cXNKdENiTkhZSjRKeHdUUXUyTFBmTFFoUEN3?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
