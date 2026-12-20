@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Praful Patel bats for sports passports to bring overseas talent into Indian football - India Today"
+date: 2026-12-20 21:49:41 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMizwFBVV95cUxONzRXSVZXbjIzQnpkejkyODVTYjd3clNHeHVVM3g5TkRpY1lvOUpocE51dE44SnJlU0pVWlp4T0NFV1EwQXFpazBfZ01jbkJGS2ZjV0JMYXVWYnNBVUlNeS1jaEI3QVRiYlJwMFpqUGQ2bnpuYkZfZUlGNThpeEVpMXZvZ1Btd3NNRnZtWk43VHFTVXVCSE9yTWhmNHFhTDk0OTNSc0NEeHQzSEJ0djJfZGx4Tk9RWEVZQUZjX3djcEtBN1BXZDBCOUU2b2JSaHPSAdQBQVVfeXFMTjlYQVF6MllyLWxqMVEwbDYyWThRYVAwX2prdU1CcktSanl2OHZYd203ZDBaOHBCeTJ4V3lEY2FFUWRZeUlnXzg1U2VFQW5JZE5JSnRHenZFWDQyQURsVWJfeEpORmxSal9BRThPbzZ3WEVpUEc1SncySk1QQnpQZlhzdlhORW56cVY5RnNmN2xCZ29BcjBpdV8xY1dPemFwbi1yRDBId2RkaEUzeGJsd3pqcXVyWjhhZWNaNVJidkRTd1JIQVNvYmxTVWpsWnZvTmpRcUY?oc=5"
+---
+
+Praful Patel bats for sports passports to bring overseas talent into Indian football India Today
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMizwFBVV95cUxONzRXSVZXbjIzQnpkejkyODVTYjd3clNHeHVVM3g5TkRpY1lvOUpocE51dE44SnJlU0pVWlp4T0NFV1EwQXFpazBfZ01jbkJGS2ZjV0JMYXVWYnNBVUlNeS1jaEI3QVRiYlJwMFpqUGQ2bnpuYkZfZUlGNThpeEVpMXZvZ1Btd3NNRnZtWk43VHFTVXVCSE9yTWhmNHFhTDk0OTNSc0NEeHQzSEJ0djJfZGx4Tk9RWEVZQUZjX3djcEtBN1BXZDBCOUU2b2JSaHPSAdQBQVVfeXFMTjlYQVF6MllyLWxqMVEwbDYyWThRYVAwX2prdU1CcktSanl2OHZYd203ZDBaOHBCeTJ4V3lEY2FFUWRZeUlnXzg1U2VFQW5JZE5JSnRHenZFWDQyQURsVWJfeEpORmxSal9BRThPbzZ3WEVpUEc1SncySk1QQnpQZlhzdlhORW56cVY5RnNmN2xCZ29BcjBpdV8xY1dPemFwbi1yRDBId2RkaEUzeGJsd3pqcXVyWjhhZWNaNVJidkRTd1JIQVNvYmxTVWpsWnZvTmpRcUY?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

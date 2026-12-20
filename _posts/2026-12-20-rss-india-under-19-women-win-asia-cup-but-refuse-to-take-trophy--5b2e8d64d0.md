@@ -1,0 +1,17 @@
+---
+layout: post
+title: "India Under-19 women win Asia Cup, but refuse to take trophy from Mohsin Naqvi - The Indian Express"
+date: 2026-12-20 19:45:00 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWmZvZDFnTlhrZ29QbGgxcU5rd3JBSHFYVmRvT004RU1RRTRoYmo0Nmt3R05iQnhNVGFRcGRicXRlb2k2OFdWcFVoeVFDbkVWcHRvVkxNLXVLbFBGeVV3dWFPVlM5b1FvLVZ3Q3RCNmE5dVYyTmpBMnREenNraFhkcDYxanUwXzFINFloNlR5d1h6b2dkQUV0YVRjTVhDd20ydU0zNDl5UzFWR2RJbTF3NTh4TURmd0daOEY2ZtIBwwFBVV95cUxPYklQQWMxQnlhNk9vTFcwSkI2UDB1Ny0zSDB1ZlBfNXRJREhZY1ZxM2hoRi1sSmR1VmtFN2pib3psa1cyanYycUdKN0F6Z2NOaUpGRktPd2ZJQnZ6OGNDR2JabHpvZjlVVk9FcktsYjVYblpCVk9NcjhPX2xRUVZ0cTlRN3lKNVg0djBwdExudDNOb0NHa21qVktzN2xwdDFZandRLUN1REZneW44VFRYOU55MWVFTGt4OGtqOWdLT3pseEk?oc=5"
+---
+
+India Under-19 women win Asia Cup, but refuse to take trophy from Mohsin Naqvi The Indian Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxNWmZvZDFnTlhrZ29QbGgxcU5rd3JBSHFYVmRvT004RU1RRTRoYmo0Nmt3R05iQnhNVGFRcGRicXRlb2k2OFdWcFVoeVFDbkVWcHRvVkxNLXVLbFBGeVV3dWFPVlM5b1FvLVZ3Q3RCNmE5dVYyTmpBMnREenNraFhkcDYxanUwXzFINFloNlR5d1h6b2dkQUV0YVRjTVhDd20ydU0zNDl5UzFWR2RJbTF3NTh4TURmd0daOEY2ZtIBwwFBVV95cUxPYklQQWMxQnlhNk9vTFcwSkI2UDB1Ny0zSDB1ZlBfNXRJREhZY1ZxM2hoRi1sSmR1VmtFN2pib3psa1cyanYycUdKN0F6Z2NOaUpGRktPd2ZJQnZ6OGNDR2JabHpvZjlVVk9FcktsYjVYblpCVk9NcjhPX2xRUVZ0cTlRN3lKNVg0djBwdExudDNOb0NHa21qVktzN2xwdDFZandRLUN1REZneW44VFRYOU55MWVFTGt4OGtqOWdLT3pseEk?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

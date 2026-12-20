@@ -1,0 +1,17 @@
+---
+layout: post
+title: "AIFF President Praful Patel Backs Sports Passports For PIO, OCI Players To Represent India - Deccan Chronicle"
+date: 2026-12-20 18:52:03 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSWUtTEt6Uk5PdjBBVGpjZkFBaS0tbmF1eGtEeTF0eVU1MWIxTDJyLTJPN3dfX1pHQ0JtSUdYa3NvZHo5VWYweWZ1YWJ3OEJmWVEtY2RDRnFGZC04LWwxZmc2Qzh2MmduNkZCc01TRXlqMmlENlRoOWF1OFJkbjFtQ0RucGR5ZWFMblBTNzZ0cklPd2o3STR0ajVQbk1mcXVqekpJT2tkZjRDV0hYRHBULUFQU0NUM2dPX21MN3dZdzJzcTJubnh5WGNxcDRaUktoT2fSAdcBQVVfeXFMTmNMQmZyVDRYUFNtdkpRaHZydmRURGUzVXZjRklpZ1puN0V5RVBuLTlGejNWNnRFV2VHSldVZ1lYclRXcTlvdTVFZFZRdURybl9hNFoxWmcyejB2UEk1SFVvMFhkYkZpUWVlVkxyYWdlWVlrNEk0cVZRbUJuRGhCSjhhQzBXU0o1MmNYRGZJdTJsbDVHTWhpR200RjlNSlBFcUVOX0o5NmkzYmxMYjA2ZjU1ZzdPVTNyU0tBanB5TGxFVVBLNnRjNGs0MTdCbzFGRll0bUpOY2s?oc=5"
+---
+
+AIFF President Praful Patel Backs Sports Passports For PIO, OCI Players To Represent India Deccan Chronicle
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSWUtTEt6Uk5PdjBBVGpjZkFBaS0tbmF1eGtEeTF0eVU1MWIxTDJyLTJPN3dfX1pHQ0JtSUdYa3NvZHo5VWYweWZ1YWJ3OEJmWVEtY2RDRnFGZC04LWwxZmc2Qzh2MmduNkZCc01TRXlqMmlENlRoOWF1OFJkbjFtQ0RucGR5ZWFMblBTNzZ0cklPd2o3STR0ajVQbk1mcXVqekpJT2tkZjRDV0hYRHBULUFQU0NUM2dPX21MN3dZdzJzcTJubnh5WGNxcDRaUktoT2fSAdcBQVVfeXFMTmNMQmZyVDRYUFNtdkpRaHZydmRURGUzVXZjRklpZ1puN0V5RVBuLTlGejNWNnRFV2VHSldVZ1lYclRXcTlvdTVFZFZRdURybl9hNFoxWmcyejB2UEk1SFVvMFhkYkZpUWVlVkxyYWdlWVlrNEk0cVZRbUJuRGhCSjhhQzBXU0o1MmNYRGZJdTJsbDVHTWhpR200RjlNSlBFcUVOX0o5NmkzYmxMYjA2ZjU1ZzdPVTNyU0tBanB5TGxFVVBLNnRjNGs0MTdCbzFGRll0bUpOY2s?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

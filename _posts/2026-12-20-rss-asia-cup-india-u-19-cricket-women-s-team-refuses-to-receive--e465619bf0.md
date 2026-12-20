@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Asia Cup: India U-19 cricket women’s team refuses to receive trophy from Mohsin Naqvi - The Hindu"
+date: 2026-12-20 20:58:27 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaDBId2tLWHZwRkZtb0ZoQ3dEdUZtWU5UcGxSNHVRbW90TVlIODd1MDRPTkw4YnhYNG51b3N0Y3dKYy1Lb3VXYUhvWDQ5aWpjUHNrS2duVi1mRGVWWTRzckVPVVVEV0FlbUFJZ1JORUlQdWhKY01JX20ycDRSbnRCYVBPMTVZY2VNalNRNWV0SEczeVFYcDJ6QjFKVks5LUxtRnVuNnZLbXFTV21nZWVrZ2ZWTm4wcW1fRDFuYm9iNkcxamJlUENpdW9nNW5VeWRBTlFNOWh6dUJaUdIB4AFBVV95cUxOaC1fTlQtR2hnQW1ZelVJQ3BRX1VweWdBdU5fR3VlLTNTWE81b2JnSi1LMDdzeDRlWUd5NHptMFJiUV85YV9kLWVKZ2JlLXZVMV9uQWN6NmJOcTJOdXhGQXhVWU5qUUp5dHhiVjl0NjhQUnUyRndJTWRkVnlGRjA5NzdvbHc0MW5sQWVpREJTRnF5OWRDemVlQkhYQ3RmcXh2d1VPNXEwX1NrV05XRUp6bGFjWTNJaHRYRkpDQXNDRl9LN0h6OWRITDdtVXAxa0JRd2JFSmNGaFkwQUVBd0ZNWQ?oc=5"
+---
+
+Asia Cup: India U-19 cricket women’s team refuses to receive trophy from Mohsin Naqvi The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaDBId2tLWHZwRkZtb0ZoQ3dEdUZtWU5UcGxSNHVRbW90TVlIODd1MDRPTkw4YnhYNG51b3N0Y3dKYy1Lb3VXYUhvWDQ5aWpjUHNrS2duVi1mRGVWWTRzckVPVVVEV0FlbUFJZ1JORUlQdWhKY01JX20ycDRSbnRCYVBPMTVZY2VNalNRNWV0SEczeVFYcDJ6QjFKVks5LUxtRnVuNnZLbXFTV21nZWVrZ2ZWTm4wcW1fRDFuYm9iNkcxamJlUENpdW9nNW5VeWRBTlFNOWh6dUJaUdIB4AFBVV95cUxOaC1fTlQtR2hnQW1ZelVJQ3BRX1VweWdBdU5fR3VlLTNTWE81b2JnSi1LMDdzeDRlWUd5NHptMFJiUV85YV9kLWVKZ2JlLXZVMV9uQWN6NmJOcTJOdXhGQXhVWU5qUUp5dHhiVjl0NjhQUnUyRndJTWRkVnlGRjA5NzdvbHc0MW5sQWVpREJTRnF5OWRDemVlQkhYQ3RmcXh2d1VPNXEwX1NrV05XRUp6bGFjWTNJaHRYRkpDQXNDRl9LN0h6OWRITDdtVXAxa0JRd2JFSmNGaFkwQUVBd0ZNWQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

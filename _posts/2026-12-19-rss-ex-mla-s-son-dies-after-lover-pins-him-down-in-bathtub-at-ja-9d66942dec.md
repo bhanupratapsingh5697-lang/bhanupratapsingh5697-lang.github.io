@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Ex-MLA's son dies after lover pins him down in bathtub at Jaipur 5-star hotel - India Today"
+date: 2026-12-19 21:26:42 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZkV0SkJodmxsOTNrRjRPNWsyanBTSEZZWk02SFRmbDd1X040UUM1MmdtZklnRzJLek81Umt0RWxubUxjZWVvU3F2cXBoZnZCWC11a3ZiQlBrZkdiR2pYMEFrMTBGWlpxVE5kQmp5em56WGlPS09kVDZSdWZsWTFGWDlQSVpJZzd5b19jVVE4Ul8ydjFiNmVHSXZjbktsWHo1bVNQclJXRzJIQ3A1b2lzNnZhaFVFNUdsMEk2RWhxd1BsRkRJWm5SM2d5TlViUXpaUThfcHhwMENzUzdtRC0xd3dPRkxQUdIB6wFBVV95cUxNRUVaYlpBWlIwUnlnSWlYY1daOXNJMmF2dVkzUDhpOWNUbTNUbDdMWm9lMFE0SmVCdloxRzBFTVdoSzl5aTdtd3NwbUg4LURjLXB5MG5oMTR0b3VTVWEzSTFjd2dCVkVPN1hybnVCYS1vOWNmTHZhM2JqQVN0dkpqWjFIcklEZk11aHNmOGd3UUJRV0VDekNzS3o4NThkRUJDbWtjOUFnWUUtdkdxcGQ4dGlTZnRhUDBNZDhLZ0JPdWRxT2l2VnZSWXMxZzJZR0RhTm44eVp5LUJMWnNoRmN6RTRCT2dHWUpBbHg0?oc=5"
+---
+
+Ex-MLA's son dies after lover pins him down in bathtub at Jaipur 5-star hotel India Today
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi5gFBVV95cUxOZkV0SkJodmxsOTNrRjRPNWsyanBTSEZZWk02SFRmbDd1X040UUM1MmdtZklnRzJLek81Umt0RWxubUxjZWVvU3F2cXBoZnZCWC11a3ZiQlBrZkdiR2pYMEFrMTBGWlpxVE5kQmp5em56WGlPS09kVDZSdWZsWTFGWDlQSVpJZzd5b19jVVE4Ul8ydjFiNmVHSXZjbktsWHo1bVNQclJXRzJIQ3A1b2lzNnZhaFVFNUdsMEk2RWhxd1BsRkRJWm5SM2d5TlViUXpaUThfcHhwMENzUzdtRC0xd3dPRkxQUdIB6wFBVV95cUxNRUVaYlpBWlIwUnlnSWlYY1daOXNJMmF2dVkzUDhpOWNUbTNUbDdMWm9lMFE0SmVCdloxRzBFTVdoSzl5aTdtd3NwbUg4LURjLXB5MG5oMTR0b3VTVWEzSTFjd2dCVkVPN1hybnVCYS1vOWNmTHZhM2JqQVN0dkpqWjFIcklEZk11aHNmOGd3UUJRV0VDekNzS3o4NThkRUJDbWtjOUFnWUUtdkdxcGQ4dGlTZnRhUDBNZDhLZ0JPdWRxT2l2VnZSWXMxZzJZR0RhTm44eVp5LUJMWnNoRmN6RTRCT2dHWUpBbHg0?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

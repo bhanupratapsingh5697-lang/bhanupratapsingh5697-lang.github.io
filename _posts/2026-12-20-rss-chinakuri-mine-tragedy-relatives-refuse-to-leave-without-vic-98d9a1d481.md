@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Chinakuri mine tragedy: Relatives refuse to leave without victims' bodies - Business Standard"
+date: 2026-12-20 20:11:16 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdnBPU2oyX0Y3WkxXTFl4YlNvam1qaUplWmJUOUdwdW1Nd2VKeWZURVZQam14NnZ2amdPTDlLTFNudFpvVXhfTTlTN3B4ekoyUkxreTFWY0ZyYmozSjdPZjEwWkhna09xSGRTX3lXR1NLLXZKcFFOV3RJcTBaaFBvMkFRUkRYQ2lhVFIxTG5LVS1FMHFnT3BITkxTcUplazdISDR2NFVqZVpsMDE4M3FvekJfaWZBV3ItSHhUNEN2Z29xTHJybEJURWRBN2dEU0p50gHWAUFVX3lxTFBFMmpLSnJTd25qVUh6QjZrY1c5ckthMHYzZWV0MmExNjhzcjJmQ1BrLXVYRkFhRnEzT2VKMWItcUhqc0FQdVBlY3ptVWlhWU5oTHVsUHY3c3pzM3Q1dzJha2F6U182dEFFOEoxb0w4dTRYNFlpbVUwa1A5SjBXVWh3WTZqV2NNbU0zSG5JeWRsWVFHalRyb0xaTWpNLWNTV0QxekNHSXY3ZG45dFZ1cUFZYi1YaTFqdFFDVEhhMG1LZFlvak9OOElTRTJlREV6SFBXOXpUNnc?oc=5"
+---
+
+Chinakuri mine tragedy: Relatives refuse to leave without victims' bodies Business Standard
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdnBPU2oyX0Y3WkxXTFl4YlNvam1qaUplWmJUOUdwdW1Nd2VKeWZURVZQam14NnZ2amdPTDlLTFNudFpvVXhfTTlTN3B4ekoyUkxreTFWY0ZyYmozSjdPZjEwWkhna09xSGRTX3lXR1NLLXZKcFFOV3RJcTBaaFBvMkFRUkRYQ2lhVFIxTG5LVS1FMHFnT3BITkxTcUplazdISDR2NFVqZVpsMDE4M3FvekJfaWZBV3ItSHhUNEN2Z29xTHJybEJURWRBN2dEU0p50gHWAUFVX3lxTFBFMmpLSnJTd25qVUh6QjZrY1c5ckthMHYzZWV0MmExNjhzcjJmQ1BrLXVYRkFhRnEzT2VKMWItcUhqc0FQdVBlY3ptVWlhWU5oTHVsUHY3c3pzM3Q1dzJha2F6U182dEFFOEoxb0w4dTRYNFlpbVUwa1A5SjBXVWh3WTZqV2NNbU0zSG5JeWRsWVFHalRyb0xaTWpNLWNTV0QxekNHSXY3ZG45dFZ1cUFZYi1YaTFqdFFDVEhhMG1LZFlvak9OOElTRTJlREV6SFBXOXpUNnc?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

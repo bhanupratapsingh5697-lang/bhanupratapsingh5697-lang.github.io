@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Curricula must keep pace with technology, says former Governor - The Hindu"
+date: 2026-12-20 22:22:26 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZzJJNkhqeHVoQVJWOTVRQTZFNk5UQUNuQnh2d2ZvMmVPOTBIUnkxSkM5aVZVd3lWYlhiOWxPREFadVRxZ0VRLVlaVXh1R0d6RzZhZ0diNkhONHRXNjBRMGEwRHlsS0ZpUnlGRGdGVTVWSjlRUE5wb0cyaDE2V01IZmxTU28xOUJYWTRaUFFPZFdfb2VETl91NlJUZUNONjJpMk5ERF8wa1FqN3Q3a002SUJ6allYeGlBdW9qb253c0h5eWVNZ2VhNVpJZnFQMFhk0gHXAUFVX3lxTE5oRGxqVXVGU0M3c001a2J6YVhSM0JHSmpSejBOWnZGTVpZYlU5NmVVa3BJNC10dUR4YlNzYlhaOGFfeHNvMFFLZ0dJcHhTS0lXMDBZajRZQzJyUks2TG1nZ3d4NDMyZnBvZzRBRVJ0Y3dxM0xkSmx2cDVUSk1ZbWU5NDctRHJsU3l1d0EtZDhNbmtJNk9wak5Za0FTaWNXajVObGdZaUc0bkd1Mlc0bk1QTVRrQXFLLWs4VldYZkhEOGk5aVVYbE9KSG1NSlFiMHpBQnFHckZN?oc=5"
+---
+
+Curricula must keep pace with technology, says former Governor The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZzJJNkhqeHVoQVJWOTVRQTZFNk5UQUNuQnh2d2ZvMmVPOTBIUnkxSkM5aVZVd3lWYlhiOWxPREFadVRxZ0VRLVlaVXh1R0d6RzZhZ0diNkhONHRXNjBRMGEwRHlsS0ZpUnlGRGdGVTVWSjlRUE5wb0cyaDE2V01IZmxTU28xOUJYWTRaUFFPZFdfb2VETl91NlJUZUNONjJpMk5ERF8wa1FqN3Q3a002SUJ6allYeGlBdW9qb253c0h5eWVNZ2VhNVpJZnFQMFhk0gHXAUFVX3lxTE5oRGxqVXVGU0M3c001a2J6YVhSM0JHSmpSejBOWnZGTVpZYlU5NmVVa3BJNC10dUR4YlNzYlhaOGFfeHNvMFFLZ0dJcHhTS0lXMDBZajRZQzJyUks2TG1nZ3d4NDMyZnBvZzRBRVJ0Y3dxM0xkSmx2cDVUSk1ZbWU5NDctRHJsU3l1d0EtZDhNbmtJNk9wak5Za0FTaWNXajVObGdZaUc0bkd1Mlc0bk1QTVRrQXFLLWs4VldYZkhEOGk5aVVYbE9KSG1NSlFiMHpBQnFHckZN?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

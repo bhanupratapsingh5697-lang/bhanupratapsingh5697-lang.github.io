@@ -1,0 +1,17 @@
+---
+layout: post
+title: "US Congress Clears Major College Sports Bill, Trump's Signature Next - News18"
+date: 2026-12-20 21:54:21 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbE9rSHozMlpJVVBOQzBhTXpheDdLUFNTRklmTHg0VXJyUVJ3T1ZvQnhnUW5nYzhHQmQ5MlZjZ092cXZTNzVFb3AxVVNSV05Jc2xRcUF1SHpGS2x3azNZQU91QVdDd0s4QWJiNzVOV21wenRqMHVjOHVyYUVGMlFFZ3MzMUhteG9WVGxpRjRaWkNqcG5XTGN5RjhOX01qUlppQXJPVnhZRnF5X2lERXJHdzdjNlLSAboBQVVfeXFMTzNxLW5lM3lxTkNhNDFoRU9hTXVWN0FMdVhyaWlEOFBST1B3dmVORmxNZ09RNVN0b0ltNV84eFlEdVFDQ19wcEhSZEpVN0NsQXN5ZXlIYUp0M3N3YUZtdjN5UUg4d1VwbmZVTndIejNJMW4teTVER2MwLWtKNnZpcmZRYVpRSGdPV3dtekhxeHkzN3BwNXZjUzI4M1RPMmZ6Y0NNZFRUMVZSX2g0cWl1UWFkN3BURlYtOENR?oc=5"
+---
+
+US Congress Clears Major College Sports Bill, Trump's Signature Next News18
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMitAFBVV95cUxNbE9rSHozMlpJVVBOQzBhTXpheDdLUFNTRklmTHg0VXJyUVJ3T1ZvQnhnUW5nYzhHQmQ5MlZjZ092cXZTNzVFb3AxVVNSV05Jc2xRcUF1SHpGS2x3azNZQU91QVdDd0s4QWJiNzVOV21wenRqMHVjOHVyYUVGMlFFZ3MzMUhteG9WVGxpRjRaWkNqcG5XTGN5RjhOX01qUlppQXJPVnhZRnF5X2lERXJHdzdjNlLSAboBQVVfeXFMTzNxLW5lM3lxTkNhNDFoRU9hTXVWN0FMdVhyaWlEOFBST1B3dmVORmxNZ09RNVN0b0ltNV84eFlEdVFDQ19wcEhSZEpVN0NsQXN5ZXlIYUp0M3N3YUZtdjN5UUg4d1VwbmZVTndIejNJMW4teTVER2MwLWtKNnZpcmZRYVpRSGdPV3dtekhxeHkzN3BwNXZjUzI4M1RPMmZ6Y0NNZFRUMVZSX2g0cWl1UWFkN3BURlYtOENR?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

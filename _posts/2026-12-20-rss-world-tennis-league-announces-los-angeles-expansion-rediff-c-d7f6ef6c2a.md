@@ -1,0 +1,17 @@
+---
+layout: post
+title: "World Tennis League Announces Los Angeles Expansion - Rediff.com"
+date: 2026-12-20 18:09:00 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbkFnVURfV09vWjVTbG9VclNseS11blNncXZaUnlDcF9MMVVscXNFTG84TDZ3akFLM2FzNHhsMGsxOE50aTRzWFZiVHNRLUx0RUwwS3NwUFdTSmhWUXVFX25JVkxYcDVGeF84OTFCdEQybE9IclRwNndyZmROX21XTk1aOWRibnpxdFpDd2Y2SFAyVmFKWG1lYXVISWNTVGhEa1dtaTA0a9IBqgFBVV95cUxNU01oTzBjV0Y3LXpkOE0wMUpEdVdKNGEzbmtoNGkySUE4eFdBTFdPN01yQlRIWE94ZUVjbU0yMTM0eTRFZ1NCTHZVeEV6RWN2T3pacFBiZDR0SkYwMHdIVmFRNzBud1Q1eGo4d0RudUo4N1NoTkRoYTlZc1o5Mk9xbkl0SG9FdF9yU2hfTFlSbFlQY0pQbmlsZkgyeDFDc3NkcmRRZm96bndWdw?oc=5"
+---
+
+World Tennis League Announces Los Angeles Expansion Rediff.com
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMipwFBVV95cUxQbkFnVURfV09vWjVTbG9VclNseS11blNncXZaUnlDcF9MMVVscXNFTG84TDZ3akFLM2FzNHhsMGsxOE50aTRzWFZiVHNRLUx0RUwwS3NwUFdTSmhWUXVFX25JVkxYcDVGeF84OTFCdEQybE9IclRwNndyZmROX21XTk1aOWRibnpxdFpDd2Y2SFAyVmFKWG1lYXVISWNTVGhEa1dtaTA0a9IBqgFBVV95cUxNU01oTzBjV0Y3LXpkOE0wMUpEdVdKNGEzbmtoNGkySUE4eFdBTFdPN01yQlRIWE94ZUVjbU0yMTM0eTRFZ1NCTHZVeEV6RWN2T3pacFBiZDR0SkYwMHdIVmFRNzBud1Q1eGo4d0RudUo4N1NoTkRoYTlZc1o5Mk9xbkl0SG9FdF9yU2hfTFlSbFlQY0pQbmlsZkgyeDFDc3NkcmRRZm96bndWdw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Gagan Narang says 'Athlete First' vision key to shaping future of Indian sports - CNBC TV18"
+date: 2026-12-20 18:56:59 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVmxzQ21fUENtQy1GTjVoa09sQmRtVWVnNTBnWGJsUzdqMXdHV09JU0x5ekpuXzNJdDRKWTdXdTh2YUx1MTdYdV81UkhOM3pmSFQ1V09BSF9EeTJGZ0EzdXlmd3AwZW9kNXRfV1BYQmdLUUVSWkJucjktTGRjRFRuQXhzRFY4Q1ZoV3lQVFIwMDdDSlBMRXVTeElMdU5oZEdzM3Jmak5lRXhGWlpuUEl5c0ZUZXEyYl8wdFRGMWNoWdIBxAFBVV95cUxQQTRMU202V0NsaTRETG9ud0RHTzlQSFplV09odkU0bWUtUDAtZV9vcHpuT0tBY0ZiYkV5NnlIMDVhWnRjRzZpNWlCQUVBOEsxV21YazRiMUk5LU1YbkpIUlJQcEtxeWFkSG5kLTJMOE9ZZUdaZFJUSF9IVVdNZ3U1aWVESTdaaHZDXzdQLXZOc2RtZUg5M1QyVExjcVNYS0tLODJQT1hYdkYzTDhGZTR6MlRSUHpuOHBMcDdORk80Uk9uM19k?oc=5"
+---
+
+Gagan Narang says 'Athlete First' vision key to shaping future of Indian sports CNBC TV18
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMivwFBVV95cUxPVmxzQ21fUENtQy1GTjVoa09sQmRtVWVnNTBnWGJsUzdqMXdHV09JU0x5ekpuXzNJdDRKWTdXdTh2YUx1MTdYdV81UkhOM3pmSFQ1V09BSF9EeTJGZ0EzdXlmd3AwZW9kNXRfV1BYQmdLUUVSWkJucjktTGRjRFRuQXhzRFY4Q1ZoV3lQVFIwMDdDSlBMRXVTeElMdU5oZEdzM3Jmak5lRXhGWlpuUEl5c0ZUZXEyYl8wdFRGMWNoWdIBxAFBVV95cUxQQTRMU202V0NsaTRETG9ud0RHTzlQSFplV09odkU0bWUtUDAtZV9vcHpuT0tBY0ZiYkV5NnlIMDVhWnRjRzZpNWlCQUVBOEsxV21YazRiMUk5LU1YbkpIUlJQcEtxeWFkSG5kLTJMOE9ZZUdaZFJUSF9IVVdNZ3U1aWVESTdaaHZDXzdQLXZOc2RtZUg5M1QyVExjcVNYS0tLODJQT1hYdkYzTDhGZTR6MlRSUHpuOHBMcDdORk80Uk9uM19k?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
