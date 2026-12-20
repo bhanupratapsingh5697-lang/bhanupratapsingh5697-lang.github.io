@@ -1,0 +1,17 @@
+---
+layout: post
+title: "China's year of strategic expansion: Technology, military power and global influence - Firstpost"
+date: 2026-12-20 23:09:42 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVyaVA3RVk4SlNSWUJjaFJua3RFcDF5eUhQa1ZCWjdGZE1ybE5SYkc5ai10elNuMENGbzNHMWVIZ0VGc1JtR3BpSUJaTEU1X2NhajI2RkRPUl9vOXBLZnhGcmNnZkRMV2NNNHBIR2tvNEtnZDZ1YXp6ZHgzQ2lQT01DWFBvNGZ1ZVliTGNUSFl6OE16UzRxb05qTGlyeUlLTnFTaGVZMzZVQTVrc29oY2k0Wl93MEh1MFlrMHM1ZFowRGIyTHfSAcsBQVVfeXFMUHpyYks2WldBT3VSZ0l5RS0zUTJjUjlXbjBDVVRZN215SEVEUFYzamNLU19ENjNSeDR4bGVWb0M5am5SbVB2bzFiVFFBZ2hqb2FJOXhXTWxjQjRTcEFHR2wzTUlEZFFVQ3lzSmNOeUZMQVFPY0hKNGJURkVSRXVvNGpINFBoZUVkVlgzQmpwbzRId0c1U0FrcTYzUlZ2blY2NmNOVEdEbzAyRnVhaFV5NlNwZjB4eXA5SzJoWk9OOV84SDFOYnBEMlBSYmc?oc=5"
+---
+
+China's year of strategic expansion: Technology, military power and global influence Firstpost
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVyaVA3RVk4SlNSWUJjaFJua3RFcDF5eUhQa1ZCWjdGZE1ybE5SYkc5ai10elNuMENGbzNHMWVIZ0VGc1JtR3BpSUJaTEU1X2NhajI2RkRPUl9vOXBLZnhGcmNnZkRMV2NNNHBIR2tvNEtnZDZ1YXp6ZHgzQ2lQT01DWFBvNGZ1ZVliTGNUSFl6OE16UzRxb05qTGlyeUlLTnFTaGVZMzZVQTVrc29oY2k0Wl93MEh1MFlrMHM1ZFowRGIyTHfSAcsBQVVfeXFMUHpyYks2WldBT3VSZ0l5RS0zUTJjUjlXbjBDVVRZN215SEVEUFYzamNLU19ENjNSeDR4bGVWb0M5am5SbVB2bzFiVFFBZ2hqb2FJOXhXTWxjQjRTcEFHR2wzTUlEZFFVQ3lzSmNOeUZMQVFPY0hKNGJURkVSRXVvNGpINFBoZUVkVlgzQmpwbzRId0c1U0FrcTYzUlZ2blY2NmNOVEdEbzAyRnVhaFV5NlNwZjB4eXA5SzJoWk9OOV84SDFOYnBEMlBSYmc?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

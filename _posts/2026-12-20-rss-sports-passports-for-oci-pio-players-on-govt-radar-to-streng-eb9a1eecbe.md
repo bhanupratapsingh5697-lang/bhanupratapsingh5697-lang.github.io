@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Sports passports for OCI, PIO players on govt radar to strengthen India's prospects: AIFF chief - Telegraph India"
+date: 2026-12-20 21:29:59 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbzBMdUVtU2xMRDl6MUpvd0E1ejNGUzdZTmhCV1JlSEQydWxQZmdmUHNOUHljN01mcG13SzUzdzNGeS0yMkJBUnVnVDJBS2ZhUlMxay1PQlQyTlZyQUpBNXc2SDM4UXV5TE1RTTJxRVlUUzBRVTIzbGtnNUdxcWtidnMtdmZFaThySHFyVkRxM1BBRDA4SDFrWTU1d0RXV05QbThkVGhrZ3RJZlJjYU45NllGOTVENzBiQ3p6NEFwYWJtUUw5R0xUUkFEazAydzlFS0IxUjItODduZ9IB3wFBVV95cUxPMVVHZi1tMFduWjZORlcydmdrQmhXd043YzFRclVpQkFyeEV5QTBZX1NoQzFrc3lTTG5CUHRvQlZUdVhsdFVJSWJLcnFlMXp3UTV5aUVrUk8wQXlZNFBSd2I5UVpzYUR3VWN5ajdzdWg0NmVscFdEYVI0SnpSX09WTkEtU3NzSnJUamRod3NWLUhfX1N6TUJZa0RYTHg0ZDBmOGpEazJQY2NvV25PY0o0LTBEek1CN3ExWTF2cFh5LU92eUtWQ1E2MUlzblBDQ0NReEJJUmU2cHFyZlA0czRR?oc=5"
+---
+
+Sports passports for OCI, PIO players on govt radar to strengthen India's prospects: AIFF chief Telegraph India
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNbzBMdUVtU2xMRDl6MUpvd0E1ejNGUzdZTmhCV1JlSEQydWxQZmdmUHNOUHljN01mcG13SzUzdzNGeS0yMkJBUnVnVDJBS2ZhUlMxay1PQlQyTlZyQUpBNXc2SDM4UXV5TE1RTTJxRVlUUzBRVTIzbGtnNUdxcWtidnMtdmZFaThySHFyVkRxM1BBRDA4SDFrWTU1d0RXV05QbThkVGhrZ3RJZlJjYU45NllGOTVENzBiQ3p6NEFwYWJtUUw5R0xUUkFEazAydzlFS0IxUjItODduZ9IB3wFBVV95cUxPMVVHZi1tMFduWjZORlcydmdrQmhXd043YzFRclVpQkFyeEV5QTBZX1NoQzFrc3lTTG5CUHRvQlZUdVhsdFVJSWJLcnFlMXp3UTV5aUVrUk8wQXlZNFBSd2I5UVpzYUR3VWN5ajdzdWg0NmVscFdEYVI0SnpSX09WTkEtU3NzSnJUamRod3NWLUhfX1N6TUJZa0RYTHg0ZDBmOGpEazJQY2NvV25PY0o0LTBEek1CN3ExWTF2cFh5LU92eUtWQ1E2MUlzblBDQ0NReEJJUmU2cHFyZlA0czRR?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

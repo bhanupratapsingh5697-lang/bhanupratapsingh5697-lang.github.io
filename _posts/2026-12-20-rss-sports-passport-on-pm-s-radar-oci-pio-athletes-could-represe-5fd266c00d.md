@@ -1,0 +1,17 @@
+---
+layout: post
+title: "'Sports Passport' on PM's radar; OCI, PIO athletes could represent India - The Times of India"
+date: 2026-12-20 20:27:00 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOeDdlenRoUWdoZm9nYTJuMXFxSGVBeXV3VEI4RWtaT3JnZlhwQTQzQU53TTd2a2l2eUt1M3hSUHYtRHVBcV9fVUhfSC1MRXFYamF0RDFBLUQ5dmVYLVhGdVRUcmc1RzFhLUJUQVVSV1RRZERrSEl3TUR6ckNvSDlRc2xDNjZMdG96VzhmZXM3LVV4VUJLN2FGSmNGU1NYczRTZHRkVUhERy01TklOS1NUYXdRcEVnWWpCWXdoWGVEUFdPUTlHbThROWpyNTlZWFNmcURTRmR3dEkxcFBvRFNfcTh6dmo0UWtBU1FR0gHwAUFVX3lxTE41S291Z1k0ck4tajNmOXdiR3dCZWtkSHpPZC1aNXhVQjYzNU94YVg1WnpuRms4UDFsVjMzQnlQYWVpY29wV1dZeVBEa2I2RlIyMTl2VllUc18tVUdSQXctenJjVDhHZ0xCM1NRUlJKaUJWalM5Y19MeEpwN0VWOGJnTFYxTklQM3Q4NHZqV0R1QlpHYWdDdXZMWVJlY3QyeldiTjU5RFlyd3lKVEd0Z0JyRmN2ZUhOS2tRZ0tQQTVvdElObFR2Z3pZb09xeVJWLWF2OTRTc2wyb09qV0hmNmlrWG5TbnhXcDVCNVhpUXBOOQ?oc=5"
+---
+
+'Sports Passport' on PM's radar; OCI, PIO athletes could represent India The Times of India
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOeDdlenRoUWdoZm9nYTJuMXFxSGVBeXV3VEI4RWtaT3JnZlhwQTQzQU53TTd2a2l2eUt1M3hSUHYtRHVBcV9fVUhfSC1MRXFYamF0RDFBLUQ5dmVYLVhGdVRUcmc1RzFhLUJUQVVSV1RRZERrSEl3TUR6ckNvSDlRc2xDNjZMdG96VzhmZXM3LVV4VUJLN2FGSmNGU1NYczRTZHRkVUhERy01TklOS1NUYXdRcEVnWWpCWXdoWGVEUFdPUTlHbThROWpyNTlZWFNmcURTRmR3dEkxcFBvRFNfcTh6dmo0UWtBU1FR0gHwAUFVX3lxTE41S291Z1k0ck4tajNmOXdiR3dCZWtkSHpPZC1aNXhVQjYzNU94YVg1WnpuRms4UDFsVjMzQnlQYWVpY29wV1dZeVBEa2I2RlIyMTl2VllUc18tVUdSQXctenJjVDhHZ0xCM1NRUlJKaUJWalM5Y19MeEpwN0VWOGJnTFYxTklQM3Q4NHZqV0R1QlpHYWdDdXZMWVJlY3QyeldiTjU5RFlyd3lKVEd0Z0JyRmN2ZUhOS2tRZ0tQQTVvdElObFR2Z3pZb09xeVJWLWF2OTRTc2wyb09qV0hmNmlrWG5TbnhXcDVCNVhpUXBOOQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

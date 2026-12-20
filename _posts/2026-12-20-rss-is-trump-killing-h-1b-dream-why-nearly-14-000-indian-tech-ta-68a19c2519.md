@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Is Trump killing H-1B dream? Why nearly 14,000 Indian tech talent returned home in 2026 - India Today"
+date: 2026-12-20 19:25:50 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZF85amVHZktDNmFuOWF5S1JJYWk0TEhlSUVoSGVmYmgtbU1BR3RWUWJkRWNod0FERkc2UVlJZ2FkT1RYd1lHTW9BUHUxa21SUk04Sm1fVFFtUW45aGROaTBqTUN6Z25PNURLY3ZNT0lpeTl1T3BzbmxObWdLbjVPUHVic2hfRVB4enpWakZGVkN5WjlBOURocDJ2Unl2RmtYS0ZaNGR4eGZhcW5EbEtaSmdTVHh0QU1JRWVhNE53OWcxejRn0gHKAUFVX3lxTE9fMTJhTFZjbHk2T01XTXRrOUFBVW5rNFJpdkpETVc3eV9XS0Y3UDZ1ZFBpUk1DcVBQR0lSa0NjZTdudGRHS1NvQ1Y4Q21ocnJ5NzZZMGtMVW9DOXZheFM4d3p1VzZ5VVpRQnhyMDRFdUxyR2Q1dkFTekFjUmFHOXdQaWVHT0hLVVJmV1NUSFdMbEZxUzBMZ2RvRGoxc3NUV3Z4MFh3bGtCamdzaHo2NEVkODZTTnZKNlpfN25oUUhJUVUzMnlhXzZqN3c?oc=5"
+---
+
+Is Trump killing H-1B dream? Why nearly 14,000 Indian tech talent returned home in 2026 India Today
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxQZF85amVHZktDNmFuOWF5S1JJYWk0TEhlSUVoSGVmYmgtbU1BR3RWUWJkRWNod0FERkc2UVlJZ2FkT1RYd1lHTW9BUHUxa21SUk04Sm1fVFFtUW45aGROaTBqTUN6Z25PNURLY3ZNT0lpeTl1T3BzbmxObWdLbjVPUHVic2hfRVB4enpWakZGVkN5WjlBOURocDJ2Unl2RmtYS0ZaNGR4eGZhcW5EbEtaSmdTVHh0QU1JRWVhNE53OWcxejRn0gHKAUFVX3lxTE9fMTJhTFZjbHk2T01XTXRrOUFBVW5rNFJpdkpETVc3eV9XS0Y3UDZ1ZFBpUk1DcVBQR0lSa0NjZTdudGRHS1NvQ1Y4Q21ocnJ5NzZZMGtMVW9DOXZheFM4d3p1VzZ5VVpRQnhyMDRFdUxyR2Q1dkFTekFjUmFHOXdQaWVHT0hLVVJmV1NUSFdMbEZxUzBMZ2RvRGoxc3NUV3Z4MFh3bGtCamdzaHo2NEVkODZTTnZKNlpfN25oUUhJUVUzMnlhXzZqN3c?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

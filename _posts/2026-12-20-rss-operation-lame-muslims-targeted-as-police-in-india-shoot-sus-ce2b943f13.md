@@ -1,0 +1,17 @@
+---
+layout: post
+title: "‘Operation Lame’: Muslims targeted as police in India shoot suspects in leg - Al Jazeera"
+date: 2026-12-20 10:57:20 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaEtXcHRsSFBGRzlHS3dET3c5dHZlMmlOeHJqYmpqXzVnZHJtanU0clZfV1FSbkpyLWdkaklwck5Bc002Z3B2S1RwNUpJdk95bmtWX3d0YmV5SGQtX3Zzc3Jyd0dHM05aSHJ0aGVOX29PX3d5RWl1VXVfM2VLV2xGRFRXOEplRFVvS3Zyd2NsN2JVRXRZZlYtWmV1dmdTUVRhcTJib3pPaTlKNG84dzJUc1BqalpwUElVdVHSAb8BQVVfeXFMTk94NHpxQkhwREpqa0xDT2RHZHEzMXZvbklYS0R6OW5USTBiMmpQa0gyd0dhVmRRSWVFUlpMVW9PMU1KZWYxeW1RdU5ETHJubGRXeWVTZHFuSUVaQi1PdDhFYUdhUE1tR040ZFNHSkthcnVPQm5NUWRJMm51clhlVkIzcEd5T3RHODg0Y0dMMTNvQkZiWGxjOHlhcDl1Z3BQSGtKdF8tLTJKRjYweTFVMC1YNzR3UHAxbzRKSFVodDA?oc=5"
+---
+
+‘Operation Lame’: Muslims targeted as police in India shoot suspects in leg Al Jazeera
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiugFBVV95cUxOaEtXcHRsSFBGRzlHS3dET3c5dHZlMmlOeHJqYmpqXzVnZHJtanU0clZfV1FSbkpyLWdkaklwck5Bc002Z3B2S1RwNUpJdk95bmtWX3d0YmV5SGQtX3Zzc3Jyd0dHM05aSHJ0aGVOX29PX3d5RWl1VXVfM2VLV2xGRFRXOEplRFVvS3Zyd2NsN2JVRXRZZlYtWmV1dmdTUVRhcTJib3pPaTlKNG84dzJUc1BqalpwUElVdVHSAb8BQVVfeXFMTk94NHpxQkhwREpqa0xDT2RHZHEzMXZvbklYS0R6OW5USTBiMmpQa0gyd0dhVmRRSWVFUlpMVW9PMU1KZWYxeW1RdU5ETHJubGRXeWVTZHFuSUVaQi1PdDhFYUdhUE1tR040ZFNHSkthcnVPQm5NUWRJMm51clhlVkIzcEd5T3RHODg0Y0dMMTNvQkZiWGxjOHlhcDl1Z3BQSGtKdF8tLTJKRjYweTFVMC1YNzR3UHAxbzRKSFVodDA?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

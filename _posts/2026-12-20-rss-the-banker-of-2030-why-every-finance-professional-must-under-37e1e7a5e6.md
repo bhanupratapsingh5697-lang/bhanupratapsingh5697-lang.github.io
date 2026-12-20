@@ -1,0 +1,17 @@
+---
+layout: post
+title: "The Banker of 2030: Why Every Finance Professional Must Understand Technology and AI - bfsi.economictimes.indiatimes.com"
+date: 2026-12-20 23:30:00 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORGJ3SFJlekhGZTJaTVFpbWhZM3lHcXBDaUQ5V0E0TE8xWkh2Ti1mLUhiblVIVTNHX2F6cmhFNGhidkhSMXVKMy04azBNbUVEQkN3c2Z1anhFMDNkRTFoV2FSd0Q2Q2tvY2E4M3RSVUMwMzVDcmI3b25CcEVIT1RKOW51RjlrdUhYd3pMMWlDLXBaVDFYd2JZRURLWDJUUkV4Slp2VW9QbEtXZVQyejlaRXQ3TGdNV0JlOVNvYnJTeU1GWi1fZ0hIZ0NDTXZMRHVuQkVpV0ExMNIB3AFBVV95cUxQRG9idldwNGxKTFdJN0tyUnZDUXhOemNKdFY4LVFSM1I1UEt4NUN1VVI2T20wNjdvZ1VhRFMzN1hYMnctZjlndnRLWWFyVF9CMUxTb2ZUSHY3YW9UYjBXd3FJWFI2LUI2RGRXRDg3a1JfdnB5a09MZGIza3pkSnNfRUNzZ0lOM29IaUFmZ0Nwa1NPNUJ3Zld6cUR2WV9RQ2dGSEVoOG1MZGVrQ1dyOTA1YU0tYmVaaHVEZVpVWXRpM1ZYRVhNejRpd3kxYkxIRThkbEIzWDFFREtSLXg1?oc=5"
+---
+
+The Banker of 2030: Why Every Finance Professional Must Understand Technology and AI bfsi.economictimes.indiatimes.com
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi1wFBVV95cUxORGJ3SFJlekhGZTJaTVFpbWhZM3lHcXBDaUQ5V0E0TE8xWkh2Ti1mLUhiblVIVTNHX2F6cmhFNGhidkhSMXVKMy04azBNbUVEQkN3c2Z1anhFMDNkRTFoV2FSd0Q2Q2tvY2E4M3RSVUMwMzVDcmI3b25CcEVIT1RKOW51RjlrdUhYd3pMMWlDLXBaVDFYd2JZRURLWDJUUkV4Slp2VW9QbEtXZVQyejlaRXQ3TGdNV0JlOVNvYnJTeU1GWi1fZ0hIZ0NDTXZMRHVuQkVpV0ExMNIB3AFBVV95cUxQRG9idldwNGxKTFdJN0tyUnZDUXhOemNKdFY4LVFSM1I1UEt4NUN1VVI2T20wNjdvZ1VhRFMzN1hYMnctZjlndnRLWWFyVF9CMUxTb2ZUSHY3YW9UYjBXd3FJWFI2LUI2RGRXRDg3a1JfdnB5a09MZGIza3pkSnNfRUNzZ0lOM29IaUFmZ0Nwa1NPNUJ3Zld6cUR2WV9RQ2dGSEVoOG1MZGVrQ1dyOTA1YU0tYmVaaHVEZVpVWXRpM1ZYRVhNejRpd3kxYkxIRThkbEIzWDFFREtSLXg1?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

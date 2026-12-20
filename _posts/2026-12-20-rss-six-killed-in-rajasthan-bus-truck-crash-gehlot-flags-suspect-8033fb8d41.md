@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Six killed in Rajasthan bus-truck crash; Gehlot flags suspected drunk driving - Telegraph India"
+date: 2026-12-20 14:48:10 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMFVSQ193MVJvWlVXanR3blcxdmVkamZ1NGhGdFNURWE1cDAzUVB0eEs3RXVSQTZUXzRvZ3lnWVdfaFZTakVoT2RqQ09YblItWmJyUE5obWpQZ0FaSWJkUVpWRFdiV2VfQkxhUFZiUHdTd2hQekFjTGpxUjJmZVRLTHIwYVFMQWQyZU5uRzlzaGt4VFBzUUxtVDgybjFEQUhQcVRBNXNhNXNfUnYxUkJDMzFzRE9jaU8ycjJBakF4Y3RXbE1fSjB4QVZtUTdMNXd00gHWAUFVX3lxTE5pNXdIUWg2NGt2dl9UMGpyS2ZDZXdCT3czT1pvSXhlNzF6b3dnWUpTd0JzWkhtQzZLY2pveTFhNmd6UjhlYVZIQ1o0T0VMUzEyZGtwdDZVRnVRVmFkdjNwZXZ6UDN5aGJOR2JfMi1DenRqR0pBdFZXWkozWFo5eng2alFxTU5kcDYyOXMzRmpXdkFZQVJCWFI0M0k1ZXF5SzBabnNpOTU1Z2ZVRTF1SVlqc0tyakUwTDQzdk9mVUF1a1B6YktSc3M3bzZBdmZDNTNnbzF6b2c?oc=5"
+---
+
+Six killed in Rajasthan bus-truck crash; Gehlot flags suspected drunk driving Telegraph India
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMFVSQ193MVJvWlVXanR3blcxdmVkamZ1NGhGdFNURWE1cDAzUVB0eEs3RXVSQTZUXzRvZ3lnWVdfaFZTakVoT2RqQ09YblItWmJyUE5obWpQZ0FaSWJkUVpWRFdiV2VfQkxhUFZiUHdTd2hQekFjTGpxUjJmZVRLTHIwYVFMQWQyZU5uRzlzaGt4VFBzUUxtVDgybjFEQUhQcVRBNXNhNXNfUnYxUkJDMzFzRE9jaU8ycjJBakF4Y3RXbE1fSjB4QVZtUTdMNXd00gHWAUFVX3lxTE5pNXdIUWg2NGt2dl9UMGpyS2ZDZXdCT3czT1pvSXhlNzF6b3dnWUpTd0JzWkhtQzZLY2pveTFhNmd6UjhlYVZIQ1o0T0VMUzEyZGtwdDZVRnVRVmFkdjNwZXZ6UDN5aGJOR2JfMi1DenRqR0pBdFZXWkozWFo5eng2alFxTU5kcDYyOXMzRmpXdkFZQVJCWFI0M0k1ZXF5SzBabnNpOTU1Z2ZVRTF1SVlqc0tyakUwTDQzdk9mVUF1a1B6YktSc3M3bzZBdmZDNTNnbzF6b2c?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
