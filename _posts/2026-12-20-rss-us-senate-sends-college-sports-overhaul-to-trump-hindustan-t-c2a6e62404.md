@@ -1,0 +1,17 @@
+---
+layout: post
+title: "US Senate sends college sports overhaul to Trump | Hindustan Times - Hindustan Times"
+date: 2026-12-20 12:37:54 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOHBDLVJCbmRlS29PcWc5LVhZWU1SX3AxclVmdzBpR2tuU0tQUll0UXVTeWVrZDBnT2xKX3NuTG5TNHk0MklybjUtYVN4TXVWS21tZnRrWk9Kd3RBYTZsb2lpcDloenExQndYSjk2S0dzVTY3OTlKVHdvbl85Qkk5VHY3SUhULXBzcFA2ZVpFM0tfQmpsSm52Z25FOWNZNWc5bU5qc28wZmpfNzZGVnBmcDJjbEpweGFWazhr0gHAAUFVX3lxTE0zRkZsZjlDeDNnNU1KRlMwNEZZd0lUZDJ3YTJacUlaSzN5Wll6QnM5ZW1BRlBZMDZJVDJQWXYzV0VwVzFXVUZRNzF4V044SUN2TG9aMlp3VVNiSi1JZVdJR0x6WUVYOUlxQXZQT3FkeEVEcXlGdEFCU3FudUF3Xzh6RkZDeHdxWTJVWTNyOGZRcUdZYjYxQlluTGVNcjhWbEhrSk9OZVhQRXVfdjdnT1MwNWhDRFhZd2dVVFdWdkhTSw?oc=5"
+---
+
+US Senate sends college sports overhaul to Trump | Hindustan Times Hindustan Times
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQOHBDLVJCbmRlS29PcWc5LVhZWU1SX3AxclVmdzBpR2tuU0tQUll0UXVTeWVrZDBnT2xKX3NuTG5TNHk0MklybjUtYVN4TXVWS21tZnRrWk9Kd3RBYTZsb2lpcDloenExQndYSjk2S0dzVTY3OTlKVHdvbl85Qkk5VHY3SUhULXBzcFA2ZVpFM0tfQmpsSm52Z25FOWNZNWc5bU5qc28wZmpfNzZGVnBmcDJjbEpweGFWazhr0gHAAUFVX3lxTE0zRkZsZjlDeDNnNU1KRlMwNEZZd0lUZDJ3YTJacUlaSzN5Wll6QnM5ZW1BRlBZMDZJVDJQWXYzV0VwVzFXVUZRNzF4V044SUN2TG9aMlp3VVNiSi1JZVdJR0x6WUVYOUlxQXZQT3FkeEVEcXlGdEFCU3FudUF3Xzh6RkZDeHdxWTJVWTNyOGZRcUdZYjYxQlluTGVNcjhWbEhrSk9OZVhQRXVfdjdnT1MwNWhDRFhZd2dVVFdWdkhTSw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

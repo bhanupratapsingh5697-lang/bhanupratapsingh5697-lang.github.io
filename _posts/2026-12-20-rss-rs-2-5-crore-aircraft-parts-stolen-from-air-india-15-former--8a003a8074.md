@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rs 2.5-crore aircraft parts stolen from Air India, 15 former employees and 2 firms named in FIR - The Times of India"
+date: 2026-12-20 01:24:00 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTkh3VmsweXo4aFpCNVBkOTBNT3pqeUpGZkRMVzdXYTJkWVVxTHVfOUdMMnMxdDhaWVdRWU9vREZYQ2pNNHdNSXpRRmVlQVB2TTJHWjNsWG9IbFNSQWtYTU01LUUzRTlTeDZSb2luVDZSV0JXdkl6SmZObDljOGYyelc5U0NQYnNYRU1zckV4MnBsUEdKMHc3bFBfcVJfS3lFcUdDSUFLNENzNF9udjF5WFJ5eTJYNDkyazZOZnFUdGhyUkVCNGZPZHo2Q0NDdUtJR1RIT3BvZ09qUdIB3wFBVV95cUxQQVR5WWpYbE81enpuSGxmVFdYRFBDakhqamM2YzJEY29KNkVPd3V6MUxLMGRJbU43UlJlTUVTVHc3STZnZTY5VEZfUkhnMkZzN2JvdVFfT2pVMXdnUnR4RlFES2o1Z2hZd3poM2NKVkhORzZfampHVmpKckZtU2MxelJ0akdhZFlOUW5zMWM1Q29fcHluVDNPdHplaUVHZnQ4R2plV1N5alFSRjdvY19zc0Q3TDM4ZkdfWW1YOHg2TEtTMlZwRV9Zel82RFZycUhtUm1Ec00xcGdkNmZQd1BJ?oc=5"
+---
+
+Rs 2.5-crore aircraft parts stolen from Air India, 15 former employees and 2 firms named in FIR The Times of India
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTkh3VmsweXo4aFpCNVBkOTBNT3pqeUpGZkRMVzdXYTJkWVVxTHVfOUdMMnMxdDhaWVdRWU9vREZYQ2pNNHdNSXpRRmVlQVB2TTJHWjNsWG9IbFNSQWtYTU01LUUzRTlTeDZSb2luVDZSV0JXdkl6SmZObDljOGYyelc5U0NQYnNYRU1zckV4MnBsUEdKMHc3bFBfcVJfS3lFcUdDSUFLNENzNF9udjF5WFJ5eTJYNDkyazZOZnFUdGhyUkVCNGZPZHo2Q0NDdUtJR1RIT3BvZ09qUdIB3wFBVV95cUxQQVR5WWpYbE81enpuSGxmVFdYRFBDakhqamM2YzJEY29KNkVPd3V6MUxLMGRJbU43UlJlTUVTVHc3STZnZTY5VEZfUkhnMkZzN2JvdVFfT2pVMXdnUnR4RlFES2o1Z2hZd3poM2NKVkhORzZfampHVmpKckZtU2MxelJ0akdhZFlOUW5zMWM1Q29fcHluVDNPdHplaUVHZnQ4R2plV1N5alFSRjdvY19zc0Q3TDM4ZkdfWW1YOHg2TEtTMlZwRV9Zel82RFZycUhtUm1Ec00xcGdkNmZQd1BJ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Danish court refuses to extradite man accused of plotting war against India despite safeguards - Bar and Bench"
+date: 2026-12-20 11:34:21 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNXJmdUtpeHlJUkd6MDkwcXoxMHVwcHhKYjQxLVlNcmJWVFVkMzZEdE55RXJSTjFYUzFsdHg4bGRDZUltVno5dDQ2SmwyM0k0S1I5cmhJOEVVVjR6NkIxdFVnaXpJNDUzV25jdjFRMldpWk1HTm9KUnVkWEw0MmVneXBvRTY3WXFqbzNLQXAteVJBZzRpRmtOTFJoNDktWEtBM05zOFpUbGtuS1d1Nk1CNlp4cGpGei01NU1td2VpaUI5eDk2dkZkUTlod3R1M1N5bUROMNIB4gFBVV95cUxQMGI3Q2NDZFVpa1dwQUFYTWFKX1VBa0R0dW1LQ2ViMUZOVTVmY3UwX0hCY2huNWtWSkUzQmpCamw1OFFGUUp5YURfQ0NfTEVSeXhQeVpyZ1BvTW9oVFpvd3VBNzBtY0RYekNkbHQxQzJLVTZ2VFFCWDJpdlQwN3k4ZVlRU0FjWGdYcWJCeVlGdzU3elRBbjhvV0lrUHRURGhyVE5fWWQ1TGkxcUVkUk05aVRZTUY1UlFNZVJ6OV9fRHEwTkdRWHd4bGpRODV5OVFLcE4waHdZY2Y5aFZnRlB4ZkVn?oc=5"
+---
+
+Danish court refuses to extradite man accused of plotting war against India despite safeguards Bar and Bench
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNNXJmdUtpeHlJUkd6MDkwcXoxMHVwcHhKYjQxLVlNcmJWVFVkMzZEdE55RXJSTjFYUzFsdHg4bGRDZUltVno5dDQ2SmwyM0k0S1I5cmhJOEVVVjR6NkIxdFVnaXpJNDUzV25jdjFRMldpWk1HTm9KUnVkWEw0MmVneXBvRTY3WXFqbzNLQXAteVJBZzRpRmtOTFJoNDktWEtBM05zOFpUbGtuS1d1Nk1CNlp4cGpGei01NU1td2VpaUI5eDk2dkZkUTlod3R1M1N5bUROMNIB4gFBVV95cUxQMGI3Q2NDZFVpa1dwQUFYTWFKX1VBa0R0dW1LQ2ViMUZOVTVmY3UwX0hCY2huNWtWSkUzQmpCamw1OFFGUUp5YURfQ0NfTEVSeXhQeVpyZ1BvTW9oVFpvd3VBNzBtY0RYekNkbHQxQzJLVTZ2VFFCWDJpdlQwN3k4ZVlRU0FjWGdYcWJCeVlGdzU3elRBbjhvV0lrUHRURGhyVE5fWWQ1TGkxcUVkUk05aVRZTUY1UlFNZVJ6OV9fRHEwTkdRWHd4bGpRODV5OVFLcE4waHdZY2Y5aFZnRlB4ZkVn?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

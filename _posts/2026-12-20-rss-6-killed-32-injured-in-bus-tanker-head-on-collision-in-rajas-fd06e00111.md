@@ -1,0 +1,17 @@
+---
+layout: post
+title: "6 Killed, 32 Injured In Bus-Tanker Head-On Collision In Rajasthan - NDTV"
+date: 2026-12-20 10:20:33 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYnBDOVQ1WlpaUWpSUFh3U3RibTB1RmhuZEY5M2h0N1ZDek9XTl9rTHg4ajhKcnFHcTRGU1lpX1pMUXNPZjF0LUlXMjY2aEJkRm94YlA1RUFnWmpoekdFV1JZVXBVQ2lHMTIzZnBrM0JETWZrV3hURUx2eFZrQk1ydkZzMWkwSWo5UXEwMjI2NDdhTVBidXBGR05JelItS0hTbTR1SE1mVFdLRFFTbzdObDJwdVY2YXF5bUU5dnRLdVFWR2ZVVzVaX0prdTJSQkJFNmfSAdoBQVVfeXFMTm9MTWlVbjFGTmVwTUI4ckczU3FkdDQ3RnE4MzdQd0gzSVY0S29MVmxfMnRJXzRjQndsUTMwd3c0SUhOYzJUbV9ucVNhTFIzdWN0dFBFdUpiTVZzYnRaOU1rMHhqNDJhdnEwUkE1cnhveWR6aFRoQjk3VzR3M0RCVHIydkNyeVJwaVVYN2R2QlZmc1J2SWFqWDVGaDR6RlNhWlFTa2p5amlZS0I3aXE3Z0hjbU5uSGRjYjZzeHFOTTNvYmVlMHdSMUlZSXVfdFZwa3B4ckFlQlpTX0E?oc=5"
+---
+
+6 Killed, 32 Injured In Bus-Tanker Head-On Collision In Rajasthan NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYnBDOVQ1WlpaUWpSUFh3U3RibTB1RmhuZEY5M2h0N1ZDek9XTl9rTHg4ajhKcnFHcTRGU1lpX1pMUXNPZjF0LUlXMjY2aEJkRm94YlA1RUFnWmpoekdFV1JZVXBVQ2lHMTIzZnBrM0JETWZrV3hURUx2eFZrQk1ydkZzMWkwSWo5UXEwMjI2NDdhTVBidXBGR05JelItS0hTbTR1SE1mVFdLRFFTbzdObDJwdVY2YXF5bUU5dnRLdVFWR2ZVVzVaX0prdTJSQkJFNmfSAdoBQVVfeXFMTm9MTWlVbjFGTmVwTUI4ckczU3FkdDQ3RnE4MzdQd0gzSVY0S29MVmxfMnRJXzRjQndsUTMwd3c0SUhOYzJUbV9ucVNhTFIzdWN0dFBFdUpiTVZzYnRaOU1rMHhqNDJhdnEwUkE1cnhveWR6aFRoQjk3VzR3M0RCVHIydkNyeVJwaVVYN2R2QlZmc1J2SWFqWDVGaDR6RlNhWlFTa2p5amlZS0I3aXE3Z0hjbU5uSGRjYjZzeHFOTTNvYmVlMHdSMUlZSXVfdFZwa3B4ckFlQlpTX0E?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

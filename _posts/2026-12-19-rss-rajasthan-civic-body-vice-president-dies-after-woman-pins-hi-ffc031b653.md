@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rajasthan civic body vice-president dies after woman pins him down in bathtub at Jaipur hotel - The Times of India"
+date: 2026-12-19 23:10:00 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTnJsQ0R5SjVTQ09MNHBDS0dyZkZFd3BfYlptV05GTlNBUnBCQ2ZJQ3JyZUxxeEVoQm1QMy00aFZoSk5uT2Z5Y25JajN1MnYwaS1pd01iNTdyWWF0bUlqZXNidkRDSEZVNUw4bHVqbTl5NGRNcXl3Ni1WcUVuUGFWQmtrdXBxaGFoa0Zkb3hwNHJZWXhmYmEyQTFUb2tpODk2TXEzZ2ttM3B1ODJEN20xaTBiLVFEYVlDcHZSZjFtOUVqTDZVNmJ1WGxFekZvSE5nX3RrRmhIRWJtNG95ckHSAeMBQVVfeXFMTnI1UGgtRzlHeUM2dmhUUU5Za2hiVnV2eWs2c2ZhTndVd3NMOFdGdUk4eF9oQlFCeGZFYV9uZlBtZ2JocmJxcTY5VHR2blZwVGlmUEVjd2pUd3VUVGVCSGJQUW5NNFlsSkw3dnlyRGtabFV3UEhRVzM5b09vV2hPMHRPVS04RzgxWE9FdWxhbXQ2MUt0emdXaHFac1ZxOUd0WHpGRG9fRERNOWpCYVNhckVJWThzQkI5ZllIMmR4bWQ0d3R5T1pyODhScW9BUXdQS2c4YVhLTkR1NVo1ckVDbXRpZTg?oc=5"
+---
+
+Rajasthan civic body vice-president dies after woman pins him down in bathtub at Jaipur hotel The Times of India
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi3gFBVV95cUxOTnJsQ0R5SjVTQ09MNHBDS0dyZkZFd3BfYlptV05GTlNBUnBCQ2ZJQ3JyZUxxeEVoQm1QMy00aFZoSk5uT2Z5Y25JajN1MnYwaS1pd01iNTdyWWF0bUlqZXNidkRDSEZVNUw4bHVqbTl5NGRNcXl3Ni1WcUVuUGFWQmtrdXBxaGFoa0Zkb3hwNHJZWXhmYmEyQTFUb2tpODk2TXEzZ2ttM3B1ODJEN20xaTBiLVFEYVlDcHZSZjFtOUVqTDZVNmJ1WGxFekZvSE5nX3RrRmhIRWJtNG95ckHSAeMBQVVfeXFMTnI1UGgtRzlHeUM2dmhUUU5Za2hiVnV2eWs2c2ZhTndVd3NMOFdGdUk4eF9oQlFCeGZFYV9uZlBtZ2JocmJxcTY5VHR2blZwVGlmUEVjd2pUd3VUVGVCSGJQUW5NNFlsSkw3dnlyRGtabFV3UEhRVzM5b09vV2hPMHRPVS04RzgxWE9FdWxhbXQ2MUt0emdXaHFac1ZxOUd0WHpGRG9fRERNOWpCYVNhckVJWThzQkI5ZllIMmR4bWQ0d3R5T1pyODhScW9BUXdQS2c4YVhLTkR1NVo1ckVDbXRpZTg?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

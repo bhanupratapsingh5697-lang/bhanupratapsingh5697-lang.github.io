@@ -1,0 +1,17 @@
+---
+layout: post
+title: "AI Helped Man Beat Airbnb In Court, But Use Of Technology Could Now Cost Him - NDTV"
+date: 2026-12-19 14:20:17 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNXFyRjJUU0xhTmtpTER3c3lTMmFtMERwX2lBVmZ3Q0lfWVQzOVl4UGZydVJZRHVNMWhLSGljNWRCUmYyaHVpdTdCMFpXTndaX01jZi1sRVp6RkkySzRHbDBQN2VjcElScTZ0Umx4UVlVZkxFMWpjN2QwY1hVSUJIUzB1RzZFTENtcEdxSy1XTEpDTGRvZ01YT1FSR1hNTDNSbks3THBndmwtN0Nocy1tVGZHdV9UNkRqV2RBRmFZX2R4MFBRRklkZdIB0AFBVV95cUxQZEljTk5rNTdMTVFYYWduWWEyRlhnYlViSlFqSUJpTXpXdFNHN3lIMGtWRDdGWlY0WnZpU0tYMFZ0ZzFINzlDTzNCOTcxbmpTWVR6TlhpaGZJWDA3QWZvQjlCbi1MX2ZrOUpBTDliUXc1LU83NWM3dUtjTTFZT3JjMW1pVWVKOWdEM1Q0U2M3TlczVzQzZGhrOGlZRkg1clBmR3dyeGVvbFB3WTB2Z3RVcFRoNHo1cXBHOEJkZF9yVmtwY2s2bmw3VXJLZFlIOVB0?oc=5"
+---
+
+AI Helped Man Beat Airbnb In Court, But Use Of Technology Could Now Cost Him NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNXFyRjJUU0xhTmtpTER3c3lTMmFtMERwX2lBVmZ3Q0lfWVQzOVl4UGZydVJZRHVNMWhLSGljNWRCUmYyaHVpdTdCMFpXTndaX01jZi1sRVp6RkkySzRHbDBQN2VjcElScTZ0Umx4UVlVZkxFMWpjN2QwY1hVSUJIUzB1RzZFTENtcEdxSy1XTEpDTGRvZ01YT1FSR1hNTDNSbks3THBndmwtN0Nocy1tVGZHdV9UNkRqV2RBRmFZX2R4MFBRRklkZdIB0AFBVV95cUxQZEljTk5rNTdMTVFYYWduWWEyRlhnYlViSlFqSUJpTXpXdFNHN3lIMGtWRDdGWlY0WnZpU0tYMFZ0ZzFINzlDTzNCOTcxbmpTWVR6TlhpaGZJWDA3QWZvQjlCbi1MX2ZrOUpBTDliUXc1LU83NWM3dUtjTTFZT3JjMW1pVWVKOWdEM1Q0U2M3TlczVzQzZGhrOGlZRkg1clBmR3dyeGVvbFB3WTB2Z3RVcFRoNHo1cXBHOEJkZF9yVmtwY2s2bmw3VXJLZFlIOVB0?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

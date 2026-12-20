@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Ex-MLA's Son Found Dead In Jaipur 5-Star Hotel Bathtub, Woman Arrested - NDTV"
+date: 2026-12-20 09:40:52 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVlI2UEZjQ01IV3k5OGpmWDdEbDJZc2hWZlZDTWJTOUNBOE44bEladGVMSS02OHNNM3Z0bkwyUng3TG9XLXNMVmt3aEpPc1JCMElEcE5VV2ZISW9NNnhIMFR4RE92anh5ejlUY3JGSVBlaUtodGRrWVJsSUJvZFVkdngxWmdTRlMzc1huZUJ4dGJzVFRaWTZiSlRnRmdJX1J2YkF6TkYzQjZsdktKV3g0bE8wZlBUUWUzQkMwRFFmaHlTTjFFMU94LTln0gHSAUFVX3lxTE4tS1BBSjN0RWNyVVZtd05uSDFMQ2RRMEw1amVYd19yUldjODB3MHBkRVl4Wm4wakZiY3BUcVgxaTBGbEJ2ZTNqY1dGdEhhR1VqS3cyVk8tczc1NThYVmlCdTBXNjFlRl82UnBoSGUwTnAyWWFpWlJEWS1sSHJ4Q2JMUVJfNWgzaFRQU2NVampvZ3luR05IcTZ2N1VHbzdnZlJEcHo5NkYwNzE0UFdpQkMtYXhaNTU4eXJzeGJXdjk3UXI1ZE1pcDZqSHd4MzBfTlA5UQ?oc=5"
+---
+
+Ex-MLA's Son Found Dead In Jaipur 5-Star Hotel Bathtub, Woman Arrested NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiygFBVV95cUxQVlI2UEZjQ01IV3k5OGpmWDdEbDJZc2hWZlZDTWJTOUNBOE44bEladGVMSS02OHNNM3Z0bkwyUng3TG9XLXNMVmt3aEpPc1JCMElEcE5VV2ZISW9NNnhIMFR4RE92anh5ejlUY3JGSVBlaUtodGRrWVJsSUJvZFVkdngxWmdTRlMzc1huZUJ4dGJzVFRaWTZiSlRnRmdJX1J2YkF6TkYzQjZsdktKV3g0bE8wZlBUUWUzQkMwRFFmaHlTTjFFMU94LTln0gHSAUFVX3lxTE4tS1BBSjN0RWNyVVZtd05uSDFMQ2RRMEw1amVYd19yUldjODB3MHBkRVl4Wm4wakZiY3BUcVgxaTBGbEJ2ZTNqY1dGdEhhR1VqS3cyVk8tczc1NThYVmlCdTBXNjFlRl82UnBoSGUwTnAyWWFpWlJEWS1sSHJ4Q2JMUVJfNWgzaFRQU2NVampvZ3luR05IcTZ2N1VHbzdnZlJEcHo5NkYwNzE0UFdpQkMtYXhaNTU4eXJzeGJXdjk3UXI1ZE1pcDZqSHd4MzBfTlA5UQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

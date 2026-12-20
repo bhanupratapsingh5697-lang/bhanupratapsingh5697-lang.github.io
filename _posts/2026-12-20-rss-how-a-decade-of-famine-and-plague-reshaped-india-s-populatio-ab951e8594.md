@@ -1,0 +1,17 @@
+---
+layout: post
+title: "How a decade of famine and plague reshaped India’s population in the 1901 census - ThePrint"
+date: 2026-12-20 16:59:03 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWlVWQ1Zta0FoZVlvQUlHWUR2TDRGNW5OOHZDVTVIZUdvTlgxdnZGUWJGR2llX1M5NVJHQXh4YndUUWE4WXoyREhVeUlRRWxfaWswSDUzSDMzSV9XLUVpaWZoTGNnTThCWmNOQmhXWEo3ZVJvUC1UdnB6d2JyQkhqdVliZnMzYTl0LTRZR3RZWlJrQ2pGNHdyLU44QkxtbElaMTdWWHlHTTZtVmFvSGtwTWpDS0c3ZWfSAbwBQVVfeXFMT2xLZlhia2QteVVTN0hULU81VDd1VTRSSjRvc3RReUZ1QzFpU1hSdXU3Vy1ET1F4RURKUTh5T2w0MjBQY0xtT0JRVjY2VlB4MUx4SEs2Tk9FMFlkdGxDQmdOdmRVa2tTbExwNXdyRlJxX3hQZmtBWl9IMjNZQVVJczljLUhCQ2dzVElIV3A4VGVQTEZiNjBVT1BTcmlpa0dsLVl4bDl2di1sQWlqV1FLMUxjNDRXSmoyWFNQaVQ?oc=5"
+---
+
+How a decade of famine and plague reshaped India’s population in the 1901 census ThePrint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMitwFBVV95cUxQWlVWQ1Zta0FoZVlvQUlHWUR2TDRGNW5OOHZDVTVIZUdvTlgxdnZGUWJGR2llX1M5NVJHQXh4YndUUWE4WXoyREhVeUlRRWxfaWswSDUzSDMzSV9XLUVpaWZoTGNnTThCWmNOQmhXWEo3ZVJvUC1UdnB6d2JyQkhqdVliZnMzYTl0LTRZR3RZWlJrQ2pGNHdyLU44QkxtbElaMTdWWHlHTTZtVmFvSGtwTWpDS0c3ZWfSAbwBQVVfeXFMT2xLZlhia2QteVVTN0hULU81VDd1VTRSSjRvc3RReUZ1QzFpU1hSdXU3Vy1ET1F4RURKUTh5T2w0MjBQY0xtT0JRVjY2VlB4MUx4SEs2Tk9FMFlkdGxDQmdOdmRVa2tTbExwNXdyRlJxX3hQZmtBWl9IMjNZQVVJczljLUhCQ2dzVElIV3A4VGVQTEZiNjBVT1BTcmlpa0dsLVl4bDl2di1sQWlqV1FLMUxjNDRXSmoyWFNQaVQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
