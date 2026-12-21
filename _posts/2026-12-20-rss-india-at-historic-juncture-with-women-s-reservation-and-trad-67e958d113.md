@@ -1,0 +1,17 @@
+---
+layout: post
+title: "India at historic juncture with women’s reservation and trade deals: PM Modi - The Hindu"
+date: 2026-12-20 23:07:56 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWlNwM29RQ2RSMjJoUmV3S0ZBaG5kN2h2MkhFaGhoNVhBZ05lb0lhcWVYNUFXR3RJQVBIcGEzZ3VCNWpXdjVNYmZDbjRJaGFhaGdKTW1sakpDU0ltZVE2eWNFZGE3RUs3UTdaUG5wd1dXT3FTLU5mNDRCVlhvMi1CMUdLTTQwSF9SVjBDMWNIMFRMV1VxTnpaMmVWN2VLcFBrTjNDdk5sNU1ENVlJTWtUWVdBWERYbkFkN056aktTRngzTkwzRHNEMnpzdW1ZZ9IB1AFBVV95cUxPZkpkOGY0SDlOSDBXa2JwQ0loaDRLRXhuTXl5UG40ZzdZX3dMRnJGZFN6QlluTTZzT2ZYZ0NfQUFLbE81M0Qxa1pJR1N6U2FkOEdNMEtRVi1EbklJa0hEVi0tNHo4QTlvUnBhd3RZeWVYYV93emJpRnZWekJUUFJueGM4SEI1MHdXd1NrSVFXMnZraFNqR2UxeVBuell4X2JhSFQxdGg1ZXNkLWhCZnVxVFIwTGFHSk1FNm5QM2lfT3FSLUFYaGtPVmNlcEdoUTVVRGkxcg?oc=5"
+---
+
+India at historic juncture with women’s reservation and trade deals: PM Modi The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxOWlNwM29RQ2RSMjJoUmV3S0ZBaG5kN2h2MkhFaGhoNVhBZ05lb0lhcWVYNUFXR3RJQVBIcGEzZ3VCNWpXdjVNYmZDbjRJaGFhaGdKTW1sakpDU0ltZVE2eWNFZGE3RUs3UTdaUG5wd1dXT3FTLU5mNDRCVlhvMi1CMUdLTTQwSF9SVjBDMWNIMFRMV1VxTnpaMmVWN2VLcFBrTjNDdk5sNU1ENVlJTWtUWVdBWERYbkFkN056aktTRngzTkwzRHNEMnpzdW1ZZ9IB1AFBVV95cUxPZkpkOGY0SDlOSDBXa2JwQ0loaDRLRXhuTXl5UG40ZzdZX3dMRnJGZFN6QlluTTZzT2ZYZ0NfQUFLbE81M0Qxa1pJR1N6U2FkOEdNMEtRVi1EbklJa0hEVi0tNHo4QTlvUnBhd3RZeWVYYV93emJpRnZWekJUUFJueGM4SEI1MHdXd1NrSVFXMnZraFNqR2UxeVBuell4X2JhSFQxdGg1ZXNkLWhCZnVxVFIwTGFHSk1FNm5QM2lfT3FSLUFYaGtPVmNlcEdoUTVVRGkxcg?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

@@ -1,0 +1,17 @@
+---
+layout: post
+title: "IFL: Real Kashmir hand Rajasthan United first away defeat - Rediff.com"
+date: 2026-12-20 18:40:04 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOVZPbHp4Vkc3dzVuX29ZdkQwNFlJMjZXWWVFcDRNNW1fdzU1MVNIZDV1SmZrNHZTSGFDdHVEUV9vbVI0N0k4aG5LM0FNcVdzVVJIYnktTlo2dWFsQmNFM0ZKX2RfTkZUWjVBYWhPUHE2R0MzNFZvcGt5VVZNQnFYVjJ3VjNON01CUWtpU29HLWNWLWtqaEhXVGVFRnBhQ2FGSlZ4RDNUNNIBqgFBVV95cUxNdEdGUWVPeENiZHFnZWFJeUp5VHdiUmtyeXdDckFfcm9ZV1JjLUUydzZhSXJfTGpidFBSOHhkczk2ZmtNNGhIMlY0OGY3bTE3TDNlWmZEX0FsMUNHUURqTEFDQTAtREFWNEJYVWVJMldfdlYwb2JCUXJrNXJJNkp0WWI4M3BBTE90bDljc2YxdU1IRi1fVmNFd0dna3YxYXpqZlFXWWd3clZodw?oc=5"
+---
+
+IFL: Real Kashmir hand Rajasthan United first away defeat Rediff.com
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMipwFBVV95cUxOOVZPbHp4Vkc3dzVuX29ZdkQwNFlJMjZXWWVFcDRNNW1fdzU1MVNIZDV1SmZrNHZTSGFDdHVEUV9vbVI0N0k4aG5LM0FNcVdzVVJIYnktTlo2dWFsQmNFM0ZKX2RfTkZUWjVBYWhPUHE2R0MzNFZvcGt5VVZNQnFYVjJ3VjNON01CUWtpU29HLWNWLWtqaEhXVGVFRnBhQ2FGSlZ4RDNUNNIBqgFBVV95cUxNdEdGUWVPeENiZHFnZWFJeUp5VHdiUmtyeXdDckFfcm9ZV1JjLUUydzZhSXJfTGpidFBSOHhkczk2ZmtNNGhIMlY0OGY3bTE3TDNlWmZEX0FsMUNHUURqTEFDQTAtREFWNEJYVWVJMldfdlYwb2JCUXJrNXJJNkp0WWI4M3BBTE90bDljc2YxdU1IRi1fVmNFd0dna3YxYXpqZlFXWWd3clZodw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

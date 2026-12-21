@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Foreigner Says Visit To Rajasthan Village Made Him Realise How Little He Knew About India - NDTV"
+date: 2026-12-20 17:10:19 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUVQwYWk3SjJyeVZfN2Q4VDZPMi12dTNkeDROTk9oUnllYnZmWmpPTWlnVzQtbUJqSGJNV0dOSDBTOXc0aTNqeWJXdWQ0OVdXRGZ6LWRIUFA5YlBJSGVzaS1EUnQ3NktYUnB3QmlzTFJkX3B3Y3FZSU5YbUFNaWlxdklDdHoxdVEzaFhLTjVndl9xTHFCUVZYb3MtRXV3b0NfQ3dUMEljWU1Vckg0dWVQLXpjRjBQWGJldDF4SnFrTXlBaEdXQWfSAc4BQVVfeXFMTWEtZ05tcDRvb1JWQV9TREg4Nzdob0VYNVVCRVhBYWU1ekNwOS1HdnBmdFJ2SlBldUI2eWtZQUVrcjRUQ0FmVnNmWUFLcktELV9JUVdFMENnRl9CV0xBb2hXU0c2MUo0YzVCNlJiVnZoUEZ6QUJfUnlqWHVzcmFvYmRZcVFRMUlBRTdkbTNIc2JmWkFyN3Z0NHNJaGNnVk96cjZOcFNYcGZCMHFaZ0JlbHVXRXFxOTEzNHJHZWtrclQ3cE9hVHQ2MXN0bmpTQWc?oc=5"
+---
+
+Foreigner Says Visit To Rajasthan Village Made Him Realise How Little He Knew About India NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMixgFBVV95cUxOUVQwYWk3SjJyeVZfN2Q4VDZPMi12dTNkeDROTk9oUnllYnZmWmpPTWlnVzQtbUJqSGJNV0dOSDBTOXc0aTNqeWJXdWQ0OVdXRGZ6LWRIUFA5YlBJSGVzaS1EUnQ3NktYUnB3QmlzTFJkX3B3Y3FZSU5YbUFNaWlxdklDdHoxdVEzaFhLTjVndl9xTHFCUVZYb3MtRXV3b0NfQ3dUMEljWU1Vckg0dWVQLXpjRjBQWGJldDF4SnFrTXlBaEdXQWfSAc4BQVVfeXFMTWEtZ05tcDRvb1JWQV9TREg4Nzdob0VYNVVCRVhBYWU1ekNwOS1HdnBmdFJ2SlBldUI2eWtZQUVrcjRUQ0FmVnNmWUFLcktELV9JUVdFMENnRl9CV0xBb2hXU0c2MUo0YzVCNlJiVnZoUEZ6QUJfUnlqWHVzcmFvYmRZcVFRMUlBRTdkbTNIc2JmWkFyN3Z0NHNJaGNnVk96cjZOcFNYcGZCMHFaZ0JlbHVXRXFxOTEzNHJHZWtrclQ3cE9hVHQ2MXN0bmpTQWc?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

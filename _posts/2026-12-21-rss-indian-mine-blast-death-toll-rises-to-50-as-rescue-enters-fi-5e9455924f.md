@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Indian mine blast death toll rises to 50 as rescue enters final phase - Al Jazeera"
+date: 2026-12-21 04:20:42 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdlNGSWRjVjY2MEJEYmJ5SmhLYmFUUVVYNVRKUmFLU1J0ZFFUejd4WFdPMFBZVExKbGNmekt5YXhmdjZSQ0R3YVdUMXhfSFItQmpsemZqMkVqMEg2b2xFOVF6ZnNWeGJNUXVYU1pwRlhFNEYwRTVMcjl4NS01Zm1sUG5JbjF5MkJJOEJoYklFczlHdGk0T3VxU2ZPODl0UzNSS01nWW4ycGhrdjR0NWFNQdIBtgFBVV95cUxNVjFhQVZBd0haNGRoZ21FSmY5UDl4N1VYbHlXTHJSbXBXMGdJeTV6Ynh1aGUxOV9zS2FoRWlMRERCTEJwU0V4YmFwM2RxQnBfU2NDSm9VYmU5OUFGaXJZdWowLWl1b2ZtQ0J1d0tTWXlaUkNIdFJhb0R1YmRuc0g5X09uNWVsTGk5Z3NfOGRkeDZ6V0oyS1VYUF9YbHlocy1TQVQzR1dFNnZFYnFMckJNMWZ0MmNTUQ?oc=5"
+---
+
+Indian mine blast death toll rises to 50 as rescue enters final phase Al Jazeera
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMisAFBVV95cUxOdlNGSWRjVjY2MEJEYmJ5SmhLYmFUUVVYNVRKUmFLU1J0ZFFUejd4WFdPMFBZVExKbGNmekt5YXhmdjZSQ0R3YVdUMXhfSFItQmpsemZqMkVqMEg2b2xFOVF6ZnNWeGJNUXVYU1pwRlhFNEYwRTVMcjl4NS01Zm1sUG5JbjF5MkJJOEJoYklFczlHdGk0T3VxU2ZPODl0UzNSS01nWW4ycGhrdjR0NWFNQdIBtgFBVV95cUxNVjFhQVZBd0haNGRoZ21FSmY5UDl4N1VYbHlXTHJSbXBXMGdJeTV6Ynh1aGUxOV9zS2FoRWlMRERCTEJwU0V4YmFwM2RxQnBfU2NDSm9VYmU5OUFGaXJZdWowLWl1b2ZtQ0J1d0tTWXlaUkNIdFJhb0R1YmRuc0g5X09uNWVsTGk5Z3NfOGRkeDZ6V0oyS1VYUF9YbHlocy1TQVQzR1dFNnZFYnFMckJNMWZ0MmNTUQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

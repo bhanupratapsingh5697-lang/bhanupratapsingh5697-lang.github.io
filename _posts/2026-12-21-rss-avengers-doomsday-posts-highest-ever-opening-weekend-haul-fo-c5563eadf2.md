@@ -1,0 +1,17 @@
+---
+layout: post
+title: "‘Avengers: Doomsday’ posts highest-ever opening weekend haul for a Hollywood movie in India - Telegraph India"
+date: 2026-12-21 10:35:35 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQc09haWFfSkFieldJOVZSSVJYOVhZOFRMbkZXZE12TFBqVWplR0hsVmprZ1p3S2dvaGZHQlBveW1PWHF1MmJyNWVvTmJiSG5tUDdlRTRYNTJQZm9DWkI0VWo4WjZtUDFQdkNxbDMtcnZFdzNGU3hJbWhNZWhwd0t2NEZFa2N6ZWdpTlV6ZG56VnVHZWRpSWNhS0NxQW1aLVVwX0xrNExsd19HSnUzaWZVNlZIM1FkMjdCaHRQaC1JV3JkbElkbkdrcElBMUNIVVZGLXJmaVN2NkR2akM3X3fSAeMBQVVfeXFMT19oS0VBTjRvLVd2WW5DSDRfR3pDQnpnTkVxQ3N5WHpZUjgtZmVmSzBCMkNaLWhhb1hVUFNJcEF6NU5qYlhoclRFc1NVZXlHdElTTGNRaFhNZDAxWnkwMHlRWFA3elVGV1ZxeWpweTc5c0Vxa0cwLThNQml3VFJXWWh0OTFZTnBFdkcyZDdzX2lQblh6M1JSOENuRnRPMVVxcEdkVFFGdmpIbV9pdloxQUpmS1I5T19EY0NoNjRpTUV3SDJ0ZFl6SnVITkZSWnBlZmNLdEd4VVVHOE8zZHYteFJWS1E?oc=5"
+---
+
+‘Avengers: Doomsday’ posts highest-ever opening weekend haul for a Hollywood movie in India Telegraph India
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi3gFBVV95cUxQc09haWFfSkFieldJOVZSSVJYOVhZOFRMbkZXZE12TFBqVWplR0hsVmprZ1p3S2dvaGZHQlBveW1PWHF1MmJyNWVvTmJiSG5tUDdlRTRYNTJQZm9DWkI0VWo4WjZtUDFQdkNxbDMtcnZFdzNGU3hJbWhNZWhwd0t2NEZFa2N6ZWdpTlV6ZG56VnVHZWRpSWNhS0NxQW1aLVVwX0xrNExsd19HSnUzaWZVNlZIM1FkMjdCaHRQaC1JV3JkbElkbkdrcElBMUNIVVZGLXJmaVN2NkR2akM3X3fSAeMBQVVfeXFMT19oS0VBTjRvLVd2WW5DSDRfR3pDQnpnTkVxQ3N5WHpZUjgtZmVmSzBCMkNaLWhhb1hVUFNJcEF6NU5qYlhoclRFc1NVZXlHdElTTGNRaFhNZDAxWnkwMHlRWFA3elVGV1ZxeWpweTc5c0Vxa0cwLThNQml3VFJXWWh0OTFZTnBFdkcyZDdzX2lQblh6M1JSOENuRnRPMVVxcEdkVFFGdmpIbV9pdloxQUpmS1I5T19EY0NoNjRpTUV3SDJ0ZFl6SnVITkZSWnBlZmNLdEd4VVVHOE8zZHYteFJWS1E?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
