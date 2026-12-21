@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Report Reveals Low Sports Participation In India, Especially Among Young Women - Rediff.com"
+date: 2026-12-21 19:32:12 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd2ZKUzlkWHRaOXVUNHBRUGllUUhtbmNyZE94MXVCLVY4aU45X2xjVG5fZVV1ZWZoR2VoeEJMa05fSlFZRWE2ckZIUEI0TURXZkR0bkFhVm9xYmlYUGhDdW5wMTZ3QVJUdURFQllUSVhPNVdkZE53VjM5VXhmbDdScG1mdGxpdjFyVVEwRS10OGJEWWsyeE9Ucm5iLTE5emxYTGQ2b2M2MmJGQdIBrAFBVV95cUxOUXBxRVZVNm0xTE5GSy1hUnRTYzRaNEdlNDlya3JvSThMRkVkRTlnb05KaEQwQWh1dVN0RVhsRXlLajJQSVFZaFViTUxnNU01WG5QWVI4N3poUkZGTUhfb3FiY3BkaXJQekNUTDBVQ3p4RHBOYk04djVrcDhSWUZXaGxMOVdhaWtXWFVSS2Rqblo3N3BIQVBpTElHVkdJU2l5QVcxVXJOWDFKems2?oc=5"
+---
+
+Report Reveals Low Sports Participation In India, Especially Among Young Women Rediff.com
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPd2ZKUzlkWHRaOXVUNHBRUGllUUhtbmNyZE94MXVCLVY4aU45X2xjVG5fZVV1ZWZoR2VoeEJMa05fSlFZRWE2ckZIUEI0TURXZkR0bkFhVm9xYmlYUGhDdW5wMTZ3QVJUdURFQllUSVhPNVdkZE53VjM5VXhmbDdScG1mdGxpdjFyVVEwRS10OGJEWWsyeE9Ucm5iLTE5emxYTGQ2b2M2MmJGQdIBrAFBVV95cUxOUXBxRVZVNm0xTE5GSy1hUnRTYzRaNEdlNDlya3JvSThMRkVkRTlnb05KaEQwQWh1dVN0RVhsRXlLajJQSVFZaFViTUxnNU01WG5QWVI4N3poUkZGTUhfb3FiY3BkaXJQekNUTDBVQ3p4RHBOYk04djVrcDhSWUZXaGxMOVdhaWtXWFVSS2Rqblo3N3BIQVBpTElHVkdJU2l5QVcxVXJOWDFKems2?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

@@ -5,7 +5,7 @@ date: 2026-12-21 05:42:22 +0530
 category: "World"
 lang: "en"
 author: "Today News Desk (RSS summary)"
-image: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/07a8/live/589a6980-f9fe-11f1-83aa-1be806eb3ef7.jpg"
+image: "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8ad7/live/c531a1d0-fd19-11f1-83aa-1be806eb3ef7.jpg"
 source_name: "BBC World"
 source_url: "https://www.bbc.co.uk/news/articles/c6pw4grlzepvo?at_medium=RSS&at_campaign=rss"
 ---

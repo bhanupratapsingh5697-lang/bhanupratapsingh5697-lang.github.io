@@ -1,0 +1,17 @@
+---
+layout: post
+title: "TISS prof Abdul Shaban appointed vice-chancellor of Islamic University of Science & Technology, Kashmir - The Indian Express"
+date: 2026-12-21 12:02:07 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSWxrSlNVUy1sa2g3dTZZZExKUjNKM05BS0F4b2daVGxjdi0wVmJQRDFuaXBoRWk4NzNuWkd3QlBUeTFyeU9VUWVsOWhmRnN4M3IyTXcybXM3WU5FcWR5enVISlMwaVRfdVVXcWI1TlE1bjVMd2xxeGdTRUJzUzVMX0NCVkgxODhFeGhVeVlfcGowQU5fZzNnYWRJZU9GM1lhdUdFQmJZajRQN0otRTNqTloyTVFMc0FIZVM2TVNMYjBHNV9uaExNNU5idldwckdNX05idWcweWNMTDd30gHjAUFVX3lxTE5vdW9meWNfdGl5aC1sbzlpaTMxNTBRaVpGVkM1eGJYaV8xVjVveldVdXd0ek5fTEg2UF9ZTVpyRm1EWV90V1FVUzFuNEJXV2RTcG1na29Pb2NRVkZ1QldiRXNRVnlWem0zNENZbEt1THN5MXZCaTBiaW9lU0RibXNXeDhoYzJHaG9qZC1MNG1PVEN2NlM5RU5IZG1xTUlOcHQxcHFuRUdWWVlzb25xZXFISGNwR29vd2UyX2lZZWlva01icUQ5XzRqWUxpZ2hRYnlRR3dtTGRCTjk3aDVDRGtKX080?oc=5"
+---
+
+TISS prof Abdul Shaban appointed vice-chancellor of Islamic University of Science & Technology, Kashmir The Indian Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNSWxrSlNVUy1sa2g3dTZZZExKUjNKM05BS0F4b2daVGxjdi0wVmJQRDFuaXBoRWk4NzNuWkd3QlBUeTFyeU9VUWVsOWhmRnN4M3IyTXcybXM3WU5FcWR5enVISlMwaVRfdVVXcWI1TlE1bjVMd2xxeGdTRUJzUzVMX0NCVkgxODhFeGhVeVlfcGowQU5fZzNnYWRJZU9GM1lhdUdFQmJZajRQN0otRTNqTloyTVFMc0FIZVM2TVNMYjBHNV9uaExNNU5idldwckdNX05idWcweWNMTDd30gHjAUFVX3lxTE5vdW9meWNfdGl5aC1sbzlpaTMxNTBRaVpGVkM1eGJYaV8xVjVveldVdXd0ek5fTEg2UF9ZTVpyRm1EWV90V1FVUzFuNEJXV2RTcG1na29Pb2NRVkZ1QldiRXNRVnlWem0zNENZbEt1THN5MXZCaTBiaW9lU0RibXNXeDhoYzJHaG9qZC1MNG1PVEN2NlM5RU5IZG1xTUlOcHQxcHFuRUdWWVlzb25xZXFISGNwR29vd2UyX2lZZWlva01icUQ5XzRqWUxpZ2hRYnlRR3dtTGRCTjk3aDVDRGtKX080?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

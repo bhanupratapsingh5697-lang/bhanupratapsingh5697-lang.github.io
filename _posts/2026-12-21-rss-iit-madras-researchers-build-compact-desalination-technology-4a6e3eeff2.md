@@ -1,0 +1,17 @@
+---
+layout: post
+title: "IIT Madras researchers build compact desalination technology - BusinessLine"
+date: 2026-12-21 19:35:16 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaThrSzU1RUQtS1JPY1lfX0Q2eUtMcl9xcDNfZVgtWWRsaThVejdKbFZ5ZVpMS3hYTFNycXBzdmdpa3Ftd1FXSnYyUlR2TXg4SlVZM2xDQlBDTkZwaUZwYTdYcmNXREtjMEItTzhvbm05eDRSS1dPYml2ZVpoeG5NRmJVemdGTklfMEhaTkpJSTZOS01kMGR2a0EzOFBWNGpuREU3aHA4c0JjU0dVWDhlUjFjSkstTFAyQmhtekxDQdIBxgFBVV95cUxQcUVZZHBqX2ptSHlxWXJmaENuM0UzLWUxWkY1WGZJcWpZaGNpTk1sVWJtck5mV3JiRDBydWhLcjh0Tkxsdmo5S09lbnpuSFA4b2xWRnQ5aU1leFdoTXRwWWMzMXJfUXlsbkx1eUcxY2JSRUhkYTNJb1FUWjgzVFVNak5mWHN0WkZfeFNjSDY2TGZUd29OVUlhcjVXTWFxSC16dkhpSW1qZ1gxMEZkcEh4UmNMQ3JTb0lKNE5OalIyUC04MXNLYnc?oc=5"
+---
+
+IIT Madras researchers build compact desalination technology BusinessLine
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMivwFBVV95cUxOaThrSzU1RUQtS1JPY1lfX0Q2eUtMcl9xcDNfZVgtWWRsaThVejdKbFZ5ZVpMS3hYTFNycXBzdmdpa3Ftd1FXSnYyUlR2TXg4SlVZM2xDQlBDTkZwaUZwYTdYcmNXREtjMEItTzhvbm05eDRSS1dPYml2ZVpoeG5NRmJVemdGTklfMEhaTkpJSTZOS01kMGR2a0EzOFBWNGpuREU3aHA4c0JjU0dVWDhlUjFjSkstTFAyQmhtekxDQdIBxgFBVV95cUxQcUVZZHBqX2ptSHlxWXJmaENuM0UzLWUxWkY1WGZJcWpZaGNpTk1sVWJtck5mV3JiRDBydWhLcjh0Tkxsdmo5S09lbnpuSFA4b2xWRnQ5aU1leFdoTXRwWWMzMXJfUXlsbkx1eUcxY2JSRUhkYTNJb1FUWjgzVFVNak5mWHN0WkZfeFNjSDY2TGZUd29OVUlhcjVXTWFxSC16dkhpSW1qZ1gxMEZkcEh4UmNMQ3JTb0lKNE5OalIyUC04MXNLYnc?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

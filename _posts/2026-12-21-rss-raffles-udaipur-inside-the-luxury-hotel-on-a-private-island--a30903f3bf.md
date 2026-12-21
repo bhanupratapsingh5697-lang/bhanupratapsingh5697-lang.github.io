@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Raffles Udaipur: Inside the luxury hotel on a private island in Rajasthan - The Hindu"
+date: 2026-12-21 08:49:49 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMizAFBVV95cUxQeHJPRTVmVTI4ODB3TXNKUFJkQ2l5T3hMOE5ZRmhtSXJ1UlFSdlQtTEdQcG1IM2kwQ3ljX1hHNE9hX2xlYmYyeTBHeUJVa1dTeGNwN3hwTURleTJEdHc2VFFtbUpwOGJQbkUwV2Z6dnppVDNaRktnMVlfNE02QTdicmpQTS04WUtKQUphUDg5cHZWSENSZjdHZXJkdVQzSmZQUTV0bjRzdU9MbC1XakUtUlBPcXNoMGlPaGtuLUVDb25JSnhvbU9Ja2tPb1HSAdMBQVVfeXFMTUNHdUhrTE5QQ0ZoalZhNHctNkUyU3ItaEdSU0U5VkVRTm9rWXFjVDZxUnN6XzJyMnlaNlYyenRveVJtQ0FZbFNPczhlcjdaZ0l1bDg3VUtBcU8wa1VIRVNlakNpMGZ0OEVVTmJqMXVqTmJTeVdHMlYyeXF1bzc5eW5CbFVrVUx6X2kxRjNzNlNYQ3FnUlNDYjU0b1Q3NjIwcW9DSm8xSkdHR1FoWEI1d2xoTElYOGhTdVU1eDVBOC1RdWxoWHYycnZsY0dNOFFqQjdEaw?oc=5"
+---
+
+Raffles Udaipur: Inside the luxury hotel on a private island in Rajasthan The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMizAFBVV95cUxQeHJPRTVmVTI4ODB3TXNKUFJkQ2l5T3hMOE5ZRmhtSXJ1UlFSdlQtTEdQcG1IM2kwQ3ljX1hHNE9hX2xlYmYyeTBHeUJVa1dTeGNwN3hwTURleTJEdHc2VFFtbUpwOGJQbkUwV2Z6dnppVDNaRktnMVlfNE02QTdicmpQTS04WUtKQUphUDg5cHZWSENSZjdHZXJkdVQzSmZQUTV0bjRzdU9MbC1XakUtUlBPcXNoMGlPaGtuLUVDb25JSnhvbU9Ja2tPb1HSAdMBQVVfeXFMTUNHdUhrTE5QQ0ZoalZhNHctNkUyU3ItaEdSU0U5VkVRTm9rWXFjVDZxUnN6XzJyMnlaNlYyenRveVJtQ0FZbFNPczhlcjdaZ0l1bDg3VUtBcU8wa1VIRVNlakNpMGZ0OEVVTmJqMXVqTmJTeVdHMlYyeXF1bzc5eW5CbFVrVUx6X2kxRjNzNlNYQ3FnUlNDYjU0b1Q3NjIwcW9DSm8xSkdHR1FoWEI1d2xoTElYOGhTdVU1eDVBOC1RdWxoWHYycnZsY0dNOFFqQjdEaw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

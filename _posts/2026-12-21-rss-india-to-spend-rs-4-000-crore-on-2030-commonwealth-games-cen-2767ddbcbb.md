@@ -1,0 +1,17 @@
+---
+layout: post
+title: "India to spend Rs 4,000 crore on 2030 Commonwealth Games; Centre to fund Rs 2,000 crore - The Financial Express"
+date: 2026-12-21 20:00:06 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQVhacWEtT2VMZGpQMWZXZDh4VlhlSWdvbzV0bVZmcU8yQkQxMWZBRTl5X1ptQ3MxNW1xcFYxSDlkb2tqZHA2WGZwd0MxVllDMjFZanVCUjdmNTlSZmZ1bEY5VGs0RU9KX09fc2dtWm5GbDZ3OXA1UUVoam1wM3ZOODdobURtUjZkMkd0ZTVtbWJJVlZCZHhTZERBdDM4aGI1SnVCeEE0ZkdjRkppSG1yS09qMy1vVFlJQjM2WURKUnhsLXVzb013c1p3N2NKUdIB1AFBVV95cUxQczJoTkRCN1FlZ1NIbENfeVgzMjI0czVXeEF3UHFYVjRzUzVjUnRwVnAzVHNmREpqM2l2R3E5RkluM0ItU0tiRURUUmNqLTlBbDF4WG13c0trVXF4SVU3WUhnbzF5SUF2RXlHOHpkWmxDc1c1N05OREJlMXRvUkpWYVRFU0tWTUNuMF81Rmkydy1UMGpJcFV4ZVJnOGF6ZGFGSHV3TFA1MGk5Q1ZfUnBrZFFDNlhvZFRDSWFya1hGSG4yanFPUEw0Y2dGTU8yVkotRGo0Sw?oc=5"
+---
+
+India to spend Rs 4,000 crore on 2030 Commonwealth Games; Centre to fund Rs 2,000 crore The Financial Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxQQVhacWEtT2VMZGpQMWZXZDh4VlhlSWdvbzV0bVZmcU8yQkQxMWZBRTl5X1ptQ3MxNW1xcFYxSDlkb2tqZHA2WGZwd0MxVllDMjFZanVCUjdmNTlSZmZ1bEY5VGs0RU9KX09fc2dtWm5GbDZ3OXA1UUVoam1wM3ZOODdobURtUjZkMkd0ZTVtbWJJVlZCZHhTZERBdDM4aGI1SnVCeEE0ZkdjRkppSG1yS09qMy1vVFlJQjM2WURKUnhsLXVzb013c1p3N2NKUdIB1AFBVV95cUxQczJoTkRCN1FlZ1NIbENfeVgzMjI0czVXeEF3UHFYVjRzUzVjUnRwVnAzVHNmREpqM2l2R3E5RkluM0ItU0tiRURUUmNqLTlBbDF4WG13c0trVXF4SVU3WUhnbzF5SUF2RXlHOHpkWmxDc1c1N05OREJlMXRvUkpWYVRFU0tWTUNuMF81Rmkydy1UMGpJcFV4ZVJnOGF6ZGFGSHV3TFA1MGk5Q1ZfUnBrZFFDNlhvZFRDSWFya1hGSG4yanFPUEw0Y2dGTU8yVkotRGo0Sw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

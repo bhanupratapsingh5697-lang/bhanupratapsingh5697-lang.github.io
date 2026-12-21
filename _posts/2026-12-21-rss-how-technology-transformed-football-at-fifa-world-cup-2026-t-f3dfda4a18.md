@@ -1,0 +1,17 @@
+---
+layout: post
+title: "How technology transformed football at FIFA World Cup 2026 - The Hindu"
+date: 2026-12-21 12:31:48 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdWFPdGJoMTdmT3kyUnBMTjhGa3N0Z0FxbE41dUlCMmlrSDlTSkNvYkREVlNrYlE4VWJSWW9WNmYwZDB5c3lnbGw0UEZxTGFsemkwX2VqNkx4dDVwU1hYbjdRM01uUVFqb3pSU1ZnYmFGWDZ5YnFCbURKeFFnaUpmb3NKRFUtX1lvWGxrMGtyYUNidjRleXRmOV9yZE9jeXRXbU5IbWx1TVBubGYzV2dyeWo0b2VsYXdDNnfSAcABQVVfeXFMT2xVRTBKbDNzMlRicVVtSlZsZlh1TXlKb3ltY1ZsQ0stSnN1RHJOQ3FxcnlSb2lpd2xJa1VNRXN4WTgtY1Y0Uy04ZG9PSmRQaWd5S2lLYnUxanpRV3FkNjNiTHprZDI1TE9jMy1ZenF2N2lwNnhQV0JSQWQ1SWRXRG41cU9LemFUdmpiRmIxclRIWkhCZ2JnV1F0X2lhaUM0R2ZYN2laOXpLczZPUVVpdFZ4Z1ZsV3lDT1BUVVY2U3FU?oc=5"
+---
+
+How technology transformed football at FIFA World Cup 2026 The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiugFBVV95cUxOdWFPdGJoMTdmT3kyUnBMTjhGa3N0Z0FxbE41dUlCMmlrSDlTSkNvYkREVlNrYlE4VWJSWW9WNmYwZDB5c3lnbGw0UEZxTGFsemkwX2VqNkx4dDVwU1hYbjdRM01uUVFqb3pSU1ZnYmFGWDZ5YnFCbURKeFFnaUpmb3NKRFUtX1lvWGxrMGtyYUNidjRleXRmOV9yZE9jeXRXbU5IbWx1TVBubGYzV2dyeWo0b2VsYXdDNnfSAcABQVVfeXFMT2xVRTBKbDNzMlRicVVtSlZsZlh1TXlKb3ltY1ZsQ0stSnN1RHJOQ3FxcnlSb2lpd2xJa1VNRXN4WTgtY1Y0Uy04ZG9PSmRQaWd5S2lLYnUxanpRV3FkNjNiTHprZDI1TE9jMy1ZenF2N2lwNnhQV0JSQWQ1SWRXRG41cU9LemFUdmpiRmIxclRIWkhCZ2JnV1F0X2lhaUM0R2ZYN2laOXpLczZPUVVpdFZ4Z1ZsV3lDT1BUVVY2U3FU?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

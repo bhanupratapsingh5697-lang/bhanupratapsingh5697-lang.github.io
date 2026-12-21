@@ -1,0 +1,17 @@
+---
+layout: post
+title: "From Smart Lights To Energy Tracking: 7 Technology Trends To Watch In 2027 - NDTV"
+date: 2026-12-21 19:14:19 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY2RuZ3FuSGhKUFZrV21VaG1uTmhJRFI5dWxTdl9ZWjN6THBmVTA4UXd3M1V0SDVLbXhnWVdCejJzdloxbkZFcE1MTGQ2NGwzR0ZlV0k0TDR3dTRnckFYOS1QYllOM1Y1bDFMM3o3YkZnbkkzSjM1MEgxejEyYkR0TnpGMk5mdzlmNXotdm5rMUhqalZQRXJ5YzhTd1ZfUy01YlF1NWdxbkhyTFhENkpsMHZZVExIS0tR0gHAAUFVX3lxTE53VGhvY000b3BBLUtpNVFqc1VzTktOOXdrRlNLakQxOGRybjVJZHk1TjRRUGhyeUdoT3NOelZBY1BKeFZxaUt1RmRmZjQ0RzMzbDhaMGtfcC1GZlFnWWRHWGFmSTREZS03VUZmRWpGdXhNeFJUbnI5aXI3M1RMcEd0QkJaSGJQcHh4akJDcVV0TVltOHdKblhXWlRGcFlSUTlYWmdHc3dYbzhNNDdDS1BuOTY1bDRJbVA4aV9zazlzNA?oc=5"
+---
+
+From Smart Lights To Energy Tracking: 7 Technology Trends To Watch In 2027 NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY2RuZ3FuSGhKUFZrV21VaG1uTmhJRFI5dWxTdl9ZWjN6THBmVTA4UXd3M1V0SDVLbXhnWVdCejJzdloxbkZFcE1MTGQ2NGwzR0ZlV0k0TDR3dTRnckFYOS1QYllOM1Y1bDFMM3o3YkZnbkkzSjM1MEgxejEyYkR0TnpGMk5mdzlmNXotdm5rMUhqalZQRXJ5YzhTd1ZfUy01YlF1NWdxbkhyTFhENkpsMHZZVExIS0tR0gHAAUFVX3lxTE53VGhvY000b3BBLUtpNVFqc1VzTktOOXdrRlNLakQxOGRybjVJZHk1TjRRUGhyeUdoT3NOelZBY1BKeFZxaUt1RmRmZjQ0RzMzbDhaMGtfcC1GZlFnWWRHWGFmSTREZS03VUZmRWpGdXhNeFJUbnI5aXI3M1RMcEd0QkJaSGJQcHh4akJDcVV0TVltOHdKblhXWlRGcFlSUTlYWmdHc3dYbzhNNDdDS1BuOTY1bDRJbVA4aV9zazlzNA?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

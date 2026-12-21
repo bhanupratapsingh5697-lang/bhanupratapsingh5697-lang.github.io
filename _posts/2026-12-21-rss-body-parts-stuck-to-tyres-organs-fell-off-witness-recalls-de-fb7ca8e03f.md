@@ -1,0 +1,17 @@
+---
+layout: post
+title: "'Body Parts Stuck To Tyres, Organs Fell Off': Witness Recalls Delhi Bus Horror - NDTV"
+date: 2026-12-21 16:55:53 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeTBfTWxQakFsTy12eGlHcmZLRWQ4WDlidU9KcE5TZW5ZSEtwZVBZOUxSQkdxdnFqUzQ2Wnh0VTlVVFF1aEVXd3JlbUs1YjYtZ1UzRU9SYV9UdlRzRnFjcDFKTjdhVUNoUFh2QVA4S2dZSHE3bXFGVjFkNnQ0VGtzTGRlUy1Pd0daMTVMYXpGUUhUa3ZRUGtVTUs2ZzE0NjBkYUdSOFpPVmVraFUyRUR4YnZUd3l6bUNiVzR6WGdqZnFlUURIZm1TYXowamJGVFF1T2xfaDY4YTlybC13RlJkMVlzWdIB6wFBVV95cUxPTFJwVlJoWXNnbm5heHNaUi1xSno4TEJUTDZ3bFRPalRHTlpBM1c0ZkVtNUh3eUpsODRLcGpmWXhTY21HMUNTQVpsMFJGbHh3QVlQc2J1dWcydXZVZ2tpUGZrUkR0enZKdEFUODRzNmthTFpvdzFJR2VxdTFaTnhHZmgyMGltRnpNcHdVSURwUi1GOE9wckt0bXV1ZE5VdW9jRUQ1Rk9lbF90bnBLd2NQV3hEMGZ1ZVNxN3R5VURkYjItWll1UFNhYnJoYjZ2dTdwX0gtYWJXRzkyT3ZKSDdNbkhNRGh4eU5yaVFv?oc=5"
+---
+
+'Body Parts Stuck To Tyres, Organs Fell Off': Witness Recalls Delhi Bus Horror NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPeTBfTWxQakFsTy12eGlHcmZLRWQ4WDlidU9KcE5TZW5ZSEtwZVBZOUxSQkdxdnFqUzQ2Wnh0VTlVVFF1aEVXd3JlbUs1YjYtZ1UzRU9SYV9UdlRzRnFjcDFKTjdhVUNoUFh2QVA4S2dZSHE3bXFGVjFkNnQ0VGtzTGRlUy1Pd0daMTVMYXpGUUhUa3ZRUGtVTUs2ZzE0NjBkYUdSOFpPVmVraFUyRUR4YnZUd3l6bUNiVzR6WGdqZnFlUURIZm1TYXowamJGVFF1T2xfaDY4YTlybC13RlJkMVlzWdIB6wFBVV95cUxPTFJwVlJoWXNnbm5heHNaUi1xSno4TEJUTDZ3bFRPalRHTlpBM1c0ZkVtNUh3eUpsODRLcGpmWXhTY21HMUNTQVpsMFJGbHh3QVlQc2J1dWcydXZVZ2tpUGZrUkR0enZKdEFUODRzNmthTFpvdzFJR2VxdTFaTnhHZmgyMGltRnpNcHdVSURwUi1GOE9wckt0bXV1ZE5VdW9jRUQ1Rk9lbF90bnBLd2NQV3hEMGZ1ZVNxN3R5VURkYjItWll1UFNhYnJoYjZ2dTdwX0gtYWJXRzkyT3ZKSDdNbkhNRGh4eU5yaVFv?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

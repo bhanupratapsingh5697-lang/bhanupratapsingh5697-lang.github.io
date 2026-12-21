@@ -1,0 +1,17 @@
+---
+layout: post
+title: "‘Real India lives in villages’: Serbian influencer’s Rajasthan visit leaves him ‘shook’ - The Tribune"
+date: 2026-12-21 14:02:52 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcjNHeDE0WGxjakxnS3FRWTg1OW9keE5CNjRFX2RYNmhkTXlTaEdkUV8wRXVKSzZqY0RST05zTmVLNWEzZFhmLWhRTUJ6cVRDUzdEOXJVM3FpYndTVjVtYVRkX01JN0VFVkJxMlg4dHpmZkhPYlhHX1lMVWFweHh1NUNoRnYwOTF0RkRxMDVqbTMxVU9QVWZjMk9keXF2T3hPazVaWVZQd1pucG5CNm9SYmZsNV9HMGRGb293VTg4X09tbEhiRFpEczln0gHOAUFVX3lxTE1hbUVRbGV3S2x0MktUNl91bmNhaWI4RUEzdkZ0YXBrNGZrcmNhUUJVX3YzdEhyQmdweEM1SnNMUGVjQW5zNmRPOFVrQW42MVZSLXJGWnlfUUZtRnp0Y3NmNkFyR0xtQlQwRkI4ZWdjY1U1dWhoTTh4UG9JN3g5NzUxVVM5WnZkZ0tyaGVIam9ZUEdSV25rWGtfa3JOb1lZLTcxallEa19ya1FJLXZfRHNRMnZYZFdxNzNXNWZTVnRIQ3R4aEtoVVpWc3hqeG9n?oc=5"
+---
+
+‘Real India lives in villages’: Serbian influencer’s Rajasthan visit leaves him ‘shook’ The Tribune
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiygFBVV95cUxPcjNHeDE0WGxjakxnS3FRWTg1OW9keE5CNjRFX2RYNmhkTXlTaEdkUV8wRXVKSzZqY0RST05zTmVLNWEzZFhmLWhRTUJ6cVRDUzdEOXJVM3FpYndTVjVtYVRkX01JN0VFVkJxMlg4dHpmZkhPYlhHX1lMVWFweHh1NUNoRnYwOTF0RkRxMDVqbTMxVU9QVWZjMk9keXF2T3hPazVaWVZQd1pucG5CNm9SYmZsNV9HMGRGb293VTg4X09tbEhiRFpEczln0gHOAUFVX3lxTE1hbUVRbGV3S2x0MktUNl91bmNhaWI4RUEzdkZ0YXBrNGZrcmNhUUJVX3YzdEhyQmdweEM1SnNMUGVjQW5zNmRPOFVrQW42MVZSLXJGWnlfUUZtRnp0Y3NmNkFyR0xtQlQwRkI4ZWdjY1U1dWhoTTh4UG9JN3g5NzUxVVM5WnZkZ0tyaGVIam9ZUEdSV25rWGtfa3JOb1lZLTcxallEa19ya1FJLXZfRHNRMnZYZFdxNzNXNWZTVnRIQ3R4aEtoVVpWc3hqeG9n?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
