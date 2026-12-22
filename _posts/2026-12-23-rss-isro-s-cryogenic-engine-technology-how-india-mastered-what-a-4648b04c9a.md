@@ -1,0 +1,17 @@
+---
+layout: post
+title: "ISRO's Cryogenic Engine Technology: How India Mastered What America Denied - NDTV"
+date: 2026-12-23 00:01:08 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSHBicVJEOWI4YTZHS2ZSSmlkT29LZ2xuZ3lHLTRfWDNWZ2U3bFVxaHdQZHRUY0pYMkdmaDZqZE9XQmU1VS1sbTl1ajQzdUJScWxJVUNqdm4yUGIyNm5FVUVKV20yNjZoVnMzUklmSk5QUEloMEhkSDJ0dkU1Rm5zS3pLVEV4WndqOGU2Snp0cmUwR0NEMlE2eC1ZVDdQNG5fT2hCN0dDMFpZN3ZlTUROX3ZKTdIBuwFBVV95cUxQU1FOVzlkMDI1OHhXNkpjU3gwdEUyd0RSMFYzVHVRU0licmprZ0RLWHpwZ3dNVWpBQ3VJa0hSZEI1eXZUbk04NHF5cGJ5cTl2YWczWURINjV0VksyX3ZJLTB3aXM3Y21UM3ZxaGE5ejE0OUJaSm4wZnVIWF9BdGhHaGYxaVFaTEtZR21XRGhoVWhoaW9vdXhCakgta1EyZGpBamxLM2RaTzk3ZE1tb1dhbzFJdDVweGRBYlZZ?oc=5"
+---
+
+ISRO's Cryogenic Engine Technology: How India Mastered What America Denied NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxQSHBicVJEOWI4YTZHS2ZSSmlkT29LZ2xuZ3lHLTRfWDNWZ2U3bFVxaHdQZHRUY0pYMkdmaDZqZE9XQmU1VS1sbTl1ajQzdUJScWxJVUNqdm4yUGIyNm5FVUVKV20yNjZoVnMzUklmSk5QUEloMEhkSDJ0dkU1Rm5zS3pLVEV4WndqOGU2Snp0cmUwR0NEMlE2eC1ZVDdQNG5fT2hCN0dDMFpZN3ZlTUROX3ZKTdIBuwFBVV95cUxQU1FOVzlkMDI1OHhXNkpjU3gwdEUyd0RSMFYzVHVRU0licmprZ0RLWHpwZ3dNVWpBQ3VJa0hSZEI1eXZUbk04NHF5cGJ5cTl2YWczWURINjV0VksyX3ZJLTB3aXM3Y21UM3ZxaGE5ejE0OUJaSm4wZnVIWF9BdGhHaGYxaVFaTEtZR21XRGhoVWhoaW9vdXhCakgta1EyZGpBamxLM2RaTzk3ZE1tb1dhbzFJdDVweGRBYlZZ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

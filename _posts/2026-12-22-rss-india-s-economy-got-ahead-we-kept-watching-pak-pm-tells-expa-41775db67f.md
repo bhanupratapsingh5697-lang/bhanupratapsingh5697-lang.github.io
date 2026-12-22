@@ -1,0 +1,17 @@
+---
+layout: post
+title: "India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates - NDTV"
+date: 2026-12-22 22:16:22 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZjR6MWtLUlVLc2lINU5rMWJkWVFRV0JWTXBhN2xDWE1rWnZETHVmZjNldDlyMjBkWDkxVndXQUpkcjl4N25ORHdSZEZ6TnJPRnFOWkRzdGwzZkEyeWpyUVFramIwbEVMRVlscWdIbmVnME1XMEw2TVcyTFNvQ2o5U2hOSFNtb3VTdXdoRW9JbnNhLWVLLWVkLUdXeElvYXdxenJvZW5ibTBRQjZKNGlDbVZEMlNPdm50TkNxN09WSWhDZ9IBygFBVV95cUxQakdkQUVVZmVraG5RbVNtY0VrcUx4djAzYWxXaGhpRjdCNy1tbjh2VE92TUNmSF9GZWN2OGJhNlZsN0RWMTlRQ2drbzJZTUp4dktnejZ3eTJEMkY0bnFOYlprdGRHM0U0M24xYmdxR2xHRUhwMlRfZWQyUl9sODY5T1l6TmZCekk0YkRYT3pSVWhlQlh3TzFMcERNWE13TkNBdGYwT1JIei12M0daYjVPODk1cTB3dU9ldGtTUEE5QzQtZVdfWW13b0hn?oc=5"
+---
+
+India's Economy Got Ahead, We Kept Watching, Pak PM Tells Expatriates NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZjR6MWtLUlVLc2lINU5rMWJkWVFRV0JWTXBhN2xDWE1rWnZETHVmZjNldDlyMjBkWDkxVndXQUpkcjl4N25ORHdSZEZ6TnJPRnFOWkRzdGwzZkEyeWpyUVFramIwbEVMRVlscWdIbmVnME1XMEw2TVcyTFNvQ2o5U2hOSFNtb3VTdXdoRW9JbnNhLWVLLWVkLUdXeElvYXdxenJvZW5ibTBRQjZKNGlDbVZEMlNPdm50TkNxN09WSWhDZ9IBygFBVV95cUxQakdkQUVVZmVraG5RbVNtY0VrcUx4djAzYWxXaGhpRjdCNy1tbjh2VE92TUNmSF9GZWN2OGJhNlZsN0RWMTlRQ2drbzJZTUp4dktnejZ3eTJEMkY0bnFOYlprdGRHM0U0M24xYmdxR2xHRUhwMlRfZWQyUl9sODY5T1l6TmZCekk0YkRYT3pSVWhlQlh3TzFMcERNWE13TkNBdGYwT1JIei12M0daYjVPODk1cTB3dU9ldGtTUEE5QzQtZVdfWW13b0hn?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

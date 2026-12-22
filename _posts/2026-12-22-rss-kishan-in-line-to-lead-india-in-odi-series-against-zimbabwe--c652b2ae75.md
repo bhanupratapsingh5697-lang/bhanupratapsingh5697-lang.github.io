@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Kishan in line to lead India in ODI series against Zimbabwe - Cricinfo"
+date: 2026-12-22 11:52:08 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUzc0MnV3bUdJN3dnZmgyMElaR2ZXYTFGZzY4Vlk2ZncyYUl3b0o5ZXhGLVQxRmRJbmNHQ0hITzhfcktzMkhFS194Y0lKZVY3bEF4eFZxNGItM3ZLWVYtd1dydnRtUGxfTTQwcHliMkJWQ2VQQ2NlRmdFeUsyV0dFYXczZnJKd2ZjTWFRLUJWZ0xnTWpCc1hySXdIb3dzdUR6TExCbFlmcURYcGNGZ1A3ZkdvbFJ5M1huc3dERFVOVmpFYm8tUkhfM9IB2gFBVV95cUxPWXdzWDU1Yld0T3J6czIyd0JIODFGU2xveW83QVNTckwwWlVxNDZqZEVXR1FOVFgwVlI5NkR0enBKQndKaml0b2V4WnFycUQ4dWU2OURIWDZHcTF6d3o3c3RLSURZZ2dTcmFDUTVFem1Lb1VXM1Vha0I4cG1NY2pRcTUyQjhzVXBOV3dnblFLY3RxOGlydWFEblQyam9VUkR4LTdoTExoRzlPV3VRcTBseEt5djlHVElRbTRnekcwamZ2YzJ6eTViNDlfQ0NoMnhCR2lUTVlSUnhkQQ?oc=5"
+---
+
+Kishan in line to lead India in ODI series against Zimbabwe Cricinfo
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUzc0MnV3bUdJN3dnZmgyMElaR2ZXYTFGZzY4Vlk2ZncyYUl3b0o5ZXhGLVQxRmRJbmNHQ0hITzhfcktzMkhFS194Y0lKZVY3bEF4eFZxNGItM3ZLWVYtd1dydnRtUGxfTTQwcHliMkJWQ2VQQ2NlRmdFeUsyV0dFYXczZnJKd2ZjTWFRLUJWZ0xnTWpCc1hySXdIb3dzdUR6TExCbFlmcURYcGNGZ1A3ZkdvbFJ5M1huc3dERFVOVmpFYm8tUkhfM9IB2gFBVV95cUxPWXdzWDU1Yld0T3J6czIyd0JIODFGU2xveW83QVNTckwwWlVxNDZqZEVXR1FOVFgwVlI5NkR0enBKQndKaml0b2V4WnFycUQ4dWU2OURIWDZHcTF6d3o3c3RLSURZZ2dTcmFDUTVFem1Lb1VXM1Vha0I4cG1NY2pRcTUyQjhzVXBOV3dnblFLY3RxOGlydWFEblQyam9VUkR4LTdoTExoRzlPV3VRcTBseEt5djlHVElRbTRnekcwamZ2YzJ6eTViNDlfQ0NoMnhCR2lUTVlSUnhkQQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

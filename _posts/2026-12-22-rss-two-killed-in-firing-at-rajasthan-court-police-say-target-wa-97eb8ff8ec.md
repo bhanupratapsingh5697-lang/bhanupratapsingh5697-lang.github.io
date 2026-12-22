@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Two killed in firing at Rajasthan court; police say target was a criminal - The Indian Express"
+date: 2026-12-22 14:09:30 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMisAFBVV95cUxPLTFzd2xwcXU0RmJTSTRpMmd4QlRGX1ZPYkkwTFUwXzFoSnpxdWt6ZjF1OUUxOWVqTUFrRWpZOGhaVnN3WEEyS214MTFnMnFPUS1nSUlodjdySUcyNEJ6cTNFNXRSeHYzdC16LXl1dU1QeHozOUpWZzF3bl9xYWVRcDVnMnFnLVlMdkM1b25FU0FpTUR1czhsdG55Q3F2WnVaTW1YNmpWdEoxU1Fub1l5eNIBtwFBVV95cUxPQTlZbTMzR0llaS1aVFFOb203aUVTNWRkVEJjbmhfeDBTZTM1RFRPcjJ1alBpLVBCeGliWFM2UHdkN3lZQ2NNUkV5emdFOVptQXltQTlMeWpsWHRvbnhheGZXYXBZelZjYW84SWdUMFlkSldHbjA2ekJwUDdzM2pLb1dNRnBTZm52aFVNMFNFT1BicERLSGFWc1VzQzhaZkxtM29WT25uRWxybktqbUNLdWNBY05JbHM?oc=5"
+---
+
+Two killed in firing at Rajasthan court; police say target was a criminal The Indian Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMisAFBVV95cUxPLTFzd2xwcXU0RmJTSTRpMmd4QlRGX1ZPYkkwTFUwXzFoSnpxdWt6ZjF1OUUxOWVqTUFrRWpZOGhaVnN3WEEyS214MTFnMnFPUS1nSUlodjdySUcyNEJ6cTNFNXRSeHYzdC16LXl1dU1QeHozOUpWZzF3bl9xYWVRcDVnMnFnLVlMdkM1b25FU0FpTUR1czhsdG55Q3F2WnVaTW1YNmpWdEoxU1Fub1l5eNIBtwFBVV95cUxPQTlZbTMzR0llaS1aVFFOb203aUVTNWRkVEJjbmhfeDBTZTM1RFRPcjJ1alBpLVBCeGliWFM2UHdkN3lZQ2NNUkV5emdFOVptQXltQTlMeWpsWHRvbnhheGZXYXBZelZjYW84SWdUMFlkSldHbjA2ekJwUDdzM2pLb1dNRnBTZm52aFVNMFNFT1BicERLSGFWc1VzQzhaZkxtM29WT25uRWxybktqbUNLdWNBY05JbHM?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

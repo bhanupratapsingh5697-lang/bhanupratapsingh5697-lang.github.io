@@ -1,0 +1,17 @@
+---
+layout: post
+title: "India’s coal mine disaster: Families clash with government over delays - Al Jazeera"
+date: 2026-12-22 21:34:55 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ092MWxOeExlaE1nOFFXTGtoalgzVjBlclJjNERMSnJaczF6OGJ5dEFsMnBabmdCX29FOWFSdF9DS3FmUEhqVEk1S3d3cGpjNTM4Y0RUdjBuR3hIQWJaTkZ1d1c5SkRINUFUTVJuTEtlbEhvZFJoSy1jOHFqZzFxdzVUVTNaZ1Bud3BRN1d5XzRCNTRmMXhHUUxWQWlucl92NjNtVWhRWHJNOVNqN0syOG9BSdIBuAFBVV95cUxNZlFWRm5iZ0dUajNwWm9VTzJBNThnZFhfRnBKYjRyTlU0RWtpTU5ULXpEZUZCanN6UTlGOFZ2SG81ZDkzMlQxc3c3RVh4QnM5ckRENWxpTVdFd29aYWhpdHJvdjM3YWRhY3FDV3RYcWhENzRtM3NWOEoxSng0TC1ESE5jeTEwMFk1QW1YTm9OSUVpQmphQlpjNUw5SE5OS3hnczNvc0ttYU5sMFFDcWx4OTl1V3phM0w3?oc=5"
+---
+
+India’s coal mine disaster: Families clash with government over delays Al Jazeera
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxQZ092MWxOeExlaE1nOFFXTGtoalgzVjBlclJjNERMSnJaczF6OGJ5dEFsMnBabmdCX29FOWFSdF9DS3FmUEhqVEk1S3d3cGpjNTM4Y0RUdjBuR3hIQWJaTkZ1d1c5SkRINUFUTVJuTEtlbEhvZFJoSy1jOHFqZzFxdzVUVTNaZ1Bud3BRN1d5XzRCNTRmMXhHUUxWQWlucl92NjNtVWhRWHJNOVNqN0syOG9BSdIBuAFBVV95cUxNZlFWRm5iZ0dUajNwWm9VTzJBNThnZFhfRnBKYjRyTlU0RWtpTU5ULXpEZUZCanN6UTlGOFZ2SG81ZDkzMlQxc3c3RVh4QnM5ckRENWxpTVdFd29aYWhpdHJvdjM3YWRhY3FDV3RYcWhENzRtM3NWOEoxSng0TC1ESE5jeTEwMFk1QW1YTm9OSUVpQmphQlpjNUw5SE5OS3hnczNvc0ttYU5sMFFDcWx4OTl1V3phM0w3?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

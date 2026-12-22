@@ -1,0 +1,17 @@
+---
+layout: post
+title: "CLAT 2027: Rajasthan High Court issues notice on plea challenging final answer key - Bar and Bench"
+date: 2026-12-22 21:27:47 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTGl2R0tsQUhfMkh4SkJRa2NNVWh3bnhGb3pnemFYUWdtSEZYZnYxWVFzNUxsSWQ4R0lDRzBFc3dkWVB6Sm1wckVZdXRnRV83dk1obFlfVDJaLUFXdjJabHZxMWxXS1oydDlESy1nR1hPQWtYaUVaamltb204ZDBPLWc2Tk55UndkdjFMN3hscUhRU0xNVGh4elZqcmlYaVJNWmRDZEJhR0FaT1ZBNzJqWHVielQtRUwxeTN4ZGFXOGFoSmPSAdABQVVfeXFMTXpXMnZKWW4wcTVrS0RrN2NyNjYzZ1BrOE5ReXJhU3hPYTkwekc5UmRCc01sQkp5RGhvc0tmaFgwZGdOVngycjFudWNmQVZPOTVwNlo0TUVSS1RSelBNTWl3U29LWTVJVGV1M2FpdGlacGwycHEzQXpqeG1TSm1iUkEwQUY1azRJZUhTWHlVeTEtR3VwM1dON3Jzajk4YnUyTm4wbHV4b2JtWmtEYkU2cWkzOGNxSm1qU0wzTTVZSFJJck00bHBaUER3ZjBLZUNOUg?oc=5"
+---
+
+CLAT 2027: Rajasthan High Court issues notice on plea challenging final answer key Bar and Bench
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTGl2R0tsQUhfMkh4SkJRa2NNVWh3bnhGb3pnemFYUWdtSEZYZnYxWVFzNUxsSWQ4R0lDRzBFc3dkWVB6Sm1wckVZdXRnRV83dk1obFlfVDJaLUFXdjJabHZxMWxXS1oydDlESy1nR1hPQWtYaUVaamltb204ZDBPLWc2Tk55UndkdjFMN3hscUhRU0xNVGh4elZqcmlYaVJNWmRDZEJhR0FaT1ZBNzJqWHVielQtRUwxeTN4ZGFXOGFoSmPSAdABQVVfeXFMTXpXMnZKWW4wcTVrS0RrN2NyNjYzZ1BrOE5ReXJhU3hPYTkwekc5UmRCc01sQkp5RGhvc0tmaFgwZGdOVngycjFudWNmQVZPOTVwNlo0TUVSS1RSelBNTWl3U29LWTVJVGV1M2FpdGlacGwycHEzQXpqeG1TSm1iUkEwQUY1azRJZUhTWHlVeTEtR3VwM1dON3Jzajk4YnUyTm4wbHV4b2JtWmtEYkU2cWkzOGNxSm1qU0wzTTVZSFJJck00bHBaUER3ZjBLZUNOUg?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

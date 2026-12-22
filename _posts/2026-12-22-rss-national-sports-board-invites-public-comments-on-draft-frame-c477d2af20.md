@@ -1,0 +1,17 @@
+---
+layout: post
+title: "National Sports Board invites public comments on draft framework - The New Indian Express"
+date: 2026-12-22 22:42:00 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdU53MzVORm5yWHVfZ1JTTlRwanAyX3ZtMTJicnlkYlpsWmdCbFJaWTJoT3dNS2NKc0FLMDhqS0NFUTlYNGtBb2hWUnFBUmRBeDJKYlRiU3gxOGFJcExhYlRtNDIyRnRPaWhBZ3Z3M2RIVWQwR3hMb29rSFNyRWZpWjZMblA4bmthS3NVYmIzaERQcjdDYkdSTzhXMFI3ZXpzeWs0NnJHWUk0QXBfWWhlMFpYRFM3Z9IBwwFBVV95cUxQc0h0Rlo0bXZmMk5ER1V4MXRHMlpfVjNWRV9wcm80YVRadkg2emFvLTFEUHYyRWJxd3V4WlVnVzFXQlRXcXpTeTBzSDB6NE9tT0daYWk2LWh4RlZyTVVwbHNTOTc2ZTNZYnNSRDVBS09WMFctRDVwOWpsY1dINFFBOWlOOENfM2xBNFdna3pfOG52Y2JERkVyVnl3d1VUT0dtSnd0N2dPUWw2OE10S3hjXzZSNmVaZWplV21rM2VkcFp3Q0E?oc=5"
+---
+
+National Sports Board invites public comments on draft framework The New Indian Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMitgFBVV95cUxNdU53MzVORm5yWHVfZ1JTTlRwanAyX3ZtMTJicnlkYlpsWmdCbFJaWTJoT3dNS2NKc0FLMDhqS0NFUTlYNGtBb2hWUnFBUmRBeDJKYlRiU3gxOGFJcExhYlRtNDIyRnRPaWhBZ3Z3M2RIVWQwR3hMb29rSFNyRWZpWjZMblA4bmthS3NVYmIzaERQcjdDYkdSTzhXMFI3ZXpzeWs0NnJHWUk0QXBfWWhlMFpYRFM3Z9IBwwFBVV95cUxQc0h0Rlo0bXZmMk5ER1V4MXRHMlpfVjNWRV9wcm80YVRadkg2emFvLTFEUHYyRWJxd3V4WlVnVzFXQlRXcXpTeTBzSDB6NE9tT0daYWk2LWh4RlZyTVVwbHNTOTc2ZTNZYnNSRDVBS09WMFctRDVwOWpsY1dINFFBOWlOOENfM2xBNFdna3pfOG52Y2JERkVyVnl3d1VUT0dtSnd0N2dPUWw2OE10S3hjXzZSNmVaZWplV21rM2VkcFp3Q0E?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
