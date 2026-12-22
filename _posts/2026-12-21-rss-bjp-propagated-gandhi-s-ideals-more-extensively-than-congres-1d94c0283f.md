@@ -1,0 +1,17 @@
+---
+layout: post
+title: "BJP propagated Gandhi’s ideals more extensively than Congress: Rajasthan Minister - The Hans India"
+date: 2026-12-21 22:16:45 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZG5WbTZxVldnd1F6Y1hJWlJjek5ad0tOLTNIUlpkWWJSdnlTaVhJeW5xQkdocTBadXJJNHFOSS1KYjZsR09UcGlGZklxdmJIRmZwamVLMVRPdGh6S3phMWY2OS1TYnlpQ1Mxc21XMkZQbDJfbnBhanBfMXpjQVRRTFBaNHdPb3lkSUNiUjRTMEh6WUNSTTVpQVhvLVhVZ3ZOTy1OemZPSDREcHJyOG1CcVA1dHRfSVJSWVVtc2hwdmtTTV9wNEpCblR30gHPAUFVX3lxTFBpTzNyZHZLQXN6dEE1WU03QkdPRmJKZVAzRmZsMWRCeE8wX05JaVBHNXJNWDVOekNTeGk5OXZ2TExmV0FIeDJDN1ZWXzI4X0t4LUx5SVJaanBMeHg3d1BzN1A5V1NyR1phRkljSUpIYWJlOWNCd3ZRWEpDZmVad1ZlMlNvU3dkbml4MEI1UWdPTzVHdkN0b01sWVZCbnRkRVBNX25oa3FvbXRsZnVyM1lrLWJERUsxTW9fME5JaUptMFYtYTN1RTJvSDZuMFMtVQ?oc=5"
+---
+
+BJP propagated Gandhi’s ideals more extensively than Congress: Rajasthan Minister The Hans India
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiygFBVV95cUxPZG5WbTZxVldnd1F6Y1hJWlJjek5ad0tOLTNIUlpkWWJSdnlTaVhJeW5xQkdocTBadXJJNHFOSS1KYjZsR09UcGlGZklxdmJIRmZwamVLMVRPdGh6S3phMWY2OS1TYnlpQ1Mxc21XMkZQbDJfbnBhanBfMXpjQVRRTFBaNHdPb3lkSUNiUjRTMEh6WUNSTTVpQVhvLVhVZ3ZOTy1OemZPSDREcHJyOG1CcVA1dHRfSVJSWVVtc2hwdmtTTV9wNEpCblR30gHPAUFVX3lxTFBpTzNyZHZLQXN6dEE1WU03QkdPRmJKZVAzRmZsMWRCeE8wX05JaVBHNXJNWDVOekNTeGk5OXZ2TExmV0FIeDJDN1ZWXzI4X0t4LUx5SVJaanBMeHg3d1BzN1A5V1NyR1phRkljSUpIYWJlOWNCd3ZRWEpDZmVad1ZlMlNvU3dkbml4MEI1UWdPTzVHdkN0b01sWVZCbnRkRVBNX25oa3FvbXRsZnVyM1lrLWJERUsxTW9fME5JaUptMFYtYTN1RTJvSDZuMFMtVQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Govt to establish world-standard para sports complex: Keralam CM - ET Government"
+date: 2026-12-22 16:20:26 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZEoyMWx6MHdGdE9tekZoeG1KcjhxZUZaSWd1Z3pjc3dpUHBHN2Fhb05tTUZyVnZIamdnVG5Ha3h5YjdvR0I3X3hPY3AwT2s5WW85YzA5dDluREJUWjVmRTMyX2tETllfMTNNVmtMVjF6UVdLVXRTamFVZUFvLTFSMC00Q0pIXzFyRmg3bXRDTnVHT29Nbkt4dlJkMzgzVHdSSmQwSEJjZDlscWE4ZGZ4c1YyTk1wYldNRERQTzlCVDc0YTQ1OFlMcllMTGxYc0hJMEpJ0gHYAUFVX3lxTFB6NWl6bDViN0VLQ2ZUZ0FHMHZtb2pKMmFtczl1NFVaUzJUWjNFYkxxTXJ6ZzJ6LUJiajlKVUJMdU1oaUNyU1JidW1xWjlnbUJZTks3UUJ6clBpdkNxTWY4X1poak9GMXZNUnpMdDd4RC15V1lQbnVNcGJYZ1dSaVhhZkJxWmlXM2hPWkxCd2ZGN01MT2hzaWkyMUJtUllneTNQTmJpUHJ4Z1dpTzJUcHM2UV9GQ2lPWXRlTDBWVTA5eTJYVGRobTNwMFhwSldFY0E2TzN1eU9mNQ?oc=5"
+---
+
+Govt to establish world-standard para sports complex: Keralam CM ET Government
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZEoyMWx6MHdGdE9tekZoeG1KcjhxZUZaSWd1Z3pjc3dpUHBHN2Fhb05tTUZyVnZIamdnVG5Ha3h5YjdvR0I3X3hPY3AwT2s5WW85YzA5dDluREJUWjVmRTMyX2tETllfMTNNVmtMVjF6UVdLVXRTamFVZUFvLTFSMC00Q0pIXzFyRmg3bXRDTnVHT29Nbkt4dlJkMzgzVHdSSmQwSEJjZDlscWE4ZGZ4c1YyTk1wYldNRERQTzlCVDc0YTQ1OFlMcllMTGxYc0hJMEpJ0gHYAUFVX3lxTFB6NWl6bDViN0VLQ2ZUZ0FHMHZtb2pKMmFtczl1NFVaUzJUWjNFYkxxTXJ6ZzJ6LUJiajlKVUJMdU1oaUNyU1JidW1xWjlnbUJZTks3UUJ6clBpdkNxTWY4X1poak9GMXZNUnpMdDd4RC15V1lQbnVNcGJYZ1dSaVhhZkJxWmlXM2hPWkxCd2ZGN01MT2hzaWkyMUJtUllneTNQTmJpUHJ4Z1dpTzJUcHM2UV9GQ2lPWXRlTDBWVTA5eTJYVGRobTNwMFhwSldFY0E2TzN1eU9mNQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

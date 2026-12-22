@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Is Meta facing antitrust scrutiny in India over its WhatsApp AI ban? - The Financial Express"
+date: 2026-12-22 18:34:13 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbi1wVkpsZkdSNU5HNTVWa3VHSXpEVGx0ZHAxN0c2bmVUZ2FSSU1DbmhuOE5SLVVoUlUxYnk1eV9sT0EyR0dDSHV6SDlBaFNlOTZOdU5IY05xamtVZUMzQndwOEhRZklfSXRGYzMtOWhmamNpUkdjNmRpYThUZUZfUTJFYy11MDJjVHhlRTBEclRwLXNfWlBjN0pGQU42UUpQUGY1MjBMbVBMTWtxdmVKMkVjYVB2QXhIMGltRUwtYl9YUmtR0gHLAUFVX3lxTE9RcktSZmpsV0hLV0VEdDVHRlpqUmNHcHozYS1TektjU3FKLTd3a0VNSERJYzJCODhIZGYzMWt2RnVwclNCMXFYRHlrSU8yX3VmTlF3WXUzMlZjTjJpaTlVZUVXOXV0ZTU4YkdPSFNDbERTTzJlcm94RWF5Qk9KWk81bFlFOEk1bC16d0d6T2VnRHRvNjNkSmlBbjF1bE1aM1YwSzFaV2NkNHlSQnc4U0ZCaXFad3JvcWVtUGd0cGhyREFkd3JWYm1pcnVv?oc=5"
+---
+
+Is Meta facing antitrust scrutiny in India over its WhatsApp AI ban? The Financial Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxPbi1wVkpsZkdSNU5HNTVWa3VHSXpEVGx0ZHAxN0c2bmVUZ2FSSU1DbmhuOE5SLVVoUlUxYnk1eV9sT0EyR0dDSHV6SDlBaFNlOTZOdU5IY05xamtVZUMzQndwOEhRZklfSXRGYzMtOWhmamNpUkdjNmRpYThUZUZfUTJFYy11MDJjVHhlRTBEclRwLXNfWlBjN0pGQU42UUpQUGY1MjBMbVBMTWtxdmVKMkVjYVB2QXhIMGltRUwtYl9YUmtR0gHLAUFVX3lxTE9RcktSZmpsV0hLV0VEdDVHRlpqUmNHcHozYS1TektjU3FKLTd3a0VNSERJYzJCODhIZGYzMWt2RnVwclNCMXFYRHlrSU8yX3VmTlF3WXUzMlZjTjJpaTlVZUVXOXV0ZTU4YkdPSFNDbERTTzJlcm94RWF5Qk9KWk81bFlFOEk1bC16d0d6T2VnRHRvNjNkSmlBbjF1bE1aM1YwSzFaV2NkNHlSQnc4U0ZCaXFad3JvcWVtUGd0cGhyREFkd3JWYm1pcnVv?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

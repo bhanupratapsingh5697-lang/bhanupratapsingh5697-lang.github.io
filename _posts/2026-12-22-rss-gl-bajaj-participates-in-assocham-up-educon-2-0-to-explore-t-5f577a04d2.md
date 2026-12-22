@@ -1,0 +1,17 @@
+---
+layout: post
+title: "GL Bajaj Participates in ASSOCHAM UP EduCon 2.0 to Explore the Future of Education, Skills and Technology - TheWire.in"
+date: 2026-12-22 17:17:52 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMi2wFBVV95cUxORzNLazRVRmZVZGh1TE95UXFKSGJyQXlxSmNQWE02QWwtV1NLZDg0NGFyWnNPR2FkcHlya29ObndmSVk4QXRJbzFlTllzeEprZ0JYYjVwb3hVOGNqYktibkNYZmhlclJnN1NHYlYwLWlNRTBMS0FkeHRVV3FwS3NJTmxrVVBzUTZkRkJBM3lNLTZHZmpMZlVKeHNsdTZpdmVuT0xVZ2RYMy1VeFRUOGFXUG9tNUJiUlI0ejE1c1Z6R3ctWHNWTm9nRE1pUlZOSlJqcGc0aWtGX0xaUmPSAeABQVVfeXFMTzQ5SVRhQTJRemNlSTA2RjBaWWVUYXo1SDdYcXhrM3pWWGpKMi1zSGtwQW52WThKZ3BtQ0hvTTdZN1ZGQjhlaFRFdmJ6bGVLbGNLd1VNN0l4UUpBcG9GaWtMQmM2RDB2TDVMNDZoRGVyOUxWMTNpNDVLQ1VxSzYwd0FoWFY3T3hzVHBNLVBzVTV5ODZyS3pXU1lJalpIVlQwd09lYXlaVjFWUnpHNy1HTmNZRkt2Ymt2YV94bDIzTi04VTNHM2RydGhrRmt5YWpZa3RjZVZJd1BlYUpiTjVaX24?oc=5"
+---
+
+GL Bajaj Participates in ASSOCHAM UP EduCon 2.0 to Explore the Future of Education, Skills and Technology TheWire.in
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi2wFBVV95cUxORzNLazRVRmZVZGh1TE95UXFKSGJyQXlxSmNQWE02QWwtV1NLZDg0NGFyWnNPR2FkcHlya29ObndmSVk4QXRJbzFlTllzeEprZ0JYYjVwb3hVOGNqYktibkNYZmhlclJnN1NHYlYwLWlNRTBMS0FkeHRVV3FwS3NJTmxrVVBzUTZkRkJBM3lNLTZHZmpMZlVKeHNsdTZpdmVuT0xVZ2RYMy1VeFRUOGFXUG9tNUJiUlI0ejE1c1Z6R3ctWHNWTm9nRE1pUlZOSlJqcGc0aWtGX0xaUmPSAeABQVVfeXFMTzQ5SVRhQTJRemNlSTA2RjBaWWVUYXo1SDdYcXhrM3pWWGpKMi1zSGtwQW52WThKZ3BtQ0hvTTdZN1ZGQjhlaFRFdmJ6bGVLbGNLd1VNN0l4UUpBcG9GaWtMQmM2RDB2TDVMNDZoRGVyOUxWMTNpNDVLQ1VxSzYwd0FoWFY3T3hzVHBNLVBzVTV5ODZyS3pXU1lJalpIVlQwd09lYXlaVjFWUnpHNy1HTmNZRkt2Ymt2YV94bDIzTi04VTNHM2RydGhrRmt5YWpZa3RjZVZJd1BlYUpiTjVaX24?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

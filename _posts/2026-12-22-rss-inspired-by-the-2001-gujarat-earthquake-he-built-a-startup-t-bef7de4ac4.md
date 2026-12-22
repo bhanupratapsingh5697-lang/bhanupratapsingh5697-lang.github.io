@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Inspired by the 2001 Gujarat Earthquake, He Built a Startup to Strengthen India’s Space Capabilities - The Better India"
+date: 2026-12-22 19:00:37 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNLXNQN0NzbUV4SS1vQnBfOW5WcEprMzlXVk5OdjN6M1VrYkN3cXBYY2FnNVpCTjFtRnpnSEpJOU1kZ2ctbVFTYWd3clhFUWcwbDJ4VE1GMHZkaDlWbkJBaDR6TkNIdlVteGlCaDlULXR1ZXY4UDQzTTZab3ZPWjRmdVp4M01jMkVZTFpxb2VQVUhCTnRzMkVVbUpnZ0ZtbTNKUDdhRHpuTzdJcFAxclZSLWtPSWRXdlNmanZIYkxVbFY0VHE1djNZdnZyb2haeG5PUV9qTjU4NVZfd9IB2gFBVV95cUxNLXNQN0NzbUV4SS1vQnBfOW5WcEprMzlXVk5OdjN6M1VrYkN3cXBYY2FnNVpCTjFtRnpnSEpJOU1kZ2ctbVFTYWd3clhFUWcwbDJ4VE1GMHZkaDlWbkJBaDR6TkNIdlVteGlCaDlULXR1ZXY4UDQzTTZab3ZPWjRmdVp4M01jMkVZTFpxb2VQVUhCTnRzMkVVbUpnZ0ZtbTNKUDdhRHpuTzdJcFAxclZSLWtPSWRXdlNmanZIYkxVbFY0VHE1djNZdnZyb2haeG5PUV9qTjU4NVZfdw?oc=5"
+---
+
+Inspired by the 2001 Gujarat Earthquake, He Built a Startup to Strengthen India’s Space Capabilities The Better India
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi2gFBVV95cUxNLXNQN0NzbUV4SS1vQnBfOW5WcEprMzlXVk5OdjN6M1VrYkN3cXBYY2FnNVpCTjFtRnpnSEpJOU1kZ2ctbVFTYWd3clhFUWcwbDJ4VE1GMHZkaDlWbkJBaDR6TkNIdlVteGlCaDlULXR1ZXY4UDQzTTZab3ZPWjRmdVp4M01jMkVZTFpxb2VQVUhCTnRzMkVVbUpnZ0ZtbTNKUDdhRHpuTzdJcFAxclZSLWtPSWRXdlNmanZIYkxVbFY0VHE1djNZdnZyb2haeG5PUV9qTjU4NVZfd9IB2gFBVV95cUxNLXNQN0NzbUV4SS1vQnBfOW5WcEprMzlXVk5OdjN6M1VrYkN3cXBYY2FnNVpCTjFtRnpnSEpJOU1kZ2ctbVFTYWd3clhFUWcwbDJ4VE1GMHZkaDlWbkJBaDR6TkNIdlVteGlCaDlULXR1ZXY4UDQzTTZab3ZPWjRmdVp4M01jMkVZTFpxb2VQVUhCTnRzMkVVbUpnZ0ZtbTNKUDdhRHpuTzdJcFAxclZSLWtPSWRXdlNmanZIYkxVbFY0VHE1djNZdnZyb2haeG5PUV9qTjU4NVZfdw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

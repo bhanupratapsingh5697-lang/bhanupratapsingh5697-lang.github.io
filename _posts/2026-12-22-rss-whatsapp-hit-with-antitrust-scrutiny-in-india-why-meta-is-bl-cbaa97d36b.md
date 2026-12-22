@@ -1,0 +1,17 @@
+---
+layout: post
+title: "WhatsApp hit with antitrust scrutiny in India: Why Meta is blocking other rival AI agents - The Week"
+date: 2026-12-22 18:43:04 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZGNWT2RtNnhPcHdzbnNETkxxTjFUN2FmV2xrdy1CS3ZYQ1NCR1FnNzRxS1B0YzN5TmVXOTR4WTQ5LThacEptbWJwbjlLd1h6S2hOYjY5VkExN3JuWVh2bk5uNTR4NlhZbHhLY3pZc20wZjB2YWNhSjZxTWtQOTJxSUsxVE5oOFpVSVl1c2hGOGo3NjgzSnNFdDV0ajR1V1ZUREtLVDVqdG5oakxHelFad2VHMjRoRTluajhSZ05RZUFuNklvYW5zd2cwRzBEU0V4dmMxTjBIM0fSAd4BQVVfeXFMTlJUMW5IdHEzcGJMQ0JUeTRXOXlROFhoblZuNVZydTZOTVV1M2w1M0VFXzdKbXVUdkZFa1NQZFY3MVM2UHpGRG16ZEhYbU5wQWtnUW9jQXBFamRiWUQtbzV6VVBEaVJmeEVmbkxUbnhoRUMwMjNhamYxS2FZZl9DSFJoS3o5TVZWQ2VwZnZUUEw3M0xTa3NHaVB3ZE9GVEY2V28yOWVOUVJWS2VnNjAzTjdiWW8xX25Ba0tZRDBhSGtNczg0UXY2QXl2a2k0UWhRTF8zWEF2WXRianpYaU1R?oc=5"
+---
+
+WhatsApp hit with antitrust scrutiny in India: Why Meta is blocking other rival AI agents The Week
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZGNWT2RtNnhPcHdzbnNETkxxTjFUN2FmV2xrdy1CS3ZYQ1NCR1FnNzRxS1B0YzN5TmVXOTR4WTQ5LThacEptbWJwbjlLd1h6S2hOYjY5VkExN3JuWVh2bk5uNTR4NlhZbHhLY3pZc20wZjB2YWNhSjZxTWtQOTJxSUsxVE5oOFpVSVl1c2hGOGo3NjgzSnNFdDV0ajR1V1ZUREtLVDVqdG5oakxHelFad2VHMjRoRTluajhSZ05RZUFuNklvYW5zd2cwRzBEU0V4dmMxTjBIM0fSAd4BQVVfeXFMTlJUMW5IdHEzcGJMQ0JUeTRXOXlROFhoblZuNVZydTZOTVV1M2w1M0VFXzdKbXVUdkZFa1NQZFY3MVM2UHpGRG16ZEhYbU5wQWtnUW9jQXBFamRiWUQtbzV6VVBEaVJmeEVmbkxUbnhoRUMwMjNhamYxS2FZZl9DSFJoS3o5TVZWQ2VwZnZUUEw3M0xTa3NHaVB3ZE9GVEY2V28yOWVOUVJWS2VnNjAzTjdiWW8xX25Ba0tZRDBhSGtNczg0UXY2QXl2a2k0UWhRTF8zWEF2WXRianpYaU1R?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rajasthan tops border states in narcotics seizures with 1.68 lakh kg in 2026 - ThePrint"
+date: 2026-12-22 18:15:27 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSzRpNzNibC1qVHVZaEpCd0JiWkMwOTJqTTlUT053ZXFjZEZVYmwyYmtzMFNtMkxaVUY4aERDd1FXc05zUzlwUTY1X3ZOdjV1ZzA0c2xuTUNoaDlNZE9oRXU2dUZvLW80VlhaMWxyQmpRTnlQLUlnQi1RbjZsNFFiZV90TVk3X2l1VThFSnlhTkdtQ1c4NktqeTZzRnBFazBBSEN5M3ZXRi1TbUxxUU5WZdIBtgFBVV95cUxOSUpDOW5nR29pZ0tWWThYbnFiWGRza0pCZ0hWWWNBUnk3WFZQbExyNzhSOF9RMzg4b21RT1EybFZodEgyUExXalhoeldhSmFEZEdjbHVsdDhLbExnNHRHU2dvUGdVWndrQUpTbnhwRnUzMDJ0bHRVOTcxWDNVdksycjlFVEhGYzBUcHhORUR3R1Nic19Oa2RKaTlTMXEtWUJnZ0xmeWllYUpjeUZwN0toQ3NfSTRDZw?oc=5"
+---
+
+Rajasthan tops border states in narcotics seizures with 1.68 lakh kg in 2026 ThePrint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMisAFBVV95cUxPSzRpNzNibC1qVHVZaEpCd0JiWkMwOTJqTTlUT053ZXFjZEZVYmwyYmtzMFNtMkxaVUY4aERDd1FXc05zUzlwUTY1X3ZOdjV1ZzA0c2xuTUNoaDlNZE9oRXU2dUZvLW80VlhaMWxyQmpRTnlQLUlnQi1RbjZsNFFiZV90TVk3X2l1VThFSnlhTkdtQ1c4NktqeTZzRnBFazBBSEN5M3ZXRi1TbUxxUU5WZdIBtgFBVV95cUxOSUpDOW5nR29pZ0tWWThYbnFiWGRza0pCZ0hWWWNBUnk3WFZQbExyNzhSOF9RMzg4b21RT1EybFZodEgyUExXalhoeldhSmFEZEdjbHVsdDhLbExnNHRHU2dvUGdVWndrQUpTbnhwRnUzMDJ0bHRVOTcxWDNVdksycjlFVEhGYzBUcHhORUR3R1Nic19Oa2RKaTlTMXEtWUJnZ0xmeWllYUpjeUZwN0toQ3NfSTRDZw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

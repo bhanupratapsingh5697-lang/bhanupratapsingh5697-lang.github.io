@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rajasthan High Court orders armed security for all judicial officers within two months - Bar and Bench"
+date: 2026-12-22 12:48:14 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVkp2VU5JQVQzUjVpNFRzSXZleW1CNEJBNWJ6WlRYTmlacmI3YmxYcDdqY0V3SGdXc1BtTVh3Z2NEMW4tX2R2MUVyaF9Kdk1Uc1RZZzRtS2VfRmxuLVVSNXc5VHlWOEpkYnNJOXFVSUhHT0RBSmt3aklueURqb2tBVzlXdC1ZUVF1WEIzZXBOQ0w2T0dZR2hBTXZHM3MwSnhzNm5lbl9iUTJkZk1nVHpKUTNJUGhVVGtWNnllcl96aENnY1dmWXh6QXhR0gHXAUFVX3lxTFBWak44MENncWkyU3NYLTZPOTZtcVplTXNSczNuTUN6eFAwa3pRdkdMMlhMQUQ0R2haQjRDd3JmeGJiTWh5OHowd2tzSVVNZUIyNUlRWDhSWFlCRjBNMVhmUHdvWUt4YUJTUW9fdFVTekQ1LVQ3eWtvUUpkanQ1SjVHMnhBOWlZX2VDMHEwSUI3bzhXZWlmLW43YVlWcTYwMEl0MDhuc2E3QlRzZHVERTkyU1pNRDBRMXVxOVBYY0xreHZGUmxVOF83VGRjYkdLRDF3cnU1VC1j?oc=5"
+---
+
+Rajasthan High Court orders armed security for all judicial officers within two months Bar and Bench
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiygFBVV95cUxOVkp2VU5JQVQzUjVpNFRzSXZleW1CNEJBNWJ6WlRYTmlacmI3YmxYcDdqY0V3SGdXc1BtTVh3Z2NEMW4tX2R2MUVyaF9Kdk1Uc1RZZzRtS2VfRmxuLVVSNXc5VHlWOEpkYnNJOXFVSUhHT0RBSmt3aklueURqb2tBVzlXdC1ZUVF1WEIzZXBOQ0w2T0dZR2hBTXZHM3MwSnhzNm5lbl9iUTJkZk1nVHpKUTNJUGhVVGtWNnllcl96aENnY1dmWXh6QXhR0gHXAUFVX3lxTFBWak44MENncWkyU3NYLTZPOTZtcVplTXNSczNuTUN6eFAwa3pRdkdMMlhMQUQ0R2haQjRDd3JmeGJiTWh5OHowd2tzSVVNZUIyNUlRWDhSWFlCRjBNMVhmUHdvWUt4YUJTUW9fdFVTekQ1LVQ3eWtvUUpkanQ1SjVHMnhBOWlZX2VDMHEwSUI3bzhXZWlmLW43YVlWcTYwMEl0MDhuc2E3QlRzZHVERTkyU1pNRDBRMXVxOVBYY0xreHZGUmxVOF83VGRjYkdLRDF3cnU1VC1j?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

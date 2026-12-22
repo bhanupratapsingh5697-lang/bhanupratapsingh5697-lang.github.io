@@ -1,0 +1,17 @@
+---
+layout: post
+title: "India bans ‘overseas citizens’, foreigners from antigovernment protests - Al Jazeera"
+date: 2026-12-22 17:45:56 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSDlxNFpJV29ZM0FFeVN6RkZJb1d3LVlVM1hzWmk1NXhUWEdIOEFtQnlvWVA2dVByOVBHTjEwRDJXbnl5WXRJTHduNVdRQURZRlJCN2VRS1l4cmFzamhIWk9hMDVqaWgya2drUmcyY3pxaWF3ZTFPal92OW92bFVnYWljeWdtQTFHSWY5SlJ0cC1oQmU3cXZSSFVHQ3llZVBiVjI2cGdwcUFzbHp3RlJz0gG0AUFVX3lxTE5LZDZoMjBNdjlSLXBCRjFqYXFVX0lYY3lqb0t4aGxvVHBvTGcwV1gxTWN0LWlpRHRVaXBfSmlYcmY1MkpXZmpOckxVQWhuV2V5dlpnWmZhWEY2dmFySDhVUGRfLW9BTWpjSWI0cncxUlZ1V01NVHRPa01SYVZwQ3VjMF9MRkR1RnN6U0ZQc0FNTDVnQ21UU0xkNlRJYlpRTkJtYmJtYUVSTkpxUlQtVmJ5b2hjdA?oc=5"
+---
+
+India bans ‘overseas citizens’, foreigners from antigovernment protests Al Jazeera
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxQSDlxNFpJV29ZM0FFeVN6RkZJb1d3LVlVM1hzWmk1NXhUWEdIOEFtQnlvWVA2dVByOVBHTjEwRDJXbnl5WXRJTHduNVdRQURZRlJCN2VRS1l4cmFzamhIWk9hMDVqaWgya2drUmcyY3pxaWF3ZTFPal92OW92bFVnYWljeWdtQTFHSWY5SlJ0cC1oQmU3cXZSSFVHQ3llZVBiVjI2cGdwcUFzbHp3RlJz0gG0AUFVX3lxTE5LZDZoMjBNdjlSLXBCRjFqYXFVX0lYY3lqb0t4aGxvVHBvTGcwV1gxTWN0LWlpRHRVaXBfSmlYcmY1MkpXZmpOckxVQWhuV2V5dlpnWmZhWEY2dmFySDhVUGRfLW9BTWpjSWI0cncxUlZ1V01NVHRPa01SYVZwQ3VjMF9MRkR1RnN6U0ZQc0FNTDVnQ21UU0xkNlRJYlpRTkJtYmJtYUVSTkpxUlQtVmJ5b2hjdA?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

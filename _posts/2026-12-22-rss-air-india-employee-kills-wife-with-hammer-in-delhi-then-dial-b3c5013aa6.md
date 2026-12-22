@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Air India Employee Kills Wife With Hammer In Delhi, Then Dials Police - NDTV"
+date: 2026-12-22 18:42:36 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMirgFBVV95cUxONEkteF95cW04d1hTMkg0RGg0Y2p0bXNOaUU2Z2k3a0R3ZGh0aGt1akhueGZDbTBBZkNXR01qNmc3eXZleDBLTTg5TEQzbmlyZ0tlS0VtYXQ5VDNvdnlnc1U3dDZUYVhwUGItdDdVLU9pX24td1R1RWtlOVZNUXd6aUxBWXZRbmliY2RxQVVaUTkxRWdkdzJud3lXb3p1dWo0d25oYk51SWg0MjR3TGfSAbYBQVVfeXFMTVFrQ1BEOF9ZNlBVYmtNZzlKTnZaQjBxa285Q0VJTWdpUHl3aHJvb0NlTjU0R0dhSzZMWm5oSlZwTVJzQWVTd1BDNTVhVWZFc2lTRXpCbDh0UFVHR2IwYWs4WktnS1F4UkY4T2s4SnRabk1FU3RjV0dJQU1vTTRBS2pBZ1BHTUpDNl9MZkhfaGxuUlhmcUluV1F5S3gxV1Rkb2gwenVObEl1QmFYcFk4QkxqcEpwUVE?oc=5"
+---
+
+Air India Employee Kills Wife With Hammer In Delhi, Then Dials Police NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMirgFBVV95cUxONEkteF95cW04d1hTMkg0RGg0Y2p0bXNOaUU2Z2k3a0R3ZGh0aGt1akhueGZDbTBBZkNXR01qNmc3eXZleDBLTTg5TEQzbmlyZ0tlS0VtYXQ5VDNvdnlnc1U3dDZUYVhwUGItdDdVLU9pX24td1R1RWtlOVZNUXd6aUxBWXZRbmliY2RxQVVaUTkxRWdkdzJud3lXb3p1dWo0d25oYk51SWg0MjR3TGfSAbYBQVVfeXFMTVFrQ1BEOF9ZNlBVYmtNZzlKTnZaQjBxa285Q0VJTWdpUHl3aHJvb0NlTjU0R0dhSzZMWm5oSlZwTVJzQWVTd1BDNTVhVWZFc2lTRXpCbDh0UFVHR2IwYWs4WktnS1F4UkY4T2s4SnRabk1FU3RjV0dJQU1vTTRBS2pBZ1BHTUpDNl9MZkhfaGxuUlhmcUluV1F5S3gxV1Rkb2gwenVObEl1QmFYcFk4QkxqcEpwUVE?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

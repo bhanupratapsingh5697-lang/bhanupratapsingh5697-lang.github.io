@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rajasthan HC orders personal security for all 1,509 judicial officers - The New Indian Express"
+date: 2026-12-22 15:05:45 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMiygFBVV95cUxORHRTR1NzMEdEWXRlT0JIdEF2OXZYZEpnaHJieHh2eFo2RkpSNE92d3ZVQXJfemdBQkx6NDctcldMb3hDUldSb2F5WThqVmFwMUREVGxGZkljWVEzUU50MWN5TTBuYWluNTh0M3pROXV5alJQbGdwWE9ZOU1XdHVJQk5QamxQRklIMVRIc1V1OTgxcEZZMVdGUDAtV2xQdmdEUUxpWk5NY1A2YjFQLTZ4TmNKMkdtYmhnZ0hwbXpQT3BTYjJ1UE9SSnZn0gHXAUFVX3lxTE9fMkxBSjhwQVdqOUhfR0dQSVJiNWhpWHFqVHdreVAtUENGel83Nmp1MHd4dVY3T3UtWl9OVWI1ekRWYkgtdVE5WDFUZDNNSElqNDJHelFHeEZNQnd1dGRVYm1EdkhYQzBwdDhiQzhLal9KWnctZi0tQTRhd1VrSXRvdk5INmxZZndnVVVYOUxCSC1JSHhqdVlDLVBJV3dObldLT0R5azZ6dXcyeGxHYVlNbnBCV3dTYXMtdWF3ck5wVGhoRkp3Sl8zQU5hYjItdlA4cG1MZ0dv?oc=5"
+---
+
+Rajasthan HC orders personal security for all 1,509 judicial officers The New Indian Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiygFBVV95cUxORHRTR1NzMEdEWXRlT0JIdEF2OXZYZEpnaHJieHh2eFo2RkpSNE92d3ZVQXJfemdBQkx6NDctcldMb3hDUldSb2F5WThqVmFwMUREVGxGZkljWVEzUU50MWN5TTBuYWluNTh0M3pROXV5alJQbGdwWE9ZOU1XdHVJQk5QamxQRklIMVRIc1V1OTgxcEZZMVdGUDAtV2xQdmdEUUxpWk5NY1A2YjFQLTZ4TmNKMkdtYmhnZ0hwbXpQT3BTYjJ1UE9SSnZn0gHXAUFVX3lxTE9fMkxBSjhwQVdqOUhfR0dQSVJiNWhpWHFqVHdreVAtUENGel83Nmp1MHd4dVY3T3UtWl9OVWI1ekRWYkgtdVE5WDFUZDNNSElqNDJHelFHeEZNQnd1dGRVYm1EdkhYQzBwdDhiQzhLal9KWnctZi0tQTRhd1VrSXRvdk5INmxZZndnVVVYOUxCSC1JSHhqdVlDLVBJV3dObldLT0R5azZ6dXcyeGxHYVlNbnBCV3dTYXMtdWF3ck5wVGhoRkp3Sl8zQU5hYjItdlA4cG1MZ0dv?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
