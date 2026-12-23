@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Pakistan Releases Afghanistan Strikes Video, India Slams Attack On Residential Areas - NDTV"
+date: 2026-12-23 21:18:24 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS1dMd3FYMlgtOWxXelFyV3RhWURsOC00Q3gxLU9DaUNaRFpXMExNNFRCWVpWT2RJLWlSSUZVTEFhMjZrUWM5clVnVklXU2xHY2h3RWU0UVUzekppUkVibXo1RHQ0QldFM1V3MzVDcTZDV05BMFllZXVYcXhxTmxDSXM1TkRZWGVRWGIzZEZSSGtDLXN0TWtPaWRYbnJDS01JU3RBd3RkdXdNOXJJMVZfdFRvcHVHZ2NyblZr0gHDAUFVX3lxTE5SNFJHU0JzOG10bkg5UlRPNnpmelB5M1VEMEF0a2dPSTZSa21hT2U1WU55SENVMmJzSWZKM29ablotVDRnUWtpd2FsVWZwdWh2VExDU3lVS05EMDN1bU93Ti1SdXZqd0xTbHpxUFptNDBwZ1p3N2lJM3JoeGhkM0R6YUVNUlBZN2hFMnZzWUltQkpSZ0tsNm55cDNCSzBBeDBpR3dSZGs4S01DSXNGWnluMEd4QkVjX2dOSHIzRHYtZXZjMA?oc=5"
+---
+
+Pakistan Releases Afghanistan Strikes Video, India Slams Attack On Residential Areas NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQS1dMd3FYMlgtOWxXelFyV3RhWURsOC00Q3gxLU9DaUNaRFpXMExNNFRCWVpWT2RJLWlSSUZVTEFhMjZrUWM5clVnVklXU2xHY2h3RWU0UVUzekppUkVibXo1RHQ0QldFM1V3MzVDcTZDV05BMFllZXVYcXhxTmxDSXM1TkRZWGVRWGIzZEZSSGtDLXN0TWtPaWRYbnJDS01JU3RBd3RkdXdNOXJJMVZfdFRvcHVHZ2NyblZr0gHDAUFVX3lxTE5SNFJHU0JzOG10bkg5UlRPNnpmelB5M1VEMEF0a2dPSTZSa21hT2U1WU55SENVMmJzSWZKM29ablotVDRnUWtpd2FsVWZwdWh2VExDU3lVS05EMDN1bU93Ti1SdXZqd0xTbHpxUFptNDBwZ1p3N2lJM3JoeGhkM0R6YUVNUlBZN2hFMnZzWUltQkpSZ0tsNm55cDNCSzBBeDBpR3dSZGs4S01DSXNGWnluMEd4QkVjX2dOSHIzRHYtZXZjMA?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

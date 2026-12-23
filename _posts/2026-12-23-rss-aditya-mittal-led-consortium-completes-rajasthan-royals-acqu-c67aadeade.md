@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Aditya Mittal-led consortium completes Rajasthan Royals acquisition - The Indian Express"
+date: 2026-12-23 22:19:21 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTFpzaDJYUVZYUHhOaEZhZmIwS0R4azVkUGhpZks3LVJ4cFRNSlJIbGZPbWlKaEJ6RVlmeTd0RGRNa1ZzSWwyNkVQN1lONmdHNm5iU2o2Y3h5cXhFSUgwUzJiT0VRcG5wZl8ySDl0QWhNbXczRDhmLXZIUUVJVTRLNjFqSGhvMW1LQXdwRXRJVGNIZ3JpWTROT1owTG9iQUFyTThMUm5Dek8xOHVQVERMWFQ5UFROdUo0WmJyWFZVUFNkcnfSAcoBQVVfeXFMT3dGMC1HYnhHeWVLVU5xcUM0Mk1Qd3A0cF8zMGpnRGk5QUhDdkNlN3hhRmJMYnZGT192bHBLa2luM3RtdDI2cGRZakVtM21qWEU2Y0dQM2Z0eGlUNGlncGNsZzNMd0lTLWM1blY3dlNKQ1N2OE05ZEdPUnFwd1NjWXdabE5tWGFkdUNaa2dBeF9uMXI5M0NTNm1KUndSVl95Vm13cDFxNjk3X05ldUhQUzZVSzVxcGMwbmlza0JGTTdQMUZFN3JtZUs5Zw?oc=5"
+---
+
+Aditya Mittal-led consortium completes Rajasthan Royals acquisition The Indian Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNTFpzaDJYUVZYUHhOaEZhZmIwS0R4azVkUGhpZks3LVJ4cFRNSlJIbGZPbWlKaEJ6RVlmeTd0RGRNa1ZzSWwyNkVQN1lONmdHNm5iU2o2Y3h5cXhFSUgwUzJiT0VRcG5wZl8ySDl0QWhNbXczRDhmLXZIUUVJVTRLNjFqSGhvMW1LQXdwRXRJVGNIZ3JpWTROT1owTG9iQUFyTThMUm5Dek8xOHVQVERMWFQ5UFROdUo0WmJyWFZVUFNkcnfSAcoBQVVfeXFMT3dGMC1HYnhHeWVLVU5xcUM0Mk1Qd3A0cF8zMGpnRGk5QUhDdkNlN3hhRmJMYnZGT192bHBLa2luM3RtdDI2cGRZakVtM21qWEU2Y0dQM2Z0eGlUNGlncGNsZzNMd0lTLWM1blY3dlNKQ1N2OE05ZEdPUnFwd1NjWXdabE5tWGFkdUNaa2dBeF9uMXI5M0NTNm1KUndSVl95Vm13cDFxNjk3X05ldUhQUzZVSzVxcGMwbmlza0JGTTdQMUZFN3JtZUs5Zw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

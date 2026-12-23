@@ -1,0 +1,17 @@
+---
+layout: post
+title: "CJP finds foothold in Rajasthan’s tribal belt as 39 sarpanches join outfit, 35 from Gen Z - The New Indian Express"
+date: 2026-12-24 01:18:34 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdUFJRGF1WWFMSExpVktVS0lOYWcySng1SDcwczlKZEFLcTZwWGVIaEN3S0hnSVg5dG9NZXEtMnJLRi00SXhZVUpCRjVuNHdPQWx5cHlnaFdxVE1ROTAwUnFseXZUbVBFUHUxdERLRkhxMEFaUmVDU0ZwOHRUUVVXc3Y4cXptTlVicVc4S1NORjJBbjJSZ2FLMU9qRVFWdkZKNXFKcmZQd05TYjQwdWlvWjhoUGZKZlFmUHRKVG1Qeml1VE02ZDlRcXcxWDNJTFdlNmpzWmY0OVVGamVmZ2NJOE5mVdIB8AFBVV95cUxORXFreGNpNldpcXNQU0tuRUpnSFNzSVZGVjU3eXQwN21VdEZvMmwxakdRNUhKVzY1dEh6ckJzV0NkMzV4OUZOZGV0VUhiTDlHdmpGTVMyRXpWa1gyQWFiUy13aG1TNWFPdUVEUkVubDNDeHlhZDBPVm1nb19YeGlIUjNQLXpZUkFiSndpXzFDNW54NEtBd2ZjVk9saVhZbGRxX2hNM0dteENQTTI3ZHJjMmV2czZid3JZVkxQeTI5bzBpU3NyWVZ5eEZvSXhRMGR0dHdENS1LY3VCR0taSXh3Z1loZF85WU1qei04cUZrckM?oc=5"
+---
+
+CJP finds foothold in Rajasthan’s tribal belt as 39 sarpanches join outfit, 35 from Gen Z The New Indian Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi4wFBVV95cUxNdUFJRGF1WWFMSExpVktVS0lOYWcySng1SDcwczlKZEFLcTZwWGVIaEN3S0hnSVg5dG9NZXEtMnJLRi00SXhZVUpCRjVuNHdPQWx5cHlnaFdxVE1ROTAwUnFseXZUbVBFUHUxdERLRkhxMEFaUmVDU0ZwOHRUUVVXc3Y4cXptTlVicVc4S1NORjJBbjJSZ2FLMU9qRVFWdkZKNXFKcmZQd05TYjQwdWlvWjhoUGZKZlFmUHRKVG1Qeml1VE02ZDlRcXcxWDNJTFdlNmpzWmY0OVVGamVmZ2NJOE5mVdIB8AFBVV95cUxORXFreGNpNldpcXNQU0tuRUpnSFNzSVZGVjU3eXQwN21VdEZvMmwxakdRNUhKVzY1dEh6ckJzV0NkMzV4OUZOZGV0VUhiTDlHdmpGTVMyRXpWa1gyQWFiUy13aG1TNWFPdUVEUkVubDNDeHlhZDBPVm1nb19YeGlIUjNQLXpZUkFiSndpXzFDNW54NEtBd2ZjVk9saVhZbGRxX2hNM0dteENQTTI3ZHJjMmV2czZid3JZVkxQeTI5bzBpU3NyWVZ5eEZvSXhRMGR0dHdENS1LY3VCR0taSXh3Z1loZF85WU1qei04cUZrckM?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

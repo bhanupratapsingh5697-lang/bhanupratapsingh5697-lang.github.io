@@ -1,0 +1,17 @@
+---
+layout: post
+title: "India Condemns Fresh Pakistani Airstrikes in Afghanistan, UN Mission Confirms 8 Killed - TheWire.in"
+date: 2026-12-24 03:35:06 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaVJCNGlOUk5ycGRXRzRTc2pVZzBVRnM4djYyaFgyN2JzRDFtV0d3REhjWTRsblcxWTBMU3hfWmplR2JPXzZ1ZWNFb183VFNIU29nQk1wb3JoNmF6WXc3aXo5aDlObTlrMVlHdEhuYktLcF9OcHpUREZ4THF3dS1GNmJTXzk2U19mdkVzWU9UVjlEX0tJTzlKT2ROcE43TkNGckxHLUZEbzF5VHdzbVJkMGZHcDUwX2JQajRDZi1XejVkQdIBxwFBVV95cUxOU3VERUIxcDVuU0VNR3dmS3dYTS1GOEFCaVkxVTJjUS1iQW80X2daWVZiclBEZUtsSEU5Uy1sYjBYdDA4cXZOVkhvLVVJMEhwYnpYVmxYU2MxQkM0elNYN0taS2lDeFRLYVBHeEotbjl0MWlNVjJRaHZ6c1A4Z3FnM1ZLU0tYZFNFbTVNOHctRS1nSE0xekxMSkh2dU93dzEwZ09LcFdUNzhHc2NIRnZGS3hQUXNwRktqaFBYeTRuV2RRWGU5RkhR?oc=5"
+---
+
+India Condemns Fresh Pakistani Airstrikes in Afghanistan, UN Mission Confirms 8 Killed TheWire.in
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNaVJCNGlOUk5ycGRXRzRTc2pVZzBVRnM4djYyaFgyN2JzRDFtV0d3REhjWTRsblcxWTBMU3hfWmplR2JPXzZ1ZWNFb183VFNIU29nQk1wb3JoNmF6WXc3aXo5aDlObTlrMVlHdEhuYktLcF9OcHpUREZ4THF3dS1GNmJTXzk2U19mdkVzWU9UVjlEX0tJTzlKT2ROcE43TkNGckxHLUZEbzF5VHdzbVJkMGZHcDUwX2JQajRDZi1XejVkQdIBxwFBVV95cUxOU3VERUIxcDVuU0VNR3dmS3dYTS1GOEFCaVkxVTJjUS1iQW80X2daWVZiclBEZUtsSEU5Uy1sYjBYdDA4cXZOVkhvLVVJMEhwYnpYVmxYU2MxQkM0elNYN0taS2lDeFRLYVBHeEotbjl0MWlNVjJRaHZ6c1A4Z3FnM1ZLU0tYZFNFbTVNOHctRS1nSE0xekxMSkh2dU93dzEwZ09LcFdUNzhHc2NIRnZGS3hQUXNwRktqaFBYeTRuV2RRWGU5RkhR?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

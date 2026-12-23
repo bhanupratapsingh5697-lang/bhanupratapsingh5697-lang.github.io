@@ -1,0 +1,17 @@
+---
+layout: post
+title: "India All-Rounder Naman Dhir Fined For Code Of Conduct Breach - Rediff.com"
+date: 2026-12-23 18:37:37 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeFZvVlltY2t2X1ZqakVxeVR3UDVnMW02ZHFobDE2SjFTNEl1VWlJZ2lhM1RnUnd4U3BYMVhJVzlKXzVzMXRfckpwLTc0VUwyODAydzhGUUp2YWZhSXBIaGpaWmJrWmRISHBEVVNxaHh0YllNREptVVZxZ3pkSjlnUW1QeDNiWjlVVURZRlFUc0RzUE5GX1hVdWNjUHBYQjZlYXM2MVRhNDF4RU5meWhFOW0zV2doY2t2T2fSAbwBQVVfeXFMTmJ3b0RjM0o3NVlSd0Fud2FLUXZ1LTlnWDZfOWRrRHhJaVc0eTd5LUx5cklRTXJPb3dUalNWNnBEc0E1TVlLZDVNRE5SWW84YmdCNXZ6V2ltc3VWRFB1SjN2Nlp6ZUJyWE5LaU1GSnR3QnlFUk9Xc0M3bG93SUlxRnViSlQ2bHNQQkJvWkVVY3lncFcxdUJ4WFNFQ09BUWFKaGtRUGc3RUpiTWlaMlpSZHJValUtRlFfUi15aks?oc=5"
+---
+
+India All-Rounder Naman Dhir Fined For Code Of Conduct Breach Rediff.com
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiugFBVV95cUxOeFZvVlltY2t2X1ZqakVxeVR3UDVnMW02ZHFobDE2SjFTNEl1VWlJZ2lhM1RnUnd4U3BYMVhJVzlKXzVzMXRfckpwLTc0VUwyODAydzhGUUp2YWZhSXBIaGpaWmJrWmRISHBEVVNxaHh0YllNREptVVZxZ3pkSjlnUW1QeDNiWjlVVURZRlFUc0RzUE5GX1hVdWNjUHBYQjZlYXM2MVRhNDF4RU5meWhFOW0zV2doY2t2T2fSAbwBQVVfeXFMTmJ3b0RjM0o3NVlSd0Fud2FLUXZ1LTlnWDZfOWRrRHhJaVc0eTd5LUx5cklRTXJPb3dUalNWNnBEc0E1TVlLZDVNRE5SWW84YmdCNXZ6V2ltc3VWRFB1SjN2Nlp6ZUJyWE5LaU1GSnR3QnlFUk9Xc0M3bG93SUlxRnViSlQ2bHNQQkJvWkVVY3lncFcxdUJ4WFNFQ09BUWFKaGtRUGc3RUpiTWlaMlpSZHJValUtRlFfUi15aks?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

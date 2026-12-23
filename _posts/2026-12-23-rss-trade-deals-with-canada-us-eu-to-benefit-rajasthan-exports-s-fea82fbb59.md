@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Trade deals with Canada, US, EU to benefit Rajasthan exports, says state finance commission chief - ThePrint"
+date: 2026-12-23 22:16:57 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOXFUekhpRUhHWlJvUUVDSkJIQjNhLWc4NWFxcWZSQ2tUSDBzV1VGMGVfT1ZxdUkyR1lnRkNVVzhubXlFTkJ6YjFkaWo2YWxDdUxHeFk3RkxDbWJERk1Uc0N0dnVJSzI3ZGQ4X2xlUzNHNVBqSjU0Y2otbm9tMFVDNDN6bU5JVmNTcVhvck1hdzJsY0w3eEl1c3FmSDg1SUNEMGFDbFA4QUp0ZU5oSklIdkpEeGY0aHQ1SU03WFlfMkZ6cUlYN25LR9IBzgFBVV95cUxNWUdJQUlzMEw5dTRRdUtrckZHM0YyS0xDbWxYTGZZNzFIU0lmb2tGNzJOWGFGbkltaDM4NEZjeG1sc0dUb2c5aXVXVFB5S1ZsVVhLeWVxWW5QNU9EZVYzNDc2cHZabHJSbHhiS0JhQTh0Ynl2Skh6amZuVmM3LWpWYUR6SHFlUDdJY3JQTjhrQWVEMTdZVDNQaHEwc1c3d2x5UU5TdW80MXgzVzNVS095ek1RT05DOXIwR2diMmxRZGUzQzRsaXF5amtNb3hpdw?oc=5"
+---
+
+Trade deals with Canada, US, EU to benefit Rajasthan exports, says state finance commission chief ThePrint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOXFUekhpRUhHWlJvUUVDSkJIQjNhLWc4NWFxcWZSQ2tUSDBzV1VGMGVfT1ZxdUkyR1lnRkNVVzhubXlFTkJ6YjFkaWo2YWxDdUxHeFk3RkxDbWJERk1Uc0N0dnVJSzI3ZGQ4X2xlUzNHNVBqSjU0Y2otbm9tMFVDNDN6bU5JVmNTcVhvck1hdzJsY0w3eEl1c3FmSDg1SUNEMGFDbFA4QUp0ZU5oSklIdkpEeGY0aHQ1SU03WFlfMkZ6cUlYN25LR9IBzgFBVV95cUxNWUdJQUlzMEw5dTRRdUtrckZHM0YyS0xDbWxYTGZZNzFIU0lmb2tGNzJOWGFGbkltaDM4NEZjeG1sc0dUb2c5aXVXVFB5S1ZsVVhLeWVxWW5QNU9EZVYzNDc2cHZabHJSbHhiS0JhQTh0Ynl2Skh6amZuVmM3LWpWYUR6SHFlUDdJY3JQTjhrQWVEMTdZVDNQaHEwc1c3d2x5UU5TdW80MXgzVzNVS095ek1RT05DOXIwR2diMmxRZGUzQzRsaXF5amtNb3hpdw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

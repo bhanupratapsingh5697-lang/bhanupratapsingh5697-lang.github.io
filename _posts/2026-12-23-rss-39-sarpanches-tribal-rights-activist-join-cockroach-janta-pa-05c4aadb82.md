@@ -1,0 +1,17 @@
+---
+layout: post
+title: "39 Sarpanches, Tribal Rights Activist Join Cockroach Janta Party In Rajasthan - NDTV"
+date: 2026-12-23 22:40:15 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMivAFBVV95cUxPT3hzNTRaV2NKb0MzTW1fcUR6VmVFMDNEUU1Ld0FsbXlpTTBoTmFGd0pVdVRSY1hpa01KalRILV9OVWZfY3FqZDltdkRBNUVIZThBVjR2UElxMzRGZlZnVWxwUWVHQ0FtbjJOd1VJcUZOS0t1WmlraUw0dXdxcFcxWEhwUms2aHNkVTJFcVA3YXhKTE9BMXQtbnNMbU91eWNMaEs0Nm5ubTRzaGJEUmhfZEtQZkVlenFTRlpUUtIBxAFBVV95cUxQZWM0dGlyaXgyYl9fekY5TUVpMWxfMUM3Wjd3dm5JNE1vVlRLYkh2UDlma1RmdGUtOUEyanItbnZCMjNhUWNWZERXMllFdXdiNFliUmtJakZCNFBncGswcGJJY0pteDNOMXNPbG9KNzl3dlVGX0h0TTNqT21CZjk4LXBZMUFuODlaX0VkQ1RuLWV1TFpfMFMyV3pON2R6SHFYcTlPVlRXN1dtOHg3SGFwZDYxc01Xb1hrOW9CSEhXc3B3ZXRI?oc=5"
+---
+
+39 Sarpanches, Tribal Rights Activist Join Cockroach Janta Party In Rajasthan NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxPT3hzNTRaV2NKb0MzTW1fcUR6VmVFMDNEUU1Ld0FsbXlpTTBoTmFGd0pVdVRSY1hpa01KalRILV9OVWZfY3FqZDltdkRBNUVIZThBVjR2UElxMzRGZlZnVWxwUWVHQ0FtbjJOd1VJcUZOS0t1WmlraUw0dXdxcFcxWEhwUms2aHNkVTJFcVA3YXhKTE9BMXQtbnNMbU91eWNMaEs0Nm5ubTRzaGJEUmhfZEtQZkVlenFTRlpUUtIBxAFBVV95cUxQZWM0dGlyaXgyYl9fekY5TUVpMWxfMUM3Wjd3dm5JNE1vVlRLYkh2UDlma1RmdGUtOUEyanItbnZCMjNhUWNWZERXMllFdXdiNFliUmtJakZCNFBncGswcGJJY0pteDNOMXNPbG9KNzl3dlVGX0h0TTNqT21CZjk4LXBZMUFuODlaX0VkQ1RuLWV1TFpfMFMyV3pON2R6SHFYcTlPVlRXN1dtOHg3SGFwZDYxc01Xb1hrOW9CSEhXc3B3ZXRI?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

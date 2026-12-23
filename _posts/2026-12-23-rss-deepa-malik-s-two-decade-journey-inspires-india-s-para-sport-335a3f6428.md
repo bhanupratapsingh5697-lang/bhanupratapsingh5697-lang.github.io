@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Deepa Malik's Two-Decade Journey Inspires India's Para-Sports Growth - Rediff.com"
+date: 2026-12-23 21:26:02 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLW50TFNONm1rd0JGNkwzVExlLXZ2dHRxZXFITXpUbzdpNmlWVzRHTDB4U01NSjZwOGI0TG80Nm5ZZEw3OXZINzAxcjREc3RwdWRSczRqTHJWMnM1R3dwcC1kRDVEZ2VNczN6RGxEdnVkYTBvNlVXTmFDeHM2M1QzdjVfQUN4X00xbHVtSWJVSU96ZjNCallfZlFqdkdUd1hYVzA4OU1lamhoT0szaG9OMUk1MNIBtgFBVV95cUxPZFczYkZxZGJMenNPQUVITFF2TXRab005Rm9nYUxrS3doUzVRRl9iVHZfbFNKTWdWZVBYWE55dTRvZ09Ldk9vWHA3b3BRLTJScW1KMVlibjExdmxYMkxyb3FfNDk3Rkc3ZDAyUHJWTTZ2TW1CUHpmSWxKanBNT25TZmdWY1pCMlNpMTR5VU8wZGlFbE9ieTBRUGNEMThjWm1pUjBYcmVOTkFHbmREU0FvNUFCZGNyZw?oc=5"
+---
+
+Deepa Malik's Two-Decade Journey Inspires India's Para-Sports Growth Rediff.com
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxQLW50TFNONm1rd0JGNkwzVExlLXZ2dHRxZXFITXpUbzdpNmlWVzRHTDB4U01NSjZwOGI0TG80Nm5ZZEw3OXZINzAxcjREc3RwdWRSczRqTHJWMnM1R3dwcC1kRDVEZ2VNczN6RGxEdnVkYTBvNlVXTmFDeHM2M1QzdjVfQUN4X00xbHVtSWJVSU96ZjNCallfZlFqdkdUd1hYVzA4OU1lamhoT0szaG9OMUk1MNIBtgFBVV95cUxPZFczYkZxZGJMenNPQUVITFF2TXRab005Rm9nYUxrS3doUzVRRl9iVHZfbFNKTWdWZVBYWE55dTRvZ09Ldk9vWHA3b3BRLTJScW1KMVlibjExdmxYMkxyb3FfNDk3Rkc3ZDAyUHJWTTZ2TW1CUHpmSWxKanBNT25TZmdWY1pCMlNpMTR5VU8wZGlFbE9ieTBRUGNEMThjWm1pUjBYcmVOTkFHbmREU0FvNUFCZGNyZw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
