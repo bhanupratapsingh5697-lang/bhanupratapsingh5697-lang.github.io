@@ -1,0 +1,17 @@
+---
+layout: post
+title: "‘Higher the public office…’: Rajasthan HC refuses to quash FIR against IAS officer - The Indian Express"
+date: 2026-12-23 07:00:23 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNc3NjWGQ1Z1FFeHFjTUZVSVpMSWZ2bS1WLW45LTlCcm1YbGFtZDkzV3hPTUk4d2V2b1FGaEtnRl83a2hnWTNQTzlaUm84QUx1eDVWZWlWM3hVdVFyMUZXUzZOeU0zTUVjdVp3Ql9BWkEzRTBnMlJrX1cxdG1SVmVBeEtGbVhRRVAzYS1oQmVkMk12SWpjbWJvQkRLYkh4RzlRRTJrVEtsUG9YLWJWQVdvZmc2MW9aX2xHTDFfd0FzazlXXzhHVlVLa0YzOURucTdCd1HSAdgBQVVfeXFMTlpfZDQtTGxHV0pteGoxRjE0LUtJYjc1MVRwaWM2VWg0LWJjSjNvU1lFUHFrVnFhTjE5UC1EdERxSWhsa3ZyQXkwNWNGYmp2TUJNMTdCemNpelJicEZzTlVJcGp0S1F4WnF6RFduYW5ucmw0WGU0OXNRa0xHa3J4azBrYll1VlBadmM5Y292d0JqeGl1c3d0MG53WmJjM1g0djE4eFZFa0dTeUxpdTNQcmxTQ0lNWFBDaEdnT3M1MXNxYzNaREtDZXFwUzl4azNCczItYU1ITFA1?oc=5"
+---
+
+‘Higher the public office…’: Rajasthan HC refuses to quash FIR against IAS officer The Indian Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNc3NjWGQ1Z1FFeHFjTUZVSVpMSWZ2bS1WLW45LTlCcm1YbGFtZDkzV3hPTUk4d2V2b1FGaEtnRl83a2hnWTNQTzlaUm84QUx1eDVWZWlWM3hVdVFyMUZXUzZOeU0zTUVjdVp3Ql9BWkEzRTBnMlJrX1cxdG1SVmVBeEtGbVhRRVAzYS1oQmVkMk12SWpjbWJvQkRLYkh4RzlRRTJrVEtsUG9YLWJWQVdvZmc2MW9aX2xHTDFfd0FzazlXXzhHVlVLa0YzOURucTdCd1HSAdgBQVVfeXFMTlpfZDQtTGxHV0pteGoxRjE0LUtJYjc1MVRwaWM2VWg0LWJjSjNvU1lFUHFrVnFhTjE5UC1EdERxSWhsa3ZyQXkwNWNGYmp2TUJNMTdCemNpelJicEZzTlVJcGp0S1F4WnF6RFduYW5ucmw0WGU0OXNRa0xHa3J4azBrYll1VlBadmM5Y292d0JqeGl1c3d0MG53WmJjM1g0djE4eFZFa0dTeUxpdTNQcmxTQ0lNWFBDaEdnT3M1MXNxYzNaREtDZXFwUzl4azNCczItYU1ITFA1?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

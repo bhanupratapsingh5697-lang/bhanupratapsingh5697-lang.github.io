@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rajasthan zila parishad polls: BJP springs surprise in Karauli, Congress wins 2, BSP 1 - India Today"
+date: 2026-12-22 21:47:45 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWm41V3dGblktYm8tdXFZZWo1UEhIZU5xWHI1cWxGelNHaDBFbVVmNjlQSGZVdkpEdUR4SXA1WXdORnRDUU5SbDRBUDRZdkJjRFZYNHZBaElkaHZ3ajZhcVFscDBEMjlDTjFzVFBWN01pNEVpeDZLX2t0RXo5UkQ4NlBySzdINmZyR01UbWJQdEl4Zkw1YkZfZWllUXpvc2xvb3dsSjloamwyOWloTzJrTkVKa1Fyajk5bk1Kb1Y2OUxFZG1oQmxSNGdJYm5Tb1dLZ0pGZG82LU0wM0tNUUNFStIB5gFBVV95cUxNY2N4QnpKd3VMdzljNmVLZ3JabVFHWmctNGV3aXhLVzdTSjRQSklZTHhSV29tRWJVa3FiT1JFZzlJTlc5Y2FOV0VaZVpxWTR4V0UtZG52eG1DUnYxZGJkVUxqa2toQlpkX0piRWkxdzc5SlVVejRkVUgzQTJ0QVN5RW55UkM2cm5IV29mLU5PTXZhcThSazBxdXNrYW0zRFRjZC1EQUZTSUM4MWxadXZlaXRKaS1yUWtYd1B1QXJRTXl1STZCTUowR2hUZVNieUEza20yRTN1bUFHQlFlNC1id0Q5bElpUQ?oc=5"
+---
+
+Rajasthan zila parishad polls: BJP springs surprise in Karauli, Congress wins 2, BSP 1 India Today
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNWm41V3dGblktYm8tdXFZZWo1UEhIZU5xWHI1cWxGelNHaDBFbVVmNjlQSGZVdkpEdUR4SXA1WXdORnRDUU5SbDRBUDRZdkJjRFZYNHZBaElkaHZ3ajZhcVFscDBEMjlDTjFzVFBWN01pNEVpeDZLX2t0RXo5UkQ4NlBySzdINmZyR01UbWJQdEl4Zkw1YkZfZWllUXpvc2xvb3dsSjloamwyOWloTzJrTkVKa1Fyajk5bk1Kb1Y2OUxFZG1oQmxSNGdJYm5Tb1dLZ0pGZG82LU0wM0tNUUNFStIB5gFBVV95cUxNY2N4QnpKd3VMdzljNmVLZ3JabVFHWmctNGV3aXhLVzdTSjRQSklZTHhSV29tRWJVa3FiT1JFZzlJTlc5Y2FOV0VaZVpxWTR4V0UtZG52eG1DUnYxZGJkVUxqa2toQlpkX0piRWkxdzc5SlVVejRkVUgzQTJ0QVN5RW55UkM2cm5IV29mLU5PTXZhcThSazBxdXNrYW0zRFRjZC1EQUZTSUM4MWxadXZlaXRKaS1yUWtYd1B1QXJRTXl1STZCTUowR2hUZVNieUEza20yRTN1bUFHQlFlNC1id0Q5bElpUQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

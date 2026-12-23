@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Aman Sehrawat Clinches 61kg National Title; Deepak Punia Suffers Upset - Rediff.com"
+date: 2026-12-22 21:55:05 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbXRLcEx6SXg5dXFuWTlqN2o3bmNUSVlvZy10TEljQlhHT3NleV9uSGZqZ3lmTl9UVk91OGZnUTI5YXlLdk1nVnhNbTFvZ1VMVkYyamU4akpJYzlCT3k3MjhlSUV0V0tvRlk2X3BFYTNQUDVob0pJTjAxaUlSdFp1ZHZlREU5Rzh3anBnWDlFWTlxZWwwNGIwb2R1dUZoWEVjZW5QdDVCa0lyekE5YnRXS3hSN00xTnBpXzdRaUln0gHAAUFVX3lxTFBaUmtZd01SNnlXMnB6OXhUb1ZTYTA2d1MtLTVUcGhrUkFFUS1VaDJ2bVA3SWFhdy1Ta1g3eXJRMHlfd0dkUVl1cmRmbDhNV3FfdTdacjY0bDdSZGVMVUVWNWRxMlhaaHd0UlpyeDhYVjZ3c0pnbUctLWkyUkRld0dBd1RYbWc2WHl0eXNzcExYQjQyS3Mtd0EzS3RDdTljbGg2U2pZcTBLN2h3YkFJRTcxTjVST01wZjdiYlB1VFcwaQ?oc=5"
+---
+
+Aman Sehrawat Clinches 61kg National Title; Deepak Punia Suffers Upset Rediff.com
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxPbXRLcEx6SXg5dXFuWTlqN2o3bmNUSVlvZy10TEljQlhHT3NleV9uSGZqZ3lmTl9UVk91OGZnUTI5YXlLdk1nVnhNbTFvZ1VMVkYyamU4akpJYzlCT3k3MjhlSUV0V0tvRlk2X3BFYTNQUDVob0pJTjAxaUlSdFp1ZHZlREU5Rzh3anBnWDlFWTlxZWwwNGIwb2R1dUZoWEVjZW5QdDVCa0lyekE5YnRXS3hSN00xTnBpXzdRaUln0gHAAUFVX3lxTFBaUmtZd01SNnlXMnB6OXhUb1ZTYTA2d1MtLTVUcGhrUkFFUS1VaDJ2bVA3SWFhdy1Ta1g3eXJRMHlfd0dkUVl1cmRmbDhNV3FfdTdacjY0bDdSZGVMVUVWNWRxMlhaaHd0UlpyeDhYVjZ3c0pnbUctLWkyUkRld0dBd1RYbWc2WHl0eXNzcExYQjQyS3Mtd0EzS3RDdTljbGg2U2pZcTBLN2h3YkFJRTcxTjVST01wZjdiYlB1VFcwaQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

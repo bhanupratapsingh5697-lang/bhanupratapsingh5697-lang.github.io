@@ -1,0 +1,17 @@
+---
+layout: post
+title: "India beat Sri Lanka by 5 wickets as Axar, Abhishek and Sooryavanshi shine - Al Jazeera"
+date: 2026-12-22 23:08:38 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdGR5RWlKRS1reUVzbVBpTmwwdG0yT1YwMlF5bUUtTlE2UzZMeXk0WjhjQUtTeUd4dWxvZnI2dkRJTmdnbGIzaVAwdG9vTzQ3NFJQNHpJMEJaazROamVTZC1CTW95d0pWRVZNS3JlY3djQWQycVdMS29iT1YteUNudGNzZXB0UnNZdWpIbkRXNHNsa3BwbnhZRG1jWjl5UF8wOUNIMTlXY2xEOTFWQ0dnMjZNZVV1SEFE0gG-AUFVX3lxTFBRZC1ydXF2YndkTnJWTmhZbloxZ201S19ocDNRcXdTZ0hFMUp0aElZQ2FaXzU5bG9jVXA2bkQ2RmFwZnNmamhDRFcyTEF0SXJmZDNVVkoyaGZqeFNqNlpIaV9ibEVtMGpZSGFhQVVwS3NGY0JGTHVnR0VWQm5lUzBIaHZDUEI2V21UVjRXV1FFb3piVE5Md2p4SzZWYUhfamYtWGhwcVdYN0ZpMDBXek1XN1N3c1hVNng3LUdrWXc?oc=5"
+---
+
+India beat Sri Lanka by 5 wickets as Axar, Abhishek and Sooryavanshi shine Al Jazeera
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdGR5RWlKRS1reUVzbVBpTmwwdG0yT1YwMlF5bUUtTlE2UzZMeXk0WjhjQUtTeUd4dWxvZnI2dkRJTmdnbGIzaVAwdG9vTzQ3NFJQNHpJMEJaazROamVTZC1CTW95d0pWRVZNS3JlY3djQWQycVdMS29iT1YteUNudGNzZXB0UnNZdWpIbkRXNHNsa3BwbnhZRG1jWjl5UF8wOUNIMTlXY2xEOTFWQ0dnMjZNZVV1SEFE0gG-AUFVX3lxTFBRZC1ydXF2YndkTnJWTmhZbloxZ201S19ocDNRcXdTZ0hFMUp0aElZQ2FaXzU5bG9jVXA2bkQ2RmFwZnNmamhDRFcyTEF0SXJmZDNVVkoyaGZqeFNqNlpIaV9ibEVtMGpZSGFhQVVwS3NGY0JGTHVnR0VWQm5lUzBIaHZDUEI2V21UVjRXV1FFb3piVE5Md2p4SzZWYUhfamYtWGhwcVdYN0ZpMDBXek1XN1N3c1hVNng3LUdrWXc?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

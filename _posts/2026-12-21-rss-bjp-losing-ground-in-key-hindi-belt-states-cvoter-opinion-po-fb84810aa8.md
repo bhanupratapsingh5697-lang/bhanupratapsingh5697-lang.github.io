@@ -1,0 +1,17 @@
+---
+layout: post
+title: "BJP Losing Ground in Key Hindi Belt States: CVoter Opinion Poll - The Quint"
+date: 2026-12-21 17:11:21 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObjAxdjh0ZUxkajU0Tkd4dXE5bWhjSEozT1ZtSmNIQjg2MDdUa2I1WVIydDZra24xc1d2TlZmNkdhcEoySUpsTVUtblI5NnR1TDl3SV9pT0ZaaHdMcWNwS2wwRWhySUVtQUg4NTRUaUVFenMxZTVhcEhTQ3RhQXNQdDVIRmNvMkE1Q0JRa0YtRDczNkZzYmd5UG5Qbjg3X3pRSUpVelh2QUdyNWRFb3dMeW4taTBUZ3gyTW9kUTVfUHFleE5DYUZ6WXkwSzByUWhkelHSAd8BQVVfeXFMT2s4NXBzdlFLVGhnNzJBdGFSMmVmN0JoUU10YU9wZ25rcEQxeVE3blJ3elpHVDRVZWxWX0Z1RktqQTBlM2JzUWVaZW5OOFZleVdyNVJSakFvVUxTVmdjTlZsOTlIelRVT2d2NE4zdFFXckJqT25MX2tPdDQ3ZDBzUnRoQWtQR3p1WDJsaGx6MFR6QXNoaFNlMjA4QzVTc1ZIaVo5WWFrLWhDYzBZTUhwcDBfRzl2ZlZZcFFyb0hoeXotYnBjWlNDOFNYU1RPbkMzTkZhVU1fOGZ5ZTJFa1Z1VQ?oc=5"
+---
+
+BJP Losing Ground in Key Hindi Belt States: CVoter Opinion Poll The Quint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi0gFBVV95cUxObjAxdjh0ZUxkajU0Tkd4dXE5bWhjSEozT1ZtSmNIQjg2MDdUa2I1WVIydDZra24xc1d2TlZmNkdhcEoySUpsTVUtblI5NnR1TDl3SV9pT0ZaaHdMcWNwS2wwRWhySUVtQUg4NTRUaUVFenMxZTVhcEhTQ3RhQXNQdDVIRmNvMkE1Q0JRa0YtRDczNkZzYmd5UG5Qbjg3X3pRSUpVelh2QUdyNWRFb3dMeW4taTBUZ3gyTW9kUTVfUHFleE5DYUZ6WXkwSzByUWhkelHSAd8BQVVfeXFMT2s4NXBzdlFLVGhnNzJBdGFSMmVmN0JoUU10YU9wZ25rcEQxeVE3blJ3elpHVDRVZWxWX0Z1RktqQTBlM2JzUWVaZW5OOFZleVdyNVJSakFvVUxTVmdjTlZsOTlIelRVT2d2NE4zdFFXckJqT25MX2tPdDQ3ZDBzUnRoQWtQR3p1WDJsaGx6MFR6QXNoaFNlMjA4QzVTc1ZIaVo5WWFrLWhDYzBZTUhwcDBfRzl2ZlZZcFFyb0hoeXotYnBjWlNDOFNYU1RPbkMzTkZhVU1fOGZ5ZTJFa1Z1VQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

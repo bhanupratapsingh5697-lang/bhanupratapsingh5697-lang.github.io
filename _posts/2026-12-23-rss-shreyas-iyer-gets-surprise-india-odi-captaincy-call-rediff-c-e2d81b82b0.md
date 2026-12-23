@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Shreyas Iyer gets surprise India ODI captaincy call - Rediff.com"
+date: 2026-12-23 09:37:52 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYzdwaW81YTA3bGNjSkQtTV9wTlEzNHZxQUlnZ0F0eEVlSlcxQUZDX0dFY3hET2hIWUFaLWpJZTA4aEkxc0FLRVFLd2ozUHBFVlVSazQ4NE9kdVQ1bFRrbnhXR0FteWJ6WFJoZHNSNUJGcVZzY2RuLVgyay1fX3RLWHR0YW1PTEVRY3FoNkxWRDBaU29uekZIdzhIenBwTTNCT0NRdW9YX1VzdEdoZnlFQdIBswFBVV95cUxPdTN0bkd4aE84T2RRQ3BkckRuZmFYZ0RMLVZzUUpBYVMxREc4VE82X25aRU5ITmtIZXpZNzN3eUFxMEJ5TENXWlYyeVhOUHRub1JVR01abHk5QVMyTHU1emowTkF5dzhPMllIckpMX1ZhcEk2eTFPSFZjeFF5VjNjMVhvWkZzNkN2MU1ad09nMGVqMGhZYkhVQUVUbFY1S3RITk9LTmt1aUNNWHNtTFdDeUlBZw?oc=5"
+---
+
+Shreyas Iyer gets surprise India ODI captaincy call Rediff.com
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMisAFBVV95cUxQYzdwaW81YTA3bGNjSkQtTV9wTlEzNHZxQUlnZ0F0eEVlSlcxQUZDX0dFY3hET2hIWUFaLWpJZTA4aEkxc0FLRVFLd2ozUHBFVlVSazQ4NE9kdVQ1bFRrbnhXR0FteWJ6WFJoZHNSNUJGcVZzY2RuLVgyay1fX3RLWHR0YW1PTEVRY3FoNkxWRDBaU29uekZIdzhIenBwTTNCT0NRdW9YX1VzdEdoZnlFQdIBswFBVV95cUxPdTN0bkd4aE84T2RRQ3BkckRuZmFYZ0RMLVZzUUpBYVMxREc4VE82X25aRU5ITmtIZXpZNzN3eUFxMEJ5TENXWlYyeVhOUHRub1JVR01abHk5QVMyTHU1emowTkF5dzhPMllIckpMX1ZhcEk2eTFPSFZjeFF5VjNjMVhvWkZzNkN2MU1ad09nMGVqMGhZYkhVQUVUbFY1S3RITk9LTmt1aUNNWHNtTFdDeUlBZw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

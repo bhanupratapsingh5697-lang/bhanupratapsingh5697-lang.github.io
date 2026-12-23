@@ -1,0 +1,17 @@
+---
+layout: post
+title: "MLAs flag lack of consistent sports policy, shortage of coaches - The New Indian Express"
+date: 2026-12-23 10:13:39 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMixAFBVV95cUxPb0Zsd3lMSTM2MXUzTFVsdnlJVDdPd3NzUXpiSENxclZvaXNRU3Fialg4U0l6WWl2eFdTN2lUbTZGRTA2VUVRZjlyNVEzN3I2ZnhKc2Y4NWg4aDhQQnEyZ0JZMUxGR1NYbnRROWZ1dTd1Y3BINk1QODhGUVp6RFc5YmFHMndrS2t2dUZpSzNuNlFXV3NjNTQwLXFldXhFaDNnQVJaZmhHU2tSZnFTWUk0WnNOczJBLVhOR0xkS085cWlKTEVM0gHSAUFVX3lxTFBkaXYtU2lZelhKTnpQcHlWazE3dmRRYThFWUZ5VG0yV0FCN0dxLVozSE4zbDFDYXJUV0V1UzJ5VGdvQ0lYSkd4Wl8tMVZLOFIxcDJCM2xVLUtHOGsxcjR2RGlpeHRNNzMyZXRld09KS1lTYW5kTkFwdDA4OVdiLWRYSlVtWHFMZ1hPY2htWWlzT0JkVkRXV1ZyWXN6RUx3eHRvNkxYWUlsdmc2UVlrSlU4X2REZUlPY21lZFNTb2NMdjdXa09rc0ttdnJnb2piNnFkQQ?oc=5"
+---
+
+MLAs flag lack of consistent sports policy, shortage of coaches The New Indian Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxPb0Zsd3lMSTM2MXUzTFVsdnlJVDdPd3NzUXpiSENxclZvaXNRU3Fialg4U0l6WWl2eFdTN2lUbTZGRTA2VUVRZjlyNVEzN3I2ZnhKc2Y4NWg4aDhQQnEyZ0JZMUxGR1NYbnRROWZ1dTd1Y3BINk1QODhGUVp6RFc5YmFHMndrS2t2dUZpSzNuNlFXV3NjNTQwLXFldXhFaDNnQVJaZmhHU2tSZnFTWUk0WnNOczJBLVhOR0xkS085cWlKTEVM0gHSAUFVX3lxTFBkaXYtU2lZelhKTnpQcHlWazE3dmRRYThFWUZ5VG0yV0FCN0dxLVozSE4zbDFDYXJUV0V1UzJ5VGdvQ0lYSkd4Wl8tMVZLOFIxcDJCM2xVLUtHOGsxcjR2RGlpeHRNNzMyZXRld09KS1lTYW5kTkFwdDA4OVdiLWRYSlVtWHFMZ1hPY2htWWlzT0JkVkRXV1ZyWXN6RUx3eHRvNkxYWUlsdmc2UVlrSlU4X2REZUlPY21lZFNTb2NMdjdXa09rc0ttdnJnb2piNnFkQQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
