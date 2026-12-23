@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Arunachal Guv urges Army to expand sports programmes in border areas - ThePrint"
+date: 2026-12-23 17:19:21 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa3hOMWlRYzdUMHZGMW53VjJCYkxPZU5MZ2JOZDZBQk0zaUZaWjhSdVByN19SMGxpNkNTT0Zjb3JMX1ZwS1lwbmFEMlVIS0tzVXFCcjJxSkxWWDlsRVpJMW9FU3NFam5FRHp4enpNSWJ0RklVcTNfNVhHV3U4OF83dGpJaUktM3NOV3JPU0xUNVpTWjF5R3dMNlZXY3lLWTNOTkprYzRR0gGrAUFVX3lxTE9YQ1JOelpiYTdocWdJVzhPUlo4ZWQwTHVjNkFWekF2bGlnX0Jjc3F5LU5wOHJFRHpBcjNPVWpYQXlFVEZoWXVpTWZ5ZW1qTGpEczNRaDJEb0pyV2RwTlZvZnVEVmN1R09hZGlIY2VnQ0U3UjlpV2lCdnY3andPNHVQdlJMTTBjMWk0MVZVbXI1YTFZNUZEUHl2Z1ROaHI0TF92eTFWdFBCMnQ2UQ?oc=5"
+---
+
+Arunachal Guv urges Army to expand sports programmes in border areas ThePrint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMipgFBVV95cUxOa3hOMWlRYzdUMHZGMW53VjJCYkxPZU5MZ2JOZDZBQk0zaUZaWjhSdVByN19SMGxpNkNTT0Zjb3JMX1ZwS1lwbmFEMlVIS0tzVXFCcjJxSkxWWDlsRVpJMW9FU3NFam5FRHp4enpNSWJ0RklVcTNfNVhHV3U4OF83dGpJaUktM3NOV3JPU0xUNVpTWjF5R3dMNlZXY3lLWTNOTkprYzRR0gGrAUFVX3lxTE9YQ1JOelpiYTdocWdJVzhPUlo4ZWQwTHVjNkFWekF2bGlnX0Jjc3F5LU5wOHJFRHpBcjNPVWpYQXlFVEZoWXVpTWZ5ZW1qTGpEczNRaDJEb0pyV2RwTlZvZnVEVmN1R09hZGlIY2VnQ0U3UjlpV2lCdnY3andPNHVQdlJMTTBjMWk0MVZVbXI1YTFZNUZEUHl2Z1ROaHI0TF92eTFWdFBCMnQ2UQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

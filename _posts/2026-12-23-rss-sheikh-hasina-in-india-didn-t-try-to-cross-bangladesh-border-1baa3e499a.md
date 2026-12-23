@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Sheikh Hasina In India, Didn't Try To Cross Bangladesh Border: Government Sources - NDTV"
+date: 2026-12-23 15:01:24 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUTN2OFhwbGtOcXFvZkZrYUZiTjBoTUhKMm5fZ19Oc18wdVR5NndiQklYRTRaNFRfMW9RdTByOUhvM2wyZ3RSOEdUbW1xdkhvQU5mcEpodllNNFJwTF9lZVF6RlRMNnlxbE5QYXVnSTEzekpYOWo0RDdybTRHS3FtYkI3S1ItM01mcHVnaGprQnl5eElyLW5faGFrZUZLZjZYVGppUWt4RnozMnZmWXU00gG3AUFVX3lxTE5MZklmT3pDR2hSai00SFQ2Uld4eGpXOHE2bXFuSmNfMVVtNGFiOC14UVZneGU2bjJOcTFCY2NMVVhiUHEzZlRoTWUyN1ZCQ0pkbzRfa2dLUW1sbGdkVDU5NWI2YjRMbEdxN3ZlblFkcE9YZTB5cmRPMWVhS25ra3BaMEVPZlZUa1NtWVhnN0hIT2lSYU01ZWlNMG1pU21Sc0JOUXRpRG5Ic0pMWklTWFpaMDZFdWktWQ?oc=5"
+---
+
+Sheikh Hasina In India, Didn't Try To Cross Bangladesh Border: Government Sources NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxOUTN2OFhwbGtOcXFvZkZrYUZiTjBoTUhKMm5fZ19Oc18wdVR5NndiQklYRTRaNFRfMW9RdTByOUhvM2wyZ3RSOEdUbW1xdkhvQU5mcEpodllNNFJwTF9lZVF6RlRMNnlxbE5QYXVnSTEzekpYOWo0RDdybTRHS3FtYkI3S1ItM01mcHVnaGprQnl5eElyLW5faGFrZUZLZjZYVGppUWt4RnozMnZmWXU00gG3AUFVX3lxTE5MZklmT3pDR2hSai00SFQ2Uld4eGpXOHE2bXFuSmNfMVVtNGFiOC14UVZneGU2bjJOcTFCY2NMVVhiUHEzZlRoTWUyN1ZCQ0pkbzRfa2dLUW1sbGdkVDU5NWI2YjRMbEdxN3ZlblFkcE9YZTB5cmRPMWVhS25ra3BaMEVPZlZUa1NtWVhnN0hIT2lSYU01ZWlNMG1pU21Sc0JOUXRpRG5Ic0pMWklTWFpaMDZFdWktWQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

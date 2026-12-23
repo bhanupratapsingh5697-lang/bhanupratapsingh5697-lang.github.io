@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Westview Sports helmed by Aditya Mittal completes acquisition of Rajasthan Royals - ThePrint"
+date: 2026-12-23 11:16:15 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZUkycnVCY2ZCZFRrTlViNUd4bU1rc3c2U0N1aWJEanM1aFlMQXRQQ0JlekliQkdtbDdhSkJqTm81SDRhMmZPc3VId2ozYjlxWDUxTDAxWHNHUmItOTdTLWVVSVBrT2lmQ0RrUDNwQ05oWUd0ZjRZdmFwSjJuOGYtR21SdlpkMlc4LXZHQ1NycGNoMUpaX1NJNzJaTkZSeE9NbFRDOVZVUDZkX0pwejl4YTYtNEpienPSAbwBQVVfeXFMTlNocWdnaU52T2VmRFNWMkxkeFVES2h0OTItcm5Tc2Nkb3hDeTNYZnROdjd0SWllVWZNdmYxTkRVcGRpSTY2YTQzRUl6UXZUemtTdEZMeTJiemtfZHR6REdWSmZPdXg0dUg4MU5DRU1YeFdqODhwc1hFMUxOamZPWDduRXJrQ0Y5WkdHdUpBMGNHeHFMSDZGRmtMb280czdHTGdVenBHWnBNall3dW5IRi1OV1BEb3ljRXp2U0s?oc=5"
+---
+
+Westview Sports helmed by Aditya Mittal completes acquisition of Rajasthan Royals ThePrint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMitwFBVV95cUxPZUkycnVCY2ZCZFRrTlViNUd4bU1rc3c2U0N1aWJEanM1aFlMQXRQQ0JlekliQkdtbDdhSkJqTm81SDRhMmZPc3VId2ozYjlxWDUxTDAxWHNHUmItOTdTLWVVSVBrT2lmQ0RrUDNwQ05oWUd0ZjRZdmFwSjJuOGYtR21SdlpkMlc4LXZHQ1NycGNoMUpaX1NJNzJaTkZSeE9NbFRDOVZVUDZkX0pwejl4YTYtNEpienPSAbwBQVVfeXFMTlNocWdnaU52T2VmRFNWMkxkeFVES2h0OTItcm5Tc2Nkb3hDeTNYZnROdjd0SWllVWZNdmYxTkRVcGRpSTY2YTQzRUl6UXZUemtTdEZMeTJiemtfZHR6REdWSmZPdXg0dUg4MU5DRU1YeFdqODhwc1hFMUxOamZPWDduRXJrQ0Y5WkdHdUpBMGNHeHFMSDZGRmtMb280czdHTGdVenBHWnBNall3dW5IRi1OV1BEb3ljRXp2U0s?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

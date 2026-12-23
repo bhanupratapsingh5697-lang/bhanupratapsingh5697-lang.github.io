@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Boxer Akhil Kumar Takes On New Role At Sports University - Rediff.com"
+date: 2026-12-23 16:50:03 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOFZvTzFJMzFkVndFVFpJbjhoMHpIZVpmMmk1UDFJWGJ3VVFMalYzYWlncGZBWDJTRVBGOGNQNjR3aUFWN19MeFBKTVYtMmo3LXBQT2pMTk5DN0JSNHhOcWlPYldPMDhJcHFnUWZrelNUTElLTVREN2YzbXFnUjc1YU9RZ25NeW5NS2VyVUV2RDJsbldlclR4ZHBCQzBTUk43aE9FQ0MzaHI1d3I30gGvAUFVX3lxTE95c1YxeEpfbU9kTERFaVJWdVZuQlFsSlB1S3JIczEzeFpRd05YdU1kcnlIVThzdWNxUXBhQWtoYWdYRkh6MEthMlFRaVdVUm5Id09JR1pJdlgzMG84NFdJQ2lsOHdJT2V1MXJxUHpzWGFxcDExV3lVVWg3VnBoaVJSTzk3ZmhNQ1VkeF9rZGF6VEhjZlZXNnFDUXo1bDFQSHBQM0NlRENHVHhkRDhtQUU?oc=5"
+---
+
+Boxer Akhil Kumar Takes On New Role At Sports University Rediff.com
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxPOFZvTzFJMzFkVndFVFpJbjhoMHpIZVpmMmk1UDFJWGJ3VVFMalYzYWlncGZBWDJTRVBGOGNQNjR3aUFWN19MeFBKTVYtMmo3LXBQT2pMTk5DN0JSNHhOcWlPYldPMDhJcHFnUWZrelNUTElLTVREN2YzbXFnUjc1YU9RZ25NeW5NS2VyVUV2RDJsbldlclR4ZHBCQzBTUk43aE9FQ0MzaHI1d3I30gGvAUFVX3lxTE95c1YxeEpfbU9kTERFaVJWdVZuQlFsSlB1S3JIczEzeFpRd05YdU1kcnlIVThzdWNxUXBhQWtoYWdYRkh6MEthMlFRaVdVUm5Id09JR1pJdlgzMG84NFdJQ2lsOHdJT2V1MXJxUHpzWGFxcDExV3lVVWg3VnBoaVJSTzk3ZmhNQ1VkeF9rZGF6VEhjZlZXNnFDUXo1bDFQSHBQM0NlRENHVHhkRDhtQUU?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

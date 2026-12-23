@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Govt job appointment cannot be withheld solely due to pending FIR: Rajasthan HC - The Hans India"
+date: 2026-12-22 23:47:54 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSVk5TDN0cGVUU3czRS1tSWNWMGE3MjhkeTV5V0tmZmViR3JKdmxuR0lWY2ZzcmNRajNEbDBTQmlycUlSbWF0UHJTUU8wc3htSDFBOWt1NVhoeHpsWDJVRzhIcjZSRHdfZnc2QVFLNExmOHdWM3k0WnZvby0tdUJDODNOXzNfS09rZklsV0hxa28wZmhHalYtZmNuTWhsN2V6TUU0Z2FmMXRQNkE1WFQ1WWxMQnpRUmt1TDZWRm00QWdua1BPeDJ2bNIBzgFBVV95cUxQWnl6VkhwNlVaT1FRbXNaR2FKNXI3aFNsYXhmenR5YUFIMUVad2g3M1RSRXlod3Fkd1BQUHBxY0t2SmM0azZVOGVTXzlUYWhabmh4SFZEb0hwcFMzVjV5VTFCM3lINTJqQ280YzZxaHQ5RzRXS0h5bGFIRFBzc0UtMFUyUGZnRTRXc3l1amtTMXBWZHdOOEIzM0pVbDNsdnRjRUlIa2NTQXlSeC13cHEtUVJUaEU0OEpBUXZESW5nQzd0ajFZd2s4LUVqLVQ5UQ?oc=5"
+---
+
+Govt job appointment cannot be withheld solely due to pending FIR: Rajasthan HC The Hans India
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSVk5TDN0cGVUU3czRS1tSWNWMGE3MjhkeTV5V0tmZmViR3JKdmxuR0lWY2ZzcmNRajNEbDBTQmlycUlSbWF0UHJTUU8wc3htSDFBOWt1NVhoeHpsWDJVRzhIcjZSRHdfZnc2QVFLNExmOHdWM3k0WnZvby0tdUJDODNOXzNfS09rZklsV0hxa28wZmhHalYtZmNuTWhsN2V6TUU0Z2FmMXRQNkE1WFQ1WWxMQnpRUmt1TDZWRm00QWdua1BPeDJ2bNIBzgFBVV95cUxQWnl6VkhwNlVaT1FRbXNaR2FKNXI3aFNsYXhmenR5YUFIMUVad2g3M1RSRXlod3Fkd1BQUHBxY0t2SmM0azZVOGVTXzlUYWhabmh4SFZEb0hwcFMzVjV5VTFCM3lINTJqQ280YzZxaHQ5RzRXS0h5bGFIRFBzc0UtMFUyUGZnRTRXc3l1amtTMXBWZHdOOEIzM0pVbDNsdnRjRUlIa2NTQXlSeC13cHEtUVJUaEU0OEpBUXZESW5nQzd0ajFZd2s4LUVqLVQ5UQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

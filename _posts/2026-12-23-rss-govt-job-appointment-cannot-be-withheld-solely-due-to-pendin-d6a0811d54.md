@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Govt job appointment cannot be withheld solely due to pending FIR: Rajasthan HC - National Herald"
+date: 2026-12-23 11:52:55 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVUEzV2hGaW12eWVoSEI5UHRTM1U1eTFhcnQzam9nVEJ3eG1SYWE4ZUdBTHZQaVJ3aG93VUtoYmdxYXRoOEtmUHEwa3JSWDh6dGVaekpBeUhrQXBzZDJ4ek1ZYlMwVnZ5R1hlX1FzU1JDWTlQVktKa2NLcW0wTGU4TW0ybFJLODNDeWNtN1VVYXYwWV9WNUdpSmhaeXFoZFNYU1pYb1JueWptd1MxOFVvT3V4Q09qUnJWaHo2TU5MUzBkREJWSG1scDlTTdIB2AFBVV95cUxQMDNiLVljeXZLc2RBM001ZzNoeG1xbWV6cmlCc2Nhb3BZeENobl9keXJGS2NYenlWck9Fc2RXNi1aQVRTNk5xelJHTXQ0NHVjWjkyY3RXX1VGVWVKMExIQUJtZENXa1JBN0xhNV8zWWRzRHpielBZOGk5RGJIR1pCMXJ3b2Y2d0lZVHcta3dwNUpSSzRpTVJYOFJnTG1Hdkt2dnJJWWZfNG9fQTFGY1g5d0JpWlNKMlZBVlpHRmxYamxYSDVrazNMWkFOQTRVSjRjTW5BRjlSSVc?oc=5"
+---
+
+Govt job appointment cannot be withheld solely due to pending FIR: Rajasthan HC National Herald
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiywFBVV95cUxPVUEzV2hGaW12eWVoSEI5UHRTM1U1eTFhcnQzam9nVEJ3eG1SYWE4ZUdBTHZQaVJ3aG93VUtoYmdxYXRoOEtmUHEwa3JSWDh6dGVaekpBeUhrQXBzZDJ4ek1ZYlMwVnZ5R1hlX1FzU1JDWTlQVktKa2NLcW0wTGU4TW0ybFJLODNDeWNtN1VVYXYwWV9WNUdpSmhaeXFoZFNYU1pYb1JueWptd1MxOFVvT3V4Q09qUnJWaHo2TU5MUzBkREJWSG1scDlTTdIB2AFBVV95cUxQMDNiLVljeXZLc2RBM001ZzNoeG1xbWV6cmlCc2Nhb3BZeENobl9keXJGS2NYenlWck9Fc2RXNi1aQVRTNk5xelJHTXQ0NHVjWjkyY3RXX1VGVWVKMExIQUJtZENXa1JBN0xhNV8zWWRzRHpielBZOGk5RGJIR1pCMXJ3b2Y2d0lZVHcta3dwNUpSSzRpTVJYOFJnTG1Hdkt2dnJJWWZfNG9fQTFGY1g5d0JpWlNKMlZBVlpHRmxYamxYSDVrazNMWkFOQTRVSjRjTW5BRjlSSVc?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
