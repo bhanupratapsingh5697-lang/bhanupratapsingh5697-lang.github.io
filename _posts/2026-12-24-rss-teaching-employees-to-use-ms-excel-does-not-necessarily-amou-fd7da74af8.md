@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Teaching employees to use MS Excel does not necessarily amount to transfer of technology: ITAT - Bar and Bench"
+date: 2026-12-24 20:32:17 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPU0JpdS15NXVfaG83MjlZUFFNQjAtQ3NvZUxJaGRYRmZkNjVlOVlmVllOcUtWX1VoYk1UWTIyTWhxS19OWGR6RWtIWGVTMU9PdHV5Zng4Ti04OXZmNUoxM1QydDZSNG1zcmplM3RnMWJDcUYwUjBVQzNEM0xvTXZlYW9JSS1nMm9JMXlrYk5Jc3F6bWZteGdHZU9qcWJvRHcwTnZ2QzkyWG1SSUV4N2pnM3BiYVJPbTNOQjNaUFc0Z19fM3prTzlGTmRDWUg2YlJmeUdj0gHgAUFVX3lxTE9vajVSZ3Z0SlNBVG5rYnlSZThQNzJqLWZ0SVBLblpJNUl3Q0ZBWnhwQ0NZNU1WTFphbl9FRXNyY1NHSDh0Y2pFQXVyRld0V1dzRi1aV2k3ZUlSNGYxLWpLaU5VTDdqV1NoUnRzbl85T2pjQlBEYkY2dEMzSGQ0OUNEVUYxRVZ1ZGtaaUVLQWhuajF3Vl8zaC1Ob2J3VGtNckhUcGJvaE9kUG42dWEzNlpwUTRRREFNMzA2djBfWVJCOGRJSm1NQkxMVE1kdDdBMWFndldJRlBxaVhyQkhvSzFj?oc=5"
+---
+
+Teaching employees to use MS Excel does not necessarily amount to transfer of technology: ITAT Bar and Bench
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPU0JpdS15NXVfaG83MjlZUFFNQjAtQ3NvZUxJaGRYRmZkNjVlOVlmVllOcUtWX1VoYk1UWTIyTWhxS19OWGR6RWtIWGVTMU9PdHV5Zng4Ti04OXZmNUoxM1QydDZSNG1zcmplM3RnMWJDcUYwUjBVQzNEM0xvTXZlYW9JSS1nMm9JMXlrYk5Jc3F6bWZteGdHZU9qcWJvRHcwTnZ2QzkyWG1SSUV4N2pnM3BiYVJPbTNOQjNaUFc0Z19fM3prTzlGTmRDWUg2YlJmeUdj0gHgAUFVX3lxTE9vajVSZ3Z0SlNBVG5rYnlSZThQNzJqLWZ0SVBLblpJNUl3Q0ZBWnhwQ0NZNU1WTFphbl9FRXNyY1NHSDh0Y2pFQXVyRld0V1dzRi1aV2k3ZUlSNGYxLWpLaU5VTDdqV1NoUnRzbl85T2pjQlBEYkY2dEMzSGQ0OUNEVUYxRVZ1ZGtaaUVLQWhuajF3Vl8zaC1Ob2J3VGtNckhUcGJvaE9kUG42dWEzNlpwUTRRREFNMzA2djBfWVJCOGRJSm1NQkxMVE1kdDdBMWFndldJRlBxaVhyQkhvSzFj?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

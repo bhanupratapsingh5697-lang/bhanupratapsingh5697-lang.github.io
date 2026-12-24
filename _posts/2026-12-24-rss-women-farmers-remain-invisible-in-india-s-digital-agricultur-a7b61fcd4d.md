@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Women farmers remain invisible in India's digital agriculture push, finds report - Down To Earth"
+date: 2026-12-24 12:15:01 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQktMb2lxdGFoaHdQaEdWRWlieEsxNFNST1pkZ3NKWXBEY19KSzFIR3FaMENJU21pZHZ6VUo4TFhrSGVjUUJsWDdDdFE0aThobFZscVZxQ19CaGphTm0yWVdzQWZ6clQxOVRIUXI1QkZjMlE2MDdBa2tIX0g4MTJaczdXVkFCaVFTNW5ZQ2dTS2MtUmZiWE1sYkktNmQ3N3R2eE1ELXNRTGI1bmpMN0UycXR6aVRfSGR1UkFmVXp30gHLAUFVX3lxTE1zRExuVVd5Yzl2WTluRVZtVzhlN1l0eldzc1p0cFM1SFFkUHR5emRYbS1kMjJXZ25jZ0oxZUVubTkxRmxyN1BBS0FCcjRzMFlhVmFia1hMWkgyekhsSEN1ZzVDVDltdkNXNVNHd1N0U2RyZmY0WUFQNTdvWmdoaTBkNjFqMlFudEZCS0dEZjV5RXBKUUNyT21CRnpHLWJYajRWVFVjd2RsZzUwa01hSHpfTmdjd2I4UTM5U3BscVNiMkNwWDM1MF90eXZR?oc=5"
+---
+
+Women farmers remain invisible in India's digital agriculture push, finds report Down To Earth
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxPQktMb2lxdGFoaHdQaEdWRWlieEsxNFNST1pkZ3NKWXBEY19KSzFIR3FaMENJU21pZHZ6VUo4TFhrSGVjUUJsWDdDdFE0aThobFZscVZxQ19CaGphTm0yWVdzQWZ6clQxOVRIUXI1QkZjMlE2MDdBa2tIX0g4MTJaczdXVkFCaVFTNW5ZQ2dTS2MtUmZiWE1sYkktNmQ3N3R2eE1ELXNRTGI1bmpMN0UycXR6aVRfSGR1UkFmVXp30gHLAUFVX3lxTE1zRExuVVd5Yzl2WTluRVZtVzhlN1l0eldzc1p0cFM1SFFkUHR5emRYbS1kMjJXZ25jZ0oxZUVubTkxRmxyN1BBS0FCcjRzMFlhVmFia1hMWkgyekhsSEN1ZzVDVDltdkNXNVNHd1N0U2RyZmY0WUFQNTdvWmdoaTBkNjFqMlFudEZCS0dEZjV5RXBKUUNyT21CRnpHLWJYajRWVFVjd2RsZzUwa01hSHpfTmdjd2I4UTM5U3BscVNiMkNwWDM1MF90eXZR?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

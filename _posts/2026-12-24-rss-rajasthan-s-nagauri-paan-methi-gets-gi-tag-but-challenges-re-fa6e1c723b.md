@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rajasthan's Nagauri paan methi gets GI tag, but challenges remain for farmers - Down To Earth"
+date: 2026-12-24 16:24:42 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMiugFBVV95cUxPLTBoZE5pYURDekVtVE9DSGFzSWZqbnZFTndZY0tldzh6R091cUFxU3ZBUFk3dEtBd2tkZDVzeTBJVm1FRWdiN3RWTzJ2WDkyMmJoU0pneWtNYXNSSkpfSmYtT21EcnZkel9lUjloSE53MWowOHF2OU9SLTRBN2Z0Q0o4eXM1SFBnUWVFOS15d3hIUWRqTTVXTUFyS0hEX0lDNko4T0U5eWtWVzRlZndUMXIzbXQ3RUVYd0HSAccBQVVfeXFMT1h2QXdZa2t3dnlWLXdvdGJPSC1rR1RTVHExOFRNYkszLVVpMUoyX1VTcGxGandWRXRhNk5LbFk2eDYtUFRSZEc5RUV2cnBGVVR3ZENnY21TTDM3d3VSSEFGaDR4bkJxSEZLT1JxTmE5MmtSTHNJRmVLUnpMd1dXeTNwWHFLNVpDT0JkWE5kSEozVm9oOVNMZTBmMWlldlZvbW4zTFhtLVZ2ZC1mV0ZuMmtmUGgxSVlVWW1LZGNYc1VSWm5fbkd6OA?oc=5"
+---
+
+Rajasthan's Nagauri paan methi gets GI tag, but challenges remain for farmers Down To Earth
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiugFBVV95cUxPLTBoZE5pYURDekVtVE9DSGFzSWZqbnZFTndZY0tldzh6R091cUFxU3ZBUFk3dEtBd2tkZDVzeTBJVm1FRWdiN3RWTzJ2WDkyMmJoU0pneWtNYXNSSkpfSmYtT21EcnZkel9lUjloSE53MWowOHF2OU9SLTRBN2Z0Q0o4eXM1SFBnUWVFOS15d3hIUWRqTTVXTUFyS0hEX0lDNko4T0U5eWtWVzRlZndUMXIzbXQ3RUVYd0HSAccBQVVfeXFMT1h2QXdZa2t3dnlWLXdvdGJPSC1rR1RTVHExOFRNYkszLVVpMUoyX1VTcGxGandWRXRhNk5LbFk2eDYtUFRSZEc5RUV2cnBGVVR3ZENnY21TTDM3d3VSSEFGaDR4bkJxSEZLT1JxTmE5MmtSTHNJRmVLUnpMd1dXeTNwWHFLNVpDT0JkWE5kSEozVm9oOVNMZTBmMWlldlZvbW4zTFhtLVZ2ZC1mV0ZuMmtmUGgxSVlVWW1LZGNYc1VSWm5fbkd6OA?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
