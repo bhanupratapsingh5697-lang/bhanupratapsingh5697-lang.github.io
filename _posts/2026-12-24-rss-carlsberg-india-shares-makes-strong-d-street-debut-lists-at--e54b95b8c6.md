@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Carlsberg India shares makes strong D-Street debut, lists at 20% premium - Business Standard"
+date: 2026-12-24 10:00:15 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbXl6c1NoQlZQb1V2REJlWTJYUXdDalY5dUZORksySkpyOC1YSDlmaGxiZzdNczBHRkc3aUlkZ3d4VUIxQW9tSGNOUExBN2U4OWIyUE9OQUNQaEp2eHhuMG8xUVBzTnFNOWJPajRuamdBTlNUR1lTbk9TNVhfbXhyWGI1NEhJWURSZGhyM29uMnJJdW9hMnloZ29ObTJOTHZpcEhHcDBWSXIzRklvRkY0VTFFai1JWFY3ZU5kN0dLQkY1RzdrU3VTM0oyMGtfSlpfMXhB0gHYAUFVX3lxTE04V3dDaEtSSVp2N3FWYTU4TVFyVUJOSFpwLXlsM1cwSlBHczgwZTYwaWtHaERhZnRyRlVlRWpNSHpMME1Raldla0JCQ3p4OEtuaWtQZHlSZ0QtYUF6SXpNSlJBN2d6NExqTDdIMy1lckkxVjdFd1JwajRxUzBBNFAzOGw0eHp6alNjakgxazJteFkwdFJwSnR4ZDJvX1BWSGVRTWZmcUlXUTQ5a20tZ1N0Ynl6SUVjbG1SN3R4UWhER2lzUjF6ZldjSmtqekxFMEtETm4zb0Q4bA?oc=5"
+---
+
+Carlsberg India shares makes strong D-Street debut, lists at 20% premium Business Standard
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbXl6c1NoQlZQb1V2REJlWTJYUXdDalY5dUZORksySkpyOC1YSDlmaGxiZzdNczBHRkc3aUlkZ3d4VUIxQW9tSGNOUExBN2U4OWIyUE9OQUNQaEp2eHhuMG8xUVBzTnFNOWJPajRuamdBTlNUR1lTbk9TNVhfbXhyWGI1NEhJWURSZGhyM29uMnJJdW9hMnloZ29ObTJOTHZpcEhHcDBWSXIzRklvRkY0VTFFai1JWFY3ZU5kN0dLQkY1RzdrU3VTM0oyMGtfSlpfMXhB0gHYAUFVX3lxTE04V3dDaEtSSVp2N3FWYTU4TVFyVUJOSFpwLXlsM1cwSlBHczgwZTYwaWtHaERhZnRyRlVlRWpNSHpMME1Raldla0JCQ3p4OEtuaWtQZHlSZ0QtYUF6SXpNSlJBN2d6NExqTDdIMy1lckkxVjdFd1JwajRxUzBBNFAzOGw0eHp6alNjakgxazJteFkwdFJwSnR4ZDJvX1BWSGVRTWZmcUlXUTQ5a20tZ1N0Ynl6SUVjbG1SN3R4UWhER2lzUjF6ZldjSmtqekxFMEtETm4zb0Q4bA?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

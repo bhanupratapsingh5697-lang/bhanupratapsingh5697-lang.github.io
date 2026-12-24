@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Chinese ultra-thin heat shield becomes new hot property in aerogel technology - South China Morning Post"
+date: 2026-12-24 03:30:13 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWGs2am5iVUZ4ejVEc013bDU5c1o2X1A3LXpwWTJYU3U4SlpjLWxvZjU3d2pHWU00dmhYRGRiUjM1X01YNUpPTTJrcVhzSkZ1M1VQRWZJMmNvbUI3ZXZhbWFCUlBIcEEwbHdCTTg3WUpGRjN2YmJ6QnZGR2tmMVFOTU82SXlNYy1Qalk5R1N6UVZRdlZjdk50Q3NTWnl6UzFGT2VtWnpLajFBYkx0UTJ3cTM5VGJRVUtUNWxSNGNZcnFCYzRLcnVOeU5R0gHKAUFVX3lxTE9sTzVTOVhjS1RsX09IcDc0U21tTjVSR1ZUZm5PX2l3NnRnM1BzY0txMVBpV0tpd2R1bjRWT0xBa2tTZTRPU0lHWE9hM2F3ajl4SHlYZXU2ZlFncTFoY21GeXRzWURkTjVhMlJDbEtyWUxZdUZoX013X0tQRF9ad09EYmExb0VIWDIyV2ZINUd3OE1kYTltdWFQSDhpQ2ZFTTA2UDMyVVZyOWtOWFlrQXk1elc0VDNfUzhOYVVlYjc3NWIwcVdZb0JwWUE?oc=5"
+---
+
+Chinese ultra-thin heat shield becomes new hot property in aerogel technology South China Morning Post
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiygFBVV95cUxPWGs2am5iVUZ4ejVEc013bDU5c1o2X1A3LXpwWTJYU3U4SlpjLWxvZjU3d2pHWU00dmhYRGRiUjM1X01YNUpPTTJrcVhzSkZ1M1VQRWZJMmNvbUI3ZXZhbWFCUlBIcEEwbHdCTTg3WUpGRjN2YmJ6QnZGR2tmMVFOTU82SXlNYy1Qalk5R1N6UVZRdlZjdk50Q3NTWnl6UzFGT2VtWnpLajFBYkx0UTJ3cTM5VGJRVUtUNWxSNGNZcnFCYzRLcnVOeU5R0gHKAUFVX3lxTE9sTzVTOVhjS1RsX09IcDc0U21tTjVSR1ZUZm5PX2l3NnRnM1BzY0txMVBpV0tpd2R1bjRWT0xBa2tTZTRPU0lHWE9hM2F3ajl4SHlYZXU2ZlFncTFoY21GeXRzWURkTjVhMlJDbEtyWUxZdUZoX013X0tQRF9ad09EYmExb0VIWDIyV2ZINUd3OE1kYTltdWFQSDhpQ2ZFTTA2UDMyVVZyOWtOWFlrQXk1elc0VDNfUzhOYVVlYjc3NWIwcVdZb0JwWUE?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

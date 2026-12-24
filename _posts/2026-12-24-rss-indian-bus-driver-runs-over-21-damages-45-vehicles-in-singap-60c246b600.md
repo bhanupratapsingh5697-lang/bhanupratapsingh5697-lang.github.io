@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Indian Bus Driver Runs Over 21, Damages 45 Vehicles In Singapore, Shot Dead - NDTV"
+date: 2026-12-24 07:59:13 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMitgFBVV95cUxQa293aUgwVjY3OHpuaXNWYi05TmFaWDE4UGlkT1BCcWFGTDJ6ZlhIODJ5OTFiUXdSVXN5aWZzeDlNNHhlOUJFbEdfVzZ6QmNBSWd1UWxiNzdTZ3luQVJWQkhzMmx3M3NESHRfNkJyZFpMZUJVS2YyRmVqczU0NjVXOTMzOXR3Tm5QUW9uR0laMHVHZjVKeXFTNHBaZmZ3MDJGdTBrWUdGR3hXbDVDM2xMVkRRT1k4QdIBvgFBVV95cUxQZ2NPTXRib3JPREdNdmtqMi1DWlZmM05LVmZmWi14OUt2WkpGeWlEOUZRSjRyc0NIV0lLZ3M1RWcwSE1nSDNXSC1sVGFQZUE3RGtUaGN3TUVfME40cFlIUGthVU1vVTRuWVA2RENGRGx2YzdIMFA1clZsQ3QtWFRIRGlMY1dRV3IwZGFnSHdyMHRaZzB3Znl1ZXhIdWt0WjY0T3RpSGx0cnhta0NONUZENjMyTEswdVloNmFVZzZB?oc=5"
+---
+
+Indian Bus Driver Runs Over 21, Damages 45 Vehicles In Singapore, Shot Dead NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMitgFBVV95cUxQa293aUgwVjY3OHpuaXNWYi05TmFaWDE4UGlkT1BCcWFGTDJ6ZlhIODJ5OTFiUXdSVXN5aWZzeDlNNHhlOUJFbEdfVzZ6QmNBSWd1UWxiNzdTZ3luQVJWQkhzMmx3M3NESHRfNkJyZFpMZUJVS2YyRmVqczU0NjVXOTMzOXR3Tm5QUW9uR0laMHVHZjVKeXFTNHBaZmZ3MDJGdTBrWUdGR3hXbDVDM2xMVkRRT1k4QdIBvgFBVV95cUxQZ2NPTXRib3JPREdNdmtqMi1DWlZmM05LVmZmWi14OUt2WkpGeWlEOUZRSjRyc0NIV0lLZ3M1RWcwSE1nSDNXSC1sVGFQZUE3RGtUaGN3TUVfME40cFlIUGthVU1vVTRuWVA2RENGRGx2YzdIMFA1clZsQ3QtWFRIRGlMY1dRV3IwZGFnSHdyMHRaZzB3Znl1ZXhIdWt0WjY0T3RpSGx0cnhta0NONUZENjMyTEswdVloNmFVZzZB?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

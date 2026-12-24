@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Exclusive-Sports streamer DAZN explores sale, other options, sources say - Livemint"
+date: 2026-12-24 00:12:14 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNWRLNDhrcGNfMVlDakNnYTNTSUNKLW9ORDZoLWZ5bE1BRlYzMlVveXc2MlpBbHVocUJzQm9HTXZCaVpObUpoREdFWmdYSy1Ba0NEYVVzWlA3ZHVyR2k2NFNOWE5sUVhEdlRJT0NZeEs4NFZlNVJNNmJacXRDLWlNZmhNajNKZndwWFdQaHRuVERndHZVOHNMSzJHMGJ0Q3haYXJ3M3NEaXRkanRfcUV4T0NfR2FPTnJVdkktb1pxNDNEQdIBxwFBVV95cUxQQkVrR1VjUS1SdnphU0YteV8yVW0xMlBIRlRmMHlOU00yTkI0R3UzV2RzQm5BOWxfWS0tYkRzbVZuaWN6a0RfSU9WdGJnQ1NSUHo5bF9PYlFxcG1LRzJzbGQxZG01QTM0cUZGOHZobEJMY2phRU1JWC1GbkVQNnFqa0wxaFd6eHZqT010di1LcE5vUHdpUG5vMWNKTTJJMDctUzFYUzFnN001ZWRXNE4zcTdLZHB3TWw4d1dmRnAxaGZOTVRRbVJR?oc=5"
+---
+
+Exclusive-Sports streamer DAZN explores sale, other options, sources say Livemint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNWRLNDhrcGNfMVlDakNnYTNTSUNKLW9ORDZoLWZ5bE1BRlYzMlVveXc2MlpBbHVocUJzQm9HTXZCaVpObUpoREdFWmdYSy1Ba0NEYVVzWlA3ZHVyR2k2NFNOWE5sUVhEdlRJT0NZeEs4NFZlNVJNNmJacXRDLWlNZmhNajNKZndwWFdQaHRuVERndHZVOHNMSzJHMGJ0Q3haYXJ3M3NEaXRkanRfcUV4T0NfR2FPTnJVdkktb1pxNDNEQdIBxwFBVV95cUxQQkVrR1VjUS1SdnphU0YteV8yVW0xMlBIRlRmMHlOU00yTkI0R3UzV2RzQm5BOWxfWS0tYkRzbVZuaWN6a0RfSU9WdGJnQ1NSUHo5bF9PYlFxcG1LRzJzbGQxZG01QTM0cUZGOHZobEJMY2phRU1JWC1GbkVQNnFqa0wxaFd6eHZqT010di1LcE5vUHdpUG5vMWNKTTJJMDctUzFYUzFnN001ZWRXNE4zcTdLZHB3TWw4d1dmRnAxaGZOTVRRbVJR?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Sagar Defence IPO: Company Eyes Major Expansion In Indigenous Defence Technology - NDTV"
+date: 2026-12-23 19:31:51 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVE5kVzBZMFFaNjJxdkYxNGI5V1M1ZmNoX205VGQ3enh5NHl5OGw1SWl2T2VqME5uU2IxUVdMcTV6Qm4yaXR5SzNBc3E0MVY5WUtuWEE5a0pjbGctRTdONHpfbUU5anVNUktvUGo3eHdnS2xSUXk2YzJnaUppdUEtVE1ieGltVFhFWXZJRDZjRFNidnZ2dFpjNjBlMUxaQTBIVDZnV2FSRDdaQXpUTWhoQ0I2aEZQcDFSR1ZuQUstNHXSAcgBQVVfeXFMTkRsbTFNcHoxQUY0WGhWbDVGZmJteHY1X3VTX3hTbk1vQ18wdGRBaDRoTlM2V3daME56a0MxZzJPbFFxcU9lckhwd2pFQzNVYWUxb1JWV2xJNTRWS2xQbHNURldLMlgxVXpWTnFFSGZjNGx2Q0lxX1pKX0hiako5cl9YOTE0VjB6d2Q1czJ5UUc2a0tlSVA5bnJKb3lUVGdIcW9Pb2NmRm1paFItX2dFV1RfLThrSlZLb1RUalpqN2xGUlhHeEtfS0w?oc=5"
+---
+
+Sagar Defence IPO: Company Eyes Major Expansion In Indigenous Defence Technology NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVE5kVzBZMFFaNjJxdkYxNGI5V1M1ZmNoX205VGQ3enh5NHl5OGw1SWl2T2VqME5uU2IxUVdMcTV6Qm4yaXR5SzNBc3E0MVY5WUtuWEE5a0pjbGctRTdONHpfbUU5anVNUktvUGo3eHdnS2xSUXk2YzJnaUppdUEtVE1ieGltVFhFWXZJRDZjRFNidnZ2dFpjNjBlMUxaQTBIVDZnV2FSRDdaQXpUTWhoQ0I2aEZQcDFSR1ZuQUstNHXSAcgBQVVfeXFMTkRsbTFNcHoxQUY0WGhWbDVGZmJteHY1X3VTX3hTbk1vQ18wdGRBaDRoTlM2V3daME56a0MxZzJPbFFxcU9lckhwd2pFQzNVYWUxb1JWV2xJNTRWS2xQbHNURldLMlgxVXpWTnFFSGZjNGx2Q0lxX1pKX0hiako5cl9YOTE0VjB6d2Q1czJ5UUc2a0tlSVA5bnJKb3lUVGdIcW9Pb2NmRm1paFItX2dFV1RfLThrSlZLb1RUalpqN2xGUlhHeEtfS0w?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

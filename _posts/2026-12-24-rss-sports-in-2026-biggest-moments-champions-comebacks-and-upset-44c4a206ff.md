@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Sports in 2026: Biggest moments, champions, comebacks and upsets | Immersive - The Indian Express"
+date: 2026-12-24 11:22:54 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMW1fRmFkNHdjdVBwMkVKRk45MWU2NjlMMF9qN3hUcG0tSEtvZjdnNTA5emVRa0J4TkNGUTRzaUFZUmVaQUx2ZlN2a2FmREVnWmwwV3NsQmRwcHdVWm9UazVrSUFlVG9pMUJwZmxlcV9XczY3bmtHazZ4RVF6dTlNTHg2RTFtZWFVSlVLYzYwZlI3RHk1Qk1fUW5Sa3liRGdDWHdQZ3V5RTBHR2FYUXQzVHBwMjQtZ9IBvAFBVV95cUxQVzY1dTBLOVFWUmlMS1Y3eC1uOXd0RXZYemFRc1hGdDQ1dlRYc1hkM0tJSHFrSU1ueGxYOUZwRXJycEZKYjlCVlkxM1pDZUlDUTlSY0lVcTRUVFNTTTVjZDBEMlFsZ3ctMjYxMFFiQVFlR3RSWFNKZHJhbmVuVkdhb2JfNzZ1bEM2ZjJubTREZU1najZHVU9HRFBBWVVtNFlTUWJJTWlOVTJGSEdEeXZOcTV6Tm5aYU8yeUZTbA?oc=5"
+---
+
+Sports in 2026: Biggest moments, champions, comebacks and upsets | Immersive The Indian Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMitgFBVV95cUxNMW1fRmFkNHdjdVBwMkVKRk45MWU2NjlMMF9qN3hUcG0tSEtvZjdnNTA5emVRa0J4TkNGUTRzaUFZUmVaQUx2ZlN2a2FmREVnWmwwV3NsQmRwcHdVWm9UazVrSUFlVG9pMUJwZmxlcV9XczY3bmtHazZ4RVF6dTlNTHg2RTFtZWFVSlVLYzYwZlI3RHk1Qk1fUW5Sa3liRGdDWHdQZ3V5RTBHR2FYUXQzVHBwMjQtZ9IBvAFBVV95cUxQVzY1dTBLOVFWUmlMS1Y3eC1uOXd0RXZYemFRc1hGdDQ1dlRYc1hkM0tJSHFrSU1ueGxYOUZwRXJycEZKYjlCVlkxM1pDZUlDUTlSY0lVcTRUVFNTTTVjZDBEMlFsZ3ctMjYxMFFiQVFlR3RSWFNKZHJhbmVuVkdhb2JfNzZ1bEM2ZjJubTREZU1najZHVU9HRFBBWVVtNFlTUWJJTWlOVTJGSEdEeXZOcTV6Tm5aYU8yeUZTbA?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

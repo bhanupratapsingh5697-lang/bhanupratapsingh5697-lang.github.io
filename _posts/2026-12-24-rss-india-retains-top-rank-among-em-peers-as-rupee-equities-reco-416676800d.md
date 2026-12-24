@@ -1,0 +1,17 @@
+---
+layout: post
+title: "India retains top rank among EM peers as rupee, equities recover in November - Livemint"
+date: 2026-12-24 06:01:00 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeHBqUFRyR3FvdmtodndxRTFkb2VMeV9GSjNpOEhEYzU4N3B6X19lR2I5M284M1BhRkJPU0pCbmFTTVQzWkFBWGFtRkpVazNPbnB2NHNmRWdmNXdnN0NSUTFqV1NCLW1ULXBicXRxQ2F1N2NqTW9tbVU0T0Rwc1BYejFsS21fM25TejVhdDZfV3pQVlFTUjNXeTlrUGw2MkRsek43eHVkSlRmWEN1Q2t5WjRZY251Z3FaS0xST1dBNlNqczg2aXfSAcsBQVVfeXFMUHdGM1NpSVUzaGxyZkZOLWk2TnAxWkUzQS1JcVAxaTBtekw0SmJOaFpaUWI1NTF0QTVRZzJkUnZjakZ4Tk0xX0dQVWRjM1RORVVxZVdpSWp5UGx1ZnVUanZ3WGhCUVA1bDZQc2pMa1hnc20yVS16cDB2SE43MHdPRkxKZk4wUjd0WkFxbk1Wd2VFLU1hVU5GM2FuZndaa0JyVXNIaEg2cWhNREVBN3pzVnFKa1dQTVlYenlxeHhHM0Rra0VDeDlQN3NCc0U?oc=5"
+---
+
+India retains top rank among EM peers as rupee, equities recover in November Livemint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMixgFBVV95cUxQeHBqUFRyR3FvdmtodndxRTFkb2VMeV9GSjNpOEhEYzU4N3B6X19lR2I5M284M1BhRkJPU0pCbmFTTVQzWkFBWGFtRkpVazNPbnB2NHNmRWdmNXdnN0NSUTFqV1NCLW1ULXBicXRxQ2F1N2NqTW9tbVU0T0Rwc1BYejFsS21fM25TejVhdDZfV3pQVlFTUjNXeTlrUGw2MkRsek43eHVkSlRmWEN1Q2t5WjRZY251Z3FaS0xST1dBNlNqczg2aXfSAcsBQVVfeXFMUHdGM1NpSVUzaGxyZkZOLWk2TnAxWkUzQS1JcVAxaTBtekw0SmJOaFpaUWI1NTF0QTVRZzJkUnZjakZ4Tk0xX0dQVWRjM1RORVVxZVdpSWp5UGx1ZnVUanZ3WGhCUVA1bDZQc2pMa1hnc20yVS16cDB2SE43MHdPRkxKZk4wUjd0WkFxbk1Wd2VFLU1hVU5GM2FuZndaa0JyVXNIaEg2cWhNREVBN3pzVnFKa1dQTVlYenlxeHhHM0Rra0VDeDlQN3NCc0U?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

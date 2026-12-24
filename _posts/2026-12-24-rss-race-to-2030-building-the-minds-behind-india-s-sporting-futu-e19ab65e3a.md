@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Race to 2030: Building the minds behind India’s sporting future | Hindustan Times - Hindustan Times"
+date: 2026-12-24 08:32:25 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMHRHLUpHVUJYY09HNF9iYjNUMFdUMnpLc0tSWWh2bUlTbHhidkc3azNhRGpFRjg5R200eE5fZnhSaEhaRk1xaHpGaHVUcjBCekJ5cmV5QmhpUTlzb3R1bWp2NDZ5REhkSTR5ODdBYUtxRGkxcmNzMUppZWlyRHhXUEpfMlRMNjRMZ3pWa1l1VUloYld2ZUo1VEdkX0dmdW5WRjhXQWFweUl1WnlsMDJ4bFh0YWJBZkxEUFFxLVo0TDBhYXh6dXpVNEE0TXVPTlNzVUHSAdcBQVVfeXFMUGs1TEl2dHY2R2ZLWGc1bVpjWTdjeUFwcEU4RlA1Ym9QRVdDaTZvQ2JUUUViNmM5QV9xUUMzV3pKY24tSUMtMnlqWXlhS1ZZZGhIVlVqMTY5RTE5ZFEzTm5yMVotWExKcVFPRGVQRVdXeUdtVGlUTnNmRHJ6MHhtcUhWUml5OWFaUWczb0xuU1V6VjQ3NF93TDhkV2tXQVVPXzkxdEl3NXRUS3ZId3RoaTB4c1BoNjI0MVhIYXBQd2JaT3hoZVJpa0R1QlFpX0QtcEFHV3ZOZE0?oc=5"
+---
+
+Race to 2030: Building the minds behind India’s sporting future | Hindustan Times Hindustan Times
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMHRHLUpHVUJYY09HNF9iYjNUMFdUMnpLc0tSWWh2bUlTbHhidkc3azNhRGpFRjg5R200eE5fZnhSaEhaRk1xaHpGaHVUcjBCekJ5cmV5QmhpUTlzb3R1bWp2NDZ5REhkSTR5ODdBYUtxRGkxcmNzMUppZWlyRHhXUEpfMlRMNjRMZ3pWa1l1VUloYld2ZUo1VEdkX0dmdW5WRjhXQWFweUl1WnlsMDJ4bFh0YWJBZkxEUFFxLVo0TDBhYXh6dXpVNEE0TXVPTlNzVUHSAdcBQVVfeXFMUGs1TEl2dHY2R2ZLWGc1bVpjWTdjeUFwcEU4RlA1Ym9QRVdDaTZvQ2JUUUViNmM5QV9xUUMzV3pKY24tSUMtMnlqWXlhS1ZZZGhIVlVqMTY5RTE5ZFEzTm5yMVotWExKcVFPRGVQRVdXeUdtVGlUTnNmRHJ6MHhtcUhWUml5OWFaUWczb0xuU1V6VjQ3NF93TDhkV2tXQVVPXzkxdEl3NXRUS3ZId3RoaTB4c1BoNjI0MVhIYXBQd2JaT3hoZVJpa0R1QlFpX0QtcEFHV3ZOZE0?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
