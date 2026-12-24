@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Pending Criminal Case Does Not Automatically Bar Appointment To Public Office; Individual Assessment... - Verdictum"
+date: 2026-12-22 17:30:31 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQXV2bEZzVUxoRVRfQ1JrREJLMEU4VHRwTEtOcElmbEZfRlZ5NlkyWUJRdXhOdFA2VzZOVnFQMER6QWVfZmlaeDFvXzhDZEU0SVJsV1lVaFBwbk8yN1Btcm5JZ1ROS24tOW8wdTRRMU9PMDc2c0V5UW5ZVUQ5bzhsUHVnMjlQSDhSS3ZuWGhudElEVWo5OVRrWTJMNjRDTFVkR3dXenpYaHhuUXo0QlhsT050aWU1cUU0Q0HSAb8BQVVfeXFMUE5tZExWSlRDelV4b2lxb0kwYnU2RWZrSkFtZ1dOZUdvZjFEUkpyMWNGVVhsQzZxRFFsZzlXdzA5Ri0wM0ZiS2pwdWs5dU95TEdBY3FHbENlVm5jbFc2TzJ2bXNkMjZKX3VkdjI3TnNOc2Z2d01JX2UwMnVRN0twcUZVdndyRmJQNlRqbzVVWFNVZ09Vd1IxSWNlX3lDYnFqNUZHS0JBNTlxZjlCWHNSeFR2bXZlQVhVVFhLaFViOUk?oc=5"
+---
+
+Pending Criminal Case Does Not Automatically Bar Appointment To Public Office; Individual Assessment... Verdictum
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiugFBVV95cUxPQXV2bEZzVUxoRVRfQ1JrREJLMEU4VHRwTEtOcElmbEZfRlZ5NlkyWUJRdXhOdFA2VzZOVnFQMER6QWVfZmlaeDFvXzhDZEU0SVJsV1lVaFBwbk8yN1Btcm5JZ1ROS24tOW8wdTRRMU9PMDc2c0V5UW5ZVUQ5bzhsUHVnMjlQSDhSS3ZuWGhudElEVWo5OVRrWTJMNjRDTFVkR3dXenpYaHhuUXo0QlhsT050aWU1cUU0Q0HSAb8BQVVfeXFMUE5tZExWSlRDelV4b2lxb0kwYnU2RWZrSkFtZ1dOZUdvZjFEUkpyMWNGVVhsQzZxRFFsZzlXdzA5Ri0wM0ZiS2pwdWs5dU95TEdBY3FHbENlVm5jbFc2TzJ2bXNkMjZKX3VkdjI3TnNOc2Z2d01JX2UwMnVRN0twcUZVdndyRmJQNlRqbzVVWFNVZ09Vd1IxSWNlX3lDYnFqNUZHS0JBNTlxZjlCWHNSeFR2bXZlQVhVVFhLaFViOUk?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

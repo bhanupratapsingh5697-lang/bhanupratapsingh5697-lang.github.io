@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Farmers urged to adopt latest technologies in cultivation - The Hindu"
+date: 2026-12-24 18:45:41 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQX0xjVGdzR2lCNmw5enhNU3hCMFpqZS1RdEZDajI3SzFnWEttMWhqQmRWemlDYldDUm5KSnN5cnk5VC1XTTBwZEpvQ3lSR1RSSWZwZHUwU3loTFlfcEE2STdXM1NocEFiazBwak9ubjZYSnV5dGdVSVM4anpFU2JiazZIY2FUSkRPVEVza3U5QXdacHVOOEthZ0pSVzZlcHRMY3hYb1A1eFJTeDNyMWoydHd0VUxxc0NzaWdOYTZEWXdLZWJkNlRZStIBzwFBVV95cUxObkt4RTBTVlNrdlRLMmhxWURMazlfUjFpV25sREQzTkxVN0pPV0ZIcFVFMFdoTmFRWmIzOV84TkQ4QmZBb09UdzJESGRHZWlXN01OSFJSdFpmX21fYjlJX1FMV1ZjRjRQTHJIWXJhd3h0d3FWY1VOZWlWekhiZkNnNTJHbHlmRm1jdjBjVEN1OGlHN1JZR0ZmWndGcW5zRVZHUTRiY3R0WXhHR21qUG0wTHVYSGl3T29PU0ozRmRBdjktSGE4NmtLR3NNbU1JY2M?oc=5"
+---
+
+Farmers urged to adopt latest technologies in cultivation The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQX0xjVGdzR2lCNmw5enhNU3hCMFpqZS1RdEZDajI3SzFnWEttMWhqQmRWemlDYldDUm5KSnN5cnk5VC1XTTBwZEpvQ3lSR1RSSWZwZHUwU3loTFlfcEE2STdXM1NocEFiazBwak9ubjZYSnV5dGdVSVM4anpFU2JiazZIY2FUSkRPVEVza3U5QXdacHVOOEthZ0pSVzZlcHRMY3hYb1A1eFJTeDNyMWoydHd0VUxxc0NzaWdOYTZEWXdLZWJkNlRZStIBzwFBVV95cUxObkt4RTBTVlNrdlRLMmhxWURMazlfUjFpV25sREQzTkxVN0pPV0ZIcFVFMFdoTmFRWmIzOV84TkQ4QmZBb09UdzJESGRHZWlXN01OSFJSdFpmX21fYjlJX1FMV1ZjRjRQTHJIWXJhd3h0d3FWY1VOZWlWekhiZkNnNTJHbHlmRm1jdjBjVEN1OGlHN1JZR0ZmWndGcW5zRVZHUTRiY3R0WXhHR21qUG0wTHVYSGl3T29PU0ozRmRBdjktSGE4NmtLR3NNbU1JY2M?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

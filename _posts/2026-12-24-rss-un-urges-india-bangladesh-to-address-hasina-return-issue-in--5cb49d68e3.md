@@ -1,0 +1,17 @@
+---
+layout: post
+title: "UN urges India, Bangladesh to address Hasina return issue in 'spirit of good neighbourly relations' - The New Indian Express"
+date: 2026-12-24 12:25:24 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUTFYQkdTaGU4Q0laWHpLTWJwckpZOGotTkFCV3lUUVJ6M1o5VUtxYk5ZZkYwREhxNWlSN1R4MFcxdU9zZThXa1E5eUJ0RWJRYlVHSUJYTDhzVnByQVBDTHNQbnVtSllwelFYMWpGWW5hU3BXUTJRQ29zcEVyZDFOdEUyUHlhMFJMT0dwbjZDcUpJREltMERUWjhFMHp1U0J2Q1dGeWNickJPNFdDcnZuUkVsV0Fia1cxbHQ4eF9CWWhRT19fd3I3X1Zjazk3ZWNrbmtkWVMyeXF6MnJPd3VfbNIB7gFBVV95cUxNUlcxYzNOSnJqUFNYLUpvMEtMVHYyNk9saFV3V25FN0xQTlpLeVhlbW9BZ01PYThmUEttbmdmbU5UenpEa1RXeTF0LXFkaU9za1pOV0dCVmUtekhxUDZwUDNLM2hiN0Y2LU9RZEJDVXN4aVh5SElRbUVscU5zQ0xBU2VtTENMc1M1WThpWkJ6RHU0Nm1EYlpPbWpTeGxWSGxaNFBXZXR3SHlHUXNsejdMeTQ3UXhXWExvZktkZEt2RTQ1cmQzTm1RRjlOWW9xVmVGeUZoVXRpT01RMjU2WDZsaF8yb0VKR201cC1ZZFBR?oc=5"
+---
+
+UN urges India, Bangladesh to address Hasina return issue in 'spirit of good neighbourly relations' The New Indian Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi4AFBVV95cUxOUTFYQkdTaGU4Q0laWHpLTWJwckpZOGotTkFCV3lUUVJ6M1o5VUtxYk5ZZkYwREhxNWlSN1R4MFcxdU9zZThXa1E5eUJ0RWJRYlVHSUJYTDhzVnByQVBDTHNQbnVtSllwelFYMWpGWW5hU3BXUTJRQ29zcEVyZDFOdEUyUHlhMFJMT0dwbjZDcUpJREltMERUWjhFMHp1U0J2Q1dGeWNickJPNFdDcnZuUkVsV0Fia1cxbHQ4eF9CWWhRT19fd3I3X1Zjazk3ZWNrbmtkWVMyeXF6MnJPd3VfbNIB7gFBVV95cUxNUlcxYzNOSnJqUFNYLUpvMEtMVHYyNk9saFV3V25FN0xQTlpLeVhlbW9BZ01PYThmUEttbmdmbU5UenpEa1RXeTF0LXFkaU9za1pOV0dCVmUtekhxUDZwUDNLM2hiN0Y2LU9RZEJDVXN4aVh5SElRbUVscU5zQ0xBU2VtTENMc1M1WThpWkJ6RHU0Nm1EYlpPbWpTeGxWSGxaNFBXZXR3SHlHUXNsejdMeTQ3UXhXWExvZktkZEt2RTQ1cmQzTm1RRjlOWW9xVmVGeUZoVXRpT01RMjU2WDZsaF8yb0VKR201cC1ZZFBR?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

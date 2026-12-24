@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Aditya Mittal-Led Westview Sports Takes Over Rajasthan Royals - Rediff.com"
+date: 2026-12-23 16:41:55 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcnN3NHg5N1hGeXBHY1p5WG1NSGZyTFgyV1B4U1ZiQVA5ZEppRlJLM2VoT3RNTTk3TDBPWkd5ZEVaTDdKWU9wZm1tSE1sVm5FSXhzb1BSS0JvOXF0MnJ3SWhtejg5YWJSb09ST0VuZjQ3UzRyMm5oZzMxajQ4Q0RzRGhVMERjMDJaVElJUjZHY3J5NDFMdDZpS2x1ZlBWYy1qcnY2SWZDQU9oaHFOQzdTY29RdG9ibGdudHowLdIBvwFBVV95cUxQWXN1TUVZckQ0WHJZUnFsaGZ0QzRoVWhqOGtYWDhJSlJEd1BVM1NnZWpzSDk5dlVRTzZtWUg1VHYyQ2pTYmJKeGdGMFRHclNtWEZ5RVExVFhGZ3BGSElwNjBtNGFPei1Ub0I5bHFhZWVFZXhKWnZrVjY2ZzZLWmo0OUFiekRFdjliU05kNU05eF9OOVlCc0VQeWZvYkpVaWJ1NVh5WFdQLUtJZzBqREhSWVU4VXh0SFR1SU5Fc25kNA?oc=5"
+---
+
+Aditya Mittal-Led Westview Sports Takes Over Rajasthan Royals Rediff.com
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxNcnN3NHg5N1hGeXBHY1p5WG1NSGZyTFgyV1B4U1ZiQVA5ZEppRlJLM2VoT3RNTTk3TDBPWkd5ZEVaTDdKWU9wZm1tSE1sVm5FSXhzb1BSS0JvOXF0MnJ3SWhtejg5YWJSb09ST0VuZjQ3UzRyMm5oZzMxajQ4Q0RzRGhVMERjMDJaVElJUjZHY3J5NDFMdDZpS2x1ZlBWYy1qcnY2SWZDQU9oaHFOQzdTY29RdG9ibGdudHowLdIBvwFBVV95cUxQWXN1TUVZckQ0WHJZUnFsaGZ0QzRoVWhqOGtYWDhJSlJEd1BVM1NnZWpzSDk5dlVRTzZtWUg1VHYyQ2pTYmJKeGdGMFRHclNtWEZ5RVExVFhGZ3BGSElwNjBtNGFPei1Ub0I5bHFhZWVFZXhKWnZrVjY2ZzZLWmo0OUFiekRFdjliU05kNU05eF9OOVlCc0VQeWZvYkpVaWJ1NVh5WFdQLUtJZzBqREhSWVU4VXh0SFR1SU5Fc25kNA?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

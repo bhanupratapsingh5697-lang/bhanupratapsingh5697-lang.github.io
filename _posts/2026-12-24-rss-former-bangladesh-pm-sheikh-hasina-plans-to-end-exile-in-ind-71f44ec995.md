@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Former Bangladesh PM Sheikh Hasina plans to end exile in India, return home on Dec. 26 - The Hindu"
+date: 2026-12-24 09:59:02 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMEY2OTZqZnlFRFllWnBJQzdPTEpSelhGa2l4bjgwX3VhdTF4SWJNbE5XT1dHRk9MUWZiSXhrNy1hYzY1QWxlcDdCZnFsamoxajRpcFlVb0xmclVTYklhaTRtUndiaG9MbHowU2UyREFDX180QWdZd0RQbzBJNDdUSnozY25LTUlrTFMwUF9GcVAyQk9waVZOVUdLMUpub2RHSkp0a0pObzZuNUQydlJlNmNJSVBqWEttc3FTcjVYM1JBX1F5Y1dXT29tMkNkNWNCSjZXNERjSlbSAd8BQVVfeXFMUHNvM2tCNHFGYzQtQUQ5Tm9ZLTFBUHlwQzdjM1ZJT0pmVmtEMVU4LW1hMVpSUHBfcDNERDZKcVpGMTRkYTU5cHhmZlJuV2FPTkZkRFFXNldFQ0JRWDBPbHNSSVJMU3pwNGRzYU53czZBOXNpcWhNVm02OTE2MzNYYV9KbWpYMVR6X1BObFN1bVZiLWZPTVNNLURvUHNmaUl3ZFhGcEpHMk9odDJDTFFraFF6NFA1THluX1NrWlJXb0FZT09SQTRldU91azFNdVBWYndCZlhfdzRTYjNyTEdYTQ?oc=5"
+---
+
+Former Bangladesh PM Sheikh Hasina plans to end exile in India, return home on Dec. 26 The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMEY2OTZqZnlFRFllWnBJQzdPTEpSelhGa2l4bjgwX3VhdTF4SWJNbE5XT1dHRk9MUWZiSXhrNy1hYzY1QWxlcDdCZnFsamoxajRpcFlVb0xmclVTYklhaTRtUndiaG9MbHowU2UyREFDX180QWdZd0RQbzBJNDdUSnozY25LTUlrTFMwUF9GcVAyQk9waVZOVUdLMUpub2RHSkp0a0pObzZuNUQydlJlNmNJSVBqWEttc3FTcjVYM1JBX1F5Y1dXT29tMkNkNWNCSjZXNERjSlbSAd8BQVVfeXFMUHNvM2tCNHFGYzQtQUQ5Tm9ZLTFBUHlwQzdjM1ZJT0pmVmtEMVU4LW1hMVpSUHBfcDNERDZKcVpGMTRkYTU5cHhmZlJuV2FPTkZkRFFXNldFQ0JRWDBPbHNSSVJMU3pwNGRzYU53czZBOXNpcWhNVm02OTE2MzNYYV9KbWpYMVR6X1BObFN1bVZiLWZPTVNNLURvUHNmaUl3ZFhGcEpHMk9odDJDTFFraFF6NFA1THluX1NrWlJXb0FZT09SQTRldU91azFNdVBWYndCZlhfdzRTYjNyTEdYTQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

@@ -1,0 +1,17 @@
+---
+layout: post
+title: "RJD MP Sanjay Yadav flags outside interference in sports during anti-doping Bill debate - The New Indian Express"
+date: 2026-12-24 12:04:03 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZ3hpVnJyamE0SU1lRVJVMjBUU3pYbHpWcENuZUtmZ1dBQmFZd3U1bF8yaFlVZzJ1dTFNaG5uSHR5RWN0XzNud0IwaE9VUXRuSFU1Qk1SYVhPaTFRVmxNRGhBajY2VnRWb2xfa1BZTnJKV2lHakNYVUFTOHNjcGQwdlJFWGQwSzYzVG9sY0tMQTRUUHY0WUJiMUIxWHBrVmZCN291UWZpRDQ0X0laR1g4WGdTZF95c1BuWl9kV2JGeGxLbFg0UFRGa2VkTUhaTkhnb29CVtIB4gFBVV95cUxQMFpnVlJ3b0paLW4wSnVjekJ1bloweWhtd1ZlQ084Y1RJdjN0Ynh0UjVNN2kzZUlwTkt5ZUFzdmRlOTJkS0tnREVxX3ludEMtamQtbGlLbl8xUmNNS09GWXZ5QlZXa0dlaTV5UXlMcjFLN2JRT2NMRFRJT1hEYkdsVTBCZG13SnI4RHhNQkM5X01ocHhSSU1yTkkyWWhCOHJId0xuZjhaSDlnOXU3eXQ4UmJEb1ByUEFiOFpQVnBRNDFyQU52eWxsUzctZHV4TV92b1hHeWJDZGloMHBqTjd6N1F3?oc=5"
+---
+
+RJD MP Sanjay Yadav flags outside interference in sports during anti-doping Bill debate The New Indian Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQZ3hpVnJyamE0SU1lRVJVMjBUU3pYbHpWcENuZUtmZ1dBQmFZd3U1bF8yaFlVZzJ1dTFNaG5uSHR5RWN0XzNud0IwaE9VUXRuSFU1Qk1SYVhPaTFRVmxNRGhBajY2VnRWb2xfa1BZTnJKV2lHakNYVUFTOHNjcGQwdlJFWGQwSzYzVG9sY0tMQTRUUHY0WUJiMUIxWHBrVmZCN291UWZpRDQ0X0laR1g4WGdTZF95c1BuWl9kV2JGeGxLbFg0UFRGa2VkTUhaTkhnb29CVtIB4gFBVV95cUxQMFpnVlJ3b0paLW4wSnVjekJ1bloweWhtd1ZlQ084Y1RJdjN0Ynh0UjVNN2kzZUlwTkt5ZUFzdmRlOTJkS0tnREVxX3ludEMtamQtbGlLbl8xUmNNS09GWXZ5QlZXa0dlaTV5UXlMcjFLN2JRT2NMRFRJT1hEYkdsVTBCZG13SnI4RHhNQkM5X01ocHhSSU1yTkkyWWhCOHJId0xuZjhaSDlnOXU3eXQ4UmJEb1ByUEFiOFpQVnBRNDFyQU52eWxsUzctZHV4TV92b1hHeWJDZGloMHBqTjd6N1F3?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

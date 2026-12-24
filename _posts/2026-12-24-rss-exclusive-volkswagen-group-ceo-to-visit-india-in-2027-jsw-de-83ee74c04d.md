@@ -1,0 +1,17 @@
+---
+layout: post
+title: "EXCLUSIVE! Volkswagen Group CEO to visit India in 2027; JSW deal in focus - Autocar India"
+date: 2026-12-24 19:04:32 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMkdoTFZtU2NNdXI0UThqX3ZDdTlFbXZRSTdlaU03a3Yxdy1vanZQZ0Jld29xSGZNN0VrQUV1R1I3VWt3dWU4bkdjRUtlSmJDSENpVmNrbjFwNk1fYTNlTUMxMWNybFFtXzRsOUVpODF6bjdvOHMwblY4SDFwWW1IeDlXQUl0dDAwVmJLb2dXUjlhai1OeTUxc0NaM1JxS0FlOEVXZjlIOHJqZUltODJlWkx4TXgxTmfSAbwBQVVfeXFMUFhxSWVubThEQ1l2ZDRsYW5rUDN5d19lMzNqVnI3a3lDNk1qRHFPSnhBM2NQbENPdHJpcW9EOFI0YWZ1LW84ZXJfang4cHBJVUJrN3lTX05zeFdLV3A2NVdUWFhjSF96LVVmaGhLcmdkeVA3clVadDJFcFhFZDVlZ2RWTkw5U0xuWDRiSjVKd0FleFUzTVFSQnczOHk5eHBQY0JsMFAtc1d4UTRWeFBpcU1IVWw2VlUtYUZpcEQ?oc=5"
+---
+
+EXCLUSIVE! Volkswagen Group CEO to visit India in 2027; JSW deal in focus Autocar India
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMitwFBVV95cUxNMkdoTFZtU2NNdXI0UThqX3ZDdTlFbXZRSTdlaU03a3Yxdy1vanZQZ0Jld29xSGZNN0VrQUV1R1I3VWt3dWU4bkdjRUtlSmJDSENpVmNrbjFwNk1fYTNlTUMxMWNybFFtXzRsOUVpODF6bjdvOHMwblY4SDFwWW1IeDlXQUl0dDAwVmJLb2dXUjlhai1OeTUxc0NaM1JxS0FlOEVXZjlIOHJqZUltODJlWkx4TXgxTmfSAbwBQVVfeXFMUFhxSWVubThEQ1l2ZDRsYW5rUDN5d19lMzNqVnI3a3lDNk1qRHFPSnhBM2NQbENPdHJpcW9EOFI0YWZ1LW84ZXJfang4cHBJVUJrN3lTX05zeFdLV3A2NVdUWFhjSF96LVVmaGhLcmdkeVA3clVadDJFcFhFZDVlZ2RWTkw5U0xuWDRiSjVKd0FleFUzTVFSQnczOHk5eHBQY0JsMFAtc1d4UTRWeFBpcU1IVWw2VlUtYUZpcEQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

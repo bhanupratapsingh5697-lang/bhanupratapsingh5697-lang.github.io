@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Foreign Capital, Technology Key To India's Growth Ambitions, Says Neelkanth Mishra - NDTV Profit"
+date: 2026-12-24 16:39:52 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVWV3OWNvVVlJT1l2QzBZMTFMU0ZDR2wtXzhtV0Y4eXE5NHNMeWlLZmpGRVJHbkhYSHpxQWRvWm84aTUtNENUQkcwWno3SGtVMi0tWkRZMkNvQnRHSlNOczRPbzlUMXFiUF9zQzd3WVh0c291VlRfNTlSWTB5Uk13MHlrX3F1aURkZ0U2UmR4REJncmoyUVZ2bXg4dzFfendyUk9KRjBDTlhSZmNFSFUxMmY4N080Ym1OdW04VU9YR3PSAcgBQVVfeXFMT3huWWtsLXpzOTBwbE5USlpFLWNSQU16VmlhZmpTTWFVd2wzcmtWR1ZkWEg2ZEZWdm5xcWI5VWZJM3BHRV9WNVhLWDVYMkFLZlVqNnpOck03dFpQUVpTLTJlaGRvcGtCc29RMGJlSlBfVlhTcGtLOVdUdjh5ankyUERCaDJKU1dJREpmMENzc1JPTDhyOU1FejJjTDR2UXpMeG5BRlNRYm01dWI0VEJTbEpUWEpBeWlIaGM0SVZORWxEUzJEdEhoM1k?oc=5"
+---
+
+Foreign Capital, Technology Key To India's Growth Ambitions, Says Neelkanth Mishra NDTV Profit
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVWV3OWNvVVlJT1l2QzBZMTFMU0ZDR2wtXzhtV0Y4eXE5NHNMeWlLZmpGRVJHbkhYSHpxQWRvWm84aTUtNENUQkcwWno3SGtVMi0tWkRZMkNvQnRHSlNOczRPbzlUMXFiUF9zQzd3WVh0c291VlRfNTlSWTB5Uk13MHlrX3F1aURkZ0U2UmR4REJncmoyUVZ2bXg4dzFfendyUk9KRjBDTlhSZmNFSFUxMmY4N080Ym1OdW04VU9YR3PSAcgBQVVfeXFMT3huWWtsLXpzOTBwbE5USlpFLWNSQU16VmlhZmpTTWFVd2wzcmtWR1ZkWEg2ZEZWdm5xcWI5VWZJM3BHRV9WNVhLWDVYMkFLZlVqNnpOck03dFpQUVpTLTJlaGRvcGtCc29RMGJlSlBfVlhTcGtLOVdUdjh5ankyUERCaDJKU1dJREpmMENzc1JPTDhyOU1FejJjTDR2UXpMeG5BRlNRYm01dWI0VEJTbEpUWEpBeWlIaGM0SVZORWxEUzJEdEhoM1k?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

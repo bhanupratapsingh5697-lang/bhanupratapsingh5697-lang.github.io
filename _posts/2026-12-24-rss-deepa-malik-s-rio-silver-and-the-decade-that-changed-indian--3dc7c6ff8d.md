@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Deepa Malik's Rio silver and the decade that changed Indian para-sports - Business Standard"
+date: 2026-12-24 14:13:17 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbHhyOFJoZkJmdWtzYzZMRndtRWhBaWd1OEQ4NkFNeDBqQ3JyMTFGTkNSNFUxeVd4dzJaYjBTdnAtdWg3SnpacEFoSmlvTnVJc0JUVUhvZEpYc0NQYWdpWWpCdWFsY0JFN0NpUktfdEVuclhHXzdpWEkxTkVoTzJxU2g5dEZ4aGxzc01GNG5nTFRBX2drdGZMaUxENV9zaGFNb05xWGlPbzV0dHVJWXR4MUxjdUZ6ZHYzTXVsazRtbDJvX1ZpbVRWTUZmTGg3VXdzeDhLdDNCUl_SAd4BQVVfeXFMTzlnMG1vN2ZJeWpSUGFibmw2dVM3NW82Y0dKSmN4REp3ejZqTjZ2QldmbWF4RU5tYUVKaVZaWW9FeW9ETmUyeG5fYUVUM2NZOUNrVHdGSDctaFBZWTZXc2J1ay1aNWFPSVhwQUh3dW1fcVVfVXdKVGNVeDltT2gtb25tVjBhLW9CM0NKNHM1T0xURlJ2LXUyNEQtWjVVWlRoU0NQUTdSNzFXTGpCZnVyX2J0elJTZU1TZEo5QTZidXNhbFNOQ0NmSGl1SkxNeHJ1QWdmODl4SVhKSnFOUl9R?oc=5"
+---
+
+Deepa Malik's Rio silver and the decade that changed Indian para-sports Business Standard
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNbHhyOFJoZkJmdWtzYzZMRndtRWhBaWd1OEQ4NkFNeDBqQ3JyMTFGTkNSNFUxeVd4dzJaYjBTdnAtdWg3SnpacEFoSmlvTnVJc0JUVUhvZEpYc0NQYWdpWWpCdWFsY0JFN0NpUktfdEVuclhHXzdpWEkxTkVoTzJxU2g5dEZ4aGxzc01GNG5nTFRBX2drdGZMaUxENV9zaGFNb05xWGlPbzV0dHVJWXR4MUxjdUZ6ZHYzTXVsazRtbDJvX1ZpbVRWTUZmTGg3VXdzeDhLdDNCUl_SAd4BQVVfeXFMTzlnMG1vN2ZJeWpSUGFibmw2dVM3NW82Y0dKSmN4REp3ejZqTjZ2QldmbWF4RU5tYUVKaVZaWW9FeW9ETmUyeG5fYUVUM2NZOUNrVHdGSDctaFBZWTZXc2J1ay1aNWFPSVhwQUh3dW1fcVVfVXdKVGNVeDltT2gtb25tVjBhLW9CM0NKNHM1T0xURlJ2LXUyNEQtWjVVWlRoU0NQUTdSNzFXTGpCZnVyX2J0elJTZU1TZEo5QTZidXNhbFNOQ0NmSGl1SkxNeHJ1QWdmODl4SVhKSnFOUl9R?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
