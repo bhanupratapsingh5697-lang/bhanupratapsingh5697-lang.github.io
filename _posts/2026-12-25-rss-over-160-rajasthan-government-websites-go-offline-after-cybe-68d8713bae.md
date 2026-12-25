@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Over 160 Rajasthan Government Websites Go Offline After Cyberattack Threat - NDTV"
+date: 2026-12-25 13:37:13 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVGF0TUw1MVVMZnlXSThVek1CeGdocExSREN3a0hoX2FJNDJJMkxIVm9DbWJWWnhZeUItRlRvc2FxYzdrWHZQRWJFYmMtcEtyVjJhSFBRcFI4SzlBalhRSTlnSXUxVFEtcHdOQk90dDFtM0I0cTZWNE5iRE5zM2Zwd1BTcUFGeHB1ZGhjWVBkcUktZUhTbURQZFJNZ18yTDBuZXUtdjRncVZ4NDhTeVlGZ0Vpdmg4QdIBvgFBVV95cUxNMkdYZk9NWmNpTFk0N0VNWlF6QVA1VUFjQXNya1plUG1HdS1wSThGOWdXUWtJQjllN19rVlBGM1laME9HdkU1SHhBOTVvSHJDM0hGMXdsblY4Tmljc1prZGprakNweHNZTkQyMmdFbnBaMjZiLUVpbURZUFdmRUtxdUF0R05mdXM3Nld4YlJycGpQY2szTnZqdnZDb25VSFBoTS1wUy1aREJCM1N5WTFvTV9mTk00VDZSQURwbml3?oc=5"
+---
+
+Over 160 Rajasthan Government Websites Go Offline After Cyberattack Threat NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMitgFBVV95cUxQVGF0TUw1MVVMZnlXSThVek1CeGdocExSREN3a0hoX2FJNDJJMkxIVm9DbWJWWnhZeUItRlRvc2FxYzdrWHZQRWJFYmMtcEtyVjJhSFBRcFI4SzlBalhRSTlnSXUxVFEtcHdOQk90dDFtM0I0cTZWNE5iRE5zM2Zwd1BTcUFGeHB1ZGhjWVBkcUktZUhTbURQZFJNZ18yTDBuZXUtdjRncVZ4NDhTeVlGZ0Vpdmg4QdIBvgFBVV95cUxNMkdYZk9NWmNpTFk0N0VNWlF6QVA1VUFjQXNya1plUG1HdS1wSThGOWdXUWtJQjllN19rVlBGM1laME9HdkU1SHhBOTVvSHJDM0hGMXdsblY4Tmljc1prZGprakNweHNZTkQyMmdFbnBaMjZiLUVpbURZUFdmRUtxdUF0R05mdXM3Nld4YlJycGpQY2szTnZqdnZDb25VSFBoTS1wUy1aREJCM1N5WTFvTV9mTk00VDZSQURwbml3?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

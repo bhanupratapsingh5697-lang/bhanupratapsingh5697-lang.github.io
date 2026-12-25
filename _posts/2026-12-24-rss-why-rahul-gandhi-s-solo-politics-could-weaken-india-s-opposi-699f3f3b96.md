@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Why Rahul Gandhi’s Solo Politics Could Weaken India’s Opposition - Frontline Magazine"
+date: 2026-12-24 17:51:29 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMipgFBVV95cUxOeUozMTZXckc3MkoyWS1VY2RJNk5YZGJGOXdDbk9PYTZxRng1QVFpbWV5T3FEd0pVekRWbThWYi1yQWhsVnA5UlpKcWFaZzBQMFpBUVM5cFZpRG9qZE14Tk9xdWJ6Ym1EQ3JLdGM5V0JScGduR0oxX3FGOG9DamdSeXBPUWRDZnF6b3o2NTYtVldaMm1uLVdBbTVhd0FVNGJEWWQxcTVR0gGsAUFVX3lxTFBGVXBWRkZ3anBnN2hGNXRfRzgtU2hpZVhscVJWZlFiU2JrQnM1WC1xeGxnUUYybHl5TGpLZXhMNFVwdzY0RFFIUnIwMDRiLW5GRHhRUThLSzh1VmhBZ1hEeDhJb3NlS2J3dEVwZVp2YXpwMWFVdkJlak1UdUVBMnpzdG9LUFA0dzFoNEN0YW5NR3Y4Nm1ndUltWDFEbV92Tzk5VnRvZjRUYWs3czg?oc=5"
+---
+
+Why Rahul Gandhi’s Solo Politics Could Weaken India’s Opposition Frontline Magazine
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMipgFBVV95cUxOeUozMTZXckc3MkoyWS1VY2RJNk5YZGJGOXdDbk9PYTZxRng1QVFpbWV5T3FEd0pVekRWbThWYi1yQWhsVnA5UlpKcWFaZzBQMFpBUVM5cFZpRG9qZE14Tk9xdWJ6Ym1EQ3JLdGM5V0JScGduR0oxX3FGOG9DamdSeXBPUWRDZnF6b3o2NTYtVldaMm1uLVdBbTVhd0FVNGJEWWQxcTVR0gGsAUFVX3lxTFBGVXBWRkZ3anBnN2hGNXRfRzgtU2hpZVhscVJWZlFiU2JrQnM1WC1xeGxnUUYybHl5TGpLZXhMNFVwdzY0RFFIUnIwMDRiLW5GRHhRUThLSzh1VmhBZ1hEeDhJb3NlS2J3dEVwZVp2YXpwMWFVdkJlak1UdUVBMnpzdG9LUFA0dzFoNEN0YW5NR3Y4Nm1ndUltWDFEbV92Tzk5VnRvZjRUYWs3czg?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

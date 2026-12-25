@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Andhra CM launches two near-space technology projects developed by Red Balloon Aerospace - ThePrint"
+date: 2026-12-25 14:16:07 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQW9vY281Z09KVjFFblgwSHRsakVwWG1pbVdhcUVlWC1hVU9aTXVZdTBRZ1JuUW9jWHNEblZqR0s5Wnh6OVhlWC1GTlgwSTJrTWZKM0EyQkFidldoODNJRFFFYWZSZTR3YkdxanJXeno5TFJWOFBfVldvNmhxaXd5dzljMXBSZ2JzdHZLY1pldWo4b0dzcDVKVy1VVEJMaFkzTDlDZjMzQ3NCX01zQmhfME1YWHJoQVJrdWs0MnFpcWvSAcYBQVVfeXFMUE55Rm5uaHJiWVktT29OMENxdXo5RkEyXy1pand4VTRSOFRubkdsZUQ4amIxVE9hZS14X2NBbnN4RjFWd0N3a1NldUUzbXQyZExJTktkalFycnRULWNUV242Sjd6bHhBbmhrNmVENHVNYzFlYVFfSDJpakpieGxTTmQzTEFUWDlUQ1ZoSkNxNFFQb1c1UmdCcEhIVWUxRHNMNktpWHN6TERUbUQzcGJFQzlYMzU2b010M0o1c3NfbzFJcmlfX2pR?oc=5"
+---
+
+Andhra CM launches two near-space technology projects developed by Red Balloon Aerospace ThePrint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQW9vY281Z09KVjFFblgwSHRsakVwWG1pbVdhcUVlWC1hVU9aTXVZdTBRZ1JuUW9jWHNEblZqR0s5Wnh6OVhlWC1GTlgwSTJrTWZKM0EyQkFidldoODNJRFFFYWZSZTR3YkdxanJXeno5TFJWOFBfVldvNmhxaXd5dzljMXBSZ2JzdHZLY1pldWo4b0dzcDVKVy1VVEJMaFkzTDlDZjMzQ3NCX01zQmhfME1YWHJoQVJrdWs0MnFpcWvSAcYBQVVfeXFMUE55Rm5uaHJiWVktT29OMENxdXo5RkEyXy1pand4VTRSOFRubkdsZUQ4amIxVE9hZS14X2NBbnN4RjFWd0N3a1NldUUzbXQyZExJTktkalFycnRULWNUV242Sjd6bHhBbmhrNmVENHVNYzFlYVFfSDJpakpieGxTTmQzTEFUWDlUQ1ZoSkNxNFFQb1c1UmdCcEhIVWUxRHNMNktpWHN6TERUbUQzcGJFQzlYMzU2b010M0o1c3NfbzFJcmlfX2pR?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

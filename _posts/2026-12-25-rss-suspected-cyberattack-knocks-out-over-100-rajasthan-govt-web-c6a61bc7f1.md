@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Suspected cyberattack knocks out over 100 Rajasthan govt websites - The New Indian Express"
+date: 2026-12-25 12:58:33 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaDhVbkw1OTVmX2hhWm8tc0F3VnVVaWtZWXJGNXpCa3JaTnN5YVpVcUJOVkxDR1NubF8wb1lTMzJ1MVNfVlR1UXZXbG1wTG1SQTBnWDBQUXo1TU9XQjdaZDlmekFnQTU1WmpHRG5PemRvbGk3Q3BwUVBqdnRKY0s2SWxKZmtIMWhVRUJBX0tsWmE3REt2bmJseUtBU3gzRlJxQUQ2ejJOZ2kwUUJGNHJrZHBxZWRScjVKdXJia1ptN0d5ZWhIWGfSAdMBQVVfeXFMTmZ0RDE4TmhzcE1seDhDM1pKMXQtUEdGTVFqczY5aTNGTUh0cktkRnRMbkMyLThWeHVZX21UQVlPcEVaX1REalFzSWhUcTdRclktNGI4T0VnaXRjT2REXzdYWlVjV0piVmZKZWZ4VWY4dExWdnZuVzhrZ2hFeGk0RWlFTlNuby10dXBWaGVhZHZYRUlnQ1FLa2F1NjQzcG5wcFRmVDhGWl9GNFlGeC0wUF9tajJ4YmpONlZpdE4zeWVxZl93REM1Y05MSXExU2o1ckFFRQ?oc=5"
+---
+
+Suspected cyberattack knocks out over 100 Rajasthan govt websites The New Indian Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMixgFBVV95cUxPaDhVbkw1OTVmX2hhWm8tc0F3VnVVaWtZWXJGNXpCa3JaTnN5YVpVcUJOVkxDR1NubF8wb1lTMzJ1MVNfVlR1UXZXbG1wTG1SQTBnWDBQUXo1TU9XQjdaZDlmekFnQTU1WmpHRG5PemRvbGk3Q3BwUVBqdnRKY0s2SWxKZmtIMWhVRUJBX0tsWmE3REt2bmJseUtBU3gzRlJxQUQ2ejJOZ2kwUUJGNHJrZHBxZWRScjVKdXJia1ptN0d5ZWhIWGfSAdMBQVVfeXFMTmZ0RDE4TmhzcE1seDhDM1pKMXQtUEdGTVFqczY5aTNGTUh0cktkRnRMbkMyLThWeHVZX21UQVlPcEVaX1REalFzSWhUcTdRclktNGI4T0VnaXRjT2REXzdYWlVjV0piVmZKZWZ4VWY4dExWdnZuVzhrZ2hFeGk0RWlFTlNuby10dXBWaGVhZHZYRUlnQ1FLa2F1NjQzcG5wcFRmVDhGWl9GNFlGeC0wUF9tajJ4YmpONlZpdE4zeWVxZl93REM1Y05MSXExU2o1ckFFRQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

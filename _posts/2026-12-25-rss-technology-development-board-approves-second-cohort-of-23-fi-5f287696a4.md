@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Technology Development Board approves second cohort of 23 firms - The Hindu"
+date: 2026-12-25 16:44:18 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNmkydGx4YV9KN1hVMzhRYU9oWnNxdTVjWlJ2elFuVFdCbXU0OUdtNDZFSmUwMmszMXJQSi1kOVpYWXgwTWprVUFJeEJNc1BUTkxzTzk0VjFFZDFNRDFmZ0ZaeXl5M1R3NGw4SlMxYTljanJlUFRlS1ZXRUlOa0hGNDl5R1lOckZ6TDZlZ2xXeUdYMGlUSGRSVnZ4cTg4enBDOXcwa0t0cGJFOTJ4MFlEWHdFR2lBVjg2TVk3RlEyYmJNOElSaXFN0gHOAUFVX3lxTFBpaGJhQ1BfY29uZnJVWW03dmJYWXQ3eHlJbVZhZExtZTZPQzNmZThtbk5wTTBoTkx4X3FWMGVJTFBjaEJlN3lqc0RSSG12T1VVVUtZNzQzd1RqWTktMF9ZaDNYaVlRcFNfU2I1cEk5VFBtT05GdWF6SHZOcXZiZkZaaE9GTlREb2pfRzJNc0FSSTVaWUlsVlJBazUzSVE0SGxYREtHeHdsVFpKTmRwZExENWoxdUx6NjBQMXVoa0dDTlgwOVM3TmpDZlhMRUtn?oc=5"
+---
+
+Technology Development Board approves second cohort of 23 firms The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMixwFBVV95cUxQNmkydGx4YV9KN1hVMzhRYU9oWnNxdTVjWlJ2elFuVFdCbXU0OUdtNDZFSmUwMmszMXJQSi1kOVpYWXgwTWprVUFJeEJNc1BUTkxzTzk0VjFFZDFNRDFmZ0ZaeXl5M1R3NGw4SlMxYTljanJlUFRlS1ZXRUlOa0hGNDl5R1lOckZ6TDZlZ2xXeUdYMGlUSGRSVnZ4cTg4enBDOXcwa0t0cGJFOTJ4MFlEWHdFR2lBVjg2TVk3RlEyYmJNOElSaXFN0gHOAUFVX3lxTFBpaGJhQ1BfY29uZnJVWW03dmJYWXQ3eHlJbVZhZExtZTZPQzNmZThtbk5wTTBoTkx4X3FWMGVJTFBjaEJlN3lqc0RSSG12T1VVVUtZNzQzd1RqWTktMF9ZaDNYaVlRcFNfU2I1cEk5VFBtT05GdWF6SHZOcXZiZkZaaE9GTlREb2pfRzJNc0FSSTVaWUlsVlJBazUzSVE0SGxYREtHeHdsVFpKTmRwZExENWoxdUx6NjBQMXVoa0dDTlgwOVM3TmpDZlhMRUtn?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

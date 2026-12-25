@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Jadeja hopes to realise his dream of playing for India - The Hindu"
+date: 2026-12-25 18:34:57 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkJxVWpmSm1OdDAxSmVpNEZWSlgteUhuTU5uUFBTbUNfUUx0MkZ2OWFsZzJhenJ4ZlVHbGhtaExXbkhEczhvRTBrc1U1TGFSLUdLTk5xRnFCRkVxekI2YlBheUx6aDVSZTdqQ2pGVTRyV2ExS1VYaTZzSF82WEdWZnM2YXE4VENjOV81MkxwRG91alE4X0pLMHZrRVVtYUxETVFTQm1zNDk1SjJ4ckRhUFNjSdIBugFBVV95cUxOa3RHaWVXdksxbUVoVzFVVTYtSmpwZWJzbGxITVRmVTBZNl9yMVZoRmtQRk04Y2p4YzFPd0l2NjNMR0RxXzFyd1hiOWttYnBMME5jUW5rdm04LTJoSTBVdGVObDJSajRDd2lFbW5nS3lRMzRyLWhNdUJkaUhGZVVMUHlnNDkzSHJ3VFRTRDFBcGZwYzlaWXZTYXkwVDFjNnVWVF9HdU5rR29MMkZ4ZTJFQ1VuRndvdjI0b1E?oc=5"
+---
+
+Jadeja hopes to realise his dream of playing for India The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkJxVWpmSm1OdDAxSmVpNEZWSlgteUhuTU5uUFBTbUNfUUx0MkZ2OWFsZzJhenJ4ZlVHbGhtaExXbkhEczhvRTBrc1U1TGFSLUdLTk5xRnFCRkVxekI2YlBheUx6aDVSZTdqQ2pGVTRyV2ExS1VYaTZzSF82WEdWZnM2YXE4VENjOV81MkxwRG91alE4X0pLMHZrRVVtYUxETVFTQm1zNDk1SjJ4ckRhUFNjSdIBugFBVV95cUxOa3RHaWVXdksxbUVoVzFVVTYtSmpwZWJzbGxITVRmVTBZNl9yMVZoRmtQRk04Y2p4YzFPd0l2NjNMR0RxXzFyd1hiOWttYnBMME5jUW5rdm04LTJoSTBVdGVObDJSajRDd2lFbW5nS3lRMzRyLWhNdUJkaUhGZVVMUHlnNDkzSHJ3VFRTRDFBcGZwYzlaWXZTYXkwVDFjNnVWVF9HdU5rR29MMkZ4ZTJFQ1VuRndvdjI0b1E?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

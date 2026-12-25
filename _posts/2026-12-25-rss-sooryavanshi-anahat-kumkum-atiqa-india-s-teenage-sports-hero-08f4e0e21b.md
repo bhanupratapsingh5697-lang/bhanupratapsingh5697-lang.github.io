@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Sooryavanshi, Anahat, Kumkum, Atiqa: India's Teenage Sports Heroes Of 2026 - Rediff.com"
+date: 2026-12-25 11:53:38 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUjRTMGp2SE5tZDlMSTg4MUY0UUVrakVXRUNtWDBsSnZQWTVSR0VsMFlMQjNrUUp1LWx5bUpoNnR4enhRSmxfZllNMlA5R3NCaE9qQ1JKb2pJTkY5Nll0TkZ2RlBSMVhocmhCVW5Rc2NTUWJueWZVT0dZenRfOWJFc2ZyT2lsOEI2dTZtXzJhdlpWMEdOa2VtMjRhQ2NsR2t6R1oyTlhGOHdMWEgxaDRUc3l1QUp6elA2Y3pN0gG-AUFVX3lxTFA4eWVOSE9EU21jeDFjZmJrbjktOE9hVW1UdjlnOHhZV2V3bFpDZTJBWjB5S0lOLUszZHpHcjJtY29uYUdHVFpLNnlFUHd2MzZORTQycXJ0Q0NTSGttSWRZOG4tY3hGY1lWRUprOHdLb19QNGpxR05xc3ZDNHl4TklkSWZsRkRlajh2TjBnbG45bVBmWFJpRTY2RHZKTVN4MGVBWnVNdTJXWEYzVldQQkx3RDF4Rzd1ZFRhTVRQcUE?oc=5"
+---
+
+Sooryavanshi, Anahat, Kumkum, Atiqa: India's Teenage Sports Heroes Of 2026 Rediff.com
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUjRTMGp2SE5tZDlMSTg4MUY0UUVrakVXRUNtWDBsSnZQWTVSR0VsMFlMQjNrUUp1LWx5bUpoNnR4enhRSmxfZllNMlA5R3NCaE9qQ1JKb2pJTkY5Nll0TkZ2RlBSMVhocmhCVW5Rc2NTUWJueWZVT0dZenRfOWJFc2ZyT2lsOEI2dTZtXzJhdlpWMEdOa2VtMjRhQ2NsR2t6R1oyTlhGOHdMWEgxaDRUc3l1QUp6elA2Y3pN0gG-AUFVX3lxTFA4eWVOSE9EU21jeDFjZmJrbjktOE9hVW1UdjlnOHhZV2V3bFpDZTJBWjB5S0lOLUszZHpHcjJtY29uYUdHVFpLNnlFUHd2MzZORTQycXJ0Q0NTSGttSWRZOG4tY3hGY1lWRUprOHdLb19QNGpxR05xc3ZDNHl4TklkSWZsRkRlajh2TjBnbG45bVBmWFJpRTY2RHZKTVN4MGVBWnVNdTJXWEYzVldQQkx3RDF4Rzd1ZFRhTVRQcUE?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
