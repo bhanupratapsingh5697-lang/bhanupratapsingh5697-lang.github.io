@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rajasthan CM inaugurates, lays foundation stones for projects worth Rs 6,967 crore - ThePrint"
+date: 2026-12-25 16:17:07 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMitgFBVV95cUxPc3RQSEtrSU1JdVVLNFI5X2RMdWdaX0JnY2Z0UUs2aTlmUFh1ZHRISHRiTXFpT3MtZ0FJM3hVMVNPMlZmNVlZM25iRnlpQjRoZHdkVWJvOHYxQnZtRktuWVM2WmdWNVdSNFE4eXpZNEFIa0ZWQjNtSVJqcE90emU2QWN3b0xuLWx6TlhuYzZJOWVVY0NuRkEtdkRjVWQ4UGdGejdSbVVMSXhMVXRKS3ZkZXI4c01ud9IBuwFBVV95cUxPWXRReEdxaTJaTVQzb2lRTlFYdlJkWVNDZ05nZjU2amJUV0pzX3ZqU0xKeUtCdUhyVTVpc21yR290cjF2UjlXV21fOHJLUndFS1JqR0pRb2YwOVlPVkxEWFU2dkxVMGhuUlhBeFlxV1NtM2g0YWx3RHZaYXE3ampIUEF3MnBWM2hGWXpqVzZwZ09sY21BNHZKSjZPOWpkTy1UOHNsV0FYSHJ4azlyeDR1R21sNXdaQ1Y4bEZr?oc=5"
+---
+
+Rajasthan CM inaugurates, lays foundation stones for projects worth Rs 6,967 crore ThePrint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMitgFBVV95cUxPc3RQSEtrSU1JdVVLNFI5X2RMdWdaX0JnY2Z0UUs2aTlmUFh1ZHRISHRiTXFpT3MtZ0FJM3hVMVNPMlZmNVlZM25iRnlpQjRoZHdkVWJvOHYxQnZtRktuWVM2WmdWNVdSNFE4eXpZNEFIa0ZWQjNtSVJqcE90emU2QWN3b0xuLWx6TlhuYzZJOWVVY0NuRkEtdkRjVWQ4UGdGejdSbVVMSXhMVXRKS3ZkZXI4c01ud9IBuwFBVV95cUxPWXRReEdxaTJaTVQzb2lRTlFYdlJkWVNDZ05nZjU2amJUV0pzX3ZqU0xKeUtCdUhyVTVpc21yR290cjF2UjlXV21fOHJLUndFS1JqR0pRb2YwOVlPVkxEWFU2dkxVMGhuUlhBeFlxV1NtM2g0YWx3RHZaYXE3ampIUEF3MnBWM2hGWXpqVzZwZ09sY21BNHZKSjZPOWpkTy1UOHNsV0FYSHJ4azlyeDR1R21sNXdaQ1Y4bEZr?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

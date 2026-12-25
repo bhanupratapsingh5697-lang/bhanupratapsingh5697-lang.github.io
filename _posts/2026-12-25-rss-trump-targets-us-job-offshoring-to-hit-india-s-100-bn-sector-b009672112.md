@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Trump targets US job offshoring, to hit India's $100-bn sector - Rediff.com"
+date: 2026-12-25 17:50:25 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWFJXTlZLN2JiMU5VdFNUdUdtSldUN21VWGJjbDU0SFFhLURTTHVDMHMyZTExQ0tvSWFpOWJIX2tPWEpfWUJ6NGNXTGp6RzhZUTNuLTNwWFg5QWhCRU9GVHBVNkIyS0cxMlpZR0Y1b0MzN2dXbklPZ05LS2dZTWVLS3d5TkVaZnZJa21wOVI0MHlaUW9oRGY5N1ZxVnUtaHRhWWdsSWhJSUhGQzN6LV9VWkhTSG44ejjSAboBQVVfeXFMUHRQa0diOW5mbXc0UFQ4aEpXUkNEWm5MYUFaak5MUWJzZmRWU3RZbHVBWXVwRWpZMHNzd0otQlRsdzkyM0hKRlZ4LVpfMVdWdmJxQVlOSEtNLTRQR0xpeWtlcW5QTkUyVUF3QklrRHh0N1M1RmlkblhzZ2V6Ym85VnBvcWwwa05hbzBhM2lTdmQ2TkhwT1ozSGFWeGZMV09ydGdudk9ZTzNrRlFMY1IxQ2lFSTF2cHQ1cGhR?oc=5"
+---
+
+Trump targets US job offshoring, to hit India's $100-bn sector Rediff.com
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMitwFBVV95cUxNWFJXTlZLN2JiMU5VdFNUdUdtSldUN21VWGJjbDU0SFFhLURTTHVDMHMyZTExQ0tvSWFpOWJIX2tPWEpfWUJ6NGNXTGp6RzhZUTNuLTNwWFg5QWhCRU9GVHBVNkIyS0cxMlpZR0Y1b0MzN2dXbklPZ05LS2dZTWVLS3d5TkVaZnZJa21wOVI0MHlaUW9oRGY5N1ZxVnUtaHRhWWdsSWhJSUhGQzN6LV9VWkhTSG44ejjSAboBQVVfeXFMUHRQa0diOW5mbXc0UFQ4aEpXUkNEWm5MYUFaak5MUWJzZmRWU3RZbHVBWXVwRWpZMHNzd0otQlRsdzkyM0hKRlZ4LVpfMVdWdmJxQVlOSEtNLTRQR0xpeWtlcW5QTkUyVUF3QklrRHh0N1M1RmlkblhzZ2V6Ym85VnBvcWwwa05hbzBhM2lTdmQ2TkhwT1ozSGFWeGZMV09ydGdudk9ZTzNrRlFMY1IxQ2lFSTF2cHQ1cGhR?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

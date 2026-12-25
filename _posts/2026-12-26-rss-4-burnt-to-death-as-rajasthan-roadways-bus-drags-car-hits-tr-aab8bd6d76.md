@@ -1,0 +1,17 @@
+---
+layout: post
+title: "4 Burnt To Death As Rajasthan Roadways Bus Drags Car, Hits Transformer - NDTV"
+date: 2026-12-26 00:06:58 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeHI0d2tacWtLTjNiR1FlN3pjVEh0eXRPLUtHSDZTeXcyVDZOdzg4QjlvYWxaOFA5bG5nVjZPc0E1QUQzbk1jVVBWNVNGa0RPVnVfaTFIZ2JnLXozVm55N01oTmF2eEFuRkpDVGQzb21wMmthUHRHMEZiNXdTaWpxQmthbjlVandQMTczcndHSDRqekZnN20yMVhrZWZUaG9Qb21OZzY3UThwVElIbXRSWjJ30gG6AUFVX3lxTE5XMnA1eWVkVThfUGQ1WWlUY3RfOHRSdmItNFY0US10TEtGN0o1dGY0Z2owRDk0d2J3WjRidDJzZ2lJTVpyQWtOVzE3THVPT1NJNi1HU3RGdTl4eDBnYzU4bXVtd1NuVHJZYUZqUzVoWFllZE1kYUZ6SjJHd3J6ZWpLZzhaRHZEQlBJSUtpQjBSZ2pSLVR0ck5hSkt0TEhkRFE2eGotUE1LdGRxQ1pBU2ZYcEVjbWhPNk9PUQ?oc=5"
+---
+
+4 Burnt To Death As Rajasthan Roadways Bus Drags Car, Hits Transformer NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxNeHI0d2tacWtLTjNiR1FlN3pjVEh0eXRPLUtHSDZTeXcyVDZOdzg4QjlvYWxaOFA5bG5nVjZPc0E1QUQzbk1jVVBWNVNGa0RPVnVfaTFIZ2JnLXozVm55N01oTmF2eEFuRkpDVGQzb21wMmthUHRHMEZiNXdTaWpxQmthbjlVandQMTczcndHSDRqekZnN20yMVhrZWZUaG9Qb21OZzY3UThwVElIbXRSWjJ30gG6AUFVX3lxTE5XMnA1eWVkVThfUGQ1WWlUY3RfOHRSdmItNFY0US10TEtGN0o1dGY0Z2owRDk0d2J3WjRidDJzZ2lJTVpyQWtOVzE3THVPT1NJNi1HU3RGdTl4eDBnYzU4bXVtd1NuVHJZYUZqUzVoWFllZE1kYUZ6SjJHd3J6ZWpLZzhaRHZEQlBJSUtpQjBSZ2pSLVR0ck5hSkt0TEhkRFE2eGotUE1LdGRxQ1pBU2ZYcEVjbWhPNk9PUQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

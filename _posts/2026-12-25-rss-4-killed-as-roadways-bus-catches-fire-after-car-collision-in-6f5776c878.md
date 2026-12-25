@@ -1,0 +1,17 @@
+---
+layout: post
+title: "4 killed as Roadways bus catches fire after car collision in Rajasthan’s Chomu | India News - Hindustan Times"
+date: 2026-12-25 21:49:31 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM0Z4b0RaYm9id2lCcm1iV1JCZU5sOG9JQkN3RHZ4S1FqTGtxYWJIc3plZjNjZU5RVU9qUTZzWEs3ZE4yUFpEYnNad0lBRlo2R1BpZWJ4N3hZb0JVdTNLYU9fLWlXMjhITy1mRHF3V2YycU0tSWNpZEZjeU1uRzM0VGNRWHMtOGlvZ1owOHJsY3A3S1VVeThMajhoTXE1U1dKTEkxUml1RXM2UjRIYWh3TEpEdUYtNUVQdUhNNVNmbDFrTy13N1ViczF3cTR1b2xxSEQzTGVDbEt2Z9IB3wFBVV95cUxQVmxUalA0UTF0NHo0LW5lMEx5dmNyeVJ4ZmtjZVlZeGNGcXRnc08xUWVOcHlBcU5lcWxmOUw3YllDWTJrX0xYLXJPdmx2S0hqRjN2NUpSY0VvOW9Qc1dLTVNKUEtOS3AwX3ZIRFRqb0xjNkh2bEZIX3EtbndFb21GSGQtVzNWXzYxY1BqaVFzU1VxM3ZFTE8yMkpXNU4xWThsbFExU1dYLTVENFl3cUFfYXBFUjNZQi1UTWNEb0VtcHI4dzZxclVhc0RZUkFIUDk3dlV3LTRkVkJ3aDBDbEhV?oc=5"
+---
+
+4 killed as Roadways bus catches fire after car collision in Rajasthan’s Chomu | India News Hindustan Times
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM0Z4b0RaYm9id2lCcm1iV1JCZU5sOG9JQkN3RHZ4S1FqTGtxYWJIc3plZjNjZU5RVU9qUTZzWEs3ZE4yUFpEYnNad0lBRlo2R1BpZWJ4N3hZb0JVdTNLYU9fLWlXMjhITy1mRHF3V2YycU0tSWNpZEZjeU1uRzM0VGNRWHMtOGlvZ1owOHJsY3A3S1VVeThMajhoTXE1U1dKTEkxUml1RXM2UjRIYWh3TEpEdUYtNUVQdUhNNVNmbDFrTy13N1ViczF3cTR1b2xxSEQzTGVDbEt2Z9IB3wFBVV95cUxQVmxUalA0UTF0NHo0LW5lMEx5dmNyeVJ4ZmtjZVlZeGNGcXRnc08xUWVOcHlBcU5lcWxmOUw3YllDWTJrX0xYLXJPdmx2S0hqRjN2NUpSY0VvOW9Qc1dLTVNKUEtOS3AwX3ZIRFRqb0xjNkh2bEZIX3EtbndFb21GSGQtVzNWXzYxY1BqaVFzU1VxM3ZFTE8yMkpXNU4xWThsbFExU1dYLTVENFl3cUFfYXBFUjNZQi1UTWNEb0VtcHI4dzZxclVhc0RZUkFIUDk3dlV3LTRkVkJ3aDBDbEhV?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

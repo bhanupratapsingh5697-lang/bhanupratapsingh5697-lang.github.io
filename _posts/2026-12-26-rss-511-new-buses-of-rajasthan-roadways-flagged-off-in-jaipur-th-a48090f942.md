@@ -1,0 +1,17 @@
+---
+layout: post
+title: "511 new buses of Rajasthan Roadways flagged off in Jaipur - The Hindu"
+date: 2026-12-26 01:49:00 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNHpOc2U4TVpsdXV6N0JZVUVRR2tSSTNFVkdOQ1UzR3EzRFM2YmZhTDMyZ1pYbV9VNTN6V3I0ZFVKVTZ1SzBNWXF6Q1pWbWtYMVhIV3hERTdkMTJuZWdDdE1GSGRJc3VVbW5QeDNFT3JyZFF3c3V6SnBpRUw1dzZOZmRkdDBqM1ZxX2g3SVdTeV95MTBtbjVwNHNoX0VpYnU2TXkwdUlQcV9nM2VWWWJNWmpVdGdFUGNiRGZhZi1wNTNLeEd00gHLAUFVX3lxTE5IY08zV0szZW5LblVZZUxLSmI1bUpvaWUwQXBkejdUZlBQakNUek1kd2ZiYUs2dGUtbFN6d19vdWNUUmpPWVlGclVaeG5WeW5Wd2hzZHRXY1hnallheFBPTERpTEdzSUVOMmdiV3laTko4MzN6TmQzVWlPeGpYdU0xTkpuNnFtLWZPdm9waE81T1ZSLUNsdmFSRlVYV2VkVHRSQjE3eGVVcC1WRC1DMEdvcFJKYlBCWGotQTJZRThTLVlaT2NLOFExZEQ0?oc=5"
+---
+
+511 new buses of Rajasthan Roadways flagged off in Jaipur The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxQNHpOc2U4TVpsdXV6N0JZVUVRR2tSSTNFVkdOQ1UzR3EzRFM2YmZhTDMyZ1pYbV9VNTN6V3I0ZFVKVTZ1SzBNWXF6Q1pWbWtYMVhIV3hERTdkMTJuZWdDdE1GSGRJc3VVbW5QeDNFT3JyZFF3c3V6SnBpRUw1dzZOZmRkdDBqM1ZxX2g3SVdTeV95MTBtbjVwNHNoX0VpYnU2TXkwdUlQcV9nM2VWWWJNWmpVdGdFUGNiRGZhZi1wNTNLeEd00gHLAUFVX3lxTE5IY08zV0szZW5LblVZZUxLSmI1bUpvaWUwQXBkejdUZlBQakNUek1kd2ZiYUs2dGUtbFN6d19vdWNUUmpPWVlGclVaeG5WeW5Wd2hzZHRXY1hnallheFBPTERpTEdzSUVOMmdiV3laTko4MzN6TmQzVWlPeGpYdU0xTkpuNnFtLWZPdm9waE81T1ZSLUNsdmFSRlVYV2VkVHRSQjE3eGVVcC1WRC1DMEdvcFJKYlBCWGotQTJZRThTLVlaT2NLOFExZEQ0?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

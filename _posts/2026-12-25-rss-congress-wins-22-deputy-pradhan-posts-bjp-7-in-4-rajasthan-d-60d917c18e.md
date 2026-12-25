@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Congress Wins 22 Deputy Pradhan Posts, BJP 7 In 4 Rajasthan Districts - NDTV"
+date: 2026-12-25 23:25:21 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMirgFBVV95cUxQQlUxZHdodHp0QlRqRmZzVFJIc2pGQklZajh1N3UybndBZklfNFNSYTBXV1M3czVVVENxaTJpNTBaNzB5OTFFajN6a2hXQWwzV3UzRU8wQ2lsYTdvREFDd04tSmpYVy1Kd0h1NkNBbTM3NWU0SGxzbXJKOVVMTEhWVWZtenB2ajliT242NU1hc0J5b2xUTG1ZaHJyMVJmUmFKdnBJZHQyNkcwUnBDU1HSAbYBQVVfeXFMT3lBT2tyTEROXzZRd1d5WFVydGt6cTEwY3I4cVhpbHl1M2Faa0ExMEZJU0JRcTZmMzBLelVGZnlPVmh6eGdLQUpVV2l6MW5qVlVUMUNtMU9kNDFZT0VvV2RWSkNMalRPUnJVQ0NBZ1RrdHZrd3FvVE81dFdGLTlxN1AyaVdlX3hNZHVfSGV3d0FDOFo3WXlqc2stUnJ5SWJNeHBsNFFLYzZGeFBlWVJuR2V0Y09BY3c?oc=5"
+---
+
+Congress Wins 22 Deputy Pradhan Posts, BJP 7 In 4 Rajasthan Districts NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMirgFBVV95cUxQQlUxZHdodHp0QlRqRmZzVFJIc2pGQklZajh1N3UybndBZklfNFNSYTBXV1M3czVVVENxaTJpNTBaNzB5OTFFajN6a2hXQWwzV3UzRU8wQ2lsYTdvREFDd04tSmpYVy1Kd0h1NkNBbTM3NWU0SGxzbXJKOVVMTEhWVWZtenB2ajliT242NU1hc0J5b2xUTG1ZaHJyMVJmUmFKdnBJZHQyNkcwUnBDU1HSAbYBQVVfeXFMT3lBT2tyTEROXzZRd1d5WFVydGt6cTEwY3I4cVhpbHl1M2Faa0ExMEZJU0JRcTZmMzBLelVGZnlPVmh6eGdLQUpVV2l6MW5qVlVUMUNtMU9kNDFZT0VvV2RWSkNMalRPUnJVQ0NBZ1RrdHZrd3FvVE81dFdGLTlxN1AyaVdlX3hNZHVfSGV3d0FDOFo3WXlqc2stUnJ5SWJNeHBsNFFLYzZGeFBlWVJuR2V0Y09BY3c?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

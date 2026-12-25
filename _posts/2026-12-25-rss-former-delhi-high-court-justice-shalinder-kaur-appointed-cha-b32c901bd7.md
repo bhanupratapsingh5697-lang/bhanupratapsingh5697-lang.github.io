@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Former Delhi High Court Justice Shalinder Kaur appointed chairperson of Mediation Council of India - Bar and Bench"
+date: 2026-12-25 08:29:59 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTFkzZEdZNHg0cDc5Rk5VNmF1M0hRdXN3R3I4MTFVWEx1RVFPRFZxdjdVOUZyNzRBT3Q4bmg4U3F2TzJfdE52ODZNMUNjMHhUdlU0T3FyNk1QemNUVi0xNE9OaHdJS3c1X1hYX2d6TUNlNUpmM2FOM1VqaEc2eWVCcWVlb08wbk1yWFpMVUtUeXpZMlR2cXFLak1Hc0gwYkxsbVBTVkpMdExRX2E4Slpzb1psOXdxbENZYjVySFJ6ODhqaTlNVEpNVFlySdIB2AFBVV95cUxONTdsS2V4dGJjYmNvMFZiZEdfRlVyU3M5R0JManRGWEo4Z3JGSzdQeWx1THZwTm54eFVkRHE1RUFxdDJkVkZxS2liRVNOdXNhejZjQVFKOG9QaWZOb2xwcnpMNGhrSXJCWG51QldyVC1tVkJzSElkMjY5eDhxMEhMVUV6c05KX2NraW1Qc2xQd3lqY3VTRC0wdmpEZWs4S0JMeG9JRHdMNVlFZV9ISG9KMENRdmVWQlVQRXNHbV9uNVhCM05TYmhfbDdtN0dRYlNuMXNiVUxGb0k?oc=5"
+---
+
+Former Delhi High Court Justice Shalinder Kaur appointed chairperson of Mediation Council of India Bar and Bench
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiywFBVV95cUxPTFkzZEdZNHg0cDc5Rk5VNmF1M0hRdXN3R3I4MTFVWEx1RVFPRFZxdjdVOUZyNzRBT3Q4bmg4U3F2TzJfdE52ODZNMUNjMHhUdlU0T3FyNk1QemNUVi0xNE9OaHdJS3c1X1hYX2d6TUNlNUpmM2FOM1VqaEc2eWVCcWVlb08wbk1yWFpMVUtUeXpZMlR2cXFLak1Hc0gwYkxsbVBTVkpMdExRX2E4Slpzb1psOXdxbENZYjVySFJ6ODhqaTlNVEpNVFlySdIB2AFBVV95cUxONTdsS2V4dGJjYmNvMFZiZEdfRlVyU3M5R0JManRGWEo4Z3JGSzdQeWx1THZwTm54eFVkRHE1RUFxdDJkVkZxS2liRVNOdXNhejZjQVFKOG9QaWZOb2xwcnpMNGhrSXJCWG51QldyVC1tVkJzSElkMjY5eDhxMEhMVUV6c05KX2NraW1Qc2xQd3lqY3VTRC0wdmpEZWs4S0JMeG9JRHdMNVlFZV9ISG9KMENRdmVWQlVQRXNHbV9uNVhCM05TYmhfbDdtN0dRYlNuMXNiVUxGb0k?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
