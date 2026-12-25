@@ -1,0 +1,17 @@
+---
+layout: post
+title: "BJP Top Brass Backs Bhajan Lal Sharma Amid Rajasthan Leadership Buzz, Keeps Watch On ‘Dissent’ - News18"
+date: 2026-12-24 11:31:14 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTnJUeWhpWDREc3JzMU5jSUxkNlpOLVBMWk1NRTE3TE9sZkNLZXJqaGROd2x1dV9fUm5WRGFnN2FWeUU5VWJEc09rVTVXbV80QlozMFdYb0NfSjdfX1FOV2lBX1I5UkpYWEpZckRock9BQS00TEtOOE9iUE5US3RRVnFfTTdidzRpazdXQ29jQ0JaMi1RWlJCRTJuQlJmMEtnUjhfOHNmUWp6NVZMQVFHT0pOMWJRSXFOa3MxbTdSdXl1MFZ3V0NVcU0xZFhBSVBYYjNkZWV30gHbAUFVX3lxTE5hcFBnOFI5d3hKSFZ5VEZsMXEtdmJscGNnSTVXVFFBOGsxcXNUM3pZSnhaYzRMS1Zrd2ZZZndCRU40N0ljTHlxVV9RSVE0T0w1V2FRVXlqcHlLYVRKNTQ1OGFVUXZOcURaTWkzbzJOc3oyYXR3YU5DcUJPOVROcmlWeEdQZUVfLUgwem1XbHV1Z3BILVYtWklpNFBCWnYzdGFnX3F3dm9ZQXQ1NmxNTzVvMVJ1ZjJnRjBEaV9OYTdjN2t3VmxYVEd6LU90OHJydHB6dGpNUnpEYjBKZw?oc=5"
+---
+
+BJP Top Brass Backs Bhajan Lal Sharma Amid Rajasthan Leadership Buzz, Keeps Watch On ‘Dissent’ News18
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTnJUeWhpWDREc3JzMU5jSUxkNlpOLVBMWk1NRTE3TE9sZkNLZXJqaGROd2x1dV9fUm5WRGFnN2FWeUU5VWJEc09rVTVXbV80QlozMFdYb0NfSjdfX1FOV2lBX1I5UkpYWEpZckRock9BQS00TEtOOE9iUE5US3RRVnFfTTdidzRpazdXQ29jQ0JaMi1RWlJCRTJuQlJmMEtnUjhfOHNmUWp6NVZMQVFHT0pOMWJRSXFOa3MxbTdSdXl1MFZ3V0NVcU0xZFhBSVBYYjNkZWV30gHbAUFVX3lxTE5hcFBnOFI5d3hKSFZ5VEZsMXEtdmJscGNnSTVXVFFBOGsxcXNUM3pZSnhaYzRMS1Zrd2ZZZndCRU40N0ljTHlxVV9RSVE0T0w1V2FRVXlqcHlLYVRKNTQ1OGFVUXZOcURaTWkzbzJOc3oyYXR3YU5DcUJPOVROcmlWeEdQZUVfLUgwem1XbHV1Z3BILVYtWklpNFBCWnYzdGFnX3F3dm9ZQXQ1NmxNTzVvMVJ1ZjJnRjBEaV9OYTdjN2t3VmxYVEd6LU90OHJydHB6dGpNUnpEYjBKZw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

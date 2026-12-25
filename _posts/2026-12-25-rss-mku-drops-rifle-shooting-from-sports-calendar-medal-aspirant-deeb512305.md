@@ -1,0 +1,17 @@
+---
+layout: post
+title: "MKU drops rifle shooting from sports calendar, medal aspirants left in limbo - The New Indian Express"
+date: 2026-12-25 08:31:46 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOemp1ZHYyREhSbURFS0xiZGFQS3JZeTBCWlhTMlo3OUFOMkVMQ0ZwWWhjWVJvWnRfdk1CbUdGWHNrZ0ZzR2g4Z3FRc0tKd0JfRjJBT2Ffci1PZHR1aWdmczI2dHl3TjJqS1ZhRjlQekdYbGU5UlpUVnBDMDdpY3JOLVNmVG8zMUh0M0RwWXY5UnNnQ0E1bjJEc05ROFlackw4eldnMmFFN1BoLU9aTHo0dnFMSzhITTJVM3ZpSVgwSUtwSjZ3VGRJVkFmY1prZFk4ZmJpQ9IB4gFBVV95cUxQWFFXS2ExSGdTSTY3MGEtaDluSEQ4VmdzWGhyaGN6X2NmN2tPSWxfM1h1SGFkUE9KbFdOTS1Uc3g5ZTNOdWEwSE14MDlEaGlJYVhuLXdnQzhSbU9Hbm5PdUpDc2wyTDZWdllJTHA5aDduNWpSTGZGTHZBNU94eXo2TUlvdzhDa0JrRmllSlV5bTJRcm1wczFQckhDQnloUDN2ekFiZUJhSnJub3ZxMTFnaFRpSmlGVGo1Zi16cU5vNHZyRWl2MlVtREdQSWhrOXRlVjZHcjk1dWdSUy1rNTYtRjNn?oc=5"
+---
+
+MKU drops rifle shooting from sports calendar, medal aspirants left in limbo The New Indian Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOemp1ZHYyREhSbURFS0xiZGFQS3JZeTBCWlhTMlo3OUFOMkVMQ0ZwWWhjWVJvWnRfdk1CbUdGWHNrZ0ZzR2g4Z3FRc0tKd0JfRjJBT2Ffci1PZHR1aWdmczI2dHl3TjJqS1ZhRjlQekdYbGU5UlpUVnBDMDdpY3JOLVNmVG8zMUh0M0RwWXY5UnNnQ0E1bjJEc05ROFlackw4eldnMmFFN1BoLU9aTHo0dnFMSzhITTJVM3ZpSVgwSUtwSjZ3VGRJVkFmY1prZFk4ZmJpQ9IB4gFBVV95cUxQWFFXS2ExSGdTSTY3MGEtaDluSEQ4VmdzWGhyaGN6X2NmN2tPSWxfM1h1SGFkUE9KbFdOTS1Uc3g5ZTNOdWEwSE14MDlEaGlJYVhuLXdnQzhSbU9Hbm5PdUpDc2wyTDZWdllJTHA5aDduNWpSTGZGTHZBNU94eXo2TUlvdzhDa0JrRmllSlV5bTJRcm1wczFQckhDQnloUDN2ekFiZUJhSnJub3ZxMTFnaFRpSmlGVGo1Zi16cU5vNHZyRWl2MlVtREdQSWhrOXRlVjZHcjk1dWdSUy1rNTYtRjNn?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

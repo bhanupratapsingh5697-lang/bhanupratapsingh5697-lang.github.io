@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Over 100 Rajasthan govt websites taken offline after suspected ransomware threat - Livemint"
+date: 2026-12-25 09:44:35 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMixwFBVV95cUxNUFVtcmJWRjR3cnVWUUg4X09fZE5iOFVRUTRIVTB5YndRTXBnbUU2S0FRWnh0N01uM3lOVWNNNXhPLTZVNVExOXlFc1JUT21jN2ladUdZeWRVdE9fTlhMOTM5UHJFWWRVcFExQ2h0RGVGcm1HUVdVQTZ1MXpIRUtIRzBPemhLbWZPSklLSUt1bk03RGlpdXBldHM2MHVlbU9KRmRwUWZpUlZNNmxVOGVOSGtUdTR3cDFwdUNVb0hwSDFnVFhxa0xF0gHMAUFVX3lxTE9tbmJfRExvaDI1NVNvaV9HbGhuY1MxM2J2WGhGdzRwbUlXSnA3ejJSZDVqY2pibnlkYUh2YUx0eG04RWhNS2RFZjhNcDZpVGdUZ3ZEUEZOUEZGam1NeG54YzhBU0xjV1pjT3VMSUk1M3dLQkdYMDBOVTF1UndxX25MN1l0RE9HblVlMGJiQm5qb3VNMjlkZTE5MUFuR09WWl9VMXVwRUZDNVo2aTN5TmdYdWhuenl5RUIzZHMzTmh0aXRYaGZ4Z0pqRmdEZw?oc=5"
+---
+
+Over 100 Rajasthan govt websites taken offline after suspected ransomware threat Livemint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMixwFBVV95cUxNUFVtcmJWRjR3cnVWUUg4X09fZE5iOFVRUTRIVTB5YndRTXBnbUU2S0FRWnh0N01uM3lOVWNNNXhPLTZVNVExOXlFc1JUT21jN2ladUdZeWRVdE9fTlhMOTM5UHJFWWRVcFExQ2h0RGVGcm1HUVdVQTZ1MXpIRUtIRzBPemhLbWZPSklLSUt1bk03RGlpdXBldHM2MHVlbU9KRmRwUWZpUlZNNmxVOGVOSGtUdTR3cDFwdUNVb0hwSDFnVFhxa0xF0gHMAUFVX3lxTE9tbmJfRExvaDI1NVNvaV9HbGhuY1MxM2J2WGhGdzRwbUlXSnA3ejJSZDVqY2pibnlkYUh2YUx0eG04RWhNS2RFZjhNcDZpVGdUZ3ZEUEZOUEZGam1NeG54YzhBU0xjV1pjT3VMSUk1M3dLQkdYMDBOVTF1UndxX25MN1l0RE9HblVlMGJiQm5qb3VNMjlkZTE5MUFuR09WWl9VMXVwRUZDNVo2aTN5TmdYdWhuenl5RUIzZHMzTmh0aXRYaGZ4Z0pqRmdEZw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

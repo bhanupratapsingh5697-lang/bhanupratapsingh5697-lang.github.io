@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Chip war: Editorial on US-China tech rivalry and weaponisation of technology - Telegraph India"
+date: 2026-12-25 08:23:00 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNS21aa0UyWkxBMEVxUy1TZlh1Njl5UWlIckVlSUNmM09zeW81QnB3TXFhMWdxVFJnRDlkU3hMc0R1dUlBdVZsVXZqZE94Y2txN3FnTkhhclJ1WW9Zay1vTHBsTEFVRDAzaTdJMWJQSzB1S00zUE1ObzJ5SnBHUjZLWkJ4MjNFazQ1VE01MFJVeWJ2cEtONUpZaEFWVS01X0FKVmh6THN4U0xNOUgzNW5CdkJYd3dhRFZUMkJicUdNeDQxSUZ2MG9oRmFQdFo5RzRxQVHSAdcBQVVfeXFMTi1QbHlqQXp3YVE4X3duZm5SOS12aWFFb1JqRW83aUpTcnNsb0NMdkcwcUdBZHBDQmxaT2xlUDhQMUs4TWJxM05rU2piLUZ1cWlUSkdlMDB4eExvV29rRF9GTVRMRHBPUzJtM3BjRGx2UVRiLWFiSjRXOW5YSnV2ZjIxQ05BLUtRcnVBWEdmcDBKV0NKTEVLUW5sZmZkcHVYd195SXFNVEdpNVdiZkRIemJiVXh5eE1kNXZaLTlGcDkwQXp6S2ZjQjRRSEdSM3E1dEdWaUliWnM?oc=5"
+---
+
+Chip war: Editorial on US-China tech rivalry and weaponisation of technology Telegraph India
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNS21aa0UyWkxBMEVxUy1TZlh1Njl5UWlIckVlSUNmM09zeW81QnB3TXFhMWdxVFJnRDlkU3hMc0R1dUlBdVZsVXZqZE94Y2txN3FnTkhhclJ1WW9Zay1vTHBsTEFVRDAzaTdJMWJQSzB1S00zUE1ObzJ5SnBHUjZLWkJ4MjNFazQ1VE01MFJVeWJ2cEtONUpZaEFWVS01X0FKVmh6THN4U0xNOUgzNW5CdkJYd3dhRFZUMkJicUdNeDQxSUZ2MG9oRmFQdFo5RzRxQVHSAdcBQVVfeXFMTi1QbHlqQXp3YVE4X3duZm5SOS12aWFFb1JqRW83aUpTcnNsb0NMdkcwcUdBZHBDQmxaT2xlUDhQMUs4TWJxM05rU2piLUZ1cWlUSkdlMDB4eExvV29rRF9GTVRMRHBPUzJtM3BjRGx2UVRiLWFiSjRXOW5YSnV2ZjIxQ05BLUtRcnVBWEdmcDBKV0NKTEVLUW5sZmZkcHVYd195SXFNVEdpNVdiZkRIemJiVXh5eE1kNXZaLTlGcDkwQXp6S2ZjQjRRSEdSM3E1dEdWaUliWnM?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
