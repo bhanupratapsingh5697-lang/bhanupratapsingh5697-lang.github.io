@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Several Rajasthan govt websites remain inaccessible amid suspected ransomware threat - ThePrint"
+date: 2026-12-26 10:17:08 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNU5XclNIU3pQMTlTN085WWFFeEljWG13OHFVTEtEMU80TVFyNHBNeW91dkZjRjR3VW5KWXdZMm9VRnFUVWJKNnRDNHYwYllhMUhTMzBRVnQ5MVFraXVBV1Z1TE9FcUx3S2JtYUI2alRqa2RTSHBjZGtVS1dpLXZOSTBxZlB5aTRWMllwNE51WW0yN0o3SzJ2OUdxNXIwUDktcEM0Mkk3N2p3SjVBVERUYzZ3R0VCS2RIUG1Z0gHAAUFVX3lxTE9WcUlyZkJJYjF4bUJ0QjgyVFNvcTZ5YWRFSzlKd042LWdURHh2SmhkRDNLUnVVV25fNzd3ei1wNzVYdEw4eXFzVGN2RjRtWV9pX1V2aHNoZHVXZllEaS1QTUVQM051YUxQVzdZMnRYWThEZ05QLWhQVWZtQ0d5eHJJYXVpVlAydHZ5NWlHYjVfbGlCZVRIbTJFeFhwX0tINDR0dE1JZXAzLUtMTlBxZ043TzlTV05QTkI4ejhIdFRGSg?oc=5"
+---
+
+Several Rajasthan govt websites remain inaccessible amid suspected ransomware threat ThePrint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNU5XclNIU3pQMTlTN085WWFFeEljWG13OHFVTEtEMU80TVFyNHBNeW91dkZjRjR3VW5KWXdZMm9VRnFUVWJKNnRDNHYwYllhMUhTMzBRVnQ5MVFraXVBV1Z1TE9FcUx3S2JtYUI2alRqa2RTSHBjZGtVS1dpLXZOSTBxZlB5aTRWMllwNE51WW0yN0o3SzJ2OUdxNXIwUDktcEM0Mkk3N2p3SjVBVERUYzZ3R0VCS2RIUG1Z0gHAAUFVX3lxTE9WcUlyZkJJYjF4bUJ0QjgyVFNvcTZ5YWRFSzlKd042LWdURHh2SmhkRDNLUnVVV25fNzd3ei1wNzVYdEw4eXFzVGN2RjRtWV9pX1V2aHNoZHVXZllEaS1QTUVQM051YUxQVzdZMnRYWThEZ05QLWhQVWZtQ0d5eHJJYXVpVlAydHZ5NWlHYjVfbGlCZVRIbTJFeFhwX0tINDR0dE1JZXAzLUtMTlBxZ043TzlTV05QTkI4ejhIdFRGSg?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

@@ -1,0 +1,17 @@
+---
+layout: post
+title: "King Charles warns of technology’s potential for harm in Christmas message - Al Jazeera"
+date: 2026-12-26 05:52:42 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUDJSTHRJdHpiTm9hU080RF9Pb0ZubjZxdm5Wc0szcElyYUdlMHFEMEhSQUVLM1VDZ21ZN2Z1bXpzaEFIT1dKcnU0THdjRGEwZnJaVkE5OThGZjd6NW9TdWFXbzViTEpncWRyWVVHOTdRX2Nid0FLcERxdGxUc1RzcWh0cnpsUkZUWkZDUWMzNEdtZVY2cC1oMjRlbkdEbGRxd0dRYi15REN2UFo1eVJ2c1N0XzNaS1hXMHVfdklDREZ6R2fSAcgBQVVfeXFMTzhSQXVyUmJqYmkySGZvTm9zTlJOTDNVU2FrSF96N3ZKQTNfMndrMHQxaHFEZHg2SGVKbkotSEwzYUp4dTk4XzlzcnJxdnJ1RWF2ZFQ1OU1pQldQTXFyX2Ywd05STXFETFhzZm5Zd01XUkQ0NWQxejhLR01mMUwzUGd5eDVGUnMxdk5FdkJEZ0dqbTJONnE4THpHdVI0cWpxbmlhOEJsS0RjMzktZkdLQ0Z3WmZEQnEwMFNGeU4wenZ2WktMUXR4czU?oc=5"
+---
+
+King Charles warns of technology’s potential for harm in Christmas message Al Jazeera
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUDJSTHRJdHpiTm9hU080RF9Pb0ZubjZxdm5Wc0szcElyYUdlMHFEMEhSQUVLM1VDZ21ZN2Z1bXpzaEFIT1dKcnU0THdjRGEwZnJaVkE5OThGZjd6NW9TdWFXbzViTEpncWRyWVVHOTdRX2Nid0FLcERxdGxUc1RzcWh0cnpsUkZUWkZDUWMzNEdtZVY2cC1oMjRlbkdEbGRxd0dRYi15REN2UFo1eVJ2c1N0XzNaS1hXMHVfdklDREZ6R2fSAcgBQVVfeXFMTzhSQXVyUmJqYmkySGZvTm9zTlJOTDNVU2FrSF96N3ZKQTNfMndrMHQxaHFEZHg2SGVKbkotSEwzYUp4dTk4XzlzcnJxdnJ1RWF2ZFQ1OU1pQldQTXFyX2Ywd05STXFETFhzZm5Zd01XUkQ0NWQxejhLR01mMUwzUGd5eDVGUnMxdk5FdkJEZ0dqbTJONnE4THpHdVI0cWpxbmlhOEJsS0RjMzktZkdLQ0Z3WmZEQnEwMFNGeU4wenZ2WktMUXR4czU?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

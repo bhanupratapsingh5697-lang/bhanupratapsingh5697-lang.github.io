@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Congress wins 22 deputy pradhan posts, BJP 7 in four Rajasthan districts - ThePrint"
+date: 2026-12-25 21:17:39 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYjNqZUI5RGM0Q1hqY001S19mbERCRkZocTRCQVNWR2dQa0VVVmZBbWNsdFBhUmM5ZTRTTWYzTVZNOFVTN3NHR2pRNWktQzA1U3Mzc2Y1b2tzR2JQU0l1UXVlZnFyM210ZmxvN1hteWlNaDU3NGxFUkFOVmU1VzlCa1ZYaTJFWmJYVDg5MU1TRmpaZ2dabTROWm4xaE9NQ21YV3Z2cnVra0dIZ9IBrwFBVV95cUxPUWlmaUhqOFdIZ2lod2s0LUhJWDU0bnVVRGJ2Wi1VR1RYVVdXd3dlUnFIbTV2YUx5VjRNYTF5OVJ6c1VyUzdCaDhEUGpMSkUteGhfaWRnVDFJY1lPMXZrSEM2aVBkejBXQk5sRmpiY0hMZTFLbG1hMTNLWjRISG55UlQ0ek1Td0xvWVdodHFJZVY1dXR5bHVoQzdMcUl6VW5udm94Uzl3V01wYVVVLXpz?oc=5"
+---
+
+Congress wins 22 deputy pradhan posts, BJP 7 in four Rajasthan districts ThePrint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYjNqZUI5RGM0Q1hqY001S19mbERCRkZocTRCQVNWR2dQa0VVVmZBbWNsdFBhUmM5ZTRTTWYzTVZNOFVTN3NHR2pRNWktQzA1U3Mzc2Y1b2tzR2JQU0l1UXVlZnFyM210ZmxvN1hteWlNaDU3NGxFUkFOVmU1VzlCa1ZYaTJFWmJYVDg5MU1TRmpaZ2dabTROWm4xaE9NQ21YV3Z2cnVra0dIZ9IBrwFBVV95cUxPUWlmaUhqOFdIZ2lod2s0LUhJWDU0bnVVRGJ2Wi1VR1RYVVdXd3dlUnFIbTV2YUx5VjRNYTF5OVJ6c1VyUzdCaDhEUGpMSkUteGhfaWRnVDFJY1lPMXZrSEM2aVBkejBXQk5sRmpiY0hMZTFLbG1hMTNLWjRISG55UlQ0ek1Td0xvWVdodHFJZVY1dXR5bHVoQzdMcUl6VW5udm94Uzl3V01wYVVVLXpz?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

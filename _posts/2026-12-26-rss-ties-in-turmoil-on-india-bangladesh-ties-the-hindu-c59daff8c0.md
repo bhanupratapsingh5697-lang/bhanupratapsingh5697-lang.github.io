@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Ties in turmoil: on India-Bangladesh ties - The Hindu"
+date: 2026-12-26 00:20:00 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUHdKQ01FQlRuT2tteHF2MFhkZ2VfZzIyVXdPZ0Q0YkdLVVQ0eW55ckU0WUJhRHo5UnQ2d3gxLWd1SDNWR2w4U3ZTVHYzeDBIWjJRRUtReWZkNGlaNmlvZGZELTY5eWE5Q3RTSFpiZ2Fyc2trNFVSSjVjcWRhLVhJNkprMWZxWjF2Z1k4bzIzWHF6eHhfQVRTN3VybFp5dmlZbHJyNjhB0gGsAUFVX3lxTFBmb2FEUVcyZjUwZG9vekFlSVM2T2s2bDV5RUprdTF1NWYxVTZ2SFdTT2tmSnRjdTA4UUJfemw1VXdKcXA4Wm0tNEJ3d0pxcjFtbC1CaU50RGRBOGh4YlNZM2ZKcE1acFFpS3FPS09NVGVQWnMxbktVTVA4Q05XSmhhWW9CRjZHdzVfQ291TTZ4SGFuQWRjUFoxaFVuRUlGLTBTQk5hUWJoNXk4R18?oc=5"
+---
+
+Ties in turmoil: on India-Bangladesh ties The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMipgFBVV95cUxNUHdKQ01FQlRuT2tteHF2MFhkZ2VfZzIyVXdPZ0Q0YkdLVVQ0eW55ckU0WUJhRHo5UnQ2d3gxLWd1SDNWR2w4U3ZTVHYzeDBIWjJRRUtReWZkNGlaNmlvZGZELTY5eWE5Q3RTSFpiZ2Fyc2trNFVSSjVjcWRhLVhJNkprMWZxWjF2Z1k4bzIzWHF6eHhfQVRTN3VybFp5dmlZbHJyNjhB0gGsAUFVX3lxTFBmb2FEUVcyZjUwZG9vekFlSVM2T2s2bDV5RUprdTF1NWYxVTZ2SFdTT2tmSnRjdTA4UUJfemw1VXdKcXA4Wm0tNEJ3d0pxcjFtbC1CaU50RGRBOGh4YlNZM2ZKcE1acFFpS3FPS09NVGVQWnMxbktVTVA4Q05XSmhhWW9CRjZHdzVfQ291TTZ4SGFuQWRjUFoxaFVuRUlGLTBTQk5hUWJoNXk4R18?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
