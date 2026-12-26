@@ -1,0 +1,17 @@
+---
+layout: post
+title: "RU sports dept faces questions over funds, selections and facilities - The Times of India"
+date: 2026-12-27 01:19:00 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcDVSaVJGUW1JTVVBN2VBSUtOeHRaX3VMbzgwUFdoMkpDaURzOHV3MzRtR2VGSTkxNVNTcFYweGF2TjMyc2hxLUhrVWo0Y1lEM2FseXM0OFliTlgta2cxUUV5SzFZNk5FcEliRnRXbnIwaVRROWg2ZUtMMEdieWRXMkVKZHhpMHBIem92V0RUVUkybU9hWEZKTHUza3JuVGVuQm1ZRVdpLWpJeDdzNEZLdHdldGJFZ1IybmkwLTBzX19sdUp5bVBXNVBocnlXS1lKNExvRXd4QVPSAd4BQVVfeXFMUFBodEtnYXdUTUpJNkRacTVuYTQ5TkU4XzRvaW54eFFrUXFEMUtQT3NiZzlRTFQzVHpQWGRtVlFJaDJ0ZW9ZMUVZZnNFeXQxS1NjcHpZbnRmMkU0S0ZLWDhMZHd1WE9UUVJ5aC1VREprSUZDa3diYkNGc1RGM1VydW1ReHZHUm1ic1BaQ1U2cS1Na1VraXFoWkVwWXVZMUdWUlktTlZ1QXpIa1ZDcWVCd3pLZVdJaE5PNFlON3h4TFBPX1R0UW51TDhqVXFCbUpoNmFJN2dMckRPYmNlb2lR?oc=5"
+---
+
+RU sports dept faces questions over funds, selections and facilities The Times of India
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNcDVSaVJGUW1JTVVBN2VBSUtOeHRaX3VMbzgwUFdoMkpDaURzOHV3MzRtR2VGSTkxNVNTcFYweGF2TjMyc2hxLUhrVWo0Y1lEM2FseXM0OFliTlgta2cxUUV5SzFZNk5FcEliRnRXbnIwaVRROWg2ZUtMMEdieWRXMkVKZHhpMHBIem92V0RUVUkybU9hWEZKTHUza3JuVGVuQm1ZRVdpLWpJeDdzNEZLdHdldGJFZ1IybmkwLTBzX19sdUp5bVBXNVBocnlXS1lKNExvRXd4QVPSAd4BQVVfeXFMUFBodEtnYXdUTUpJNkRacTVuYTQ5TkU4XzRvaW54eFFrUXFEMUtQT3NiZzlRTFQzVHpQWGRtVlFJaDJ0ZW9ZMUVZZnNFeXQxS1NjcHpZbnRmMkU0S0ZLWDhMZHd1WE9UUVJ5aC1VREprSUZDa3diYkNGc1RGM1VydW1ReHZHUm1ic1BaQ1U2cS1Na1VraXFoWkVwWXVZMUdWUlktTlZ1QXpIa1ZDcWVCd3pLZVdJaE5PNFlON3h4TFBPX1R0UW51TDhqVXFCbUpoNmFJN2dMckRPYmNlb2lR?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

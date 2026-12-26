@@ -1,0 +1,17 @@
+---
+layout: post
+title: "El Niño is coming. Is India prepared for the challenges ahead? - Down To Earth"
+date: 2026-12-26 10:22:48 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM1JPSUFSWEZDTFJ3a3hNZWg5QmRySFlLLWdKbDAwV0RoTDI2UHp4ejJhQzdieTFqMnlSYkExZ25LeEFLUG80TXdmV1lsTHY3c29xYld2UnpoaHlpNHR6REtIUFJyZ29XaWUtMWQzNzZaNmFJc2FRczh0SkRabG4wZHl1UkVZUklnTm01WEZ1dk13dzJ3aVFEOGplWktMOEtwd3RVbGcteHhaTlBidnVZYzFSODbSAcIBQVVfeXFMUFlrejdLdmNVMFZfQWdxbDNSQm5LS3NiR2ZZVlBYTmFPWUdFcXlQMk5DX19VUk9aWV9ZQUNKeGhDNUpNeW5zY2lqd0h1OWtFdjNRSHp1akJBZVZMX3U4aF9SVUs5MXVqOFdoTGZPa1RSSlFJclZlRXQteHE5RUR5R3ZzU0R2MG5sNXNhZ20wT1hYZnVhQnp6S3VJNlZ1Z3JhS0c1Vi1RdkJHTEwydmJjRmhkRC1wTTlsbnI4cEotNTVJbVE?oc=5"
+---
+
+El Niño is coming. Is India prepared for the challenges ahead? Down To Earth
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMitAFBVV95cUxOM1JPSUFSWEZDTFJ3a3hNZWg5QmRySFlLLWdKbDAwV0RoTDI2UHp4ejJhQzdieTFqMnlSYkExZ25LeEFLUG80TXdmV1lsTHY3c29xYld2UnpoaHlpNHR6REtIUFJyZ29XaWUtMWQzNzZaNmFJc2FRczh0SkRabG4wZHl1UkVZUklnTm01WEZ1dk13dzJ3aVFEOGplWktMOEtwd3RVbGcteHhaTlBidnVZYzFSODbSAcIBQVVfeXFMUFlrejdLdmNVMFZfQWdxbDNSQm5LS3NiR2ZZVlBYTmFPWUdFcXlQMk5DX19VUk9aWV9ZQUNKeGhDNUpNeW5zY2lqd0h1OWtFdjNRSHp1akJBZVZMX3U4aF9SVUs5MXVqOFdoTGZPa1RSSlFJclZlRXQteHE5RUR5R3ZzU0R2MG5sNXNhZ20wT1hYZnVhQnp6S3VJNlZ1Z3JhS0c1Vi1RdkJHTEwydmJjRmhkRC1wTTlsbnI4cEotNTVJbVE?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

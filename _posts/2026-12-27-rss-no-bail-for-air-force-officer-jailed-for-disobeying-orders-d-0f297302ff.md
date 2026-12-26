@@ -1,0 +1,17 @@
+---
+layout: post
+title: "No Bail For Air Force Officer Jailed For Disobeying Orders During Op Sindoor - NDTV"
+date: 2026-12-27 01:49:07 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNnNYOFZHU0ZDbU9BcEM0NHhVSkFSQ2trTHlWTWh3Yl9KZVV0SUZtNkFKSXBqWDZteG9CRmpaUlRIeGtOOEEtWUNvblctTmFGcFpiQmljQmVjcjVyNVFBcDZoZEt0UlR0WllrSlMwQWpSQUtQS3NrRmtzZEFPUXhkUXI4bDFRd0MxOF93bGRsSWhPLXoxWUhqUVVTUGk4bFZvaGwwYTZEUTk2MzR3VTJKaWJxYTdwMEYx0gHAAUFVX3lxTE9YYVQtNklxWjl1RmMwakxoT2FzOGR1MWRjNHhxNnVWOU5QUjhoeTlPeXhiZG5BTjJjRjJxRDdTc1BUVVNuU1JaR2w4cnRGb3RONVl2ZXh4OTdac3RNeG84czdPZVNvaFdGanZ5aExERVhNN2JmUE00azJoNlRqYjJNQ2JxM2NwcU0xcUFJMWtlQW1HTjlWMENBWVcxbG9DZ3BNVzR5b2ROeVBkeGc0cTRER3FEZ2hpN0NleWlfRzRHcg?oc=5"
+---
+
+No Bail For Air Force Officer Jailed For Disobeying Orders During Op Sindoor NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNnNYOFZHU0ZDbU9BcEM0NHhVSkFSQ2trTHlWTWh3Yl9KZVV0SUZtNkFKSXBqWDZteG9CRmpaUlRIeGtOOEEtWUNvblctTmFGcFpiQmljQmVjcjVyNVFBcDZoZEt0UlR0WllrSlMwQWpSQUtQS3NrRmtzZEFPUXhkUXI4bDFRd0MxOF93bGRsSWhPLXoxWUhqUVVTUGk4bFZvaGwwYTZEUTk2MzR3VTJKaWJxYTdwMEYx0gHAAUFVX3lxTE9YYVQtNklxWjl1RmMwakxoT2FzOGR1MWRjNHhxNnVWOU5QUjhoeTlPeXhiZG5BTjJjRjJxRDdTc1BUVVNuU1JaR2w4cnRGb3RONVl2ZXh4OTdac3RNeG84czdPZVNvaFdGanZ5aExERVhNN2JmUE00azJoNlRqYjJNQ2JxM2NwcU0xcUFJMWtlQW1HTjlWMENBWVcxbG9DZ3BNVzR5b2ROeVBkeGc0cTRER3FEZ2hpN0NleWlfRzRHcg?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

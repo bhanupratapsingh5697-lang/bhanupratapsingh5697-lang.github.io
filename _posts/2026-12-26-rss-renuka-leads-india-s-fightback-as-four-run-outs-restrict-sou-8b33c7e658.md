@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Renuka leads India’s fightback as four run-outs restrict South Africa to 157/9 - ThePrint"
+date: 2026-12-26 23:15:19 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYU9tMGdlSTYzLXh2a3VsZmRoMDR1YkFaWmhOdUdSb0U0aHBHNmZ0RTA3ejhwaTBTLWtYaUJhWnRxc25iZDJwMVhQbzVPeFRZOXY1MHlZWEtSb2hjWG9lRVlpcUJDdm1LUnJ0cEFhdkxPVVFrQldqNWNLVEFuYWFKQlFvckpZaTFmZGVsd3VSU1BpeHRodzZZVTVSd0lVdXBteTc5UkhMNjJmbldPZ0lXVlpR0gG3AUFVX3lxTE91b1JRcV9JV0RBdVA3ejBnWWtYdXF6UlZBOVhnZmVKZ0ZldUUzdW5sZUoxV2FkMXpwVGw5ZHlQTFpDU0o1S1J5bGJXeDRoX2RsbWZqSU5XeDVpOWdOSGk5VTZNWmZiVTdwb3ppck1mbzR3aVZ0MWpjMjh1eVZmdVlQeWZnU0pYNDloaXJUcGFNajVWQ0FaNm16YnZmZDktdnNLdkZfci0yRHRnMnB2RHJualhsWF9Hdw?oc=5"
+---
+
+Renuka leads India’s fightback as four run-outs restrict South Africa to 157/9 ThePrint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxOYU9tMGdlSTYzLXh2a3VsZmRoMDR1YkFaWmhOdUdSb0U0aHBHNmZ0RTA3ejhwaTBTLWtYaUJhWnRxc25iZDJwMVhQbzVPeFRZOXY1MHlZWEtSb2hjWG9lRVlpcUJDdm1LUnJ0cEFhdkxPVVFrQldqNWNLVEFuYWFKQlFvckpZaTFmZGVsd3VSU1BpeHRodzZZVTVSd0lVdXBteTc5UkhMNjJmbldPZ0lXVlpR0gG3AUFVX3lxTE91b1JRcV9JV0RBdVA3ejBnWWtYdXF6UlZBOVhnZmVKZ0ZldUUzdW5sZUoxV2FkMXpwVGw5ZHlQTFpDU0o1S1J5bGJXeDRoX2RsbWZqSU5XeDVpOWdOSGk5VTZNWmZiVTdwb3ppck1mbzR3aVZ0MWpjMjh1eVZmdVlQeWZnU0pYNDloaXJUcGFNajVWQ0FaNm16YnZmZDktdnNLdkZfci0yRHRnMnB2RHJualhsWF9Hdw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

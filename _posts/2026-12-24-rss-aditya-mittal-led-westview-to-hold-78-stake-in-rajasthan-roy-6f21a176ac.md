@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Aditya Mittal-led Westview to hold 78% stake in Rajasthan Royals - The Economic Times"
+date: 2026-12-24 11:07:24 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ3lnQThGWEhCZFJPTmpvSVNrUUF0VDU5bndDbnczNEo0azNCWU9ud0FuRG5sUk1ObkIzbHZuQjhROFg0MnpXREZDUHRBTmxrTG5FekZRWnZmVDROM2J1XzZUTF95SjBsWURCMndlMWo4Zmo2LWU4TzN3WVBUcGc0dmkzWHBxUHRvWGo1LTcwM3N3Q1RoQlU1YTJzOWFRcE81TTlLbUM2aTNqUmNKcWJCYmpBdE5XMl9rVGJjVGpUeUM5N3N0NGVQb2FtM2tyc0NTY01v0gHYAUFVX3lxTE5weHljd1BwWWlsWkptbmVsS05JaG1rdEtOVWV0eE50bDlTUDBHY1Vtb1Z3YXQ1QkZfOUtneWZhNDYzejdPSUdSRjdHNGEwNmtRZERGMXF1TW1vbUp0aUdFYUJ6X1puUm1Nd2Q2N3lKQ0xmd3piSHp6SXQwUjlzUjItYWxoMmR3bDRWeS1LZjJnWW84LXMtMVQtWDJwY3ZoU3dYUjVZeFJsdFh1d3dxNTduOW5JeUp4ZmlqRmhpSF9wWVVfUEd5VzY0cUVFOFQ4NV8yZk5uQmFfYw?oc=5"
+---
+
+Aditya Mittal-led Westview to hold 78% stake in Rajasthan Royals The Economic Times
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi0wFBVV95cUxPQ3lnQThGWEhCZFJPTmpvSVNrUUF0VDU5bndDbnczNEo0azNCWU9ud0FuRG5sUk1ObkIzbHZuQjhROFg0MnpXREZDUHRBTmxrTG5FekZRWnZmVDROM2J1XzZUTF95SjBsWURCMndlMWo4Zmo2LWU4TzN3WVBUcGc0dmkzWHBxUHRvWGo1LTcwM3N3Q1RoQlU1YTJzOWFRcE81TTlLbUM2aTNqUmNKcWJCYmpBdE5XMl9rVGJjVGpUeUM5N3N0NGVQb2FtM2tyc0NTY01v0gHYAUFVX3lxTE5weHljd1BwWWlsWkptbmVsS05JaG1rdEtOVWV0eE50bDlTUDBHY1Vtb1Z3YXQ1QkZfOUtneWZhNDYzejdPSUdSRjdHNGEwNmtRZERGMXF1TW1vbUp0aUdFYUJ6X1puUm1Nd2Q2N3lKQ0xmd3piSHp6SXQwUjlzUjItYWxoMmR3bDRWeS1LZjJnWW84LXMtMVQtWDJwY3ZoU3dYUjVZeFJsdFh1d3dxNTduOW5JeUp4ZmlqRmhpSF9wWVVfUEd5VzY0cUVFOFQ4NV8yZk5uQmFfYw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

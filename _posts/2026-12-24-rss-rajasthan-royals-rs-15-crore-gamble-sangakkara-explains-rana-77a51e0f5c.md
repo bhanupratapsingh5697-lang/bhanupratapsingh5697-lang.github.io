@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rajasthan Royals Rs 15 crore gamble! Sangakkara explains Rana pick - Rediff.com"
+date: 2026-12-24 16:15:10 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZXVIQjN6ZmZQRkllWU0wRDJwR2FLMjhKdnVQWXlRa3ozYU4wTEtweGFaOGZHSEdNek5WenZORTJ6a1NnUUpkX0hVWnlCUWExUGZOSTVaX2JTRTJGaktZalRVYmh2QU1qd215X2JWd1kxS2NkZlhmeXE3RGd0MjZsUzhRN3BkRktsdlZfWEpjNXd3Z0ZEcDVRMV9fUlhlVTNlRTFKdVFiaTg5ZGx4LVlWb2o3aVNFcUXSAboBQVVfeXFMTWl0Q0tVMGlYMmhraWt0dHJFbGJlYW9ETXJtY1pYejA1V05iU0FwUEFLaVZLQ1N0VlVOZTVadnNXeGl2emZJU0E0ZXY2LWxaekNGeXQ5WHN1ZVZ2clo2akJJZHo3QXhPcmYwaTY0Nk5VWEo4N2FhZFZVMGNqMDE2TWo0TDdZeWNNYkRIMkNfWFFMRzJQMTdINDJQX0d4OGdoSUtqWkJBRGx2VjRBdFpoV09KWEprM29NNjFR?oc=5"
+---
+
+Rajasthan Royals Rs 15 crore gamble! Sangakkara explains Rana pick Rediff.com
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMitwFBVV95cUxQZXVIQjN6ZmZQRkllWU0wRDJwR2FLMjhKdnVQWXlRa3ozYU4wTEtweGFaOGZHSEdNek5WenZORTJ6a1NnUUpkX0hVWnlCUWExUGZOSTVaX2JTRTJGaktZalRVYmh2QU1qd215X2JWd1kxS2NkZlhmeXE3RGd0MjZsUzhRN3BkRktsdlZfWEpjNXd3Z0ZEcDVRMV9fUlhlVTNlRTFKdVFiaTg5ZGx4LVlWb2o3aVNFcUXSAboBQVVfeXFMTWl0Q0tVMGlYMmhraWt0dHJFbGJlYW9ETXJtY1pYejA1V05iU0FwUEFLaVZLQ1N0VlVOZTVadnNXeGl2emZJU0E0ZXY2LWxaekNGeXQ5WHN1ZVZ2clo2akJJZHo3QXhPcmYwaTY0Nk5VWEo4N2FhZFZVMGNqMDE2TWo0TDdZeWNNYkRIMkNfWFFMRzJQMTdINDJQX0d4OGdoSUtqWkJBRGx2VjRBdFpoV09KWEprM29NNjFR?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

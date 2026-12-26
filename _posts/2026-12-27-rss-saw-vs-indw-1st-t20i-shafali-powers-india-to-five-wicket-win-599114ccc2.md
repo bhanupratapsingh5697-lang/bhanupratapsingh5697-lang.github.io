@@ -1,0 +1,17 @@
+---
+layout: post
+title: "SAW vs INDW 1st T20I: Shafali powers India to five-wicket win in series opener - The Hindu"
+date: 2026-12-27 01:30:48 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNUMxa1ZzYkxHWmVqYkdUbTlJTFM5dTR2RlRBd2E5QVBhWFRmMjI0WlVmSkFhUmJaLTB0Z3RZMUxyMnprX0FDTWZGenFRT1B4QWp5US1KSzlKZDNrX0lwYzVjWk51Wmpuc1pWeGY2cVpTTmJSVGdyNDU5bEg0c1NjSm1IeEhiZUI0OTl4cHh4ZHVYUmNDNG5CMUNJS0hfbUZBeDdxU0VjOGdLMzBDZXRQSXNRUGkteDNfTTl1Zy1rdmpYUGZ1VWN0cjJIc05PMDNfZ0HSAdgBQVVfeXFMTUt6VVJKUnM0dk4yWmpWZmtIUTJ0OXdZNC00X0lLS1pfNnlLN0lqb1Fqc0hPbU1CcUM0aGwwck5IeURMY3FtOWg1Z1lqWTBueVczMUZmVzBfQ2lBY2xKR28zWG92RjZEUWtTZ0haV0gwZkFSdHhCYjVYUDJQbjRieUhUdTJQSDRhRzJueTlTakIzSDhBS1Q1WE1ZRXNDbVl5MjJnMXRseHQ0eE5CVGl4R2RieDVER2g3MUZoUlh0YUYxWlR0cUFLTE1UNFlIVzN1XzI0YzhYaUtC?oc=5"
+---
+
+SAW vs INDW 1st T20I: Shafali powers India to five-wicket win in series opener The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNUMxa1ZzYkxHWmVqYkdUbTlJTFM5dTR2RlRBd2E5QVBhWFRmMjI0WlVmSkFhUmJaLTB0Z3RZMUxyMnprX0FDTWZGenFRT1B4QWp5US1KSzlKZDNrX0lwYzVjWk51Wmpuc1pWeGY2cVpTTmJSVGdyNDU5bEg0c1NjSm1IeEhiZUI0OTl4cHh4ZHVYUmNDNG5CMUNJS0hfbUZBeDdxU0VjOGdLMzBDZXRQSXNRUGkteDNfTTl1Zy1rdmpYUGZ1VWN0cjJIc05PMDNfZ0HSAdgBQVVfeXFMTUt6VVJKUnM0dk4yWmpWZmtIUTJ0OXdZNC00X0lLS1pfNnlLN0lqb1Fqc0hPbU1CcUM0aGwwck5IeURMY3FtOWg1Z1lqWTBueVczMUZmVzBfQ2lBY2xKR28zWG92RjZEUWtTZ0haV0gwZkFSdHhCYjVYUDJQbjRieUhUdTJQSDRhRzJueTlTakIzSDhBS1Q1WE1ZRXNDbVl5MjJnMXRseHQ0eE5CVGl4R2RieDVER2g3MUZoUlh0YUYxWlR0cUFLTE1UNFlIVzN1XzI0YzhYaUtC?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

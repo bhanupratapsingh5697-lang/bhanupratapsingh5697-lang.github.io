@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rajasthan Bus Accident: 3 Killed As Roadways Bus Catches Fire After Crash | Hindustan Times - Hindustan Times"
+date: 2026-12-26 11:10:51 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMkIzdUthZXRQNzN6MWxBLWV2V2ZjWHdpdmVPOURyR3hxWHFWYjUyRHhoZXNiZEttcHNwU080cEVWR054ZEpURU9kUEh0cVQ1YVJtdFRLZ3BYbllrRTJ1dmtpYTAxY003QVR6dTRaZWNzUGpxS3g5eGE1LXM5RzR6Q0NGM1hteml0cDNEeW9MX3RMOUN2VGJ1d09xdDFOWXAyMllwR0RGcXBoOVRNazlKUklENTBSUG4yQmxjejRzTHkwdHFRNHViY2NYOGdaUW9FUEHSAdcBQVVfeXFMUEdtd0NMa2NhSGpFcVpvMzYzRlBkQU1yYjd5R01oLUw4SlFQQnpuWHhCc1JhNE9vazZzVVJMcm44S0hqeTFORjRmZjE5LThHQUNMQU9OS0owZVlDMFpabGN2SDNRUjNhT3Z2TFNmOXRTQkdwYzMzYWg2b0JJdzRoT3JVRW5LdVZFcWo2WjdtWUJqTzVRc0ZoWlV3WEZMMjluWUg4RHM5SXFTOXZqZGhzQThjYkJhV3BXZ0tlZll1aVg0UWlLUnZkQTVxTWxLWlRvN3lkUHg5S1U?oc=5"
+---
+
+Rajasthan Bus Accident: 3 Killed As Roadways Bus Catches Fire After Crash | Hindustan Times Hindustan Times
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMkIzdUthZXRQNzN6MWxBLWV2V2ZjWHdpdmVPOURyR3hxWHFWYjUyRHhoZXNiZEttcHNwU080cEVWR054ZEpURU9kUEh0cVQ1YVJtdFRLZ3BYbllrRTJ1dmtpYTAxY003QVR6dTRaZWNzUGpxS3g5eGE1LXM5RzR6Q0NGM1hteml0cDNEeW9MX3RMOUN2VGJ1d09xdDFOWXAyMllwR0RGcXBoOVRNazlKUklENTBSUG4yQmxjejRzTHkwdHFRNHViY2NYOGdaUW9FUEHSAdcBQVVfeXFMUEdtd0NMa2NhSGpFcVpvMzYzRlBkQU1yYjd5R01oLUw4SlFQQnpuWHhCc1JhNE9vazZzVVJMcm44S0hqeTFORjRmZjE5LThHQUNMQU9OS0owZVlDMFpabGN2SDNRUjNhT3Z2TFNmOXRTQkdwYzMzYWg2b0JJdzRoT3JVRW5LdVZFcWo2WjdtWUJqTzVRc0ZoWlV3WEZMMjluWUg4RHM5SXFTOXZqZGhzQThjYkJhV3BXZ0tlZll1aVg0UWlLUnZkQTVxTWxLWlRvN3lkUHg5S1U?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
