@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Indian sports wrap, December 26: Sahaja Yamalapalli storms into ITF Women’s Final, S Mukund wins Doubles title in Bali - Sportstar"
+date: 2026-12-26 15:14:52 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYWlNX2ZQaThEVVhVa1NPZUtwV1NvVWVzdmFRd0ktclZnMmZYanp6UVh0aXRiYzVHeGF1amxkcXEtTHU0U2E1M0VqeVJRQ2xoa1BvQmMySEJtVUxyS1hyNkc3TDdLdmRwYVBZeHdmMFhacGhaN1dFZEc1TEhQbmo3WTgteWozckxXWDJ4UDcyeFBNZS1QcVZpTS1HcnJZZ1J2ZVMwZldkQ1QzZEZPQkdzVWFGM3daQVFaMUVtT0t1d1Njc3d4SV9jX3VCNlZaczFNeEHSAdgBQVVfeXFMUHZTQ1l5Q3ZVajJ5VkVGaU5QTV9lOFFJLUdOUEFyOFJXRjQyQTNGelZ2dHFPdE5paFBmVmc0emlqY0xGRUJvTUVMNWxvdFZWcklZbXdLYklRVnJPUnBZWHRrbEZjU1h2R1UxXzJqLU9weFNlczdEdm92dmQ4SGRLaU42b2RrYWV2NlB2S2VqOU1jbGdTcXBYVmJnQldJWUtLUXJJWkVQcVBWWmtQRHRyTlI3V3czaUYtNWVZcWIwVmRXYmY5ajZMOTBGVjFiaTN4MXpUd0swWnJw?oc=5"
+---
+
+Indian sports wrap, December 26: Sahaja Yamalapalli storms into ITF Women’s Final, S Mukund wins Doubles title in Bali Sportstar
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQYWlNX2ZQaThEVVhVa1NPZUtwV1NvVWVzdmFRd0ktclZnMmZYanp6UVh0aXRiYzVHeGF1amxkcXEtTHU0U2E1M0VqeVJRQ2xoa1BvQmMySEJtVUxyS1hyNkc3TDdLdmRwYVBZeHdmMFhacGhaN1dFZEc1TEhQbmo3WTgteWozckxXWDJ4UDcyeFBNZS1QcVZpTS1HcnJZZ1J2ZVMwZldkQ1QzZEZPQkdzVWFGM3daQVFaMUVtT0t1d1Njc3d4SV9jX3VCNlZaczFNeEHSAdgBQVVfeXFMUHZTQ1l5Q3ZVajJ5VkVGaU5QTV9lOFFJLUdOUEFyOFJXRjQyQTNGelZ2dHFPdE5paFBmVmc0emlqY0xGRUJvTUVMNWxvdFZWcklZbXdLYklRVnJPUnBZWHRrbEZjU1h2R1UxXzJqLU9weFNlczdEdm92dmQ4SGRLaU42b2RrYWV2NlB2S2VqOU1jbGdTcXBYVmJnQldJWUtLUXJJWkVQcVBWWmtQRHRyTlI3V3czaUYtNWVZcWIwVmRXYmY5ajZMOTBGVjFiaTN4MXpUd0swWnJw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

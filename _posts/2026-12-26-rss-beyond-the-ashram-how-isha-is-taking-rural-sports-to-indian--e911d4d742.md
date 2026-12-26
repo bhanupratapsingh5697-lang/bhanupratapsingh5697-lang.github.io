@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Beyond the ashram: How Isha is taking rural sports to Indian villages - The Week"
+date: 2026-12-26 13:06:30 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOS0NBTERVZV9VdzJEOFVvNFpDLV8zbTRMaWlHeFBmYkI5ZlpxNFVXTE1kQkMzWWhwdmxQczlwakhLX19uSnAyeTZ3cHlMclB6VXMxRlU4NFIyME9IcUVPeTR6TGRtX1phWlRIRHZ2YU9rWlhNcDNzY0h5ZmFaSlFvOW1ENXBNQWNDSVBkS0w5YWRwY01XYW1GWXNodHBxU1hGcHVxSEZCRXdmMXIzYXY4eG1JVlVQb0sxa1hYWWZXSTHSAcYBQVVfeXFMT2JBVE11VlkzWVplal9NVW9IZ0ZiR2hMLVlCYTJUV2thaEtsU2FaSDdZb0pHNU9FcTRFOWZjNVZSbEp1SVpIaFRwM0pjV24yUXRHYTI3LVFnOHFOUGMwaGl1dmxvV1dfY1BpdHdPQldqZy0xM2FreEtJUnlmbWpPb2t2RFRYeW5jYkM4TDVTY3dFeHpOSTl4Y1V2S3JfbkhWTVhXRzhqTHBzNjRfVFM1ZkRXVXZnS3p1cjhvNDl0ZlhiWlU0Yy1R?oc=5"
+---
+
+Beyond the ashram: How Isha is taking rural sports to Indian villages The Week
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOS0NBTERVZV9VdzJEOFVvNFpDLV8zbTRMaWlHeFBmYkI5ZlpxNFVXTE1kQkMzWWhwdmxQczlwakhLX19uSnAyeTZ3cHlMclB6VXMxRlU4NFIyME9IcUVPeTR6TGRtX1phWlRIRHZ2YU9rWlhNcDNzY0h5ZmFaSlFvOW1ENXBNQWNDSVBkS0w5YWRwY01XYW1GWXNodHBxU1hGcHVxSEZCRXdmMXIzYXY4eG1JVlVQb0sxa1hYWWZXSTHSAcYBQVVfeXFMT2JBVE11VlkzWVplal9NVW9IZ0ZiR2hMLVlCYTJUV2thaEtsU2FaSDdZb0pHNU9FcTRFOWZjNVZSbEp1SVpIaFRwM0pjV24yUXRHYTI3LVFnOHFOUGMwaGl1dmxvV1dfY1BpdHdPQldqZy0xM2FreEtJUnlmbWpPb2t2RFRYeW5jYkM4TDVTY3dFeHpOSTl4Y1V2S3JfbkhWTVhXRzhqTHBzNjRfVFM1ZkRXVXZnS3p1cjhvNDl0ZlhiWlU0Yy1R?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

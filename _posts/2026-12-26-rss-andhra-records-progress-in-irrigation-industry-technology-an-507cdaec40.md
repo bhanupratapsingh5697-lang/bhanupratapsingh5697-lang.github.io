@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Andhra records progress in irrigation, industry, technology and welfare in 2026 - ThePrint"
+date: 2026-12-26 11:15:03 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNmVuNjZCWm14SGVrSHZHTmJqYWVNMWlCRlZjWGlHbXlZY0hKdGxDU3Yxb0kzcFVhXzNkLXJtT2IwQjRZeFdHWDdOM1hBWE94N0pXaGtzWEpKUUdmd3hqWXV6STk3NDN3ZHBEZXFVY2pGRUF1RTlsZHFDelJtcEd3dnF1aHQ1VldSdFRwQjV4a2t5ajNpU0VUUVNQa0JONi1NN2pEVkVOMW5wbFpDZ2hJN2VB0gG3AUFVX3lxTFBSUDIwU1hYR1NsRjBBZExkOVRwRUFvaUhVSXpqMDVsUE92ekRoVlJhNTlXTlJsMVhnalNpNkFVb3pzY2wyOTk1a3VnOGxBNDJwT3BuOFhDY1NNVGdGUDVLN2JRSkJibHlyYmFuYU1jTVdkNi04dkRqcEN3d2xRak8wZlJZeXZjME1FeXBJN2NZSTVkY1ZGYjFBTHotbVE5bWdRajVodGtnMHVyUE9UbnR5SVRrSTZ6bw?oc=5"
+---
+
+Andhra records progress in irrigation, industry, technology and welfare in 2026 ThePrint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxQNmVuNjZCWm14SGVrSHZHTmJqYWVNMWlCRlZjWGlHbXlZY0hKdGxDU3Yxb0kzcFVhXzNkLXJtT2IwQjRZeFdHWDdOM1hBWE94N0pXaGtzWEpKUUdmd3hqWXV6STk3NDN3ZHBEZXFVY2pGRUF1RTlsZHFDelJtcEd3dnF1aHQ1VldSdFRwQjV4a2t5ajNpU0VUUVNQa0JONi1NN2pEVkVOMW5wbFpDZ2hJN2VB0gG3AUFVX3lxTFBSUDIwU1hYR1NsRjBBZExkOVRwRUFvaUhVSXpqMDVsUE92ekRoVlJhNTlXTlJsMVhnalNpNkFVb3pzY2wyOTk1a3VnOGxBNDJwT3BuOFhDY1NNVGdGUDVLN2JRSkJibHlyYmFuYU1jTVdkNi04dkRqcEN3d2xRak8wZlJZeXZjME1FeXBJN2NZSTVkY1ZGYjFBTHotbVE5bWdRajVodGtnMHVyUE9UbnR5SVRrSTZ6bw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

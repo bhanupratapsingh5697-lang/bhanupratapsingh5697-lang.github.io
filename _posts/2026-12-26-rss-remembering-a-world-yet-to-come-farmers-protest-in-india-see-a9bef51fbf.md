@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Remembering a World Yet to Come: Farmers Protest in India Seen Through Nakul Singh Sawhney’s Laakhon Baghaawatein - TheWire.in"
+date: 2026-12-26 17:55:47 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRTE5TjljcEdNUlROMjJkZ3g4QTJsY2dsMm1PdzNyLTNNNDBldFVaVDFUTFh4SFVFMzNtMGRBRjhyT1lBa3lDRU9CZERZaElOb0tBaWNVRTJfLWZpd3Vsb3dqY1lxOExwbHhRdmNCY1YwY3B4VGZmMWVWcXBRajdlOFhDZjYxOEJUYnFKaGctZXkzZnA5dFlFUFJJckRnMW5QSzRVZG5IekNBYThtTEVHbEMzZ3owSkU1NHVGTzBUc0J1VzRUbTR4UmxmeUVzT1hZbGxRd0lEOWpJbTlybmfSAeMBQVVfeXFMTm5aazNFcVk1aEJ3ZXJOd2lFcEZqSVlvVnpwUlVXOTN0UndxbkQydU11RUFXM2lqVTJHeExLSVZkbkxIMkhpdkdsdnJoRUFoMVMwZGN3SXl6VHB2SmRBNW1COENudGh0VFduRTVwOTgzSEVvUjh0T2wwODlVWUlRWTI5QzJMSzZGME5PdVduS2l2RWMxLVRMWkE5RnhmVlNEaC1EVUZLRjh1MGFCaTRIOEhuZ3dpTEFpeVpxN2I1bXd6VEVKdk0tUDhhd1JqcEpjZlVJbUJRekR5M09GM1NNN2VZSzA?oc=5"
+---
+
+Remembering a World Yet to Come: Farmers Protest in India Seen Through Nakul Singh Sawhney’s Laakhon Baghaawatein TheWire.in
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNRTE5TjljcEdNUlROMjJkZ3g4QTJsY2dsMm1PdzNyLTNNNDBldFVaVDFUTFh4SFVFMzNtMGRBRjhyT1lBa3lDRU9CZERZaElOb0tBaWNVRTJfLWZpd3Vsb3dqY1lxOExwbHhRdmNCY1YwY3B4VGZmMWVWcXBRajdlOFhDZjYxOEJUYnFKaGctZXkzZnA5dFlFUFJJckRnMW5QSzRVZG5IekNBYThtTEVHbEMzZ3owSkU1NHVGTzBUc0J1VzRUbTR4UmxmeUVzT1hZbGxRd0lEOWpJbTlybmfSAeMBQVVfeXFMTm5aazNFcVk1aEJ3ZXJOd2lFcEZqSVlvVnpwUlVXOTN0UndxbkQydU11RUFXM2lqVTJHeExLSVZkbkxIMkhpdkdsdnJoRUFoMVMwZGN3SXl6VHB2SmRBNW1COENudGh0VFduRTVwOTgzSEVvUjh0T2wwODlVWUlRWTI5QzJMSzZGME5PdVduS2l2RWMxLVRMWkE5RnhmVlNEaC1EVUZLRjh1MGFCaTRIOEhuZ3dpTEFpeVpxN2I1bXd6VEVKdk0tUDhhd1JqcEpjZlVJbUJRekR5M09GM1NNN2VZSzA?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

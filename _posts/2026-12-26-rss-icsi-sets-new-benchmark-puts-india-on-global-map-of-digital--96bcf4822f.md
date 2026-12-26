@@ -1,0 +1,17 @@
+---
+layout: post
+title: "ICSI sets New Benchmark, puts India on global map of Digital Democratic Excellence - TheWire.in"
+date: 2026-12-26 17:51:24 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWGJDREVfLWtfek9ZQUdhMXlwdXN0Q3VVcVBMbXpJV1FRck1FRU5jbDUwbWdnOGNpYkZlYnVORWUtS2pydHB4YlljOWVrTExkSHNoX3dZZGlkcjdIdjlFaC02M0FFaHdKUlNiMUdpLV9HYzBuMkRzQTJHZjFTUndQX3NZQlNuRmdsY01XOHNYZ0RfMTFJME5TNFRBV3ZOZzdtRUJIYjdJeXVFRGRhU0FQbjh5WTZwRUtkNWsxeNIBwgFBVV95cUxQY25FMmtjZHpCNTdWMnRENHhQTW5Jc2dYY1NiNV9scVNYcl82MUFvaG5jM0piOHczN2hqdEtPSnpLU2ZzbVJJdXh5UzNrbmcxQlBtaHdxUUVyMkdnQW5HRVljNFRORFdXd2JqaTR2UnJReGwyeElUYnpwRlA4bXFuT2tDOUx4YTZYeWhSeEtlQWVtajNuT3Btank2M2FReHI3aXZTd1d0b0xyOUR1eV9LcnVUYVB6X01QZFpYMTVySU1tdw?oc=5"
+---
+
+ICSI sets New Benchmark, puts India on global map of Digital Democratic Excellence TheWire.in
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxNWGJDREVfLWtfek9ZQUdhMXlwdXN0Q3VVcVBMbXpJV1FRck1FRU5jbDUwbWdnOGNpYkZlYnVORWUtS2pydHB4YlljOWVrTExkSHNoX3dZZGlkcjdIdjlFaC02M0FFaHdKUlNiMUdpLV9HYzBuMkRzQTJHZjFTUndQX3NZQlNuRmdsY01XOHNYZ0RfMTFJME5TNFRBV3ZOZzdtRUJIYjdJeXVFRGRhU0FQbjh5WTZwRUtkNWsxeNIBwgFBVV95cUxQY25FMmtjZHpCNTdWMnRENHhQTW5Jc2dYY1NiNV9scVNYcl82MUFvaG5jM0piOHczN2hqdEtPSnpLU2ZzbVJJdXh5UzNrbmcxQlBtaHdxUUVyMkdnQW5HRVljNFRORFdXd2JqaTR2UnJReGwyeElUYnpwRlA4bXFuT2tDOUx4YTZYeWhSeEtlQWVtajNuT3Btank2M2FReHI3aXZTd1d0b0xyOUR1eV9LcnVUYVB6X01QZFpYMTVySU1tdw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
