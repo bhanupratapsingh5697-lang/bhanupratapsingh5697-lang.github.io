@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rajasthan Farmer Leader With 25-Paisa Bounty Arrested After 50 Days On Run - NDTV"
+date: 2026-12-26 11:34:04 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWFN5TlVmVTVraFozZmpCaHhLcUNNMjI0TUZYUGhDajh2ejVqNVkwV3E3UmJZcGRDQ29IYTZYOVRzN0hSelVjTXY2V0tZbEJtX1pMbERuWHdMRERzRThHNmkxZTU2b2tnZDJKbFp5cHQxeW5DS0xFbDZzTjZ1QnJ0R2FjMy16TTdVb0xCY0x3WERSbFhONkRhRDFCYnhvcUtpMXRZM2V3elFGWHJPdWVoQnVFX01TMjJOWTFWdElVc3JfcFlnMDRj0gHPAUFVX3lxTFA1RWZIbkx1WFhjUG5OTmwyekd1TFNCRTVKN2p4VkE2eXhJVUV0ejV4ck9CY1pnWU5tbFRXeklYREZFTnpiMDdrdTlHcVdOMVF1b3Z2X19TZF80XzFYLUFhVHhidUZiZ0ZyODRBcVdTU0I5WHdCTVZGX043Q1o4ZTNyZnpJRjF0T01hd1NldE1IMGcyMUdqXy0xako3ZjVkR3B0d2ZXa1Y5czQzZWdrZk5yc0pSUTJjYWFsMHpQSmM0bllET00tNXVuSUJiNGVuUQ?oc=5"
+---
+
+Rajasthan Farmer Leader With 25-Paisa Bounty Arrested After 50 Days On Run NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMixwFBVV95cUxQWFN5TlVmVTVraFozZmpCaHhLcUNNMjI0TUZYUGhDajh2ejVqNVkwV3E3UmJZcGRDQ29IYTZYOVRzN0hSelVjTXY2V0tZbEJtX1pMbERuWHdMRERzRThHNmkxZTU2b2tnZDJKbFp5cHQxeW5DS0xFbDZzTjZ1QnJ0R2FjMy16TTdVb0xCY0x3WERSbFhONkRhRDFCYnhvcUtpMXRZM2V3elFGWHJPdWVoQnVFX01TMjJOWTFWdElVc3JfcFlnMDRj0gHPAUFVX3lxTFA1RWZIbkx1WFhjUG5OTmwyekd1TFNCRTVKN2p4VkE2eXhJVUV0ejV4ck9CY1pnWU5tbFRXeklYREZFTnpiMDdrdTlHcVdOMVF1b3Z2X19TZF80XzFYLUFhVHhidUZiZ0ZyODRBcVdTU0I5WHdCTVZGX043Q1o4ZTNyZnpJRjF0T01hd1NldE1IMGcyMUdqXy0xako3ZjVkR3B0d2ZXa1Y5czQzZWdrZk5yc0pSUTJjYWFsMHpQSmM0bllET00tNXVuSUJiNGVuUQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

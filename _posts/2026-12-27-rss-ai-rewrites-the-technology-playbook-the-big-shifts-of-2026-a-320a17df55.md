@@ -1,0 +1,17 @@
+---
+layout: post
+title: "AI rewrites the technology playbook: The big shifts of 2026 and what lies ahead in 2027 - Fortune India"
+date: 2026-12-27 16:30:00 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMizgFBVV95cUxQV3pnTDZTY3Fxb2FhVGFIaXJldUlUdFNTR0lzcTVKNHVHOHE1TEpmaVZMMWxVbWF4TUV5VEJkNTRGS3pPSjV1WnVWYldubHNsbzY5cG1MQ1R0VHJiSWJ4MjFoQ1A0aTB4TjEwODJ2NGFxMEM3b1ozZVBiZkNiQTVnd1RkXzNjaGVZR1NBVWo1OGM3U3J2MDNWRXJJTE00NzM5YmU3d2F4MDFCRTJkNGZ3X2ZNeGtSMjgtbkdjdVZRSUtPdVV5X0I2Wk9WUVUxUdIB2wFBVV95cUxPSllmMlN2RmQ1MUJwd1NZWEFvc1lscGJXcGVyeDBWRHE5dW9MNGpza3BvWWxDeF9BSVlLT0tyTXJPakJ5ajJtTHhYMG92RWFFSWt4MUs1bElXdFViamF3RUxic08zSW50d3lIRXkweUZtS1pVbXlybkdWQUxEa3ZUdUxEWVBtOWRnZmtFeWUtd0JySHJ0VnBWUXdSeWxrT0lFbzVHd3NoRlM3WG5YWHpDeVhKOEx5SVlUS1Vaa0g1TVVNaDg1UzRsMkZvdHZpcG5wTUlfV1dhNDFWeTg?oc=5"
+---
+
+AI rewrites the technology playbook: The big shifts of 2026 and what lies ahead in 2027 Fortune India
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxQV3pnTDZTY3Fxb2FhVGFIaXJldUlUdFNTR0lzcTVKNHVHOHE1TEpmaVZMMWxVbWF4TUV5VEJkNTRGS3pPSjV1WnVWYldubHNsbzY5cG1MQ1R0VHJiSWJ4MjFoQ1A0aTB4TjEwODJ2NGFxMEM3b1ozZVBiZkNiQTVnd1RkXzNjaGVZR1NBVWo1OGM3U3J2MDNWRXJJTE00NzM5YmU3d2F4MDFCRTJkNGZ3X2ZNeGtSMjgtbkdjdVZRSUtPdVV5X0I2Wk9WUVUxUdIB2wFBVV95cUxPSllmMlN2RmQ1MUJwd1NZWEFvc1lscGJXcGVyeDBWRHE5dW9MNGpza3BvWWxDeF9BSVlLT0tyTXJPakJ5ajJtTHhYMG92RWFFSWt4MUs1bElXdFViamF3RUxic08zSW50d3lIRXkweUZtS1pVbXlybkdWQUxEa3ZUdUxEWVBtOWRnZmtFeWUtd0JySHJ0VnBWUXdSeWxrT0lFbzVHd3NoRlM3WG5YWHpDeVhKOEx5SVlUS1Vaa0g1TVVNaDg1UzRsMkZvdHZpcG5wTUlfV1dhNDFWeTg?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

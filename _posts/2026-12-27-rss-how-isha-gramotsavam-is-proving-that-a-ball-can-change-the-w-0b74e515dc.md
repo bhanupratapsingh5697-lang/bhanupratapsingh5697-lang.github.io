@@ -1,0 +1,17 @@
+---
+layout: post
+title: "How Isha Gramotsavam is proving that a ball can change the world - India Today"
+date: 2026-12-27 15:16:51 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQUwxYWhpRUp1MXY5WWZpeHIycUpjTTFJVHd0eWlCV19GaHd3WW1jTTVna1dvTGl3OVA5WEZUWnltUHo1dXdQRjR2Rm9USXBxbnAxSi1zQ0RuM3psTEFsRGFOekgwb2NMX2dSSUhpMzlqUjBvMXFQQkNrbVBzUTNIMGNEUU9wTVpSSzY4U0dBRk9RMnJpekxwRlJMSTRkbVlucWZWT0xfd2RnbTBsNXN2dHdiV01RcklQSTR3Zjk3TzhJSFZIQUxUMzFTUDJaNGPSAdQBQVVfeXFMTW9kenYxT0R6NFltYmxPaHNERzUwdGF3UXVkdmViN3NXWjIzT2ViemdwTnBEVTNtNW0yTkdmSDJKZU5FeEJiR3dYTkJrQVZKbjI3azBmLWdHM1ZPZEYxR2U1MFZqcm4xQ3lIVUFMYzNSR3ByUjQ1TGtpUnZuc2N6VmRoaVk4bkV5akhpMGVEM3NQR2dTb1RoQTV4WjVmcTBCcTd2d1JoMVM2VHVzY2VMNEdxMVRiNjJ5VDFVZHFGWUp3ZlgxR2NJWWJYendFeEh6WUExMGQ?oc=5"
+---
+
+How Isha Gramotsavam is proving that a ball can change the world India Today
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMizwFBVV95cUxQQUwxYWhpRUp1MXY5WWZpeHIycUpjTTFJVHd0eWlCV19GaHd3WW1jTTVna1dvTGl3OVA5WEZUWnltUHo1dXdQRjR2Rm9USXBxbnAxSi1zQ0RuM3psTEFsRGFOekgwb2NMX2dSSUhpMzlqUjBvMXFQQkNrbVBzUTNIMGNEUU9wTVpSSzY4U0dBRk9RMnJpekxwRlJMSTRkbVlucWZWT0xfd2RnbTBsNXN2dHdiV01RcklQSTR3Zjk3TzhJSFZIQUxUMzFTUDJaNGPSAdQBQVVfeXFMTW9kenYxT0R6NFltYmxPaHNERzUwdGF3UXVkdmViN3NXWjIzT2ViemdwTnBEVTNtNW0yTkdmSDJKZU5FeEJiR3dYTkJrQVZKbjI3azBmLWdHM1ZPZEYxR2U1MFZqcm4xQ3lIVUFMYzNSR3ByUjQ1TGtpUnZuc2N6VmRoaVk4bkV5akhpMGVEM3NQR2dTb1RoQTV4WjVmcTBCcTd2d1JoMVM2VHVzY2VMNEdxMVRiNjJ5VDFVZHFGWUp3ZlgxR2NJWWJYendFeEh6WUExMGQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

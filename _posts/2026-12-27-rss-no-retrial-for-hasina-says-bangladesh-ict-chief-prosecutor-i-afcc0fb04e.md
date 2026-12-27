@@ -1,0 +1,17 @@
+---
+layout: post
+title: "No retrial for Hasina, says Bangladesh ICT chief prosecutor; India must extradite her, pardon an option - ThePrint"
+date: 2026-12-27 17:37:45 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNb2x2ckcwa1g1a0hNYnJBVUhkSWFDaURaSnZrN0VPb1BPVGJLenljbC1fcE1IckVLYlFMWFpwZzBuWmswcDBGcGpsN0FoNTEzRDk5VzVYV2pXYlBrQU9SOHR1ejhVUWNyOGY3NjlWNVdRMUZFSHIySlBEakg4TTFza2pUSHNtWmJvMFdYS2NSWkZPQi1aRzFBeXZPNlB4VC0tRGRLcUpvZVFuOVJSZVRlN2NJTFdETThmY0szRHNOQnRWa2FtWHZraFFIRG1QRmxQMGJIMzhB0gHbAUFVX3lxTFBpU1E4ZkMxcldtYWw2REFYdkR3MXBHbkZZenZmTlFCc0k3Sk16dWM2aktNNzc0RXpUVVdlYWg3QklqUzNYWGpLX2E2OVNYcGhudTFDUUVDdW43R3MxS2Vua3hHeGNIOG9sa2pGRTZTSF96ejRlWnB0Y3ZrdktFWG9Ndml2STVQQzdLTVdDQnVXSENlcmp6VmxHNEViRU16VHdiTjMwdVVLd2NSNlBqMTFGaVcwbno0LXZtZHdZSGhodTlMTjVKMVM4Yy1fc1NfNEVVZloxejA4c0tCNA?oc=5"
+---
+
+No retrial for Hasina, says Bangladesh ICT chief prosecutor; India must extradite her, pardon an option ThePrint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi1gFBVV95cUxNb2x2ckcwa1g1a0hNYnJBVUhkSWFDaURaSnZrN0VPb1BPVGJLenljbC1fcE1IckVLYlFMWFpwZzBuWmswcDBGcGpsN0FoNTEzRDk5VzVYV2pXYlBrQU9SOHR1ejhVUWNyOGY3NjlWNVdRMUZFSHIySlBEakg4TTFza2pUSHNtWmJvMFdYS2NSWkZPQi1aRzFBeXZPNlB4VC0tRGRLcUpvZVFuOVJSZVRlN2NJTFdETThmY0szRHNOQnRWa2FtWHZraFFIRG1QRmxQMGJIMzhB0gHbAUFVX3lxTFBpU1E4ZkMxcldtYWw2REFYdkR3MXBHbkZZenZmTlFCc0k3Sk16dWM2aktNNzc0RXpUVVdlYWg3QklqUzNYWGpLX2E2OVNYcGhudTFDUUVDdW43R3MxS2Vua3hHeGNIOG9sa2pGRTZTSF96ejRlWnB0Y3ZrdktFWG9Ndml2STVQQzdLTVdDQnVXSENlcmp6VmxHNEViRU16VHdiTjMwdVVLd2NSNlBqMTFGaVcwbno0LXZtZHdZSGhodTlMTjVKMVM4Yy1fc1NfNEVVZloxejA4c0tCNA?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Odisha ANTF, Bhopal NCB arrest Rajasthan-based kingpin of interstate ganja smuggling racket - Odisha TV"
+date: 2026-12-27 15:54:50 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQVhIS2RBbHBqdV94OU1tSmtNZ3hDTlc1cXUyWHlDZ3NGaUNhZmtUbmc1Y2xNbHdTZjNSWFo2NUo1RVJiX0k2WDk2NGdYSll3bnpzenlTYW1nbmV4UFk2emNXSF9PS3E4OTNkNjB4NDFaWXNkZjZxMWtPN3R5SUF3eDhhcjdxb0J2cmZqUThJVHVySWh4SlhWZDZEdGQyM1ljanVyX29uUFJGSlhVYVdicGtmRURiVkZtTFFqaW8yZGVjUUNn0gHKAUFVX3lxTE9fd1JHcE15clVEN3pxQ2NLVTVqd1NOenFrNUdwcGYwUFdWQ20xZnhaakJHdmVudnVsX0tTVGR5R2JzekI0Um9pWmd3VHBWa3NUa2F0SEFaUDZiMVVBUHhVNzJDNmxfTUNmRDZ3d0lOSDl3NDRFUTEtN0lBUC1YSjdFMHMwSEtPT2c2Tm1jVDlTQjVIbDAxVTBuakhFbHRSalVNSkNwUUVUVDhiZENFdjlWaW4tMmJaM0xNWkRXV0x2ejRIVEExbUNpdFE?oc=5"
+---
+
+Odisha ANTF, Bhopal NCB arrest Rajasthan-based kingpin of interstate ganja smuggling racket Odisha TV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxQQVhIS2RBbHBqdV94OU1tSmtNZ3hDTlc1cXUyWHlDZ3NGaUNhZmtUbmc1Y2xNbHdTZjNSWFo2NUo1RVJiX0k2WDk2NGdYSll3bnpzenlTYW1nbmV4UFk2emNXSF9PS3E4OTNkNjB4NDFaWXNkZjZxMWtPN3R5SUF3eDhhcjdxb0J2cmZqUThJVHVySWh4SlhWZDZEdGQyM1ljanVyX29uUFJGSlhVYVdicGtmRURiVkZtTFFqaW8yZGVjUUNn0gHKAUFVX3lxTE9fd1JHcE15clVEN3pxQ2NLVTVqd1NOenFrNUdwcGYwUFdWQ20xZnhaakJHdmVudnVsX0tTVGR5R2JzekI0Um9pWmd3VHBWa3NUa2F0SEFaUDZiMVVBUHhVNzJDNmxfTUNmRDZ3d0lOSDl3NDRFUTEtN0lBUC1YSjdFMHMwSEtPT2c2Tm1jVDlTQjVIbDAxVTBuakhFbHRSalVNSkNwUUVUVDhiZENFdjlWaW4tMmJaM0xNWkRXV0x2ejRIVEExbUNpdFE?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

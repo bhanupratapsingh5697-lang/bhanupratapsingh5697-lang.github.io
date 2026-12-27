@@ -1,0 +1,17 @@
+---
+layout: post
+title: "US Presidential Candidate In Jail In India: Many Worlds Of Lucifer Everylove - NDTV"
+date: 2026-12-27 17:41:57 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRms3OFF4RWNSY21mT2pYQ0NqWEhXaUNKaHZ0aHVYc09JOFh2a3JjenphN1BOeTFGR0tqQlJ5SGpWcnRNZkJPdVcyRF80dEJDMmxLYnVYV25QMWUwR1pvSVVuVkhtZWNDdDI2cmUwNUdBcDZnR0Z1Zmh6N0lVYWxVM29yNThsMF84NmNGQU1SeDJZUlZNRDhzMl83LWl1ZUFPbkpwcjQyaXc0b0lHMFo4VWk2WdIBuwFBVV95cUxQMzR6UkpDM0VKYXRRdHpEWVFzcG5DNzhfVEtSRHhoMGN5bHdybmM4MzRlUVRNOXM0UzdrZFJVWVJHRS1vRFdlT2J6SVRaeWNpTTNLY0dIaEFvZzRyNmZpWEtDdmRxM1k4aGRqWGZsXzhXcGQ5cktLcXRKQXhRN3k2UWZ0dUFCSExSTWtxNm84TmhSRHBrbkg1MVRlRXZuRGt4Tmd6NTRFYWhDcnBkODRINk5DMmdicUEyemxz?oc=5"
+---
+
+US Presidential Candidate In Jail In India: Many Worlds Of Lucifer Everylove NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiswFBVV95cUxQRms3OFF4RWNSY21mT2pYQ0NqWEhXaUNKaHZ0aHVYc09JOFh2a3JjenphN1BOeTFGR0tqQlJ5SGpWcnRNZkJPdVcyRF80dEJDMmxLYnVYV25QMWUwR1pvSVVuVkhtZWNDdDI2cmUwNUdBcDZnR0Z1Zmh6N0lVYWxVM29yNThsMF84NmNGQU1SeDJZUlZNRDhzMl83LWl1ZUFPbkpwcjQyaXc0b0lHMFo4VWk2WdIBuwFBVV95cUxQMzR6UkpDM0VKYXRRdHpEWVFzcG5DNzhfVEtSRHhoMGN5bHdybmM4MzRlUVRNOXM0UzdrZFJVWVJHRS1vRFdlT2J6SVRaeWNpTTNLY0dIaEFvZzRyNmZpWEtDdmRxM1k4aGRqWGZsXzhXcGQ5cktLcXRKQXhRN3k2UWZ0dUFCSExSTWtxNm84TmhSRHBrbkg1MVRlRXZuRGt4Tmd6NTRFYWhDcnBkODRINk5DMmdicUEyemxz?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
