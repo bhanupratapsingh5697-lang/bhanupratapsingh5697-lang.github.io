@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Govt’s online safety push tests limits of platform liability - The Financial Express"
+date: 2026-12-28 06:49:39 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRGRraUFxek9rNV9JRmdwMkdEUTdUTkZmYnZvcEVDbUhBNEd5UUNMa0J0T19lRHdNMkNTLU1Td1dtaFFQRFE2Sjg5bEV6dTlBZVdGZWtCTTNJOVAzTFRUOC1kMUxaS2c3Z3g5cmY1VGNhaTNXN0hPUG1JdU9xclRIVnFtYk5vSjdzUVk3dGN3SWt5dGlKbkFKeHJRYWo1U181LXhsaGFUM1hxZi1sWl9TUnZRdUlKejBS0gG_AUFVX3lxTE5rTGlzUVNKb3ZVeFBKOFExUk55TFFDSXlZdUpyNXVEYm5rdExjckwzd0hqdXFNZnpBQ0I2RXdNT3NBNTFtRFItYlJmMTgwQ0tQbFF6UnJZNHpPVEVQXzQweUZ5UXhaMFRXQUVEN1BlQkgzQm1ZdVJ4R3haUnZTSDJ1Y0NERW0zRUtFTmdCS0pXWkFuOG03V2JsTkxDSFQ2OTZ3Z3lOdmFIZjY5N0MtOXU4WGN6TW5DY1BJRlRTNGRZ?oc=5"
+---
+
+Govt’s online safety push tests limits of platform liability The Financial Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRGRraUFxek9rNV9JRmdwMkdEUTdUTkZmYnZvcEVDbUhBNEd5UUNMa0J0T19lRHdNMkNTLU1Td1dtaFFQRFE2Sjg5bEV6dTlBZVdGZWtCTTNJOVAzTFRUOC1kMUxaS2c3Z3g5cmY1VGNhaTNXN0hPUG1JdU9xclRIVnFtYk5vSjdzUVk3dGN3SWt5dGlKbkFKeHJRYWo1U181LXhsaGFUM1hxZi1sWl9TUnZRdUlKejBS0gG_AUFVX3lxTE5rTGlzUVNKb3ZVeFBKOFExUk55TFFDSXlZdUpyNXVEYm5rdExjckwzd0hqdXFNZnpBQ0I2RXdNT3NBNTFtRFItYlJmMTgwQ0tQbFF6UnJZNHpPVEVQXzQweUZ5UXhaMFRXQUVEN1BlQkgzQm1ZdVJ4R3haUnZTSDJ1Y0NERW0zRUtFTmdCS0pXWkFuOG03V2JsTkxDSFQ2OTZ3Z3lOdmFIZjY5N0MtOXU4WGN6TW5DY1BJRlRTNGRZ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

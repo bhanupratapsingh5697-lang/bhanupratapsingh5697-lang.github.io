@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Volleyball’s Sooryavanshi, 16-year-old Shabad Gautam making three generations proud - The Indian Express"
+date: 2026-12-28 09:37:43 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcm5tOFR5aWpFTnd0WkRfVk5FNWVvYk9zRW9PTi1YWXJaajZZTHdxZ3hmaU9wekhpNWt2VGZ3amwwVVhHeWZUVG1VZWNDQ1BLLWFCSUlfZlJ2MDJjUFprRG9Ed3l5S1NTTGdURHhIeVRVYnhkTlFYV3owdXNNYWNXQmt6R3pONnlod1lWWVBnS2ttdFZXRVRoN25XSzVPdXlsT0laMUhHUU1VeERtRjBxeU5sTjNCckxDcl9CaFlOUm81Z9IByAFBVV95cUxOT2h3WUhLSFJES2ktX1ZoZGp6MkJkc25PbnBvbVlrUDdKcXZjT2lsMEpFTjY2TzNpRUhDUENCMTBRWlU0aERSTEtxRFRNOUZHTjdoZDFiZnJUS01fMmF4RXhUeGlvM3lkbmU5T2ZFRjdoMUE2TGZKRURjZGtFTTlGV0pwTFdSdk1nX3R4WGRtMUhlNzhvaDVmTEE4UzNHWXBRVm4xUmNCM2J6N0ZJNDRld2JkeDc1aUMxX3RmNUM5NktJLUtGLVc5eQ?oc=5"
+---
+
+Volleyball’s Sooryavanshi, 16-year-old Shabad Gautam making three generations proud The Indian Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcm5tOFR5aWpFTnd0WkRfVk5FNWVvYk9zRW9PTi1YWXJaajZZTHdxZ3hmaU9wekhpNWt2VGZ3amwwVVhHeWZUVG1VZWNDQ1BLLWFCSUlfZlJ2MDJjUFprRG9Ed3l5S1NTTGdURHhIeVRVYnhkTlFYV3owdXNNYWNXQmt6R3pONnlod1lWWVBnS2ttdFZXRVRoN25XSzVPdXlsT0laMUhHUU1VeERtRjBxeU5sTjNCckxDcl9CaFlOUm81Z9IByAFBVV95cUxOT2h3WUhLSFJES2ktX1ZoZGp6MkJkc25PbnBvbVlrUDdKcXZjT2lsMEpFTjY2TzNpRUhDUENCMTBRWlU0aERSTEtxRFRNOUZHTjdoZDFiZnJUS01fMmF4RXhUeGlvM3lkbmU5T2ZFRjdoMUE2TGZKRURjZGtFTTlGV0pwTFdSdk1nX3R4WGRtMUhlNzhvaDVmTEE4UzNHWXBRVm4xUmNCM2J6N0ZJNDRld2JkeDc1aUMxX3RmNUM5NktJLUtGLVc5eQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

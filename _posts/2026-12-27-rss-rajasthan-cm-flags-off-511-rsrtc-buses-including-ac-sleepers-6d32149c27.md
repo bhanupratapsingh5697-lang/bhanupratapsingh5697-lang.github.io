@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rajasthan CM Flags Off 511 RSRTC Buses Including AC Sleepers As Rajasthan Roadways Fleet Tops 2,000 Additions - Swarajya"
+date: 2026-12-27 15:51:29 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORzBicTRtVDlqeGxkMFA2dFBVY3picDJfOVloMHJGMlB1bWZ4MnpoOGdhUHU5N0I2enMxcFA1Yi1BWFA2Y2tmVlA0SzFmV2wyMmFsQ3huZWxvNzIzNmY1b2RyTDVscXZJSEhEeGp5eTUtSTFnYVFMRTBFcFg2bjFmSjdhVTdxVWhlM3RDM2VLSndrTUZRVjFyeURvWmFnRW9YOUdONzRONTdvcHpMcVBValctdVA1a2lJS05GVTR6Z2syUXZJajhjR1drZi1FUjZBa2tjSWF4SdIB5wFBVV95cUxNR3IzUzVoQkhHU3Jybmx5TVp2VUtrYllOb1R0TVMyWExUNXUzZTRXTmE2NEFxS1pHdHNkY0lqZTJ5d2RIRlFxcmpsWUQ0ak5SRF9iZTZxU2VadklsYlNobmNaNXA3dFdGS3NCMDR2c1FJVGxHT2ZwVnNEME81S2ZuUWNuRC1pd2wzZ3lhZFhfSUx6UXk5NWtiZUszczlfbUtfOUhFTVQ0eHAwcUtObTVPNkNoZEhYSVJvc2ZIdGN5dmxpcHRBVlM2M3oxbGNyLXV5MzJ4Tjl6aExrTWJMM1c5NjhmZ1pPTGM?oc=5"
+---
+
+Rajasthan CM Flags Off 511 RSRTC Buses Including AC Sleepers As Rajasthan Roadways Fleet Tops 2,000 Additions Swarajya
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi1wFBVV95cUxORzBicTRtVDlqeGxkMFA2dFBVY3picDJfOVloMHJGMlB1bWZ4MnpoOGdhUHU5N0I2enMxcFA1Yi1BWFA2Y2tmVlA0SzFmV2wyMmFsQ3huZWxvNzIzNmY1b2RyTDVscXZJSEhEeGp5eTUtSTFnYVFMRTBFcFg2bjFmSjdhVTdxVWhlM3RDM2VLSndrTUZRVjFyeURvWmFnRW9YOUdONzRONTdvcHpMcVBValctdVA1a2lJS05GVTR6Z2syUXZJajhjR1drZi1FUjZBa2tjSWF4SdIB5wFBVV95cUxNR3IzUzVoQkhHU3Jybmx5TVp2VUtrYllOb1R0TVMyWExUNXUzZTRXTmE2NEFxS1pHdHNkY0lqZTJ5d2RIRlFxcmpsWUQ0ak5SRF9iZTZxU2VadklsYlNobmNaNXA3dFdGS3NCMDR2c1FJVGxHT2ZwVnNEME81S2ZuUWNuRC1pd2wzZ3lhZFhfSUx6UXk5NWtiZUszczlfbUtfOUhFTVQ0eHAwcUtObTVPNkNoZEhYSVJvc2ZIdGN5dmxpcHRBVlM2M3oxbGNyLXV5MzJ4Tjl6aExrTWJMM1c5NjhmZ1pPTGM?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

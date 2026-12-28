@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Hazardous dive: On safety regulations in mines in India - The Hindu"
+date: 2026-12-28 10:19:26 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRTA0ZlBOMHh2NkI5bjFmYTlFUzQtdmhyUGFxc21LZ1ZCR0xFcUVRSE1NcDRNZFpHeS12ZzlnNW5GZlR4Nmw2VTVIWUdnTy1oZlNOcXBmd082dlotejVYZVNQWVBaeE41T1B0WjVhN2VFZzJFRnNuSUFlcmxtWWRHc0tQZUJJTVBjRklZNkNYd0JKd2U4U1I3OE5hMXZ4QkdpdHdTWkhweWk3bzhjUEpUR2MwMVZ3bk5G0gG_AUFVX3lxTE9fcjFzXzY2MWNxbkVmeFQ5b1F6WXFwS1hWZjdTNUJfdWVndEhnWW5vWkRRMmFLNTRTQ0RHMTBoa25jOXNydW5EcF9OWGpSQW43UksyZERUYkdUeXNOcW9DQ1BOS1J1Q0N4eVdTNU96ZDE2d0J2d0U4ZlBhY3gtRE9nemlIVmlxRXh5TmVieTBILWpTNF95bGg4WlEzSDNTRGEteFhYdUdsVzYzTExVRjd3QkMyVlptZFl1TU51VzJN?oc=5"
+---
+
+Hazardous dive: On safety regulations in mines in India The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRTA0ZlBOMHh2NkI5bjFmYTlFUzQtdmhyUGFxc21LZ1ZCR0xFcUVRSE1NcDRNZFpHeS12ZzlnNW5GZlR4Nmw2VTVIWUdnTy1oZlNOcXBmd082dlotejVYZVNQWVBaeE41T1B0WjVhN2VFZzJFRnNuSUFlcmxtWWRHc0tQZUJJTVBjRklZNkNYd0JKd2U4U1I3OE5hMXZ4QkdpdHdTWkhweWk3bzhjUEpUR2MwMVZ3bk5G0gG_AUFVX3lxTE9fcjFzXzY2MWNxbkVmeFQ5b1F6WXFwS1hWZjdTNUJfdWVndEhnWW5vWkRRMmFLNTRTQ0RHMTBoa25jOXNydW5EcF9OWGpSQW43UksyZERUYkdUeXNOcW9DQ1BOS1J1Q0N4eVdTNU96ZDE2d0J2d0U4ZlBhY3gtRE9nemlIVmlxRXh5TmVieTBILWpTNF95bGg4WlEzSDNTRGEteFhYdUdsVzYzTExVRjd3QkMyVlptZFl1TU51VzJN?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

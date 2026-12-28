@@ -1,0 +1,17 @@
+---
+layout: post
+title: "AI-powered hack hits over 50 Chinese payment firms: Report - The Indian Express"
+date: 2026-12-28 10:08:09 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNWNZd3hFSDA3MTZpQnN5eGdUenJweDBKbzl1WUNyR1U0aWdwNjhrdEQ4TTRNMWFKY0x6RlZhT0hDbmEzTEdfTV9VbE9TNHVtbTVKN05NUDJFY3lTbzhlb2FPeGlxZnFmVll6V25zbVNKcWdKelh3RXJfMmJxZk9uaFR5ZXNQX1BUdVpsenE3dnFSTHVoLWVtT3pENE9JQTE0bXU5ZEdRaHhkWVk5SHRNY0l2ZFlJaDVQTVpJWk44V0lfRW16WFluamRhcWhtUdIB1AFBVV95cUxNcTY3MXZJQzRKWDN6ZjRhOFZuQVBvZDd4UFUtVVRkT0xJSkt1T3V0aXJ5Zm10Z1Z5c2wxTnF0QzlmeFJwM005aktyNWtGSTh6bFdVVFRhVHU0VUNBY3JqMTRxMGNURHAxaUMwUFgtenBkY2l4M0k1akR6VF8xVVZMU0NlXzg2YURSeHhLMnBqcjNqb0FtUzBEaWs5RWlNY0VUemtCLWZxVEZXeDhhZmJmemdVV2lnT2JBQlNtYzFZazMzZHdHc0doV3N6N20yUmhOa1VvSQ?oc=5"
+---
+
+AI-powered hack hits over 50 Chinese payment firms: Report The Indian Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxPNWNZd3hFSDA3MTZpQnN5eGdUenJweDBKbzl1WUNyR1U0aWdwNjhrdEQ4TTRNMWFKY0x6RlZhT0hDbmEzTEdfTV9VbE9TNHVtbTVKN05NUDJFY3lTbzhlb2FPeGlxZnFmVll6V25zbVNKcWdKelh3RXJfMmJxZk9uaFR5ZXNQX1BUdVpsenE3dnFSTHVoLWVtT3pENE9JQTE0bXU5ZEdRaHhkWVk5SHRNY0l2ZFlJaDVQTVpJWk44V0lfRW16WFluamRhcWhtUdIB1AFBVV95cUxNcTY3MXZJQzRKWDN6ZjRhOFZuQVBvZDd4UFUtVVRkT0xJSkt1T3V0aXJ5Zm10Z1Z5c2wxTnF0QzlmeFJwM005aktyNWtGSTh6bFdVVFRhVHU0VUNBY3JqMTRxMGNURHAxaUMwUFgtenBkY2l4M0k1akR6VF8xVVZMU0NlXzg2YURSeHhLMnBqcjNqb0FtUzBEaWs5RWlNY0VUemtCLWZxVEZXeDhhZmJmemdVV2lnT2JBQlNtYzFZazMzZHdHc0doV3N6N20yUmhOa1VvSQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

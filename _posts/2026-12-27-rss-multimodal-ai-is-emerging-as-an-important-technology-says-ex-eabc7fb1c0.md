@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Multimodal AI is emerging as an important technology, says expert - The Hindu"
+date: 2026-12-27 19:20:56 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMizgFBVV95cUxOaGpfZWVJbndSc294RkRkeDVJUVhpcEctdm9WVjRtSkozdXdKaVBSa01EMnhpeU9kNnJPSGEzckdBcGQwQ3pHc0hxXzVtWWEwY0MyYzdBUUFETEViM1FWcjFJeDVEMHV0cFNjclJfYm8tUEpZUnlNY3c5THhweHB1dkF2UERTVHFTQ3B3cG1YQnVhcGRtT2g1TVpyZGp2clF0SXBxUHB1SUU4U2ZxUXJmVDl5ZzF6QWVqWHY5cUgwcDZ3dnRTOV9uR3hQREJWUdIB1AFBVV95cUxQUkt0ajdwMHBWMVlKMDRFX0FhQkEyZ21sVVJGbjZpTzd5N3p2azQ1X0FCaUVDV3lWcmFubE1LUnJhTzBhbWtnOEdVRDRjRVU5bi03WnJBVzBaV3pWVTZxbG9xMFROMEVqZHllTGIycnJ6N2tqWU9SdkZVb1VGWkhxNW90UWg3UjVEUk51Ym5Wd3Y2aUZBRGlYS1JDLXQyd2N4a2JwX0swV2lETUlfa212dXRMWUZNN1V5MmtmVFhidE16YXJFeFR4aFpmaFVYUXpOOEF2TA?oc=5"
+---
+
+Multimodal AI is emerging as an important technology, says expert The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxOaGpfZWVJbndSc294RkRkeDVJUVhpcEctdm9WVjRtSkozdXdKaVBSa01EMnhpeU9kNnJPSGEzckdBcGQwQ3pHc0hxXzVtWWEwY0MyYzdBUUFETEViM1FWcjFJeDVEMHV0cFNjclJfYm8tUEpZUnlNY3c5THhweHB1dkF2UERTVHFTQ3B3cG1YQnVhcGRtT2g1TVpyZGp2clF0SXBxUHB1SUU4U2ZxUXJmVDl5ZzF6QWVqWHY5cUgwcDZ3dnRTOV9uR3hQREJWUdIB1AFBVV95cUxQUkt0ajdwMHBWMVlKMDRFX0FhQkEyZ21sVVJGbjZpTzd5N3p2azQ1X0FCaUVDV3lWcmFubE1LUnJhTzBhbWtnOEdVRDRjRVU5bi03WnJBVzBaV3pWVTZxbG9xMFROMEVqZHllTGIycnJ6N2tqWU9SdkZVb1VGWkhxNW90UWg3UjVEUk51Ym5Wd3Y2aUZBRGlYS1JDLXQyd2N4a2JwX0swV2lETUlfa212dXRMWUZNN1V5MmtmVFhidE16YXJFeFR4aFpmaFVYUXpOOEF2TA?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

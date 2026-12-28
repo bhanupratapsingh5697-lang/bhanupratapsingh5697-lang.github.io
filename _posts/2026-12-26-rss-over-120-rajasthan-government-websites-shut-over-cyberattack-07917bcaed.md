@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Over 120 Rajasthan Government Websites Shut Over Cyberattack Threat - NDTV"
+date: 2026-12-26 23:53:29 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMirAFBVV95cUxNc3p0dzlMcHBkcGxlcVNHcUNqWi0xSDc5S2dfYm5wT0xEM0FIVHQ1dEtpejJBX2Q4bjlBMUJIdENSMU5lMF8yZWxWQlFpSDJRRFVkSjZtb2pON2tQclZJbmoya1FzNU43MGJoRGZpQmZnbnhjWHA5eUVsWUdIbGJIM3Y5b2pKamJkLWNaYWplRFBnaGhKQzJxOENNVW9zWWJKRFNwX0tETW5OZWVq0gG0AUFVX3lxTE51bGtSTzZQbmlvY0hWUlJwS1hOTzltc0NEdGVFN2lFV3JRZVBBOE96dUQ2S0NtY01Yb1ZyUkt4S0lQSVdZSExmZW5LcE9GWm1YNExUWm9vcGdTTG1QblZfS2lDUE1MOUtTRjNWaUlnMHphc0c3VXRrMTh4QmRPLUFSVTZRcTk4SU0yWmtKUk40NEFVVjE0enJXUzRLcDJlMkJwYThnckZOUS1LdksxSzRsbkR4UA?oc=5"
+---
+
+Over 120 Rajasthan Government Websites Shut Over Cyberattack Threat NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMirAFBVV95cUxNc3p0dzlMcHBkcGxlcVNHcUNqWi0xSDc5S2dfYm5wT0xEM0FIVHQ1dEtpejJBX2Q4bjlBMUJIdENSMU5lMF8yZWxWQlFpSDJRRFVkSjZtb2pON2tQclZJbmoya1FzNU43MGJoRGZpQmZnbnhjWHA5eUVsWUdIbGJIM3Y5b2pKamJkLWNaYWplRFBnaGhKQzJxOENNVW9zWWJKRFNwX0tETW5OZWVq0gG0AUFVX3lxTE51bGtSTzZQbmlvY0hWUlJwS1hOTzltc0NEdGVFN2lFV3JRZVBBOE96dUQ2S0NtY01Yb1ZyUkt4S0lQSVdZSExmZW5LcE9GWm1YNExUWm9vcGdTTG1QblZfS2lDUE1MOUtTRjNWaUlnMHphc0c3VXRrMTh4QmRPLUFSVTZRcTk4SU0yWmtKUk40NEFVVjE0enJXUzRLcDJlMkJwYThnckZOUS1LdksxSzRsbkR4UA?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

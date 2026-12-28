@@ -1,0 +1,17 @@
+---
+layout: post
+title: "How Modi wants states to drive India toward a $1 trillion export target - Rediff.com"
+date: 2026-12-28 11:41:51 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcTRiSDVHMG1NX3RUYWFaaEhmeDRQNkROM2t5QTdVM3BaT0FJT1JWTDZwaE91UFlJU1RvUllaUFFuUlVxcWFVRVZ2aGFVR054eXlYU2Z3Szdrb0xaUE1jbVlGRFdlWUozYWRBOU0xMWROTUp4VFlfS2U3amp1dURlM1ZHS1V6ZGdIT2h4R0JlV0dCZFlrbHR5d3FSdWdidy04VGZqRXFNQndkTklkQ0d5dmJudENkOS1UTDVROHVR0gHAAUFVX3lxTFBFa3RobTBFZ2ltUzdteEpzRmdWbG93Q3M4LVJUeEJhdmpZM0RBaExDVmRySXVnTnRfSzE5YmttY1EwcHF1UzRzcGRwbE94UlVOSHBldGhYLTRqSHhpWWpaakVzbkZXeEhna3pNYU02MGJLcFZ5TEhWX2ZkaTlCTmExR2xrMk5LQ1BsWmkyM2pQdUN5bEc5VXpVX3JENExUdmRGcHlpOWtRUi03RDBNOW0zcWVZOHdMUXlGZlNzbmZhSQ?oc=5"
+---
+
+How Modi wants states to drive India toward a $1 trillion export target Rediff.com
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxPcTRiSDVHMG1NX3RUYWFaaEhmeDRQNkROM2t5QTdVM3BaT0FJT1JWTDZwaE91UFlJU1RvUllaUFFuUlVxcWFVRVZ2aGFVR054eXlYU2Z3Szdrb0xaUE1jbVlGRFdlWUozYWRBOU0xMWROTUp4VFlfS2U3amp1dURlM1ZHS1V6ZGdIT2h4R0JlV0dCZFlrbHR5d3FSdWdidy04VGZqRXFNQndkTklkQ0d5dmJudENkOS1UTDVROHVR0gHAAUFVX3lxTFBFa3RobTBFZ2ltUzdteEpzRmdWbG93Q3M4LVJUeEJhdmpZM0RBaExDVmRySXVnTnRfSzE5YmttY1EwcHF1UzRzcGRwbE94UlVOSHBldGhYLTRqSHhpWWpaakVzbkZXeEhna3pNYU02MGJLcFZ5TEhWX2ZkaTlCTmExR2xrMk5LQ1BsWmkyM2pQdUN5bEc5VXpVX3JENExUdmRGcHlpOWtRUi03RDBNOW0zcWVZOHdMUXlGZlNzbmZhSQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

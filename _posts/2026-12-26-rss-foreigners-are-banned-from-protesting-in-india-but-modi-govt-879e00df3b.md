@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Foreigners are Banned From Protesting in India, But Modi Govt Welcomes Their Support for Its Own Causes - TheWire.in"
+date: 2026-12-26 20:48:44 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNd1pzMHdSblljdzI0dnQ0TWlsLUFRSEswUWJWbkh3azFhRUhTc3MxWjgtWGh1eFlrNnVCaDRSZ015RWp0M21fdVkzcEJiM3d0Q29DV2tUNDRwYU5SZXR4TExiUlVxaEZ0NnNJZEcwaVFvR2dyQU52aTdLZDJTaS13SlVKYk9GVzM0VFpfNnJkeHlrcjBNUVBmdlRESWsyQjBtWHdXckZlUUh1V1JHbXdJZ3NOYy1FT0MzakZDUDJHWWFBSGpWRjMwTmUxNUNTN0xXZ2hWU21xY9IB3AFBVV95cUxOMDFmbUtzbWFlS0xPZlBnejItU3J4YUxMSUdTbF9maVRSQnA1bGNmMmF0YmMzeHhIWjhndDViNnlFY2hmYjhtd1E1a2J2aDhLWndHYTV3Ulp0c2E3R3cyMDJWaXpNTFhNSWtfRXFfNTF2NjFpazV6RVJEMHo0SEhwVnZ1OVUyWGp1NkRBVUplbWhnalVEVHlMZjhYMFFlMnJmcndmS29WNGgtQnQ5YUhOVmVCeXNzbnphMDl3Vm5Rd0ZYOTFob3dfUzZrYmRVYktmU0FCS3p4Tm1hSGNG?oc=5"
+---
+
+Foreigners are Banned From Protesting in India, But Modi Govt Welcomes Their Support for Its Own Causes TheWire.in
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNd1pzMHdSblljdzI0dnQ0TWlsLUFRSEswUWJWbkh3azFhRUhTc3MxWjgtWGh1eFlrNnVCaDRSZ015RWp0M21fdVkzcEJiM3d0Q29DV2tUNDRwYU5SZXR4TExiUlVxaEZ0NnNJZEcwaVFvR2dyQU52aTdLZDJTaS13SlVKYk9GVzM0VFpfNnJkeHlrcjBNUVBmdlRESWsyQjBtWHdXckZlUUh1V1JHbXdJZ3NOYy1FT0MzakZDUDJHWWFBSGpWRjMwTmUxNUNTN0xXZ2hWU21xY9IB3AFBVV95cUxOMDFmbUtzbWFlS0xPZlBnejItU3J4YUxMSUdTbF9maVRSQnA1bGNmMmF0YmMzeHhIWjhndDViNnlFY2hmYjhtd1E1a2J2aDhLWndHYTV3Ulp0c2E3R3cyMDJWaXpNTFhNSWtfRXFfNTF2NjFpazV6RVJEMHo0SEhwVnZ1OVUyWGp1NkRBVUplbWhnalVEVHlMZjhYMFFlMnJmcndmS29WNGgtQnQ5YUhOVmVCeXNzbnphMDl3Vm5Rd0ZYOTFob3dfUzZrYmRVYktmU0FCS3p4Tm1hSGNG?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
