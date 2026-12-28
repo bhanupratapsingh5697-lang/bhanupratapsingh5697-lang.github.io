@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Villagers seek action over pollution after mass fish deaths in Rajasthan's Berach river - The Hans India"
+date: 2026-12-28 18:24:32 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeGpxRGlBQVc5X0R4bFU4UjRLSm5ZbVNmVUk1VFJWVUNqY21OcDdVckVMOHdEVTZwZjV0T3NhMGdtbjhZZ0RXUEUtSkx3TU9ZNlFOR3FYTjZnb2xZdm15NWZpd0hrX0xSZm92MHpKLTJmWkRVcWE1blhYZmhUcUtIUmE2Tm1FNXFBb1hsLUhTby1fcXpsOGVET21fU19DMGxkTFZXZGIxeThTa0RJSmU3eUZPR0dVM1MyS1M4OW8wanFFeEsxTEl5MHc4VGY2NXF4QUhj0gHYAUFVX3lxTFBNeHBZMHA3MzkzSEI0Mmtwd0pxWHh5MHhfVVY4bi1kSkpiTVFFb1NzVlRBeUljREphTlhmXzduMGIwQk9kN0YwMmJYbjRuT3dtVmRnWVN5X1ZDSUh0UGV6eENkRE5zZlBBWHFvTUtzT2JXQlhmTzJFdFlScGhxNnY4LUNEdFpzMUcybkRqLWVCUGJVOEdoR3FmbEFaWjIyMWp2alBwOU0zX3REUU12T19RLVVLb0ZHZW5XMTBUb2NUYmc5WU9xN2dBRnphNTRQcDNZUUJpdnlzaQ?oc=5"
+---
+
+Villagers seek action over pollution after mass fish deaths in Rajasthan's Berach river The Hans India
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeGpxRGlBQVc5X0R4bFU4UjRLSm5ZbVNmVUk1VFJWVUNqY21OcDdVckVMOHdEVTZwZjV0T3NhMGdtbjhZZ0RXUEUtSkx3TU9ZNlFOR3FYTjZnb2xZdm15NWZpd0hrX0xSZm92MHpKLTJmWkRVcWE1blhYZmhUcUtIUmE2Tm1FNXFBb1hsLUhTby1fcXpsOGVET21fU19DMGxkTFZXZGIxeThTa0RJSmU3eUZPR0dVM1MyS1M4OW8wanFFeEsxTEl5MHc4VGY2NXF4QUhj0gHYAUFVX3lxTFBNeHBZMHA3MzkzSEI0Mmtwd0pxWHh5MHhfVVY4bi1kSkpiTVFFb1NzVlRBeUljREphTlhmXzduMGIwQk9kN0YwMmJYbjRuT3dtVmRnWVN5X1ZDSUh0UGV6eENkRE5zZlBBWHFvTUtzT2JXQlhmTzJFdFlScGhxNnY4LUNEdFpzMUcybkRqLWVCUGJVOEdoR3FmbEFaWjIyMWp2alBwOU0zX3REUU12T19RLVVLb0ZHZW5XMTBUb2NUYmc5WU9xN2dBRnphNTRQcDNZUUJpdnlzaQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

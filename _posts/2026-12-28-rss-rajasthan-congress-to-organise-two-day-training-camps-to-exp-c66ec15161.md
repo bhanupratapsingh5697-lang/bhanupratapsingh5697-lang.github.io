@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rajasthan Congress to organise two-day training camps to expand public outreach - ThePrint"
+date: 2026-12-28 16:18:37 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLV9IMkRGWVNzc3ZyYVB3R09TUVZhcnNMQnJMTzl0cklVQ2lrWWZIekJvcU5DTFNYWmFJVS1ialVhUTcta0FQcXVfcFlOV2IwTjNoRFRXRkJjRVp2djVSZVROOUZjOENpZGlFQXRHemVRYnp5Rm55OXQ3TGhFbG0zWmZHakU5eWRlZmlSY1hiYkR4OTVRX043ZkVQdVdZX29KUmoybGZ5QVBLck9GSld2VkJ5V2PSAboBQVVfeXFMTmFCdmtFTjNUNlZVVl9MOXRsdXRJMVdNSTBuREU0M3EtUmJIYS1OOTh5aDk1Njdoa3ExUkFuVnZzdUhfcnBqYl9PdjVTZXVYSVRyOVQ5R19mbzBQckRmTm1hLUFmSTRKYm5pNTFURmFyQmY2YmpCU09rVWdzSi1CZDFabVFSQlpnZXE0cDZxMHFveFczZl9mLWdRNGF0RHpGcjNIWF9pYXcxSHZiNTQ4Rkc1aVJCUzk0WlV3?oc=5"
+---
+
+Rajasthan Congress to organise two-day training camps to expand public outreach ThePrint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMitAFBVV95cUxOLV9IMkRGWVNzc3ZyYVB3R09TUVZhcnNMQnJMTzl0cklVQ2lrWWZIekJvcU5DTFNYWmFJVS1ialVhUTcta0FQcXVfcFlOV2IwTjNoRFRXRkJjRVp2djVSZVROOUZjOENpZGlFQXRHemVRYnp5Rm55OXQ3TGhFbG0zWmZHakU5eWRlZmlSY1hiYkR4OTVRX043ZkVQdVdZX29KUmoybGZ5QVBLck9GSld2VkJ5V2PSAboBQVVfeXFMTmFCdmtFTjNUNlZVVl9MOXRsdXRJMVdNSTBuREU0M3EtUmJIYS1OOTh5aDk1Njdoa3ExUkFuVnZzdUhfcnBqYl9PdjVTZXVYSVRyOVQ5R19mbzBQckRmTm1hLUFmSTRKYm5pNTFURmFyQmY2YmpCU09rVWdzSi1CZDFabVFSQlpnZXE0cDZxMHFveFczZl9mLWdRNGF0RHpGcjNIWF9pYXcxSHZiNTQ4Rkc1aVJCUzk0WlV3?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

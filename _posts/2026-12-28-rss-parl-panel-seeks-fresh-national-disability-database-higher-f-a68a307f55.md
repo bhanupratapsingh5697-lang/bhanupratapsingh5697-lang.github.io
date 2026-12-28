@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Parl panel seeks fresh national disability database, higher funding for assistive technology - ThePrint"
+date: 2026-12-28 19:16:33 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMHNMcTBkN1hLUWMyRFBZVWVXaHRnQ01STDB1VTRjZFd0aVNQdG1KaktCR2Y5NS01N0o3QktPdUpMU24tckx2aWY5TUpheUlheDdrM1BsZnM4RUVudUhaM0FWVDdZaEV3RDV5bk03UDVTM3czaGp2MG9DUlRzSk1xbk5qWTZhS1lQd0hkdlJtWUNxXzdRd05FeUFMYUxCOW5lYWhwMlNkU3RkTVg4cGgtSXRqVWs1UXRrRThZU1pDY1pxRUNT0gHKAUFVX3lxTE05QWZYU04yVms5a2lvbXhHMHNKOUVTWnhNME1TbUhYRlZ0VjZZemZPLTJsTEowTzdSckhEa3BTS0pWclY1N2p0OXVwWWUyY1JiT3BrMi1CTW80NEJXQXBhckhGXzFMQlY3UWxZTmc3dDVwbUs5aW16YTRCak5meEladXlSeGhYLUFCazlpMlNXTkhmR092UndkYjJ4bXRhb2Q4UFdSbDdPQUpmVEFnOFVHUEl0alRnS2FYelYtMnJsb0pVc2I0dHpVLXc?oc=5"
+---
+
+Parl panel seeks fresh national disability database, higher funding for assistive technology ThePrint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxNMHNMcTBkN1hLUWMyRFBZVWVXaHRnQ01STDB1VTRjZFd0aVNQdG1KaktCR2Y5NS01N0o3QktPdUpMU24tckx2aWY5TUpheUlheDdrM1BsZnM4RUVudUhaM0FWVDdZaEV3RDV5bk03UDVTM3czaGp2MG9DUlRzSk1xbk5qWTZhS1lQd0hkdlJtWUNxXzdRd05FeUFMYUxCOW5lYWhwMlNkU3RkTVg4cGgtSXRqVWs1UXRrRThZU1pDY1pxRUNT0gHKAUFVX3lxTE05QWZYU04yVms5a2lvbXhHMHNKOUVTWnhNME1TbUhYRlZ0VjZZemZPLTJsTEowTzdSckhEa3BTS0pWclY1N2p0OXVwWWUyY1JiT3BrMi1CTW80NEJXQXBhckhGXzFMQlY3UWxZTmc3dDVwbUs5aW16YTRCak5meEladXlSeGhYLUFCazlpMlNXTkhmR092UndkYjJ4bXRhb2Q4UFdSbDdPQUpmVEFnOFVHUEl0alRnS2FYelYtMnJsb0pVc2I0dHpVLXc?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

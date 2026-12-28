@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Villagers seek probe into pollution after mass fish deaths in Rajasthan’s Berach river - National Herald"
+date: 2026-12-28 19:53:22 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSkZCWDJOaG1DeHJEOWhMalZNdmJMUlNHenNucG5iRVc1NlBHLTYta0x3RXZMaHZJa0hSQUhKckFnUUo0R1VxM3JBZUdxT2wzOXJpbTZodDFXYXNPeFVXbXgwMWJ2RmJScUN5Q1cyaUFDUGliVng4SHBXZ0xaT3RITFFtNWF2Y0pSOGo1YmpCcWgyaTVkN2pic1YzbWdmRkMwXzh4VHlGbjBIUjJBYmhITUxHcllGeWJtOFdQSjVtcUUwSmNjb1dqQjBn0gHXAUFVX3lxTE1VaHd2MUpSUU5vYkxCTDEwd2pIYjBheC1tczNsXzIxYWNTNTJybWhJb3UyLTI3NVhFd1g4c1llVG8wVy0xdjg2RDhmSTdHNXRDX3RvZWhDZVpMTW5iVWhxQU1QaTlkT2o1SDFZQnFwQkxlV0FIVjAxN0dkSjdsd3BLWnpnWG9jY2NVNDl6Q0pBVDR1bU5PenhPSV9yMHNoX2YtTi1QamtyUW16dlc2aG43T1RlWHFUTFl5eVZxWUdSVEFvZ2RGVkUyV3JJal9TOWRjSHBNVlp3?oc=5"
+---
+
+Villagers seek probe into pollution after mass fish deaths in Rajasthan’s Berach river National Herald
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiygFBVV95cUxPSkZCWDJOaG1DeHJEOWhMalZNdmJMUlNHenNucG5iRVc1NlBHLTYta0x3RXZMaHZJa0hSQUhKckFnUUo0R1VxM3JBZUdxT2wzOXJpbTZodDFXYXNPeFVXbXgwMWJ2RmJScUN5Q1cyaUFDUGliVng4SHBXZ0xaT3RITFFtNWF2Y0pSOGo1YmpCcWgyaTVkN2pic1YzbWdmRkMwXzh4VHlGbjBIUjJBYmhITUxHcllGeWJtOFdQSjVtcUUwSmNjb1dqQjBn0gHXAUFVX3lxTE1VaHd2MUpSUU5vYkxCTDEwd2pIYjBheC1tczNsXzIxYWNTNTJybWhJb3UyLTI3NVhFd1g4c1llVG8wVy0xdjg2RDhmSTdHNXRDX3RvZWhDZVpMTW5iVWhxQU1QaTlkT2o1SDFZQnFwQkxlV0FIVjAxN0dkSjdsd3BLWnpnWG9jY2NVNDl6Q0pBVDR1bU5PenhPSV9yMHNoX2YtTi1QamtyUW16dlc2aG43T1RlWHFUTFl5eVZxWUdSVEFvZ2RGVkUyV3JJal9TOWRjSHBNVlp3?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

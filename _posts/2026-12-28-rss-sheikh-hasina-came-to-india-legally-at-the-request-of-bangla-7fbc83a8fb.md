@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Sheikh Hasina came to India ‘legally at the request of Bangladesh government’, says official - The Hindu"
+date: 2026-12-28 15:21:46 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSDhYNURreG93XzR1SnBoMms2eGtxd24wTFNHT3AtbVFVNnA2MlA1V3JGalBIWml0VEhaQWo1d19nb3dRaGgxQ0ZwRmNhZ3plYW5mVktFb1habE10UXBVVHNDNTJYWTA2ZnlLQW1CZjRldVUzV1l2OEQzaWJ5RjA1NnpCaTJYSVI4Y0xKZ0t4a0lrNmRUU2RRY3d0N3dfNjMta3JvS0xmT2dvTUZNRFhvTDIxeTdqTEs5UFN3UFlUVW8zZ3lqZUgxamlwd1FnSF83U0FRak96TW9GcjB2a1JUWdIB5wFBVV95cUxNLTNJNnF5LXBDTTR4b2t4dlU4dEY2Q0RwaVBIeGU4NmphaDQtZ0JmbzNVZ1dxd05tZXlUX29Uc2J3LVp4UUljS1dSQzhKUnVzbVZYSk5GUGdsTi1PTFM3WWZLcE4xeU1hWTlTWk45eEFKemdjc0JiWVA5N0FfMHpEMFoweDkwMG13TjFnVHNTTEd4OHl6SWQ1WXdJMHg0N1lIUU40bXlDNHVXMEN5eUdVa0NrWmNvRDlZSlhJNG9URzd2VWZ6S1hrcjJVWHVJeE03MDVSZzdUOVpNejFSaXYydnIyMkVWeVk?oc=5"
+---
+
+Sheikh Hasina came to India ‘legally at the request of Bangladesh government’, says official The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSDhYNURreG93XzR1SnBoMms2eGtxd24wTFNHT3AtbVFVNnA2MlA1V3JGalBIWml0VEhaQWo1d19nb3dRaGgxQ0ZwRmNhZ3plYW5mVktFb1habE10UXBVVHNDNTJYWTA2ZnlLQW1CZjRldVUzV1l2OEQzaWJ5RjA1NnpCaTJYSVI4Y0xKZ0t4a0lrNmRUU2RRY3d0N3dfNjMta3JvS0xmT2dvTUZNRFhvTDIxeTdqTEs5UFN3UFlUVW8zZ3lqZUgxamlwd1FnSF83U0FRak96TW9GcjB2a1JUWdIB5wFBVV95cUxNLTNJNnF5LXBDTTR4b2t4dlU4dEY2Q0RwaVBIeGU4NmphaDQtZ0JmbzNVZ1dxd05tZXlUX29Uc2J3LVp4UUljS1dSQzhKUnVzbVZYSk5GUGdsTi1PTFM3WWZLcE4xeU1hWTlTWk45eEFKemdjc0JiWVA5N0FfMHpEMFoweDkwMG13TjFnVHNTTEd4OHl6SWQ1WXdJMHg0N1lIUU40bXlDNHVXMEN5eUdVa0NrWmNvRDlZSlhJNG9URzd2VWZ6S1hrcjJVWHVJeE03MDVSZzdUOVpNejFSaXYydnIyMkVWeVk?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

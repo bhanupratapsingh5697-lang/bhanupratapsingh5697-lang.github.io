@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Team India showcases its firepower in whitewash - The Hindu"
+date: 2026-12-29 03:34:58 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSHl3ajQ3VVg0cVJFdHRPcG16dmZYT3BvRk5neHAxeGJKMTFBM0J2LUJVQXhlRkw1YUcwNExBdmRlQlhQTzNicVNXLXF6ejZPTFRyd2NfLTFkNGcyVWNJcXltSWdzeWNwbmdkSnB5NkJFd0NjR2dpMWtPb1JOSWpNbF9pemt4VFRpdEsyZ0lIZmgzRFNUd1loczRZazd0eFFMTFpwQkNIUU5SQdIBsAFBVV95cUxNb1BDRjJWTWNXUmVCSmk0QUR5LUo3cEIxNGkzbmdkT0YydEI1TG5ZaUlGSk9VYXZGdnR2dUlOSS10cUdUNEx6WGVvYTVfc1A3d1NoTHJDc25zQXBDcmZyYU1kYnVGZm5GNlo1R1BSOWJnM2ZuTWRpczM2R3RBeXJwTG5mcVdQMWp1dkc5dUlKY0E4Ylo4a3BrTmo0TGVzNDdSSi0wSWtaM0ZtdjVvb0hoRA?oc=5"
+---
+
+Team India showcases its firepower in whitewash The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSHl3ajQ3VVg0cVJFdHRPcG16dmZYT3BvRk5neHAxeGJKMTFBM0J2LUJVQXhlRkw1YUcwNExBdmRlQlhQTzNicVNXLXF6ejZPTFRyd2NfLTFkNGcyVWNJcXltSWdzeWNwbmdkSnB5NkJFd0NjR2dpMWtPb1JOSWpNbF9pemt4VFRpdEsyZ0lIZmgzRFNUd1loczRZazd0eFFMTFpwQkNIUU5SQdIBsAFBVV95cUxNb1BDRjJWTWNXUmVCSmk0QUR5LUo3cEIxNGkzbmdkT0YydEI1TG5ZaUlGSk9VYXZGdnR2dUlOSS10cUdUNEx6WGVvYTVfc1A3d1NoTHJDc25zQXBDcmZyYU1kYnVGZm5GNlo1R1BSOWJnM2ZuTWRpczM2R3RBeXJwTG5mcVdQMWp1dkc5dUlKY0E4Ylo4a3BrTmo0TGVzNDdSSi0wSWtaM0ZtdjVvb0hoRA?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

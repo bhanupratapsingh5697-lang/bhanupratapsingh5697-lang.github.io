@@ -1,0 +1,17 @@
+---
+layout: post
+title: "What difficulties does Sheikh Hasina pose for Bangladesh and India? - Al Jazeera"
+date: 2026-12-29 01:58:47 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMivwFBVV95cUxNS1RqS2swM3NQcE9wYnhhNGdUa2FRUnZLOTBhajRNMVNKcUxnVHVvMU9CTTRMVndiY1drSUNYblpvZFJFQlZ4dlhVZkhnRE5qUlAtNnpMWmNOVTVURjlDdWFUdHZDeUhJc002SGtJV3FvTFdwMWNPZ1JRLWFUUDZjbDVVUWZqR1BITFFmMWpNNnFyZUtsa1U2ZWZtSk9nRmZhN0hwYjVWWktyLTh4My1nLTc1V2JPTDJNclhESHo1b9IBxAFBVV95cUxOR1c2QlJlUkJwT2hNR2tCOUtpZ1YxWUppS0w4ZUpZV3cwVEd6NkQ2N1llTThPbHpBWWxnNDlaZGR0dVVQakFiSVUtZ1FiYUhoQldiRlAzR3V3UzFIMXdyc280cnFiN281RmN5dUtRZmpaeG5QaktVanlwMDY1bkhyZExnNTA2RkN5cE9qaUFYRWdseVRibmdTdG1abUdaeG82X0tCS29LckY1SWl0X2J4UTBlRU5uM1JWUGsyLW5VZWMtbUdG?oc=5"
+---
+
+What difficulties does Sheikh Hasina pose for Bangladesh and India? Al Jazeera
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMivwFBVV95cUxNS1RqS2swM3NQcE9wYnhhNGdUa2FRUnZLOTBhajRNMVNKcUxnVHVvMU9CTTRMVndiY1drSUNYblpvZFJFQlZ4dlhVZkhnRE5qUlAtNnpMWmNOVTVURjlDdWFUdHZDeUhJc002SGtJV3FvTFdwMWNPZ1JRLWFUUDZjbDVVUWZqR1BITFFmMWpNNnFyZUtsa1U2ZWZtSk9nRmZhN0hwYjVWWktyLTh4My1nLTc1V2JPTDJNclhESHo1b9IBxAFBVV95cUxOR1c2QlJlUkJwT2hNR2tCOUtpZ1YxWUppS0w4ZUpZV3cwVEd6NkQ2N1llTThPbHpBWWxnNDlaZGR0dVVQakFiSVUtZ1FiYUhoQldiRlAzR3V3UzFIMXdyc280cnFiN281RmN5dUtRZmpaeG5QaktVanlwMDY1bkhyZExnNTA2RkN5cE9qaUFYRWdseVRibmdTdG1abUdaeG82X0tCS29LckY1SWl0X2J4UTBlRU5uM1JWUGsyLW5VZWMtbUdG?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
