@@ -1,0 +1,17 @@
+---
+layout: post
+title: "ETStudio at Parwasi Rajasthan diwas | Sunil Kothari, Mayor, Jaipur - ET Government"
+date: 2026-12-29 16:00:08 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMixgFBVV95cUxONlVwbWVQb2pWdWJ6Q19IV3psMXo5UEh1bHFITmJjbjNmamRXdGROX196ZkktMF9rVVZQUFI0WGNYYzJSUVVqMmxnZ2R5T09sZm04VzhZZE05TFJMcjJUMXB4Tm0ycl9YMVBlOGdtb0xhWUxWSmNJdi1Bd2RSN0RlZzdDZXl1ZUNPd28tdFctQTNlNVIySXBkTHVybWFZRHRRczBid1FUTmgtZmVQNmlVYzByWjRZRkRWaEtwTHVIbWkzTFdndlHSAcsBQVVfeXFMUHFyMDZBQUI5SFNIS3h2NFNDdWY4RWJmRVl3TGdYNEg4MU1Wbko3UVlWWVJSSEw2LTd5bnlhS0R2VEhUcU9xR3h3MHlOdG5ZMm4wa1lyenlKTU5NM2ZDTURjUGdGdWdTbEJzcWMzSHF6QkJkTG01UmdYMzlsQzhUM1ZZYlNzMDQ5TmJnTzBSU0J2YWNyTTdkRm1iYlo0RHozcDFtcU1idkc2NUtJVTR3b0JCOVgwNGZEN0p4eFFrLTNIVzB3V2JYUS1JelU?oc=5"
+---
+
+ETStudio at Parwasi Rajasthan diwas | Sunil Kothari, Mayor, Jaipur ET Government
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMixgFBVV95cUxONlVwbWVQb2pWdWJ6Q19IV3psMXo5UEh1bHFITmJjbjNmamRXdGROX196ZkktMF9rVVZQUFI0WGNYYzJSUVVqMmxnZ2R5T09sZm04VzhZZE05TFJMcjJUMXB4Tm0ycl9YMVBlOGdtb0xhWUxWSmNJdi1Bd2RSN0RlZzdDZXl1ZUNPd28tdFctQTNlNVIySXBkTHVybWFZRHRRczBid1FUTmgtZmVQNmlVYzByWjRZRkRWaEtwTHVIbWkzTFdndlHSAcsBQVVfeXFMUHFyMDZBQUI5SFNIS3h2NFNDdWY4RWJmRVl3TGdYNEg4MU1Wbko3UVlWWVJSSEw2LTd5bnlhS0R2VEhUcU9xR3h3MHlOdG5ZMm4wa1lyenlKTU5NM2ZDTURjUGdGdWdTbEJzcWMzSHF6QkJkTG01UmdYMzlsQzhUM1ZZYlNzMDQ5TmJnTzBSU0J2YWNyTTdkRm1iYlo0RHozcDFtcU1idkc2NUtJVTR3b0JCOVgwNGZEN0p4eFFrLTNIVzB3V2JYUS1JelU?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

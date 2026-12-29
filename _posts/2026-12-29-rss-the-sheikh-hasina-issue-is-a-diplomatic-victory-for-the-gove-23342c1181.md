@@ -1,0 +1,17 @@
+---
+layout: post
+title: "'The Sheikh Hasina Issue Is A Diplomatic Victory For The Government Of India' - Rediff.com"
+date: 2026-12-29 16:14:31 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdU00UDFzeFVtV2k0VzNmQkFtSXVMb0pBeU1qTGhaN3c1ME1md0doUVUyYS02d092SmlUa3BnbGl4eVAxNDhnMHpMaEJoV1dZTFZiNHgweTB6RUdoQVRaMDl5MGlnaXVqNHdJRUFtaHVYT1RaYXhiaFR1TW1pMnY4dDZ2eGxvcnVhb1hSenVBcDdoNG9NOHo3RDhNcUs1dWdpUUhpXzRKN1dHSS14OVpOa3QtUFd1dFg3NWRvQkZCQnB0VEFs0gHHAUFVX3lxTE56ZmxpTzM4MTlNWjlTZmRzckVNakZKNnRONDdfNjdoVF83Z0xmcnZ6NDBzRi1kVDB2SS1ndUM4X1pvSDltd2dSamNwRklRNmptcGExMzhFaDJNLWw5V04yNWFJZXYwSkYtdFJod09SdW5xcHVFNzlKRVN4MU82QVo1MjhRLVIzMTF5ZlptLUpEeGg0c1J3blBkenpNWHlBWE9rSVFVQU9HTkdHMWhEb1pOajZGeGIwRGwtRlVHc3dpZi1RYzJ5cXM?oc=5"
+---
+
+'The Sheikh Hasina Issue Is A Diplomatic Victory For The Government Of India' Rediff.com
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxPdU00UDFzeFVtV2k0VzNmQkFtSXVMb0pBeU1qTGhaN3c1ME1md0doUVUyYS02d092SmlUa3BnbGl4eVAxNDhnMHpMaEJoV1dZTFZiNHgweTB6RUdoQVRaMDl5MGlnaXVqNHdJRUFtaHVYT1RaYXhiaFR1TW1pMnY4dDZ2eGxvcnVhb1hSenVBcDdoNG9NOHo3RDhNcUs1dWdpUUhpXzRKN1dHSS14OVpOa3QtUFd1dFg3NWRvQkZCQnB0VEFs0gHHAUFVX3lxTE56ZmxpTzM4MTlNWjlTZmRzckVNakZKNnRONDdfNjdoVF83Z0xmcnZ6NDBzRi1kVDB2SS1ndUM4X1pvSDltd2dSamNwRklRNmptcGExMzhFaDJNLWw5V04yNWFJZXYwSkYtdFJod09SdW5xcHVFNzlKRVN4MU82QVo1MjhRLVIzMTF5ZlptLUpEeGg0c1J3blBkenpNWHlBWE9rSVFVQU9HTkdHMWhEb1pOajZGeGIwRGwtRlVHc3dpZi1RYzJ5cXM?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

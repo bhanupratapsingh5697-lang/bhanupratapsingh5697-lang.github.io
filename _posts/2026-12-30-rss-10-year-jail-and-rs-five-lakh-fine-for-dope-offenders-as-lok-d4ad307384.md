@@ -1,0 +1,17 @@
+---
+layout: post
+title: "10-year jail and Rs five lakh fine for dope offenders as Lok Sabha passes bill - The New Indian Express"
+date: 2026-12-30 00:04:57 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbng2d1hGTmF5RThYVm52LW84QmN6VVpoZ0ZKTlBPYW5ick1hTzI4SElWbkNmdUtTRVViRnpENUpUOTlrYXZoMTNLLTFDR3dQSXlGcVdsYXVVS256bkNjcTlFcmJUX0FsdmxCY0RqRENlME1mVUs5ZGo0MzlWZlFub0RPZl9kaFA3cWpRdDdBdlA4dl9zTUhXNVB1ZjFva0hIT1V6NDdWZjNHcGFaeVlmXzRNOEVYTklYb2M2ZW1GbE9tZWVEMTJqdHlQX0FBLUN6bjVlMHBheXXSAeYBQVVfeXFMTnNmdFEyZEJ0WUpvS3R1ZjFTWGRiS3NPenJ0RWxTcVFINFVHNUNOcnh6ZWZ6TmZnUnl4UUlYdWZUUG5pbDZfMFA3UVpBdUc1eUoxa25YU1dVQUw3cHdHVlE1ZkVhTXQxSGVISXA5bGNmb1hWUm5QMVNydWNVNDJhaFprRnRSNkotVnkwMnZHVllsMnlfa00xWWgxVHkySnN2anFsRVdRSjVrVDhpekVZMk9RaFJVS3oyczQzME80eF9MajBsdXBaaWZiTW5fVGtrUUx5dVlZWEVsNEVFMGpYa0tMbktOTlE?oc=5"
+---
+
+10-year jail and Rs five lakh fine for dope offenders as Lok Sabha passes bill The New Indian Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbng2d1hGTmF5RThYVm52LW84QmN6VVpoZ0ZKTlBPYW5ick1hTzI4SElWbkNmdUtTRVViRnpENUpUOTlrYXZoMTNLLTFDR3dQSXlGcVdsYXVVS256bkNjcTlFcmJUX0FsdmxCY0RqRENlME1mVUs5ZGo0MzlWZlFub0RPZl9kaFA3cWpRdDdBdlA4dl9zTUhXNVB1ZjFva0hIT1V6NDdWZjNHcGFaeVlmXzRNOEVYTklYb2M2ZW1GbE9tZWVEMTJqdHlQX0FBLUN6bjVlMHBheXXSAeYBQVVfeXFMTnNmdFEyZEJ0WUpvS3R1ZjFTWGRiS3NPenJ0RWxTcVFINFVHNUNOcnh6ZWZ6TmZnUnl4UUlYdWZUUG5pbDZfMFA3UVpBdUc1eUoxa25YU1dVQUw3cHdHVlE1ZkVhTXQxSGVISXA5bGNmb1hWUm5QMVNydWNVNDJhaFprRnRSNkotVnkwMnZHVllsMnlfa00xWWgxVHkySnN2anFsRVdRSjVrVDhpekVZMk9RaFJVS3oyczQzME80eF9MajBsdXBaaWZiTW5fVGtrUUx5dVlZWEVsNEVFMGpYa0tMbktOTlE?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

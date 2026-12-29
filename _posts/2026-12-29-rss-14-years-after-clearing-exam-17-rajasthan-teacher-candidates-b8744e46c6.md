@@ -1,0 +1,17 @@
+---
+layout: post
+title: "14 Years After Clearing Exam, 17 Rajasthan Teacher Candidates Finally Get Jobs - NDTV"
+date: 2026-12-29 17:27:03 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSlhOeWV2SVNtZjRTMXpBSUVfanhFNTFtZzVmX3lILVVmcWFTSG9WdUdlajFsYVpXX1pybThjZVdfbjJndnJwX3c0dlR5NE9BQkUxRlhDdkhxTWFLV2taMmhCNTRlbmx3RGdxM3RCQlpXUXdQVHFDTEZ3QUJsY1J3VVVQU3dkYTE1YlY1UXdUWDk3TWtNMnk4WHpVcER6M2NjRmNxblVhV2FxOTRmS1lIYUtpZENBelBz0gHAAUFVX3lxTE9EUzBPZGEyQmtJMkNtRXFuaUdGU2hqTFlEZG1PNjdVYmxsa1pkOXA1VnhTVXpuZDI0bUFtd2NDWGdJbnlaX3pWWGJfVGl5OFZKRDlaRFIwVG01ZFFZdE9rbmxiTG1aVjV1REN2bXQ5dk41MW8wRWk3cjd1aFZSVmFNNV9hTDl0b0t5YVRIeTAtUE02LTNSeFNZcWtSeXBIbEFheUtRUXI5ZEMtWEVSQUlUYzMtMWZ5MjZzNnYtOGMzTg?oc=5"
+---
+
+14 Years After Clearing Exam, 17 Rajasthan Teacher Candidates Finally Get Jobs NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSlhOeWV2SVNtZjRTMXpBSUVfanhFNTFtZzVmX3lILVVmcWFTSG9WdUdlajFsYVpXX1pybThjZVdfbjJndnJwX3c0dlR5NE9BQkUxRlhDdkhxTWFLV2taMmhCNTRlbmx3RGdxM3RCQlpXUXdQVHFDTEZ3QUJsY1J3VVVQU3dkYTE1YlY1UXdUWDk3TWtNMnk4WHpVcER6M2NjRmNxblVhV2FxOTRmS1lIYUtpZENBelBz0gHAAUFVX3lxTE9EUzBPZGEyQmtJMkNtRXFuaUdGU2hqTFlEZG1PNjdVYmxsa1pkOXA1VnhTVXpuZDI0bUFtd2NDWGdJbnlaX3pWWGJfVGl5OFZKRDlaRFIwVG01ZFFZdE9rbmxiTG1aVjV1REN2bXQ5dk41MW8wRWk3cjd1aFZSVmFNNV9hTDl0b0t5YVRIeTAtUE02LTNSeFNZcWtSeXBIbEFheUtRUXI5ZEMtWEVSQUlUYzMtMWZ5MjZzNnYtOGMzTg?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

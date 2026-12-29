@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Sheikh Hasina came into India legally at the request of Bangladesh government: MEA - The New Indian Express"
+date: 2026-12-29 19:34:22 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMizAFBVV95cUxNYjVMWFY1S0p6dzQ4OWpDdm9kT1VJaUZXYi14WGc4WnV4WlZIdE9JQjhtaTQwZWxaZ2M3dENZZ1o1aEJqdkxtcUNJSmtSTThFT0FwcW1oQUw0OUM2aU9rQ3J0WjRkX0Y0bEhvVkRRZDZLb1V5UWRTY0dmcGo4VnpfcUdGZjlzYXZkMElqQ21FS0dkN05nRnQxbFVlbEJNZGdfRGY0YUs1YWM4WGlhVE9lX2oxQWNMdTYxTi02VmwtZzllNV9zYmFnMjJLY3DSAdoBQVVfeXFMUE1pSUZ2TW1IMkt2OWZySUozSE91NzFFdTNnS1Y0TV8wVGg1VHpfM2pWeHBGT1QtR2h5YnVBSjMyWGF0dzlyWXNhcnhQSVhDTzBVbXhfVGZGOGxuZTZvMkF0X29FckVDa1RXeFpsdkFQVnNUWkJfLXlWRXFyZGxHLW1NaFNzX2cyZjZyRENCMXJPWXBHdmhQRUYtRFNZQldVU1ljZkRkYVZ2QWF2c2NVS1kyaGtpaGtGcmxHVVA0V19UOHgxWThyNFVJdTUtZ19wcWV1ajhXal85aXc?oc=5"
+---
+
+Sheikh Hasina came into India legally at the request of Bangladesh government: MEA The New Indian Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMizAFBVV95cUxNYjVMWFY1S0p6dzQ4OWpDdm9kT1VJaUZXYi14WGc4WnV4WlZIdE9JQjhtaTQwZWxaZ2M3dENZZ1o1aEJqdkxtcUNJSmtSTThFT0FwcW1oQUw0OUM2aU9rQ3J0WjRkX0Y0bEhvVkRRZDZLb1V5UWRTY0dmcGo4VnpfcUdGZjlzYXZkMElqQ21FS0dkN05nRnQxbFVlbEJNZGdfRGY0YUs1YWM4WGlhVE9lX2oxQWNMdTYxTi02VmwtZzllNV9zYmFnMjJLY3DSAdoBQVVfeXFMUE1pSUZ2TW1IMkt2OWZySUozSE91NzFFdTNnS1Y0TV8wVGg1VHpfM2pWeHBGT1QtR2h5YnVBSjMyWGF0dzlyWXNhcnhQSVhDTzBVbXhfVGZGOGxuZTZvMkF0X29FckVDa1RXeFpsdkFQVnNUWkJfLXlWRXFyZGxHLW1NaFNzX2cyZjZyRENCMXJPWXBHdmhQRUYtRFNZQldVU1ljZkRkYVZ2QWF2c2NVS1kyaGtpaGtGcmxHVVA0V19UOHgxWThyNFVJdTUtZ19wcWV1ajhXal85aXc?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

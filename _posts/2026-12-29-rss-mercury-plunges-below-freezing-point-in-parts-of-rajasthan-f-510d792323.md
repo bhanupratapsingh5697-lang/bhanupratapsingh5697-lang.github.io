@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Mercury plunges below freezing point in parts of Rajasthan; Fatehpur coldest - ThePrint"
+date: 2026-12-29 14:16:38 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb0xkV2M2R3JDbXVicWd1ZlctWkFvT2hFU3Z0d1dkUTJ6dTZtWnVUWWFOUWxzdm9OczRPSHVLUEpFYkRxd3IxWkZPb19vZlhuZFRSSlo4NEpROGZZTEFIdW81X3gxMF9vYjl0STZNN2xLV3A5UkRTbXRIUy1SM1BoTHEtRTgybktSdmJveXFveFBIVnNLb3RDMTV1M3lIUndBRTBQM0hfVlAzcnhGUXRV0gG0AUFVX3lxTE1SV1JzUHRFM1J3cW5WNUU0a3EzM2p3QWRzNWdjSnFlejc1dG9xeG5uaHAxWDV0Y0NhamotS0s4NWtlZUpCcV9TcVg3NzJNY3o4ZHVQQ29wdWJuT1dLemcyTEpOZzdUa0RNMFY5TEpPSjB4ODZrR0gtbmpDTG5RdHd0VnhNVVVfb18zUWxkTnJ4VXZROEphN1Zod0t6TGFlVXFHV1U1ZktURHZjVVcwZC1Nc2ItNA?oc=5"
+---
+
+Mercury plunges below freezing point in parts of Rajasthan; Fatehpur coldest ThePrint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMirwFBVV95cUxNb0xkV2M2R3JDbXVicWd1ZlctWkFvT2hFU3Z0d1dkUTJ6dTZtWnVUWWFOUWxzdm9OczRPSHVLUEpFYkRxd3IxWkZPb19vZlhuZFRSSlo4NEpROGZZTEFIdW81X3gxMF9vYjl0STZNN2xLV3A5UkRTbXRIUy1SM1BoTHEtRTgybktSdmJveXFveFBIVnNLb3RDMTV1M3lIUndBRTBQM0hfVlAzcnhGUXRV0gG0AUFVX3lxTE1SV1JzUHRFM1J3cW5WNUU0a3EzM2p3QWRzNWdjSnFlejc1dG9xeG5uaHAxWDV0Y0NhamotS0s4NWtlZUpCcV9TcVg3NzJNY3o4ZHVQQ29wdWJuT1dLemcyTEpOZzdUa0RNMFY5TEpPSjB4ODZrR0gtbmpDTG5RdHd0VnhNVVVfb18zUWxkTnJ4VXZROEphN1Zod0t6TGFlVXFHV1U1ZktURHZjVVcwZC1Nc2ItNA?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

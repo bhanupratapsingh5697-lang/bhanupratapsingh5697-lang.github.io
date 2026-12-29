@@ -1,0 +1,17 @@
+---
+layout: post
+title: "The Petrapole moment and what it means for India-Bangladesh ties - The Hindu"
+date: 2026-12-29 17:02:33 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQkJDSmRkeUExR3pNdVFlek1RcFB6VW1TdlRZenRDYmlNZzZuQkt1SlM2Yk5zdVpyR3BDc2xGZWh0TnZUYy1LcHZDSHprckNEakdRMHlGXzNEQzVHa0FxRVFXRHpnZEtIVjVIUDQ1azlaTDRfV0N4SXZxejR5cV8wckVGWW41aVVka1JjT2RsZGh1Q0pVTElHOGprZEdYaGlpcENMeFh2TEZvWFAzLUVZbVpFTzFuX25GWURKSHFFQklqbk84VHfSAcwBQVVfeXFMT29vZ1RaYW1oeEZGcURlTGZ2VWdHNkJ1aXFoblJTTXZJVm1XUWJlN0xmM0RKZS1GQS1GemxteWd5QVJWNXcxc1I2eHZ4eS0wWjZDcVBzV1JBa29yQURTYVdvMU02OTlDUkF6M1hKWEF0Nlg2Vzk1ZkZtTDdpNXBtNWNTT3M0cksxWktXYjdoa0tBdUF1UkR0MG9GcE02M05vUXV0R052Z2R5eGlXTmFCdVc4Y2RfUWkybEpZUUhFc1pTMUIyeXVjVlJUaEJC?oc=5"
+---
+
+The Petrapole moment and what it means for India-Bangladesh ties The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMixgFBVV95cUxOQkJDSmRkeUExR3pNdVFlek1RcFB6VW1TdlRZenRDYmlNZzZuQkt1SlM2Yk5zdVpyR3BDc2xGZWh0TnZUYy1LcHZDSHprckNEakdRMHlGXzNEQzVHa0FxRVFXRHpnZEtIVjVIUDQ1azlaTDRfV0N4SXZxejR5cV8wckVGWW41aVVka1JjT2RsZGh1Q0pVTElHOGprZEdYaGlpcENMeFh2TEZvWFAzLUVZbVpFTzFuX25GWURKSHFFQklqbk84VHfSAcwBQVVfeXFMT29vZ1RaYW1oeEZGcURlTGZ2VWdHNkJ1aXFoblJTTXZJVm1XUWJlN0xmM0RKZS1GQS1GemxteWd5QVJWNXcxc1I2eHZ4eS0wWjZDcVBzV1JBa29yQURTYVdvMU02OTlDUkF6M1hKWEF0Nlg2Vzk1ZkZtTDdpNXBtNWNTT3M0cksxWktXYjdoa0tBdUF1UkR0MG9GcE02M05vUXV0R052Z2R5eGlXTmFCdVc4Y2RfUWkybEpZUUhFc1pTMUIyeXVjVlJUaEJC?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Two Rajasthan Men Held As Police Chase Rs 92-Crore Bank Of Maharashtra Cyber Fraud - NDTV Profit"
+date: 2026-12-28 16:07:19 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUzBHNWtxWU5SUEZfNlkzMFlFRGtCQ0wxVkI5a3lDN1M3UnFRcU9lZjY1NGRhRzFBSG95em84ZnQ5NDZyOE9MRGJoWnpTYnRfZFRDZ21GeEFLNHRVVTBmTjduUmhzYmM1aDNaVTJubG1nc0JKVTlrN0FwQzVVOFJMMWJSelZlZmlTRllEQzNzQU9OM3kyZ19pS1dPUmtzTVR4MWRocUY4SWRkUFdwbFdjNm1hZzQzdzVhVWdLSE5yMk1hWG1aRmfSAc4BQVVfeXFMTl9qRHJLSmN4NklPZ1JOOHdJRXVtYnVHRTBsWVBUN21oYUNIcFd4UHZtRHR4dDZNRnlPcjdZcm5BenJ0MHFYUU9BUGVqWkJHc2hzN2d0RjdCYS1BMUxpNG1rNHlrMlJPX01zZDd4YlZoQkhJT25iTGpDdmVublh5NDVmRjhSZ2ZPc2Jlckxpd0hweEZPeEE0SkdvQXhZYzFUbU5iSjZVdU54cEE1c3BUZVRvRThNUzJzLV8xdGV1eXUwSHNHcE0xeTc2V0VYQ0E?oc=5"
+---
+
+Two Rajasthan Men Held As Police Chase Rs 92-Crore Bank Of Maharashtra Cyber Fraud NDTV Profit
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMixgFBVV95cUxOUzBHNWtxWU5SUEZfNlkzMFlFRGtCQ0wxVkI5a3lDN1M3UnFRcU9lZjY1NGRhRzFBSG95em84ZnQ5NDZyOE9MRGJoWnpTYnRfZFRDZ21GeEFLNHRVVTBmTjduUmhzYmM1aDNaVTJubG1nc0JKVTlrN0FwQzVVOFJMMWJSelZlZmlTRllEQzNzQU9OM3kyZ19pS1dPUmtzTVR4MWRocUY4SWRkUFdwbFdjNm1hZzQzdzVhVWdLSE5yMk1hWG1aRmfSAc4BQVVfeXFMTl9qRHJLSmN4NklPZ1JOOHdJRXVtYnVHRTBsWVBUN21oYUNIcFd4UHZtRHR4dDZNRnlPcjdZcm5BenJ0MHFYUU9BUGVqWkJHc2hzN2d0RjdCYS1BMUxpNG1rNHlrMlJPX01zZDd4YlZoQkhJT25iTGpDdmVublh5NDVmRjhSZ2ZPc2Jlckxpd0hweEZPeEE0SkdvQXhZYzFUbU5iSjZVdU54cEE1c3BUZVRvRThNUzJzLV8xdGV1eXUwSHNHcE0xeTc2V0VYQ0E?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

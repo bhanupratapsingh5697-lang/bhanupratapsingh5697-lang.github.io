@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Madhya Pradesh, Rajasthan account for over 72% of mephedrone seized from illegal labs - National Herald"
+date: 2026-12-29 16:54:45 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRnFnT1pIMHFENEJkZHI0TW02VWMza09EcVEzNkNwU1JHY0tkX190bW5SWElaeklURnNfNjVBX0VvX3doekJablZPMFBLb3pWVGg0c0h6RTdxeGtFdTlzWFNiQ0JnRXRuY0Y2TjdaZEVmLVNRdWtKaG8yZkdNdjhMSDV0SWdLZjB2NEI1S1Q1dVZ2MlNwcW5pUFJGU0FDOUl0aHhsckhxVEZNNFdiU2NvN2lrU3ZGZTlZUVdKb0lVaWRoSEhSRGtv0gHUAUFVX3lxTE5kQWZSNkQ1NlI1M2txRnRYZE55eThTZldEQWJUc3QxSUhHWTl6YVBIQ2FHUnlFT0o2eTlzRGVPcUt0aDNJcXdWN0JrMTlxYU96UWpWMDVBc21Sd0Ftd2JPakxvTHZfN3BITFVDamJST0Z5RjhFX0g5MWtrNThuVkt2MHMtazFSRjRnYzdRc0Q0SW5fQXpQcXo5Yjh0X0dYeHZtMzFlMXhuNlFKeU9JNjVab3JEU09heWZsdEwzMTB4MnRmbDZiNG4wbzNMcjBEd0ZIZVl3?oc=5"
+---
+
+Madhya Pradesh, Rajasthan account for over 72% of mephedrone seized from illegal labs National Herald
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMixwFBVV95cUxNRnFnT1pIMHFENEJkZHI0TW02VWMza09EcVEzNkNwU1JHY0tkX190bW5SWElaeklURnNfNjVBX0VvX3doekJablZPMFBLb3pWVGg0c0h6RTdxeGtFdTlzWFNiQ0JnRXRuY0Y2TjdaZEVmLVNRdWtKaG8yZkdNdjhMSDV0SWdLZjB2NEI1S1Q1dVZ2MlNwcW5pUFJGU0FDOUl0aHhsckhxVEZNNFdiU2NvN2lrU3ZGZTlZUVdKb0lVaWRoSEhSRGtv0gHUAUFVX3lxTE5kQWZSNkQ1NlI1M2txRnRYZE55eThTZldEQWJUc3QxSUhHWTl6YVBIQ2FHUnlFT0o2eTlzRGVPcUt0aDNJcXdWN0JrMTlxYU96UWpWMDVBc21Sd0Ftd2JPakxvTHZfN3BITFVDamJST0Z5RjhFX0g5MWtrNThuVkt2MHMtazFSRjRnYzdRc0Q0SW5fQXpQcXo5Yjh0X0dYeHZtMzFlMXhuNlFKeU9JNjVab3JEU09heWZsdEwzMTB4MnRmbDZiNG4wbzNMcjBEd0ZIZVl3?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

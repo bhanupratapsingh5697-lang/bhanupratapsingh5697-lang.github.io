@@ -1,0 +1,17 @@
+---
+layout: post
+title: "India puts Kaveri jet engine to the test to boost aerospace independence - South China Morning Post"
+date: 2026-12-29 17:53:36 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc0dfN2J5WVgxekRGcU9jSjFrcG9McnNRWTBPN1NwQzhlRm9Ua1ZCa0tsM1VpNE9wMUdhM1ZGT0t3MGJ0WnZqNm5NRkM4SU1rMEduay1TXzJvWHlDNVpnWktjMW9PdTN1M29FX0Z1SGgzZkRUQXBQaUV6UlNmZkV1ampmSFlYMHlzUEFhSi1uZ05sNWpIYThFVFY2ODlVd1FBaGRxZ3RBNjZwYm82S1JkQlZyMkdUVzdRZ1lHRkxyZndlaGhGbjE1U9IByAFBVV95cUxOa2s3NnJZN2piNFJqYXQ0NVBLY0E3ZTFEU0JkTkFvWjFoYzkxX1k1OUI3dGJTTHBNS2VMaGxPZmV3Y05IRXhpV2ZHb183dDRTMTdxQTEtNFRwUzNIS2RLYVBRWWpPczhIRFlVUmFMREZZS29vcDZDMnpxTHZNSWI2RG1WTV9BbUVRVWdzREIycTRuNG1pcHY4Y0IyRXBkM0ZVaERVVVZKc1Nxb19kUmYxZU9Zd2xQeXlIWnVaMWdZQTR3NlFNbEtVMw?oc=5"
+---
+
+India puts Kaveri jet engine to the test to boost aerospace independence South China Morning Post
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc0dfN2J5WVgxekRGcU9jSjFrcG9McnNRWTBPN1NwQzhlRm9Ua1ZCa0tsM1VpNE9wMUdhM1ZGT0t3MGJ0WnZqNm5NRkM4SU1rMEduay1TXzJvWHlDNVpnWktjMW9PdTN1M29FX0Z1SGgzZkRUQXBQaUV6UlNmZkV1ampmSFlYMHlzUEFhSi1uZ05sNWpIYThFVFY2ODlVd1FBaGRxZ3RBNjZwYm82S1JkQlZyMkdUVzdRZ1lHRkxyZndlaGhGbjE1U9IByAFBVV95cUxOa2s3NnJZN2piNFJqYXQ0NVBLY0E3ZTFEU0JkTkFvWjFoYzkxX1k1OUI3dGJTTHBNS2VMaGxPZmV3Y05IRXhpV2ZHb183dDRTMTdxQTEtNFRwUzNIS2RLYVBRWWpPczhIRFlVUmFMREZZS29vcDZDMnpxTHZNSWI2RG1WTV9BbUVRVWdzREIycTRuNG1pcHY4Y0IyRXBkM0ZVaERVVVZKc1Nxb19kUmYxZU9Zd2xQeXlIWnVaMWdZQTR3NlFNbEtVMw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

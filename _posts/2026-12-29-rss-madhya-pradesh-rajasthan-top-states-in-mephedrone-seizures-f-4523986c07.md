@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Madhya Pradesh, Rajasthan top states in mephedrone seizures from illegal labs - ThePrint"
+date: 2026-12-29 16:17:09 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYnp3X01SWWlFZ0FFeEF0SXJaN2JnTlRfSDlaM3hOUkd5OHFqeFd1OE9CamZtQTZFdTNWcWpqd1pTUzZkNldtQ1NaZ3UyamtPV0czbVY1R2xCVlJaMTZZWmtScjVMeW1aTG5qSFE2NGpLT0I5VTNmcGs1bVpaTUVqdXBNc3RaN3JEMWtSZzEyZk5oRGV4Mkt1bkRZbHpYa2ZwT0NXVXBmN1VZQWtZc1MybNIBtgFBVV95cUxNV3BqRTRzNFYwdG1XTzd6ZVZIQXZyMUZsZGZXVnFUeWJUbWZDazllZUJNUkFsWHJaTm5DYVRyWGM1Mmh3Ty1LOWM2N043anlFbkdNOXdVWU56YjBFcUdwSHFTamZ0UWZvRlRwZkRmaUs3WWhtM05icVNER2UwWGtSZnloTXNudW44U3E0aEtYbXVTSFBNeGhsbXNBLWN3R2cwVWsyRHFPQUNURjVhcThhazV6a2lKZw?oc=5"
+---
+
+Madhya Pradesh, Rajasthan top states in mephedrone seizures from illegal labs ThePrint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMisAFBVV95cUxPYnp3X01SWWlFZ0FFeEF0SXJaN2JnTlRfSDlaM3hOUkd5OHFqeFd1OE9CamZtQTZFdTNWcWpqd1pTUzZkNldtQ1NaZ3UyamtPV0czbVY1R2xCVlJaMTZZWmtScjVMeW1aTG5qSFE2NGpLT0I5VTNmcGs1bVpaTUVqdXBNc3RaN3JEMWtSZzEyZk5oRGV4Mkt1bkRZbHpYa2ZwT0NXVXBmN1VZQWtZc1MybNIBtgFBVV95cUxNV3BqRTRzNFYwdG1XTzd6ZVZIQXZyMUZsZGZXVnFUeWJUbWZDazllZUJNUkFsWHJaTm5DYVRyWGM1Mmh3Ty1LOWM2N043anlFbkdNOXdVWU56YjBFcUdwSHFTamZ0UWZvRlRwZkRmaUs3WWhtM05icVNER2UwWGtSZnloTXNudW44U3E0aEtYbXVTSFBNeGhsbXNBLWN3R2cwVWsyRHFPQUNURjVhcThhazV6a2lKZw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

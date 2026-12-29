@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Telangana expands public schools, boosts sports and skills in 2026 - The Times of India"
+date: 2026-12-30 00:20:00 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQb0N5STVnSm0zem9sQndFVkt1YkFsa0w1TFpTWU02S3VDclBVbnhVR1lmaHVDTU51aWZCWFhqdjFMVVNnWW5uZGhWZ2w4RUlPd2xCdEJiTUZPclkzdEZ3b1M0MUFYYld3dHRHMjhuTjNPejRicENuWE9sSzVFTGJLSzlBRXdIN0lrN0lrVTlxM2pSVmVkM0RNVDYxMmVZRDBpTXQ2bzM5c1BPYlI2b1hGR2gxdEpXeDhUN1R4MHA1Nmo5T0hORnVNSEV4WVltUWl5UWRzZHprSnpIUdIB3wFBVV95cUxOMTVoMWJnZG1DeXNiUlRGdXZsdFZ2STA2YnF1Um56T2RoSmhzaUIwbjlmWkc1bGR6cWxibnJoeFM2T2h2aG42VlVzV01IaG1hbU56ekwzN1drREZraFBBcVBnSlhSa2Fva3ppQ3F2VWpIWUh6NXRQeHJ3YWJHLW4tQ2FfT01CTXBSSjk0UlYwNldBNjFhelFZSnJVZG5oNjI0N1FFQVMwaU92cGJPcnNNT2tQOXZHOXVXN2RxZnZRZnJZZE1TVUtab2ZBV1ZqZ1ZWaXdmSXRKWklvTjFTb0hr?oc=5"
+---
+
+Telangana expands public schools, boosts sports and skills in 2026 The Times of India
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQb0N5STVnSm0zem9sQndFVkt1YkFsa0w1TFpTWU02S3VDclBVbnhVR1lmaHVDTU51aWZCWFhqdjFMVVNnWW5uZGhWZ2w4RUlPd2xCdEJiTUZPclkzdEZ3b1M0MUFYYld3dHRHMjhuTjNPejRicENuWE9sSzVFTGJLSzlBRXdIN0lrN0lrVTlxM2pSVmVkM0RNVDYxMmVZRDBpTXQ2bzM5c1BPYlI2b1hGR2gxdEpXeDhUN1R4MHA1Nmo5T0hORnVNSEV4WVltUWl5UWRzZHprSnpIUdIB3wFBVV95cUxOMTVoMWJnZG1DeXNiUlRGdXZsdFZ2STA2YnF1Um56T2RoSmhzaUIwbjlmWkc1bGR6cWxibnJoeFM2T2h2aG42VlVzV01IaG1hbU56ekwzN1drREZraFBBcVBnSlhSa2Fva3ppQ3F2VWpIWUh6NXRQeHJ3YWJHLW4tQ2FfT01CTXBSSjk0UlYwNldBNjFhelFZSnJVZG5oNjI0N1FFQVMwaU92cGJPcnNNT2tQOXZHOXVXN2RxZnZRZnJZZE1TVUtab2ZBV1ZqZ1ZWaXdmSXRKWklvTjFTb0hr?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
