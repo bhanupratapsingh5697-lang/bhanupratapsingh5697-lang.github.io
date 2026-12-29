@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Blame the balls, the referee or a virus: The best and worst sporting excuses of 2026 - Telegraph India"
+date: 2026-12-29 09:58:41 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSTNsSEx4TjdQcmRWVmFaRnNsQ3J4R0VyNFdpVEt4dW02XzA2dUpVVTZuQUwzWkptcDNNdTBTMndXY0E4WEp3TWhWUWc0NUJiaFpvZHRzSnBHaHlDVEpNLWpkOFdQT1J3bVRqU09yXzN2UC1heC0wazNFWER4bXBGUHFhclFvSWNlbzVHc0JTNndiOURNLW4wbkNIQUtfSTRLR1BxYl94XzdDaDQ4bVNfZ2pnamxHdUlpdldJUnl2WlZtVEllQ29hbjk2cU7SAdIBQVVfeXFMT1VBZ3NXMTdjTVZhS2FmdFd5Y3A5Tk9Ga2VfM3prVHJfdXpmNmwzeWV0aWN1QWJIVTRjcHhZMEU0RkQyeW9aOG9XaGxTWWVNOTg3cnhGek41R1lScktIU1R5bk1hSjN5M3E0S01VX3h6a1VheEpGc3QwT0V6U3llRjd3S0h0VnkxbGRwTUpMbGFKYnNvYzUtd1lDWGNNTEg4UnBaUExxWFhtSkgzZ2JkejFDbmREbzRKQUo2OG52QnYyNUJsTnNVME0wMUJrSG1MajVn?oc=5"
+---
+
+Blame the balls, the referee or a virus: The best and worst sporting excuses of 2026 Telegraph India
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMizAFBVV95cUxNSTNsSEx4TjdQcmRWVmFaRnNsQ3J4R0VyNFdpVEt4dW02XzA2dUpVVTZuQUwzWkptcDNNdTBTMndXY0E4WEp3TWhWUWc0NUJiaFpvZHRzSnBHaHlDVEpNLWpkOFdQT1J3bVRqU09yXzN2UC1heC0wazNFWER4bXBGUHFhclFvSWNlbzVHc0JTNndiOURNLW4wbkNIQUtfSTRLR1BxYl94XzdDaDQ4bVNfZ2pnamxHdUlpdldJUnl2WlZtVEllQ29hbjk2cU7SAdIBQVVfeXFMT1VBZ3NXMTdjTVZhS2FmdFd5Y3A5Tk9Ga2VfM3prVHJfdXpmNmwzeWV0aWN1QWJIVTRjcHhZMEU0RkQyeW9aOG9XaGxTWWVNOTg3cnhGek41R1lScktIU1R5bk1hSjN5M3E0S01VX3h6a1VheEpGc3QwT0V6U3llRjd3S0h0VnkxbGRwTUpMbGFKYnNvYzUtd1lDWGNNTEg4UnBaUExxWFhtSkgzZ2JkejFDbmREbzRKQUo2OG52QnYyNUJsTnNVME0wMUJrSG1MajVn?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

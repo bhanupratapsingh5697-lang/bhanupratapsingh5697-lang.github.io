@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Thick fog prevails over many parts of Rajasthan; Lunkaransar in Bikaner coldest at 4.5 deg C - ThePrint"
+date: 2026-12-28 14:18:42 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMixAFBVV95cUxNY2xQdnhBSTJWTGVSbG1kd1hObkhOU2hMRHo1dURUQkhWWG5mRXBFb0dkUTk5QWhLeDJqYXNTRnVMRFY3Zl9uTHhQLVJOOE54Q0JteWhZY0NpVGNrcGo5WlAwSkZ5UHdxTlRkenJZSzIxTWdrUXRySzJHa2FQQkVLdlJYM29YUTNFSTA3a2RjeWo1alBRdFF2RXVBcDdpNnB1dExjTzFaZ1g5ZlUyRjljOHV2Y2ZadWo1bHhveXpHY0EtMGg10gHKAUFVX3lxTE1sS1pLeXhtRFlROGRMMnFqaXlXSTdITWxodUNYWkJ3dmpZdjBaYkY3RWt3TUE1WG5JMURVVGJsUkp1T0FNRHM2dlc3LU55RWxPOGhKVk9IY2RaTUxaVzBxTUNKbTZ4bDg1NkpUQTFfRmZDXzF2al9xb0dDM29LTzRySWpHTnZNZ1lFcDRCT2RlU2FFeFpMMWdvMzJsdXFDTzFkZkJoSTRMQzNQendwbUVHXzI1V1VqYjhhZ1ZtOUhoaUIyaHBOcU5HVHc?oc=5"
+---
+
+Thick fog prevails over many parts of Rajasthan; Lunkaransar in Bikaner coldest at 4.5 deg C ThePrint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxNY2xQdnhBSTJWTGVSbG1kd1hObkhOU2hMRHo1dURUQkhWWG5mRXBFb0dkUTk5QWhLeDJqYXNTRnVMRFY3Zl9uTHhQLVJOOE54Q0JteWhZY0NpVGNrcGo5WlAwSkZ5UHdxTlRkenJZSzIxTWdrUXRySzJHa2FQQkVLdlJYM29YUTNFSTA3a2RjeWo1alBRdFF2RXVBcDdpNnB1dExjTzFaZ1g5ZlUyRjljOHV2Y2ZadWo1bHhveXpHY0EtMGg10gHKAUFVX3lxTE1sS1pLeXhtRFlROGRMMnFqaXlXSTdITWxodUNYWkJ3dmpZdjBaYkY3RWt3TUE1WG5JMURVVGJsUkp1T0FNRHM2dlc3LU55RWxPOGhKVk9IY2RaTUxaVzBxTUNKbTZ4bDg1NkpUQTFfRmZDXzF2al9xb0dDM29LTzRySWpHTnZNZ1lFcDRCT2RlU2FFeFpMMWdvMzJsdXFDTzFkZkJoSTRMQzNQendwbUVHXzI1V1VqYjhhZ1ZtOUhoaUIyaHBOcU5HVHc?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

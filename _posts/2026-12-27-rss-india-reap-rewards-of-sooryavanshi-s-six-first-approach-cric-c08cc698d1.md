@@ -1,0 +1,17 @@
+---
+layout: post
+title: "India reap rewards of Sooryavanshi's six-first approach - Cricinfo"
+date: 2026-12-27 22:17:00 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMivgFBVV95cUxOUHhBZXZIWVVON0d3MjNhaHRwUTRCSEtkU2VhcXhUS0VaTjVvelhoM0VLcEIwektsRjQyZklueDRIZmY1TFF1VUJoMjZuVFNvTWo0b3Q5cmg2eXE2bkZGb0JDWlJCZkNSUENfakNISlFFRkRtNkc4a3NLTUxUdHduNUROQ0tnU2tEZVRiM2ItczdtVl9LTUs0eXRhRlU3UDBVcS1nN3RmWWQtMk1tUUpWcTF1VW9nSGwta1VRSF9R0gHPAUFVX3lxTE9OUTVobkRjbExIM1BxclNTSXJtSnFoT0JISXJhSHFIZ0xBNENCeXQ1UjFrWnhOcE1GSU13VkN3bUZMaWtqcFJkd2VLWElyWlgxdDJaQzZYN1VuTGJLM3JfblFmemRsTWtFWkJzN0tFemtPckdpbjdxTTF0NEV0R0QyT2dYX2FZVVhXY0RDbFNBWmhUeTRiNjAySVF3XzNtXzVwdlVJRlRpZ0Y4djZfdU5GMzRDTjJTbGItTzRsZGFoV3JfWms3bUlWNXpnRzNfRQ?oc=5"
+---
+
+India reap rewards of Sooryavanshi's six-first approach Cricinfo
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMivgFBVV95cUxOUHhBZXZIWVVON0d3MjNhaHRwUTRCSEtkU2VhcXhUS0VaTjVvelhoM0VLcEIwektsRjQyZklueDRIZmY1TFF1VUJoMjZuVFNvTWo0b3Q5cmg2eXE2bkZGb0JDWlJCZkNSUENfakNISlFFRkRtNkc4a3NLTUxUdHduNUROQ0tnU2tEZVRiM2ItczdtVl9LTUs0eXRhRlU3UDBVcS1nN3RmWWQtMk1tUUpWcTF1VW9nSGwta1VRSF9R0gHPAUFVX3lxTE9OUTVobkRjbExIM1BxclNTSXJtSnFoT0JISXJhSHFIZ0xBNENCeXQ1UjFrWnhOcE1GSU13VkN3bUZMaWtqcFJkd2VLWElyWlgxdDJaQzZYN1VuTGJLM3JfblFmemRsTWtFWkJzN0tFemtPckdpbjdxTTF0NEV0R0QyT2dYX2FZVVhXY0RDbFNBWmhUeTRiNjAySVF3XzNtXzVwdlVJRlRpZ0Y4djZfdU5GMzRDTjJTbGItTzRsZGFoV3JfWms3bUlWNXpnRzNfRQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Yogi Adityanath's \"India Does Not Need Kabristan\" Remark Sparks Row - NDTV"
+date: 2026-12-29 11:23:35 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbWlHVzRrX3Z5eVZnUDhnMFFSY0J0bk5UNVJBRG12Ty1ZcFhmQ29nWGgtUjVLd2treXd2b3RXZWNpMjEwdmdyUmljbjJoMFJqaHlKWWNiMFlRb0JYNHNIdTUzTnlZQk9qdWUxRjdRRHRFczNYVWlkci14R2xzenctRVVhZXBCZnZJUkEwUnVGUV9Uem02Vkg4a1BOX20yTnJTNDVkQ0ExbG9qbHBnV3lIT1o3emJLX0xKMENRMHdIZWdFVE1iMkFsUVdQaVhVNlnSAdcBQVVfeXFMTWlNMWhPSTg0ai1pNml0Q1VxVmJ5QlFORXJIOTNJSHlXVUtnNkQ0aUpNb2hkSjVqUWN6WVozUVZ3WTB6Y21DcVVUb084NDFZNkpMaUk1ZktyS2ttRTdSOVJLUC1sTlAwb3hPZGlaUVJEUXd6TGpSWFRlN0NNVFBkclZ2Sl9nc1pCYzlCTGZNSS1fV3ZZSjBFbzJBN2hHQjVNWk5TUk5HM1lkN25uVEhsS3ZuaG5xZ3hVVm9wMkpxbUJzN1JXbnZZbUZseTlzeWtSbzVMNXotN1k?oc=5"
+---
+
+Yogi Adityanath's "India Does Not Need Kabristan" Remark Sparks Row NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMizwFBVV95cUxNbWlHVzRrX3Z5eVZnUDhnMFFSY0J0bk5UNVJBRG12Ty1ZcFhmQ29nWGgtUjVLd2treXd2b3RXZWNpMjEwdmdyUmljbjJoMFJqaHlKWWNiMFlRb0JYNHNIdTUzTnlZQk9qdWUxRjdRRHRFczNYVWlkci14R2xzenctRVVhZXBCZnZJUkEwUnVGUV9Uem02Vkg4a1BOX20yTnJTNDVkQ0ExbG9qbHBnV3lIT1o3emJLX0xKMENRMHdIZWdFVE1iMkFsUVdQaVhVNlnSAdcBQVVfeXFMTWlNMWhPSTg0ai1pNml0Q1VxVmJ5QlFORXJIOTNJSHlXVUtnNkQ0aUpNb2hkSjVqUWN6WVozUVZ3WTB6Y21DcVVUb084NDFZNkpMaUk1ZktyS2ttRTdSOVJLUC1sTlAwb3hPZGlaUVJEUXd6TGpSWFRlN0NNVFBkclZ2Sl9nc1pCYzlCTGZNSS1fV3ZZSjBFbzJBN2hHQjVNWk5TUk5HM1lkN25uVEhsS3ZuaG5xZ3hVVm9wMkpxbUJzN1JXbnZZbUZseTlzeWtSbzVMNXotN1k?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

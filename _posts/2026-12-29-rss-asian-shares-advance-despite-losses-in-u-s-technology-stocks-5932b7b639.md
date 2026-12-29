@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Asian shares advance despite losses in U.S. technology stocks after strikes on Cuba - The New Indian Express"
+date: 2026-12-29 10:01:29 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQlczT3ZHNlZCT2hQWlJPN21sakdoZ0NzS1hWeGFnRkNsOVdaQ3BxUXFjMVhkOTdhTWp6MzZra0VDbTMxUG1IaDVwSFVsNFRkcEJjRWI4OUtCdm1QVm54U3FPeTd3WUF5UHlJV3BIelI5RmpWUFk3cEVxLUVBSnNfZXdzME9Zb3dpeFJQMFdodmp6cF9uNklvWkNBSG55WFAxbkRZaDVEcW44M3JhY3pwUnlzNU02TUJRMUctQTZla3F1WXZnWHF2RUhPX3R4UEVz0gHeAUFVX3lxTE1DZHJZZWRRNmxtRWNVX1MxWDR6bDAtcGFEUjg5bE9pRk9XR1VvdG5kQWtia2F2NmpfcmNDQWhMQ0JSZE1WV1NCMzdMZ1NGWnlaOXBFTTd5LXAtM3pCU0ROX2pJbVBWNG51bmVpOXEwZXB4S1J0QjhLaUZ4X3pVVllRWHVrN243VmxTamhHN1JUSmY4Mko5cVdXb2dMcHJzTFB6TEJ3MW11elN2MHJMdmRJYmdvOGZ0VFczQVNrQjF2NHh0eFZqNFNYbmR1M0NzYnFNOXhZeElkY3E3RnRWdw?oc=5"
+---
+
+Asian shares advance despite losses in U.S. technology stocks after strikes on Cuba The New Indian Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQlczT3ZHNlZCT2hQWlJPN21sakdoZ0NzS1hWeGFnRkNsOVdaQ3BxUXFjMVhkOTdhTWp6MzZra0VDbTMxUG1IaDVwSFVsNFRkcEJjRWI4OUtCdm1QVm54U3FPeTd3WUF5UHlJV3BIelI5RmpWUFk3cEVxLUVBSnNfZXdzME9Zb3dpeFJQMFdodmp6cF9uNklvWkNBSG55WFAxbkRZaDVEcW44M3JhY3pwUnlzNU02TUJRMUctQTZla3F1WXZnWHF2RUhPX3R4UEVz0gHeAUFVX3lxTE1DZHJZZWRRNmxtRWNVX1MxWDR6bDAtcGFEUjg5bE9pRk9XR1VvdG5kQWtia2F2NmpfcmNDQWhMQ0JSZE1WV1NCMzdMZ1NGWnlaOXBFTTd5LXAtM3pCU0ROX2pJbVBWNG51bmVpOXEwZXB4S1J0QjhLaUZ4X3pVVllRWHVrN243VmxTamhHN1JUSmY4Mko5cVdXb2dMcHJzTFB6TEJ3MW11elN2MHJMdmRJYmdvOGZ0VFczQVNrQjF2NHh0eFZqNFNYbmR1M0NzYnFNOXhZeElkY3E3RnRWdw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

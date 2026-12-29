@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rajasthan to promote lesser-known tourist destinations: Dy CM Diya Kumari - ThePrint"
+date: 2026-12-28 20:19:17 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQjVnRFpiZ0tueFlnR2t5Wmw0QlBiQlBQc09fUUttUGk0RzM5ODhveUVidjNBU3pmYy1RV1BMUDhvX3lqU2phbHJCSDlEd28zYXgzQmpIaWxaSWZoZHJHUzNsSlVOYkVVMlhjS3NfcGRvdmRYWXd4Y01BczE4NG5LUzg4MnlJeklla3ZpZEx0d25CN29IS0J2WnFTSFJJQW9ZSUVvczdCUTJINUnSAbABQVVfeXFMUDBrMzdXTG1YaTNWNzNGdlh6VGFWMm5ka1lCd09XOGZSZFpPYjRmMVZZS3BabmMzbWF6Uk02ckhkSkdTYVVVaXc4NUdzdVUzYmh0enptTWEzeG9PSTdkekJLY0hOOFp1Z3h1Y3VPMUYtMWVrSHctN2s1S09YX29FOTYzR1M3cUJjM1dzb040UGg4TVFJZGFNUEM2OUdlM2ZsVUVoSjJCNHVHOFg1SzdqWDM?oc=5"
+---
+
+Rajasthan to promote lesser-known tourist destinations: Dy CM Diya Kumari ThePrint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQjVnRFpiZ0tueFlnR2t5Wmw0QlBiQlBQc09fUUttUGk0RzM5ODhveUVidjNBU3pmYy1RV1BMUDhvX3lqU2phbHJCSDlEd28zYXgzQmpIaWxaSWZoZHJHUzNsSlVOYkVVMlhjS3NfcGRvdmRYWXd4Y01BczE4NG5LUzg4MnlJeklla3ZpZEx0d25CN29IS0J2WnFTSFJJQW9ZSUVvczdCUTJINUnSAbABQVVfeXFMUDBrMzdXTG1YaTNWNzNGdlh6VGFWMm5ka1lCd09XOGZSZFpPYjRmMVZZS3BabmMzbWF6Uk02ckhkSkdTYVVVaXc4NUdzdVUzYmh0enptTWEzeG9PSTdkekJLY0hOOFp1Z3h1Y3VPMUYtMWVrSHctN2s1S09YX29FOTYzR1M3cUJjM1dzb040UGg4TVFJZGFNUEM2OUdlM2ZsVUVoSjJCNHVHOFg1SzdqWDM?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
