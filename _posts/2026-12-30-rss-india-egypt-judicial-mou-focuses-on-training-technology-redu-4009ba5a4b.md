@@ -1,0 +1,17 @@
+---
+layout: post
+title: "India-Egypt judicial MoU focuses on training, technology, reducing case backlog - The New Indian Express"
+date: 2026-12-30 22:56:33 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNlNRZmJmUGxDVUJ1X08tX0E3cEltMzVBRXBHWFc5dmdlMTdwRjZya3E0Rk9NV0U0bUtPZDJsaWR4S3E0V21BakZRTHo2NTlKX3lXQnR3MWlxaDE0ZzZGZGNTUWxFcXJ6ZFBTcy1UdXZJUG43RVMwT2gxU2FPS1BCY2JMVEFnVkxOb25JclVlODN2Yl9XdXdGalJiejVYN2RHRWU0blJ5TlJ6VU9UTUM0U1o0YWZwZ0ZSRFczb2VtbzNVZmlJekpF0gHUAUFVX3lxTE02NjZsZ3RhX1p1SzVQNWhIQmZxamNZakJUcmU4QzBiNVYxT1VEUWVWeUJNNmU5eVllYlVEMmx0VFBjVnY4ZV82RnBPZzhROG94U1dtQkRHRVg1OFd0bjUtd2dYZmszSW81YWJDLWtheGpacmFxNzRpU01MRjBwdGlFMkFHSEVLMkZWakgzaDlwbkVvN3hvblNQdFhsVWxDeHcyelJ1eW9hdDJOMzd5bTZvUEJmSmZnVC1SSnNPRmFvVWtJSng2SjF6a3BXVk5lZEhnVjRR?oc=5"
+---
+
+India-Egypt judicial MoU focuses on training, technology, reducing case backlog The New Indian Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMixwFBVV95cUxPNlNRZmJmUGxDVUJ1X08tX0E3cEltMzVBRXBHWFc5dmdlMTdwRjZya3E0Rk9NV0U0bUtPZDJsaWR4S3E0V21BakZRTHo2NTlKX3lXQnR3MWlxaDE0ZzZGZGNTUWxFcXJ6ZFBTcy1UdXZJUG43RVMwT2gxU2FPS1BCY2JMVEFnVkxOb25JclVlODN2Yl9XdXdGalJiejVYN2RHRWU0blJ5TlJ6VU9UTUM0U1o0YWZwZ0ZSRFczb2VtbzNVZmlJekpF0gHUAUFVX3lxTE02NjZsZ3RhX1p1SzVQNWhIQmZxamNZakJUcmU4QzBiNVYxT1VEUWVWeUJNNmU5eVllYlVEMmx0VFBjVnY4ZV82RnBPZzhROG94U1dtQkRHRVg1OFd0bjUtd2dYZmszSW81YWJDLWtheGpacmFxNzRpU01MRjBwdGlFMkFHSEVLMkZWakgzaDlwbkVvN3hvblNQdFhsVWxDeHcyelJ1eW9hdDJOMzd5bTZvUEJmSmZnVC1SSnNPRmFvVWtJSng2SjF6a3BXVk5lZEhnVjRR?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

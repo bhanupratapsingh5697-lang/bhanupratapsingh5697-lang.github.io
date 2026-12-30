@@ -1,0 +1,17 @@
+---
+layout: post
+title: "WTC final race: South Africa almost there; New Zealand, Australia, India in the hunt - Cricinfo"
+date: 2026-12-30 14:35:36 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVUV0TzU0eF9IbTVWd0dudnZRM0k0OUlFeVZwQzVQVzUtTTFqX251bXdIX1NvenBNMWhtSXhSRFloc3NDc1ZzVkNXZEx5ekhXQjVRYXpncWZELWhob1FNa0ZUWjBaUU13NnlwT1BpeGhwZV9oZTlzMUxYUGl2a2hkYWZncjM5cjkzXy1idXVMRHp4aEoxQUIzbG9pUTkzaklacXRsYm5KRmxWdTNUUjYzYTd2ek9VZWFrQjUw0gHMAUFVX3lxTE80eGM1WXlGSG1zRGI5YWdSRWYwLS1NQ2dHaTIzX0hHQ3psaFNJVDlQUnQ3S2JMNTNoVWhpR3kxcURHQUdxN0VheFN3SVEtVGFoaHNZcE53dFF5eFJhTi1aM0x1S2laMm9pUEp6eE0yaU1uNV9EUzFvQnZ3cUY1eVhIMXFwVjVrOFVScU40YkRGLThublRwZ1ZmNUhrVXQ4Y1JDMWhCeURZNTZfZktPaTBIcl92RXBDVHExbDhMajlSc0ZqdXVBdFdTSTNIXw?oc=5"
+---
+
+WTC final race: South Africa almost there; New Zealand, Australia, India in the hunt Cricinfo
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVUV0TzU0eF9IbTVWd0dudnZRM0k0OUlFeVZwQzVQVzUtTTFqX251bXdIX1NvenBNMWhtSXhSRFloc3NDc1ZzVkNXZEx5ekhXQjVRYXpncWZELWhob1FNa0ZUWjBaUU13NnlwT1BpeGhwZV9oZTlzMUxYUGl2a2hkYWZncjM5cjkzXy1idXVMRHp4aEoxQUIzbG9pUTkzaklacXRsYm5KRmxWdTNUUjYzYTd2ek9VZWFrQjUw0gHMAUFVX3lxTE80eGM1WXlGSG1zRGI5YWdSRWYwLS1NQ2dHaTIzX0hHQ3psaFNJVDlQUnQ3S2JMNTNoVWhpR3kxcURHQUdxN0VheFN3SVEtVGFoaHNZcE53dFF5eFJhTi1aM0x1S2laMm9pUEp6eE0yaU1uNV9EUzFvQnZ3cUY1eVhIMXFwVjVrOFVScU40YkRGLThublRwZ1ZmNUhrVXQ4Y1JDMWhCeURZNTZfZktPaTBIcl92RXBDVHExbDhMajlSc0ZqdXVBdFdTSTNIXw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rich Paul reveals Draymond Green's reaction after Warriors traded him to Wizards - NBC Sports Bay Area & California"
+date: 2026-12-30 01:03:03 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcXE4RUs1SWhzN3p1WmpmMWdxbTFwdy12ZUJwYlcxcEo2MDh3VDl4a0Q4TEJKUTNMUjZGN2JDb1g4N19mU2NLejRDTi1icGxyTGpSelhSQ2FNTzFkU3ZkMk1YVkxDVGZ5UjdPRnVueWZFRlZmUmdOejgwODFHcEhoTEhrelJodE0zVmdxMjRtM3gzUXl3QjlNQjdvcTVFUTU1dllubkhsNi0yVHhfVGpmY2Z1Wld0NEsyT2kwU0VPMV9sX2FmSTJNT1g1bWNRZVZQNWhzeGRUTWVRX0JsVXBEStIB6AFBVV95cUxNNkhhQWQ3N3BMNWdSSVJLTHdpeEFzel8zamNYQ3BrS1BtT0VrQ0J4Z0tLb1R6LUV0Z1I1OEFEZzVjbU9LaFNSRHFobHM0cEZ5WFBaVFdFTnhHQklBWUlmcWs1MWRSRlFDOFBLQ3FTRnBoRWpzMmRNMGp2T3Y5WTZKOHZiU0ZWZk5wZjZTRkFQTmgwSjEybTB2NlgtZmJDcWwyV2JvNzRaeWRwZURlRzVSXzk2VnhvUFR2cXliS2p5UVU4SzV0Wk9MS0Z3NmdjMzdqeDludENQdzlMU2xVYlh3XzdUMy1yd01f?oc=5"
+---
+
+Rich Paul reveals Draymond Green's reaction after Warriors traded him to Wizards NBC Sports Bay Area & California
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcXE4RUs1SWhzN3p1WmpmMWdxbTFwdy12ZUJwYlcxcEo2MDh3VDl4a0Q4TEJKUTNMUjZGN2JDb1g4N19mU2NLejRDTi1icGxyTGpSelhSQ2FNTzFkU3ZkMk1YVkxDVGZ5UjdPRnVueWZFRlZmUmdOejgwODFHcEhoTEhrelJodE0zVmdxMjRtM3gzUXl3QjlNQjdvcTVFUTU1dllubkhsNi0yVHhfVGpmY2Z1Wld0NEsyT2kwU0VPMV9sX2FmSTJNT1g1bWNRZVZQNWhzeGRUTWVRX0JsVXBEStIB6AFBVV95cUxNNkhhQWQ3N3BMNWdSSVJLTHdpeEFzel8zamNYQ3BrS1BtT0VrQ0J4Z0tLb1R6LUV0Z1I1OEFEZzVjbU9LaFNSRHFobHM0cEZ5WFBaVFdFTnhHQklBWUlmcWs1MWRSRlFDOFBLQ3FTRnBoRWpzMmRNMGp2T3Y5WTZKOHZiU0ZWZk5wZjZTRkFQTmgwSjEybTB2NlgtZmJDcWwyV2JvNzRaeWRwZURlRzVSXzk2VnhvUFR2cXliS2p5UVU4SzV0Wk9MS0Z3NmdjMzdqeDludENQdzlMU2xVYlh3XzdUMy1yd01f?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

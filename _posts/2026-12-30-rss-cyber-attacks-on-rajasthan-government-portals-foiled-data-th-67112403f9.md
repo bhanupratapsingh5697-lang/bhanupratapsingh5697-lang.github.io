@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Cyber attacks on Rajasthan government portals foiled, data theft prevented: Minister - The Statesman"
+date: 2026-12-30 08:44:00 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYXZUVGxjT1lIUGpFc1hBVmRVSEJTY0dsVDBOTEw3UHB6Q1lUQVRFM1dqRE04WGJ5NjJCTUFEeHlaX2lreEZOUUZaRnUwRHJYRy1IdC1HZXp5b3lWZGpWTFhpRGxUdzVaN215OVpjZElQNmdiNC1hbXlKQ2hoZU52c0dOQXROOVFxUEJsYVFEengzODR1Z1pqVV9yQTVyTVVabjNOU1I3ODQ0aTV2eTJQYkhzTVpDZ09yaVltZG8wVUFXcjJmdjIyV3lqOWxqd9IB0wFBVV95cUxOMGk4RHpIOWZ3RDJFU3NoUlVCVmVseU9TUC1pT3FRa19uakM3aHdMeXloWk5tOF9iRkFhQktoV3BWWDJJZVNWUEJlT09sc1ZYX1hmNXFPYzNXY0R4S2t1WmRvQjlYOGx3NkpHNWo0QWhpM2tRb3k4WUlaOHI1dW5DY2dpa2pDSDI4TmtMUVFxalhTSEhlVEhvOHIwcHFMbW9PVU1IeG96SmM1X3pEbmVkYlhjZEVLYzUxck1Cb2VUNzhZRUozaU44eUtvaGhTQm1TN0Fn?oc=5"
+---
+
+Cyber attacks on Rajasthan government portals foiled, data theft prevented: Minister The Statesman
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxNYXZUVGxjT1lIUGpFc1hBVmRVSEJTY0dsVDBOTEw3UHB6Q1lUQVRFM1dqRE04WGJ5NjJCTUFEeHlaX2lreEZOUUZaRnUwRHJYRy1IdC1HZXp5b3lWZGpWTFhpRGxUdzVaN215OVpjZElQNmdiNC1hbXlKQ2hoZU52c0dOQXROOVFxUEJsYVFEengzODR1Z1pqVV9yQTVyTVVabjNOU1I3ODQ0aTV2eTJQYkhzTVpDZ09yaVltZG8wVUFXcjJmdjIyV3lqOWxqd9IB0wFBVV95cUxOMGk4RHpIOWZ3RDJFU3NoUlVCVmVseU9TUC1pT3FRa19uakM3aHdMeXloWk5tOF9iRkFhQktoV3BWWDJJZVNWUEJlT09sc1ZYX1hmNXFPYzNXY0R4S2t1WmRvQjlYOGx3NkpHNWo0QWhpM2tRb3k4WUlaOHI1dW5DY2dpa2pDSDI4TmtMUVFxalhTSEhlVEhvOHIwcHFMbW9PVU1IeG96SmM1X3pEbmVkYlhjZEVLYzUxck1Cb2VUNzhZRUozaU44eUtvaGhTQm1TN0Fn?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

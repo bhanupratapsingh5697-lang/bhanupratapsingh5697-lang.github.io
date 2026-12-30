@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Assam women hockey team captain to quit sport due to financial constraints - The New Indian Express"
+date: 2026-12-31 00:31:36 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQWZJRk91S3FjV2VaZXNZLWZGTUNRNWhCRk1XN0JMSDB0X3BXRG1CSzFUWlJtOHR0UDREd1N2VU1iNkg0amJEeTV3cGxGZmNZNzdxMzJQeVdPM3kwUDdNa2JJVVhoRnhqQWRGUTl4UVRpeU9zZDFQZXFKOURNMVdjT3pMN2FacEVsQjFuY2xIN2l1Z05NTGd6UmN0YW00VVNSeGxUT1R2alhSVURWbXl5R3I3WU1EVXRRUDVOamtjN1loUGVqaWFhT3drREw4MmJPb0U00gHgAUFVX3lxTFBZaS1UeHA0M1lCRk5IaEV6LUFlUDQ5dEZQazZBRmhndjVBVGNUTW9Pckx4VnNqWkRKZmp4Q2dyNEdiZUUxRnFXZ2NfVC1ucXkyNGZrVEVuZXZsMzZFZV9NblZmYmFReUd4d09BUTJ4Y3dfYXNkMGg5V0tmdlFBLUhrUEJCRGdnVDZMcGYtdFpiZkdFN2k3d09aazVWZV9BNUViWDhuS1lLekZlZ3FmaWNYbm5sQnczQm1mR2djU0N0YVlkakpoRll6MDBwRjRuNWZSSy1GZVJFLXRYWnBSX0tf?oc=5"
+---
+
+Assam women hockey team captain to quit sport due to financial constraints The New Indian Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQWZJRk91S3FjV2VaZXNZLWZGTUNRNWhCRk1XN0JMSDB0X3BXRG1CSzFUWlJtOHR0UDREd1N2VU1iNkg0amJEeTV3cGxGZmNZNzdxMzJQeVdPM3kwUDdNa2JJVVhoRnhqQWRGUTl4UVRpeU9zZDFQZXFKOURNMVdjT3pMN2FacEVsQjFuY2xIN2l1Z05NTGd6UmN0YW00VVNSeGxUT1R2alhSVURWbXl5R3I3WU1EVXRRUDVOamtjN1loUGVqaWFhT3drREw4MmJPb0U00gHgAUFVX3lxTFBZaS1UeHA0M1lCRk5IaEV6LUFlUDQ5dEZQazZBRmhndjVBVGNUTW9Pckx4VnNqWkRKZmp4Q2dyNEdiZUUxRnFXZ2NfVC1ucXkyNGZrVEVuZXZsMzZFZV9NblZmYmFReUd4d09BUTJ4Y3dfYXNkMGg5V0tmdlFBLUhrUEJCRGdnVDZMcGYtdFpiZkdFN2k3d09aazVWZV9BNUViWDhuS1lLekZlZ3FmaWNYbm5sQnczQm1mR2djU0N0YVlkakpoRll6MDBwRjRuNWZSSy1GZVJFLXRYWnBSX0tf?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

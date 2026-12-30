@@ -1,0 +1,17 @@
+---
+layout: post
+title: "NCW seeks report from Rajasthan DGP after US couple held in Jaipur with 10k child sexual abuse videos - ThePrint"
+date: 2026-12-30 12:27:35 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSVZ0cG8takJUTkRaSjJVb1NkM1FFRlFNUTE0c19qTU5oU2g1QnljaFhUMzhoSDFteTEtZThaZUlSZ0FBX183dE1LWjlnYkZyaTFjUGFCYzg1anhRZHdaVzRlODJyTEtCd1cyVGVDZ2t1dmFoa3hXMS1xS0RtVDhFQjhYSEhIRW5TQWlmWEE5Y0tDTzhpTnd6TDlMSUE2elNLRFVwdWR2eXZubGtiZDZnelhpRVhPRG5DWjkwb2ZsSC1KdjVIS1VRX29IejNRVHlldUHSAdcBQVVfeXFMUDRvWUVpWU0xSm0zdmc4UHQ4TE01OG9CUGJNV2IyOFFaT2MwUlBFY0YtWE1RenphX3V0al9jYlRiOVZwLUptNkg4cFNicldfVk54SzNYRHlrU19IX2NKZ0djd2luVDNsUGlPWmVmN2x4M1VjaDdHb2s0b1ZJNVZfbWV4MjdlNVIxLXNCNVZfbmFSNnhXUWZxRHFpWHg3SENjUG9oUmtlSTRQV1cyQlo1QUlxYXhtTUgtM3dvbm1OTFBhYWF3VDVlNXp0WC1wZGMxSGNBRkp3SWM?oc=5"
+---
+
+NCW seeks report from Rajasthan DGP after US couple held in Jaipur with 10k child sexual abuse videos ThePrint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSVZ0cG8takJUTkRaSjJVb1NkM1FFRlFNUTE0c19qTU5oU2g1QnljaFhUMzhoSDFteTEtZThaZUlSZ0FBX183dE1LWjlnYkZyaTFjUGFCYzg1anhRZHdaVzRlODJyTEtCd1cyVGVDZ2t1dmFoa3hXMS1xS0RtVDhFQjhYSEhIRW5TQWlmWEE5Y0tDTzhpTnd6TDlMSUE2elNLRFVwdWR2eXZubGtiZDZnelhpRVhPRG5DWjkwb2ZsSC1KdjVIS1VRX29IejNRVHlldUHSAdcBQVVfeXFMUDRvWUVpWU0xSm0zdmc4UHQ4TE01OG9CUGJNV2IyOFFaT2MwUlBFY0YtWE1RenphX3V0al9jYlRiOVZwLUptNkg4cFNicldfVk54SzNYRHlrU19IX2NKZ0djd2luVDNsUGlPWmVmN2x4M1VjaDdHb2s0b1ZJNVZfbWV4MjdlNVIxLXNCNVZfbmFSNnhXUWZxRHFpWHg3SENjUG9oUmtlSTRQV1cyQlo1QUlxYXhtTUgtM3dvbm1OTFBhYWF3VDVlNXp0WC1wZGMxSGNBRkp3SWM?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

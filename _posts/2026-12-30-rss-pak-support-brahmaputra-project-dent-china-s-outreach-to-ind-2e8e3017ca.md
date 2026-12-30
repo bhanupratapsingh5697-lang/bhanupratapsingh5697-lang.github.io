@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Pak support, Brahmaputra project dent China's outreach to India: US report - Rediff.com"
+date: 2026-12-30 17:33:49 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMXJEMktfZXVLUk1jRUtWQjY0ZnR6TkZsVWg2TjBNbGdxbTBNX2k3N2lvVk12bWoxYkNtTTJZcTkwbmowU256aTg0Y2F3bzZWS0VacjVDd3ZYLVU5TlZBdThuSDhsRzFhOExFWHVZNEJYQXF4YU8yQmgxb2MwbHc5Q2c3Rm9kVDJVSnNXcUR4U3NmazlfZ0xMcW52NmFjU0UzR08zMm8tX2JNM2hwWjNENEdXSGg1OEhjYVdj0gG-AUFVX3lxTFBxQXVpSWs4ZTZRNTJVcllINkdodTJaeUNBMWlpSEswMGN6aS1VZ3RHNEpiR2dMSW1nZkRpX2JlWXpud1hCNGhlMlhpTEdwNUluQUhlM19YTXVrejQtQzNzRlh1c0RjZVJZbHVaVmFyQ3RBOTBDTW1iQ1Z1bEprYnk3RnVUOE1EUF8za2k0dFliUTBSbHlfc0NCQ1ZCdVFMSEg0LW9QSXNHaUVPMklHS0RmYWZDczhHdE54T1JOb1E?oc=5"
+---
+
+Pak support, Brahmaputra project dent China's outreach to India: US report Rediff.com
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMXJEMktfZXVLUk1jRUtWQjY0ZnR6TkZsVWg2TjBNbGdxbTBNX2k3N2lvVk12bWoxYkNtTTJZcTkwbmowU256aTg0Y2F3bzZWS0VacjVDd3ZYLVU5TlZBdThuSDhsRzFhOExFWHVZNEJYQXF4YU8yQmgxb2MwbHc5Q2c3Rm9kVDJVSnNXcUR4U3NmazlfZ0xMcW52NmFjU0UzR08zMm8tX2JNM2hwWjNENEdXSGg1OEhjYVdj0gG-AUFVX3lxTFBxQXVpSWs4ZTZRNTJVcllINkdodTJaeUNBMWlpSEswMGN6aS1VZ3RHNEpiR2dMSW1nZkRpX2JlWXpud1hCNGhlMlhpTEdwNUluQUhlM19YTXVrejQtQzNzRlh1c0RjZVJZbHVaVmFyQ3RBOTBDTW1iQ1Z1bEprYnk3RnVUOE1EUF8za2k0dFliUTBSbHlfc0NCQ1ZCdVFMSEg0LW9QSXNHaUVPMklHS0RmYWZDczhHdE54T1JOb1E?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
