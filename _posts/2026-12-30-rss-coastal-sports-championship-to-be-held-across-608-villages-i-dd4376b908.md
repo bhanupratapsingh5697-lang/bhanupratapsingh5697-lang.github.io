@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Coastal sports championship to be held across 608 villages in TN, Puducherry - The New Indian Express"
+date: 2026-12-30 10:38:11 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQY0dvaFZVMFlyNm01Sm51WjE3am1EX1dTaC13YUJIMlQwaXloZllyRE5rbDdRWmlMZlRVbm8zc3Ixb1I0dWRXbGp6UVhuWllxS2NORTVjZjR3MEc0bGJQeGg5UDBxSkRHZFk1SDJBVGZ6UVBhSUJPak1mLUhSVVF6WDZCcHp0bU12MjV4QWNud3QyTGZGTUF3cFpGaDBBVlNCOUJ5RWhqdG1IVUlYMGgtQVVJOHl2LUVfUjVwNWxMMi1pMm1hTk1HQ0J2RER2QkM1TkxkUtIB4gFBVV95cUxNbF9HTHZ4c0lsTVcwTmhKT2tPYVdFTnJLajUxV20zYVdFMGFFUDJ1VllWemxhQ0hPSVBONDV4N1VJLTZsdTMwY2NVbFlfSElwS1ZibnhPcmpzSEJpLUlPODlFTXN4dXQ3U1czb0JZNlA2Q1E3bmlZb1JnRHNJeEptaUNNV1kxbUQ5d2lYY1J3bWJPWFZSVzZ3Sy05SE5vdHN0TktlaGI4Z281WXBhVjNSTUk1R01yWmg4Q1hJYXE5N0xNNzFQSTdNWlM0WTl4SmdJak41WHJXRGpyaU5JRWNCMVJn?oc=5"
+---
+
+Coastal sports championship to be held across 608 villages in TN, Puducherry The New Indian Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQY0dvaFZVMFlyNm01Sm51WjE3am1EX1dTaC13YUJIMlQwaXloZllyRE5rbDdRWmlMZlRVbm8zc3Ixb1I0dWRXbGp6UVhuWllxS2NORTVjZjR3MEc0bGJQeGg5UDBxSkRHZFk1SDJBVGZ6UVBhSUJPak1mLUhSVVF6WDZCcHp0bU12MjV4QWNud3QyTGZGTUF3cFpGaDBBVlNCOUJ5RWhqdG1IVUlYMGgtQVVJOHl2LUVfUjVwNWxMMi1pMm1hTk1HQ0J2RER2QkM1TkxkUtIB4gFBVV95cUxNbF9HTHZ4c0lsTVcwTmhKT2tPYVdFTnJLajUxV20zYVdFMGFFUDJ1VllWemxhQ0hPSVBONDV4N1VJLTZsdTMwY2NVbFlfSElwS1ZibnhPcmpzSEJpLUlPODlFTXN4dXQ3U1czb0JZNlA2Q1E3bmlZb1JnRHNJeEptaUNNV1kxbUQ5d2lYY1J3bWJPWFZSVzZ3Sy05SE5vdHN0TktlaGI4Z281WXBhVjNSTUk1R01yWmg4Q1hJYXE5N0xNNzFQSTdNWlM0WTl4SmdJak41WHJXRGpyaU5JRWNCMVJn?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

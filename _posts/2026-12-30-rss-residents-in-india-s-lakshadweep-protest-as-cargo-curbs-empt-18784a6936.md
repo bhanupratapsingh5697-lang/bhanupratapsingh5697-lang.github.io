@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Residents in India’s Lakshadweep protest as cargo curbs empty shop shelves - Al Jazeera"
+date: 2026-12-30 11:40:56 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNXV2dTVmVlk5M1hBSFAxZzh6VTZPVDA1WFJ5eWJCSlNYQjBfZndySlhNSTh2SlVYemZDZndvWFMzTWxwdXBTX0FfWlZjUkp3cHZqTFJWTTFaREkxak1TU0pNaXhheEdrNUFCSGRUSVRLeFF5bnZTdUUxTFlPeFBlZ2RqS0lRV19aU0cwanRiZkZoeWd6SnY2Z1g3WFpqSUd6SUVYQ1FOa21WeHJfUlduOHc3dG42UdIBuwFBVV95cUxNMm8wRTNFOGlGVnBnUFFKWURxWjJVMkpPTzJNME9Ld2huUENMU1g5SXUtSEV4aGhMVEMtRHV3OU8xVlJiOFowcC1FczRrSjdfQkxXWGhkdGtyd1BySnJ3eFYxb2xsdDVMcFFZc191VkFzRDVnWjZVamgtRVNGNlR3aGlqUGJYczdVYUpoSFRxOENBX3F6SzFudjdwenpRd0o5RjNKeEllYUNBX2tDaUQ5T1RUUllJZnZySFB3?oc=5"
+---
+
+Residents in India’s Lakshadweep protest as cargo curbs empty shop shelves Al Jazeera
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMitgFBVV95cUxQNXV2dTVmVlk5M1hBSFAxZzh6VTZPVDA1WFJ5eWJCSlNYQjBfZndySlhNSTh2SlVYemZDZndvWFMzTWxwdXBTX0FfWlZjUkp3cHZqTFJWTTFaREkxak1TU0pNaXhheEdrNUFCSGRUSVRLeFF5bnZTdUUxTFlPeFBlZ2RqS0lRV19aU0cwanRiZkZoeWd6SnY2Z1g3WFpqSUd6SUVYQ1FOa21WeHJfUlduOHc3dG42UdIBuwFBVV95cUxNMm8wRTNFOGlGVnBnUFFKWURxWjJVMkpPTzJNME9Ld2huUENMU1g5SXUtSEV4aGhMVEMtRHV3OU8xVlJiOFowcC1FczRrSjdfQkxXWGhkdGtyd1BySnJ3eFYxb2xsdDVMcFFZc191VkFzRDVnWjZVamgtRVNGNlR3aGlqUGJYczdVYUpoSFRxOENBX3F6SzFudjdwenpRd0o5RjNKeEllYUNBX2tDaUQ5T1RUUllJZnZySFB3?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

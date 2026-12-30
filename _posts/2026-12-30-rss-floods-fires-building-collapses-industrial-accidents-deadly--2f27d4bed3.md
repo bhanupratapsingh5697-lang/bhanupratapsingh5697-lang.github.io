@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Floods, fires, building collapses, industrial accidents: Deadly disasters of India in 2026 - The Hindu"
+date: 2026-12-30 11:32:28 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNLW5yZnIzQ0w2RHE4LTFYb2NIU1RnTFQ0QzJEeEw5cE9YcTBkeDB1b08zd182ZXBHN0x1RVRQcXc3NXBMNm5mM2kwV1RWRXhXUFVyZzFLcXd6RzlXc0JxaXBRQ21kcmpLRHZYazBnc1RieTE1cXBhQjUyQ3AwNG00M3dabEJqcFlJa04xUE93WkpYZnp5Z3d5SE9hbV9Kb1JKdHhCTzliNnVKV2ZzMl9GMXhzSEdlWW1XNDF3M0gtdjlFZU1qYWFJODJrYUNwMUNMTGthbkdaUDd4YW9KZXfSAeQBQVVfeXFMTWQ3UGJvWXBIbi1kczEzMEM4R3NwM2pfTGl3ZkVOUUZMOFBCX25Uc3daamVYU0ItaFJITFd6ZTZLS0JWSVlPYTlqNUpzdWl4N3RIQWtFNUw5REh2bVB5ZURMdzd3V0FIT3AyT2ZWUWpLLUs4eUVXOWJXM21GRGQxakV5eXRhWUx5V3gxaGJhZlpGcjkzRjY3ZG9SMWdock02by1yYVNqTHpJQ0JEWW5ydDBZdjVpaGpmLWI2T0hMbk9fOWJ5bkItclljR1JETEZMZGR1WU91dnZSOWZrbWdjYXVYNHVh?oc=5"
+---
+
+Floods, fires, building collapses, industrial accidents: Deadly disasters of India in 2026 The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNLW5yZnIzQ0w2RHE4LTFYb2NIU1RnTFQ0QzJEeEw5cE9YcTBkeDB1b08zd182ZXBHN0x1RVRQcXc3NXBMNm5mM2kwV1RWRXhXUFVyZzFLcXd6RzlXc0JxaXBRQ21kcmpLRHZYazBnc1RieTE1cXBhQjUyQ3AwNG00M3dabEJqcFlJa04xUE93WkpYZnp5Z3d5SE9hbV9Kb1JKdHhCTzliNnVKV2ZzMl9GMXhzSEdlWW1XNDF3M0gtdjlFZU1qYWFJODJrYUNwMUNMTGthbkdaUDd4YW9KZXfSAeQBQVVfeXFMTWQ3UGJvWXBIbi1kczEzMEM4R3NwM2pfTGl3ZkVOUUZMOFBCX25Uc3daamVYU0ItaFJITFd6ZTZLS0JWSVlPYTlqNUpzdWl4N3RIQWtFNUw5REh2bVB5ZURMdzd3V0FIT3AyT2ZWUWpLLUs4eUVXOWJXM21GRGQxakV5eXRhWUx5V3gxaGJhZlpGcjkzRjY3ZG9SMWdock02by1yYVNqTHpJQ0JEWW5ydDBZdjVpaGpmLWI2T0hMbk9fOWJ5bkItclljR1JETEZMZGR1WU91dnZSOWZrbWdjYXVYNHVh?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

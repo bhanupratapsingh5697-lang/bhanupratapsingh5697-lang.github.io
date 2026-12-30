@@ -1,0 +1,17 @@
+---
+layout: post
+title: "India's Surgical Robotics Sector Sees New Push With Indigenous Technology - NDTV"
+date: 2026-12-30 06:39:14 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMllhMUxrYlNmOTY3MUpTRVI1MG0tbTRNZ2VBbExLclRfZW1nZ0d2QXhGdDlPWUY1M1g4OHJsVHVaT242YjRwM3BPbHd6Y1MtYUZZUEFPU1N0Vk9rNEZaWVA2Ry0xY01vM0Z5bWdscm9meG1SSlNXZ2JJdXctMFpXTkRDb3AtT0RnVFA1N3pVbnk2Nk1PdEVJQ2U1eUlQb1h6dGJ6NVVBOG1TMjkxbndsMXV6eFpNSXfSAb8BQVVfeXFMT202UERYdmRQYmFCanNabVptZ01yMlBaU1FuSk8yUjlfODZHVEFaNWxpcVU5SG54OXRlSXhlSURqOHFkcm9oZEtzeUZWOGlSLUpZZGZPRkMyNFFCUkJCN1FjZkFjMGRxcU01aEpTVTZ4NkdCX1hWdTRHdjBfQ0hMeVMwbDVkT1BGWm5od1FkaFh5YTJuOGJZNHRLeU1yeHc1U2JjdnBXREhIZ1NHaGctOGtKTjhjb0xvVzBOQ3B5WXc?oc=5"
+---
+
+India's Surgical Robotics Sector Sees New Push With Indigenous Technology NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMitwFBVV95cUxQMllhMUxrYlNmOTY3MUpTRVI1MG0tbTRNZ2VBbExLclRfZW1nZ0d2QXhGdDlPWUY1M1g4OHJsVHVaT242YjRwM3BPbHd6Y1MtYUZZUEFPU1N0Vk9rNEZaWVA2Ry0xY01vM0Z5bWdscm9meG1SSlNXZ2JJdXctMFpXTkRDb3AtT0RnVFA1N3pVbnk2Nk1PdEVJQ2U1eUlQb1h6dGJ6NVVBOG1TMjkxbndsMXV6eFpNSXfSAb8BQVVfeXFMT202UERYdmRQYmFCanNabVptZ01yMlBaU1FuSk8yUjlfODZHVEFaNWxpcVU5SG54OXRlSXhlSURqOHFkcm9oZEtzeUZWOGlSLUpZZGZPRkMyNFFCUkJCN1FjZkFjMGRxcU01aEpTVTZ4NkdCX1hWdTRHdjBfQ0hMeVMwbDVkT1BGWm5od1FkaFh5YTJuOGJZNHRLeU1yeHc1U2JjdnBXREhIZ1NHaGctOGtKTjhjb0xvVzBOQ3B5WXc?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
