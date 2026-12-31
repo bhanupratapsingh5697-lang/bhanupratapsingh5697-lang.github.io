@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Selection process for residential sports schools under way - The Hindu"
+date: 2026-12-31 18:29:55 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSm5seWxaS2M4TmFUVmZBT1BJcDBIUkhhb0RnZEY5dW9YYm5wbkpxVFBCRHE4NmN3UVZ4OFRBZVQtX2pqWWhZOXlXMnRlY3VOTjFZMzhPd1gtcWVGZnBnbzdhNU5vNER0TVdyMElsNm80ZEEzTmx1ZXdJNVlleXhScEY5YWxKSGtlbS1VTkNZMFo1c3J0cjNXcEdJR3dMTkJDWmdRaEtiVzYxTEZ5R1pONWdSbVo1TzBDLUwweUR3VFNZc0UydEHSAcwBQVVfeXFMT2pZY0kwNDlPV1BsOC1oYXpzM3lFd2laczZFZVlJelg5Y1lFTE1iS01uTkE1OTQ1bHhld0JCeVY3ZnJqREg3VHVKX1FsUDI5SzVxWDNCRDNPdFMxV0xwV2RraUJCUkJSbzVZT0x2NWl3a2FXT1FVUFVZdlFpdWhBaDF4ODQtVHRvMzRIMU1TQTlhUVRGVUg5ZDRpbjdpa2MwTVFqVUg1NjFVUmZjRWtMb210QThwZXFPNTZINmQ4Y3BTYjhaMWhOU3RqQmxt?oc=5"
+---
+
+Selection process for residential sports schools under way The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMixgFBVV95cUxQSm5seWxaS2M4TmFUVmZBT1BJcDBIUkhhb0RnZEY5dW9YYm5wbkpxVFBCRHE4NmN3UVZ4OFRBZVQtX2pqWWhZOXlXMnRlY3VOTjFZMzhPd1gtcWVGZnBnbzdhNU5vNER0TVdyMElsNm80ZEEzTmx1ZXdJNVlleXhScEY5YWxKSGtlbS1VTkNZMFo1c3J0cjNXcEdJR3dMTkJDWmdRaEtiVzYxTEZ5R1pONWdSbVo1TzBDLUwweUR3VFNZc0UydEHSAcwBQVVfeXFMT2pZY0kwNDlPV1BsOC1oYXpzM3lFd2laczZFZVlJelg5Y1lFTE1iS01uTkE1OTQ1bHhld0JCeVY3ZnJqREg3VHVKX1FsUDI5SzVxWDNCRDNPdFMxV0xwV2RraUJCUkJSbzVZT0x2NWl3a2FXT1FVUFVZdlFpdWhBaDF4ODQtVHRvMzRIMU1TQTlhUVRGVUg5ZDRpbjdpa2MwTVFqVUg1NjFVUmZjRWtMb210QThwZXFPNTZINmQ4Y3BTYjhaMWhOU3RqQmxt?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

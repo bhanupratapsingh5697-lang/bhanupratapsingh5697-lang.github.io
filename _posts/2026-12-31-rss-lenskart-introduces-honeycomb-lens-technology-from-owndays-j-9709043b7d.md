@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Lenskart Introduces Honeycomb Lens Technology from OWNDAYS Japan in India - TheWire.in"
+date: 2026-12-31 18:10:32 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMisgFBVV95cUxNekd2aE8xcE83RFh5dTUtV2IwRzV1TVZXMXV5LThyWEJFN1drUjlLWmdhREFhcVNZUGVROHdxaDUyYjhoMDQ1Rmd4U2EwVG5fYnFQU3F2LXZBVUVUZDQ5WWtVUlVWbGxyaU1uQXpzLTJHUzh2NEtLUFVONm0xa19MX0pfR1N0bTgzR0lPUl9OUzBFNlJRUWhJQ0VvMWl5eHBfNFV1Z3hNaUtVM1RyWGQyRVdR0gG3AUFVX3lxTE1lbHJLNE02bUt3NmhsQVRETGZiV1lDNGp5azBIbHQyMGJuRHhLRlhwNzVzYnhFZzdXbWw2WGZycFdaczlRTWpfSWpmYVBWalFNU0JnSnYyd1RPRk95NkFlUEtPeDRkMEpZZXJoSHBUNGluVWZELVhjR1d3c0U0cGV5RFFyZmFTZkRTYy1RcDJ4YTR5RG9CRkczT2dpeUZDdXBad1Q5X0pEYzV0amxCbVNyTFlhRDAwYw?oc=5"
+---
+
+Lenskart Introduces Honeycomb Lens Technology from OWNDAYS Japan in India TheWire.in
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxNekd2aE8xcE83RFh5dTUtV2IwRzV1TVZXMXV5LThyWEJFN1drUjlLWmdhREFhcVNZUGVROHdxaDUyYjhoMDQ1Rmd4U2EwVG5fYnFQU3F2LXZBVUVUZDQ5WWtVUlVWbGxyaU1uQXpzLTJHUzh2NEtLUFVONm0xa19MX0pfR1N0bTgzR0lPUl9OUzBFNlJRUWhJQ0VvMWl5eHBfNFV1Z3hNaUtVM1RyWGQyRVdR0gG3AUFVX3lxTE1lbHJLNE02bUt3NmhsQVRETGZiV1lDNGp5azBIbHQyMGJuRHhLRlhwNzVzYnhFZzdXbWw2WGZycFdaczlRTWpfSWpmYVBWalFNU0JnSnYyd1RPRk95NkFlUEtPeDRkMEpZZXJoSHBUNGluVWZELVhjR1d3c0U0cGV5RFFyZmFTZkRTYy1RcDJ4YTR5RG9CRkczT2dpeUZDdXBad1Q5X0pEYzV0amxCbVNyTFlhRDAwYw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

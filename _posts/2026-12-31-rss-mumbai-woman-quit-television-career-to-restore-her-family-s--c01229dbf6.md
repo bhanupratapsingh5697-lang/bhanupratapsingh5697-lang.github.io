@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Mumbai woman quit television career to restore her family's nearly 150-year-old Rajasthan fort; her project transformed an entire village - The Economic Times"
+date: 2026-12-31 19:12:20 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMiowNBVV95cUxPU1JPU0p2c25Fem5VcWt6MTdxT0VxUmdiTzJoVER5TGZjRWtYVEg0YXpkOGd1ZGh2VU1FMlZRSnZzZUFIX0xrTVltVEJZcERyblVrZXBMc0RVZGd6QUYwUHBXSDVlalRmdmlYb0ZDblBBX0RrWGFzYk85TmJCc293YmwwZTVtbkVkWkdiaVQ1bWVUUjQ0bkRqTFhSa1o2ZEJPZjFocGVreVRWS3lORkU5eUFRdFJZMUZwWWtaZmF5STFjRGdhTG56aVhxZmQ5SFZYR0g0a241Nlh4cDlMNk1Zc2JEMktfbmR6N195Vm0xMEprSzBzOGQ3SGh2dEJzOHFUeDRoTUQzLTNLZFRBancybXl6MFY5RlRLZDRkZ1QxaGd2UHRfY1RBYmNHLXJxMkhtU0NpTjd2ZDYyOVhBVl9US3JKbWlWZ1VsSWh6eFUwa0lKQzRpYzRlU0tMNnRFSUZEaE1ra20xcU51SGJkUjk2c2gyaFN5Y3plNTk4Wl9wNWJhYnVlcnVsdXRRSnZWSWdlX2dqRjJ0NWtPQ085RjREODA1dw?oc=5"
+---
+
+Mumbai woman quit television career to restore her family's nearly 150-year-old Rajasthan fort; her project transformed an entire village The Economic Times
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiowNBVV95cUxPU1JPU0p2c25Fem5VcWt6MTdxT0VxUmdiTzJoVER5TGZjRWtYVEg0YXpkOGd1ZGh2VU1FMlZRSnZzZUFIX0xrTVltVEJZcERyblVrZXBMc0RVZGd6QUYwUHBXSDVlalRmdmlYb0ZDblBBX0RrWGFzYk85TmJCc293YmwwZTVtbkVkWkdiaVQ1bWVUUjQ0bkRqTFhSa1o2ZEJPZjFocGVreVRWS3lORkU5eUFRdFJZMUZwWWtaZmF5STFjRGdhTG56aVhxZmQ5SFZYR0g0a241Nlh4cDlMNk1Zc2JEMktfbmR6N195Vm0xMEprSzBzOGQ3SGh2dEJzOHFUeDRoTUQzLTNLZFRBancybXl6MFY5RlRLZDRkZ1QxaGd2UHRfY1RBYmNHLXJxMkhtU0NpTjd2ZDYyOVhBVl9US3JKbWlWZ1VsSWh6eFUwa0lKQzRpYzRlU0tMNnRFSUZEaE1ra20xcU51SGJkUjk2c2gyaFN5Y3plNTk4Wl9wNWJhYnVlcnVsdXRRSnZWSWdlX2dqRjJ0NWtPQ085RjREODA1dw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

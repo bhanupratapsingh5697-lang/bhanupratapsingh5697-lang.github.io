@@ -1,0 +1,17 @@
+---
+layout: post
+title: "How Rajasthan's Mirasi Community Has Preserved Its Musical Traditions Across Generations - Homegrown"
+date: 2026-12-29 09:30:00 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTjJoM2IwT0xwOGdFQnpQUHdfOE9nZ3k1eUdwT2ZhTGYxYUFleUdfNm90OUFNWlY4aHd6eVpvTi1ERG5DZTZXSjBadnk5bjhINlE0eFBHVHRXdVlvOFdsVWljcGMtaklJV0xLb25kTGNMTTJMSWRYY0FBeFdVX0toRy1wNVBPYnRUZ2ttdzdwQ2V3dXo5eGJhX0tUenM5Q01xdVE5NGdkeG40YTdXS1pFUzNJcTZWVEZDWmtqQ0Y3eGlKdklsQTQ00gHUAUFVX3lxTFBtbFZ5WkcxWTlZN0JTbnpOMTFiOWYyaGFVeS1ua2J6Z1BrUmhmOFVib3VHT3hnQXYwbXF1Tzk0TFliRjFfVWVzRXZVLVpKMUttYndraDdqQUZCU2dqWE5sdGN0SnJINS1ERHd1a0dGRFFzX3lzaXVlcHp5SjExUjRLMHFvOExSRk1IS0wxOURXTFdKWEdKd0kxLXphVzVjVzJzV2dDdV83eEhteWlEdUVVMFU3cVk4VFRlYl82eFZXNEg4eE81RnJfXzFOcGhSMDlvQlg5?oc=5"
+---
+
+How Rajasthan's Mirasi Community Has Preserved Its Musical Traditions Across Generations Homegrown
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMixwFBVV95cUxPTjJoM2IwT0xwOGdFQnpQUHdfOE9nZ3k1eUdwT2ZhTGYxYUFleUdfNm90OUFNWlY4aHd6eVpvTi1ERG5DZTZXSjBadnk5bjhINlE0eFBHVHRXdVlvOFdsVWljcGMtaklJV0xLb25kTGNMTTJMSWRYY0FBeFdVX0toRy1wNVBPYnRUZ2ttdzdwQ2V3dXo5eGJhX0tUenM5Q01xdVE5NGdkeG40YTdXS1pFUzNJcTZWVEZDWmtqQ0Y3eGlKdklsQTQ00gHUAUFVX3lxTFBtbFZ5WkcxWTlZN0JTbnpOMTFiOWYyaGFVeS1ua2J6Z1BrUmhmOFVib3VHT3hnQXYwbXF1Tzk0TFliRjFfVWVzRXZVLVpKMUttYndraDdqQUZCU2dqWE5sdGN0SnJINS1ERHd1a0dGRFFzX3lzaXVlcHp5SjExUjRLMHFvOExSRk1IS0wxOURXTFdKWEdKd0kxLXphVzVjVzJzV2dDdV83eEhteWlEdUVVMFU3cVk4VFRlYl82eFZXNEg4eE81RnJfXzFOcGhSMDlvQlg5?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

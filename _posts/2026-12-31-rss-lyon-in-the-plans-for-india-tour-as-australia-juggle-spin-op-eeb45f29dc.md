@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Lyon 'in the plans' for India tour as Australia juggle spin options - Cricinfo"
+date: 2026-12-31 06:41:03 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTUN3YUo2WVNGbzR2emUxNGF1MllYTDlySTZYdGpRREJoZ0dqUldMeUdIUFpxMGNINEoxV3JraVNFRzh4UWUxMDFpV3pGcmZ4aFphMnhhMjQteldadGc4S25Ucm0wMVlZT3l0RWIzRUdHZ3k1czlkcjNWUlBHZk96WTBMUGptSUl3WWVOVDFZTFlzZWJDQzhVSFE4bDlVSXFFLTRkUlFicGlSMFp3WmxnYXhIMFFOOHVwSFJVcdIBzgFBVV95cUxQMERnZml4NjJBdGtXakJSN2duQkdER0lGN3ZmOXJEWXpHOUFSR2JNYVVSWEhXQ0FoMktnTUdhSlBBVG9tSlpvUW1zMEtwNmFtRlNfQ0ZjSkEtb3NtS3hudE5QX0Y0ZXNfWGJGaVZSUEFNT09BT0hGdElJN05KT3dLQjVFa2xwTm5BMEt2dHI2RVBEbm5OTTFfY1N0eUhkYTB2QXpSQ2hKMm1uZ1kzdTRLQjlHbVM4cjBfR2sySjY3dHBfaUJRY0UyNEVxN2ZDQQ?oc=5"
+---
+
+Lyon 'in the plans' for India tour as Australia juggle spin options Cricinfo
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxPTUN3YUo2WVNGbzR2emUxNGF1MllYTDlySTZYdGpRREJoZ0dqUldMeUdIUFpxMGNINEoxV3JraVNFRzh4UWUxMDFpV3pGcmZ4aFphMnhhMjQteldadGc4S25Ucm0wMVlZT3l0RWIzRUdHZ3k1czlkcjNWUlBHZk96WTBMUGptSUl3WWVOVDFZTFlzZWJDQzhVSFE4bDlVSXFFLTRkUlFicGlSMFp3WmxnYXhIMFFOOHVwSFJVcdIBzgFBVV95cUxQMERnZml4NjJBdGtXakJSN2duQkdER0lGN3ZmOXJEWXpHOUFSR2JNYVVSWEhXQ0FoMktnTUdhSlBBVG9tSlpvUW1zMEtwNmFtRlNfQ0ZjSkEtb3NtS3hudE5QX0Y0ZXNfWGJGaVZSUEFNT09BT0hGdElJN05KT3dLQjVFa2xwTm5BMEt2dHI2RVBEbm5OTTFfY1N0eUhkYTB2QXpSQ2hKMm1uZ1kzdTRLQjlHbVM4cjBfR2sySjY3dHBfaUJRY0UyNEVxN2ZDQQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

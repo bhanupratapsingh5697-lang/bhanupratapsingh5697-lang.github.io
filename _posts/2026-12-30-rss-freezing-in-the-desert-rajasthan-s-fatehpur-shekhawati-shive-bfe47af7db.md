@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Freezing in the desert: Rajasthan's Fatehpur Shekhawati shivers at -4.5°C - India Today"
+date: 2026-12-30 13:32:46 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUjBJYXB2cWNiamtPMjJLeDhxMUI3NUJ4ckNTWmlBSzFmZWkzRlJsbGJVdVFodW1UYmVBVkhkUjF4c1czTFNHWE11RzVZWXIzWEhoWHl4Tnp0VG95MTdDSXZIaXpjeTlMNElZU19vZ1ZZMG5hWk5BV09Ld0F2YVk5QmpLZ3B2SldyaWgwS3h3UVdYZnFkLWVkWDVuUHo1TDV0dUVqU0p1Tkh1dy1TN3RRMF9vZmxyUUxUaTZhQjN5VWlhY1NLaGFQaUo3cmh3b2PSAdQBQVVfeXFMUDA4RGozY0ljVi0xRnp6Sno1NVdvU0o4LWNlZVJwamhQel8xSW1PQUFRTkRGcG5YUElQMUU4cWhkd1B2X3IxbnZqSnp0dWJ1bWRXQWRnZDZXYmREWnpVUFFhU0N4WHdha2JOMVlvMm56WjZyNGltVmxKTVVIaEUwWUVLWEZUcjQzOGhBS1lFYUt0QVlLTGgwOFdCY3Q4aEhTaFpGVXFMc2dtcWhSbWFNb1ZOV0dBSDhmUElhdllUdnUtUGl4YXVfbEI4bWFTZk9kOHRHX24?oc=5"
+---
+
+Freezing in the desert: Rajasthan's Fatehpur Shekhawati shivers at -4.5°C India Today
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMizwFBVV95cUxOUjBJYXB2cWNiamtPMjJLeDhxMUI3NUJ4ckNTWmlBSzFmZWkzRlJsbGJVdVFodW1UYmVBVkhkUjF4c1czTFNHWE11RzVZWXIzWEhoWHl4Tnp0VG95MTdDSXZIaXpjeTlMNElZU19vZ1ZZMG5hWk5BV09Ld0F2YVk5QmpLZ3B2SldyaWgwS3h3UVdYZnFkLWVkWDVuUHo1TDV0dUVqU0p1Tkh1dy1TN3RRMF9vZmxyUUxUaTZhQjN5VWlhY1NLaGFQaUo3cmh3b2PSAdQBQVVfeXFMUDA4RGozY0ljVi0xRnp6Sno1NVdvU0o4LWNlZVJwamhQel8xSW1PQUFRTkRGcG5YUElQMUU4cWhkd1B2X3IxbnZqSnp0dWJ1bWRXQWRnZDZXYmREWnpVUFFhU0N4WHdha2JOMVlvMm56WjZyNGltVmxKTVVIaEUwWUVLWEZUcjQzOGhBS1lFYUt0QVlLTGgwOFdCY3Q4aEhTaFpGVXFMc2dtcWhSbWFNb1ZOV0dBSDhmUElhdllUdnUtUGl4YXVfbEI4bWFTZk9kOHRHX24?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
