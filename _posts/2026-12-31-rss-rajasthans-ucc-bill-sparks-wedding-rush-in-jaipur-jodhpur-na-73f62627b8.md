@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rajasthans UCC Bill Sparks Wedding Rush In Jaipur, Jodhpur & Nagaur As Families Advance Scheduled Nikahs - Free Press Journal"
+date: 2026-12-31 19:04:59 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRWVmLTVOUTlhcmY1TGdmYjhmR2VQOUFvUWFZY05rcXFRVGxJVlZ3RTZ6Mll5di05dHBJVnRBVlZwMTVTejNtSzNDbGNHYl8wY3k0SVdtVlhyWkdDVmJQZmJvNnFWeE16MVhuX2Z1N1NhUHRCWjFkYVhSQy1IQTVwd1pzaVFtS2xvN2JPM18xa1ZmSkF5NDdQbXR1Q09xSlVnb3JGVzh3MUgxMmFqX3BtTFRrZnMwZUYydzdSTlYzYUxycE51S3VBQktLN1V4bUJ3bTduOHdn0gHbAUFVX3lxTE9oVGZTUFNJVmY2cjBOSnFtcjVmaGhlaTh6cmFubEliT0lDbHhfMmVuaE9TNGNaTW92RUxrRElsNUsyd2dCZXBUTXM2dGw5MDk0VGJjZjN0ZU5oSlFfMjAtXzZ3V0dTMzc2YWNfUU5IT1h3UllDVF8xUVB0RjJtbGdIeU9KRm8tZ0pvZ1QtQ2dqaDdrdmNCRHV0ZEVPUElqQWkwOE9zdGJIVVAtNU9vTU1FSzhtWEtnQnB0U2Q0LVJJY1o4N2syeEljanZjYnM2Nlhab3ZFQk1YMXVkYw?oc=5"
+---
+
+Rajasthans UCC Bill Sparks Wedding Rush In Jaipur, Jodhpur & Nagaur As Families Advance Scheduled Nikahs Free Press Journal
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRWVmLTVOUTlhcmY1TGdmYjhmR2VQOUFvUWFZY05rcXFRVGxJVlZ3RTZ6Mll5di05dHBJVnRBVlZwMTVTejNtSzNDbGNHYl8wY3k0SVdtVlhyWkdDVmJQZmJvNnFWeE16MVhuX2Z1N1NhUHRCWjFkYVhSQy1IQTVwd1pzaVFtS2xvN2JPM18xa1ZmSkF5NDdQbXR1Q09xSlVnb3JGVzh3MUgxMmFqX3BtTFRrZnMwZUYydzdSTlYzYUxycE51S3VBQktLN1V4bUJ3bTduOHdn0gHbAUFVX3lxTE9oVGZTUFNJVmY2cjBOSnFtcjVmaGhlaTh6cmFubEliT0lDbHhfMmVuaE9TNGNaTW92RUxrRElsNUsyd2dCZXBUTXM2dGw5MDk0VGJjZjN0ZU5oSlFfMjAtXzZ3V0dTMzc2YWNfUU5IT1h3UllDVF8xUVB0RjJtbGdIeU9KRm8tZ0pvZ1QtQ2dqaDdrdmNCRHV0ZEVPUElqQWkwOE9zdGJIVVAtNU9vTU1FSzhtWEtnQnB0U2Q0LVJJY1o4N2syeEljanZjYnM2Nlhab3ZFQk1YMXVkYw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

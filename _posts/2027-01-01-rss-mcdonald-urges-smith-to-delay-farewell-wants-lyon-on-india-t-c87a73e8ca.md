@@ -1,0 +1,17 @@
+---
+layout: post
+title: "McDonald urges Smith to delay farewell, wants Lyon on India tour - The Hindu"
+date: 2027-01-01 03:40:00 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWEUzMllPVm43VzNNZ0xRczA2UjFnYlF5RDhQTmtHMWVhQldlMWFQd1E2XzY2dWdiSkJLZ2ZlYkctaDlkZnNzZ2g2V1JhWjhZcHQtV05naENGZEVlUUxrV2wxeUNfVDRmeTgtajZVZWFiUjB3UjVRUWUzeURyYXRyRm93cDVla3EyX0lSV0x4aXpFQ3BPMlpod1QxNFBteGI1Wm92a2VJOEdieWdMM3hWMThyTDBKdTVZdjFzX2l1WdIBxgFBVV95cUxPTFRDaU1MczBFYU5hS3V4YnQ1MFg0TUh2elVKZGJvNVhKNFNCNW5DeGU2UWlXbExBWk1yc1U2a1owZlhCUFd6czc3RWpfTWRuVkVEVUZQQTlrWnp0RUNVMDFZWEl4WkhFNWh6RlNyMk1fX2lscEJyVG9DU3YxTVVUSmdaVTZ3enB5LXRNQmNXVmk4bGZGTVVzMTBxelJqNVJncldPcFgyWHZwckVrS09qRHJpd1Z6QWYxZ2t2a2JMdVd3cTNnWGc?oc=5"
+---
+
+McDonald urges Smith to delay farewell, wants Lyon on India tour The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMivwFBVV95cUxPWEUzMllPVm43VzNNZ0xRczA2UjFnYlF5RDhQTmtHMWVhQldlMWFQd1E2XzY2dWdiSkJLZ2ZlYkctaDlkZnNzZ2g2V1JhWjhZcHQtV05naENGZEVlUUxrV2wxeUNfVDRmeTgtajZVZWFiUjB3UjVRUWUzeURyYXRyRm93cDVla3EyX0lSV0x4aXpFQ3BPMlpod1QxNFBteGI1Wm92a2VJOEdieWdMM3hWMThyTDBKdTVZdjFzX2l1WdIBxgFBVV95cUxPTFRDaU1MczBFYU5hS3V4YnQ1MFg0TUh2elVKZGJvNVhKNFNCNW5DeGU2UWlXbExBWk1yc1U2a1owZlhCUFd6czc3RWpfTWRuVkVEVUZQQTlrWnp0RUNVMDFZWEl4WkhFNWh6RlNyMk1fX2lscEJyVG9DU3YxTVVUSmdaVTZ3enB5LXRNQmNXVmk4bGZGTVVzMTBxelJqNVJncldPcFgyWHZwckVrS09qRHJpd1Z6QWYxZ2t2a2JMdVd3cTNnWGc?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

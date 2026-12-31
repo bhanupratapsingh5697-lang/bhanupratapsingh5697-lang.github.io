@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Trump signs law targeting Chinese vehicle technology over US security fears - Al Jazeera"
+date: 2026-12-31 23:59:58 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMivAFBVV95cUxObi1aU19kTXJfRnVyUXdJSGNTSjIyMjZqYTJ0R1ItRmhiZDh0dGNrcWpJSE00QlZ4YWlZc0xfNHRUT0g5Y2xGNGVnVzloUmgxNkVROTNFQndzbC1aaWRCYUhLaC1QZjVqSUNuZjhaZERjNlBLUU9Sb0Z2X0pHUXdNRjZiNFZNTzFSMTBnUV8td3l1a3JnTm01SzJVQU5TQ2JOVjRQaHVkcEo0YjUwSEhlT1hJWG9DSEhvTm1lY9IBwgFBVV95cUxOMzhvT1BzMGVWZ0V2NzZKVzJyYTdyczl1VkZjTm4wdmZFX2YwYXpMcWhTNUlFbnc2ck5OMlpBVXpKejdBNGw3RzJrYl91dFh6WVAxLXlpcDJUTFFhb2o3WTI4UXZEWEpiSHA4aS1fdkdvT1hmWVJQWU9wWHBzMjhTYWdmX1BwQWdVSkt6RXNscmp5b0o2cjAwTV9pTzdrZmRzdmpfVjYwYWpwSmZIemdxZ1pjbjFkWmpHOGRQOUZlTFpTQQ?oc=5"
+---
+
+Trump signs law targeting Chinese vehicle technology over US security fears Al Jazeera
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxObi1aU19kTXJfRnVyUXdJSGNTSjIyMjZqYTJ0R1ItRmhiZDh0dGNrcWpJSE00QlZ4YWlZc0xfNHRUT0g5Y2xGNGVnVzloUmgxNkVROTNFQndzbC1aaWRCYUhLaC1QZjVqSUNuZjhaZERjNlBLUU9Sb0Z2X0pHUXdNRjZiNFZNTzFSMTBnUV8td3l1a3JnTm01SzJVQU5TQ2JOVjRQaHVkcEo0YjUwSEhlT1hJWG9DSEhvTm1lY9IBwgFBVV95cUxOMzhvT1BzMGVWZ0V2NzZKVzJyYTdyczl1VkZjTm4wdmZFX2YwYXpMcWhTNUlFbnc2ck5OMlpBVXpKejdBNGw3RzJrYl91dFh6WVAxLXlpcDJUTFFhb2o3WTI4UXZEWEpiSHA4aS1fdkdvT1hmWVJQWU9wWHBzMjhTYWdmX1BwQWdVSkt6RXNscmp5b0o2cjAwTV9pTzdrZmRzdmpfVjYwYWpwSmZIemdxZ1pjbjFkWmpHOGRQOUZlTFpTQQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

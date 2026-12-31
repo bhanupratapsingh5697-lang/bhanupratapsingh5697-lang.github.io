@@ -1,0 +1,17 @@
+---
+layout: post
+title: "India's electric two-wheeler market in 2027: How changing demand and technology could reshape the segment - Firstpost"
+date: 2026-12-31 23:30:06 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdVU2VXNuQ3RRQ1NTdnI3MUhjRnduTlBEQ0xQNk5ENlRLaEdPSWFxTEFzQzRDSWd2WXRkbTVSV0kxY1QzYnFib09yZS04c1JtbDdBbXB3cWt5UVFBRk9HdktlODdFb2s2RFFuSzZKTmREZWIyYmtiTTVJOXJKWXVubGJLWkJhdFY1SmV0bm9FRHJ1LTBsTmN5SXV4Ujd3aU9MM3duTmFJQ2VSQkg3d3I3OGhHUFlVXzdUZ3dF0gHAAUFVX3lxTE54aVM5Yl9melhBX1NwQ1hWYkFpRDRoMlNVbzJYZXdwWXlUMlA1bldWZDN3NE5SX0stOFdXUjdNRG5aMDlFWGNCbDNUTGFLM1dBTWNvaTdvZ0hDVlNCbGxuRlltSk9HOGtJR3ZuOXkyOGN4MFBEQ0NtUHQ2d2RKMlo1YjZBYUNqOVBEMXFQeHFxeXVjWHhxRmJINjFMMDBGakxQUWp5aGpWbjNzeHZja2FwUFBvSDFsdmdUT3Y1QW1QYg?oc=5"
+---
+
+India's electric two-wheeler market in 2027: How changing demand and technology could reshape the segment Firstpost
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdVU2VXNuQ3RRQ1NTdnI3MUhjRnduTlBEQ0xQNk5ENlRLaEdPSWFxTEFzQzRDSWd2WXRkbTVSV0kxY1QzYnFib09yZS04c1JtbDdBbXB3cWt5UVFBRk9HdktlODdFb2s2RFFuSzZKTmREZWIyYmtiTTVJOXJKWXVubGJLWkJhdFY1SmV0bm9FRHJ1LTBsTmN5SXV4Ujd3aU9MM3duTmFJQ2VSQkg3d3I3OGhHUFlVXzdUZ3dF0gHAAUFVX3lxTE54aVM5Yl9melhBX1NwQ1hWYkFpRDRoMlNVbzJYZXdwWXlUMlA1bldWZDN3NE5SX0stOFdXUjdNRG5aMDlFWGNCbDNUTGFLM1dBTWNvaTdvZ0hDVlNCbGxuRlltSk9HOGtJR3ZuOXkyOGN4MFBEQ0NtUHQ2d2RKMlo1YjZBYUNqOVBEMXFQeHFxeXVjWHhxRmJINjFMMDBGakxQUWp5aGpWbjNzeHZja2FwUFBvSDFsdmdUT3Y1QW1QYg?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

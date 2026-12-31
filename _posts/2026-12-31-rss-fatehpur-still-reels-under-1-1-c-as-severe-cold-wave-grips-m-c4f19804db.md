@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Fatehpur still reels under -1.1°C as severe cold wave grips most parts of Rajasthan - The Statesman"
+date: 2026-12-31 21:06:00 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRWp0UFhGRkozUFN4TXlrWjBucmpGcE1XOWZvT0hRTnFrek1RTy1ncnBKd0p6NWdPa1g4em1Gemwxc0xlWHByLXBja25raTRBYnU1aU1NSjk4Umx2NlhvSEhNdVgzZGZGVVJlS1JqNkJBN2VTdDV6NnNCVVNZcWY0dUdDblZmRjhpa2dKdU43bzlnN090WXV1MDRmZ0lfRWhfcjdZTmZxdUFycDRvRjJoamJzWWlIbHJOcUV4WVNFZXhpRkFMT3kwaXd5a0rSAdIBQVVfeXFMUDVjcUdwRG4zQlo2X0pXYW8tT01PZlczSWRfcW55R1BTdmRJcWt0UEl5R1htN3FIVmcwRk5DT2FEb3QzNm9pVWFwNW90YnBWTW5QR3FnZjhFdExabHpJZnpzbGNhVE03YlJvNk9PQWlFRUJNU3ZxcnctdDNPSnFGTjB4TFdoVnh0RnhfWHAtOE03ME0yc2lRaGw3Q0ZaLXJQVkJubzlqOThiWHZFMHBvRUxSR1RGZElCNW9Tb3JFM19NMm1KRjV5b0J0YldwbTVtRThR?oc=5"
+---
+
+Fatehpur still reels under -1.1°C as severe cold wave grips most parts of Rajasthan The Statesman
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMizAFBVV95cUxPRWp0UFhGRkozUFN4TXlrWjBucmpGcE1XOWZvT0hRTnFrek1RTy1ncnBKd0p6NWdPa1g4em1Gemwxc0xlWHByLXBja25raTRBYnU1aU1NSjk4Umx2NlhvSEhNdVgzZGZGVVJlS1JqNkJBN2VTdDV6NnNCVVNZcWY0dUdDblZmRjhpa2dKdU43bzlnN090WXV1MDRmZ0lfRWhfcjdZTmZxdUFycDRvRjJoamJzWWlIbHJOcUV4WVNFZXhpRkFMT3kwaXd5a0rSAdIBQVVfeXFMUDVjcUdwRG4zQlo2X0pXYW8tT01PZlczSWRfcW55R1BTdmRJcWt0UEl5R1htN3FIVmcwRk5DT2FEb3QzNm9pVWFwNW90YnBWTW5QR3FnZjhFdExabHpJZnpzbGNhVE03YlJvNk9PQWlFRUJNU3ZxcnctdDNPSnFGTjB4TFdoVnh0RnhfWHAtOE03ME0yc2lRaGw3Q0ZaLXJQVkJubzlqOThiWHZFMHBvRUxSR1RGZElCNW9Tb3JFM19NMm1KRjV5b0J0YldwbTVtRThR?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

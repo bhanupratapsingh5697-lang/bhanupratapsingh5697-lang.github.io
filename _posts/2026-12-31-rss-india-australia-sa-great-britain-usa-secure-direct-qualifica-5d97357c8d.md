@@ -1,0 +1,17 @@
+---
+layout: post
+title: "India, Australia, SA, Great Britain, USA secure direct qualification for men's 2028 LA Olympics - Cricinfo"
+date: 2026-12-31 20:14:39 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaW9STXpwT0twNVRhRUZCMlp0MS1CcDJSYmtESjBPQk42RHM2SUdPaXhwSjRMcmdrVUdPWDBKenNfVXR3aGRmTzIwekkxZEc5OGRlSy1YMDQ5dkFjb3czVkZzekxzMC1BTXZuLWRGbERxSmVsWHgzQTFLeFlEb1E5LVdOM3VPXzBCczlSRV9GNnlILXEwTEg1X2d1c09FakRxZW1SaDZVRHNmb2VNeFdjNnluOVNaUUcyQWRyeGpJRUUtUjls0gHWAUFVX3lxTE5UT3dIX1VLT3B3Mk45dGRDUlQ5MVlGN1R1QVlDZ3FfYUprTk5HRmtRLUEwUXFTVTRzb2dfSHJXTFB1dVdLOGQzUlJNTUJ4TFJEYlprdUZWMmNjbDJBbXNpQ1V0cUlSdHNUVEdnVEc5NEU5eTRfODc5THJ5bzlXWnhhMnRMM01Wd0NCQnF3dlN4ZDR6ejlUTC0zTUx5MDhSOE9wT2lmQVNwR04xSUNNcWtBOS1iU0YteXVPREdSWFlfbzNDZkozekk5cmpmUXNVb0lFYVI3TGc?oc=5"
+---
+
+India, Australia, SA, Great Britain, USA secure direct qualification for men's 2028 LA Olympics Cricinfo
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxOaW9STXpwT0twNVRhRUZCMlp0MS1CcDJSYmtESjBPQk42RHM2SUdPaXhwSjRMcmdrVUdPWDBKenNfVXR3aGRmTzIwekkxZEc5OGRlSy1YMDQ5dkFjb3czVkZzekxzMC1BTXZuLWRGbERxSmVsWHgzQTFLeFlEb1E5LVdOM3VPXzBCczlSRV9GNnlILXEwTEg1X2d1c09FakRxZW1SaDZVRHNmb2VNeFdjNnluOVNaUUcyQWRyeGpJRUUtUjls0gHWAUFVX3lxTE5UT3dIX1VLT3B3Mk45dGRDUlQ5MVlGN1R1QVlDZ3FfYUprTk5HRmtRLUEwUXFTVTRzb2dfSHJXTFB1dVdLOGQzUlJNTUJ4TFJEYlprdUZWMmNjbDJBbXNpQ1V0cUlSdHNUVEdnVEc5NEU5eTRfODc5THJ5bzlXWnhhMnRMM01Wd0NCQnF3dlN4ZDR6ejlUTC0zTUx5MDhSOE9wT2lmQVNwR04xSUNNcWtBOS1iU0YteXVPREdSWFlfbzNDZkozekk5cmpmUXNVb0lFYVI3TGc?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

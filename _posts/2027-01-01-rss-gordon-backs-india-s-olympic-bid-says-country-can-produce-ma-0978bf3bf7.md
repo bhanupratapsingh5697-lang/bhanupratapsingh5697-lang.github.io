@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Gordon backs India's Olympic bid, says country can produce many more Neeraj Chopras - The Hindu"
+date: 2027-01-01 03:20:00 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaTNfNUZ0ZHBHdWs2dU90bnNIVndfRmdXaE9pdTUxNTBhc256TENtbjkta1BHLVBLZTRBMExCYW1QNzNEX3B6bnhtcjg1aUFvU0paTXNPbEsyekV0c3lXajRhdWRNY0dYRFUxVERsTVFvRnRCaU1qT2VHNklkVlF6VEFZckt3elZrek1GeDR5NHlEYnJXSTZRSGlwZEpSeEYtQ2xiWDY1aEozY3B5UFprejJ3NTBPMlFxVnREa2lXNFlXXzJSaC1IemFOVWPSAdMBQVVfeXFMUHlHVkxhaHJNdExKdmx0Q0VLYXhDU0pId25kak5vN3N3WDdWb0J2LWFiLUVRLWxFM3p4UU1oWHBRNlpBd29Mc0NhU0hLVmx6a0EyZzVwTm5sdkMzLVZXb2tsYjl0Rk1ubktPQl8zbDFTRlRQYWRTYnlVOTMyb21hajczeVNfOEVjTGhzN0FKNE1BbGloMFdZdzhaMktPM2FMakJIWUxUbTdzbHpUVEZBTDRuamp2Ym9iQ3dXSk80V2Rtbk9aYmVzRjZaWUNaVlo3VkFhWQ?oc=5"
+---
+
+Gordon backs India's Olympic bid, says country can produce many more Neeraj Chopras The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMizAFBVV95cUxQaTNfNUZ0ZHBHdWs2dU90bnNIVndfRmdXaE9pdTUxNTBhc256TENtbjkta1BHLVBLZTRBMExCYW1QNzNEX3B6bnhtcjg1aUFvU0paTXNPbEsyekV0c3lXajRhdWRNY0dYRFUxVERsTVFvRnRCaU1qT2VHNklkVlF6VEFZckt3elZrek1GeDR5NHlEYnJXSTZRSGlwZEpSeEYtQ2xiWDY1aEozY3B5UFprejJ3NTBPMlFxVnREa2lXNFlXXzJSaC1IemFOVWPSAdMBQVVfeXFMUHlHVkxhaHJNdExKdmx0Q0VLYXhDU0pId25kak5vN3N3WDdWb0J2LWFiLUVRLWxFM3p4UU1oWHBRNlpBd29Mc0NhU0hLVmx6a0EyZzVwTm5sdkMzLVZXb2tsYjl0Rk1ubktPQl8zbDFTRlRQYWRTYnlVOTMyb21hajczeVNfOEVjTGhzN0FKNE1BbGloMFdZdzhaMktPM2FMakJIWUxUbTdzbHpUVEZBTDRuamp2Ym9iQ3dXSk80V2Rtbk9aYmVzRjZaWUNaVlo3VkFhWQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
