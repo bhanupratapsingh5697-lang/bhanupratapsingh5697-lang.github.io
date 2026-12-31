@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Indian man convicted of child cruelty, sexual battery arrested by US immigration authorities - Telegraph India"
+date: 2026-12-31 11:21:26 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMXRYQ242aFVpTFlEaGRWU041UVNiY3RzbGNnSWNXVmt0cDBlOGlXVFJ4RGdwQXZzUldmX2NCTGVXZTFwVFkzZDBvd0EzX3h3UjdFNGd6R0tyUmJhY05vM1oybUxBTVhyOFpvVjd4a0JES0ZBVGM3eGJjeWVYTjRkMHZBUWNobURzOHpfYVZtaFl0anFtQVlMYXJKeWNTUUNvN2o0LS1xZWhOQkZKSjlDUFJtbTg2YzN5VzVKNmxuYkJnTHVZdHZOSzdUdDRGcmJNazA5eDEzRdIB3AFBVV95cUxOY1JYVmktRnZTaE1aMzJCNlNxal9Udjd3aE81Y1pnVHgydkV1SllHMlVzRkhoeHBIVXc1UGlZbUNiWVF1M3M3a25Hb0J3UURuSDdSMmEzUWVLaUJjSEIxY3JaYVNCeTRCWTZjaTVzaEctNEd5ck50OGZOWm9NR29JemVQVEtMUDJ2LXdXdnZ6NXBzMHhnYW1kS3FqaVZVWVhQRE0yeDl0TU82SDBwckUtdTVvSm5wS05VN191U1pabmNOSFcyMHgwOFc4c21IRHl4WXZjVEJwNFZlbndJ?oc=5"
+---
+
+Indian man convicted of child cruelty, sexual battery arrested by US immigration authorities Telegraph India
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMXRYQ242aFVpTFlEaGRWU041UVNiY3RzbGNnSWNXVmt0cDBlOGlXVFJ4RGdwQXZzUldmX2NCTGVXZTFwVFkzZDBvd0EzX3h3UjdFNGd6R0tyUmJhY05vM1oybUxBTVhyOFpvVjd4a0JES0ZBVGM3eGJjeWVYTjRkMHZBUWNobURzOHpfYVZtaFl0anFtQVlMYXJKeWNTUUNvN2o0LS1xZWhOQkZKSjlDUFJtbTg2YzN5VzVKNmxuYkJnTHVZdHZOSzdUdDRGcmJNazA5eDEzRdIB3AFBVV95cUxOY1JYVmktRnZTaE1aMzJCNlNxal9Udjd3aE81Y1pnVHgydkV1SllHMlVzRkhoeHBIVXc1UGlZbUNiWVF1M3M3a25Hb0J3UURuSDdSMmEzUWVLaUJjSEIxY3JaYVNCeTRCWTZjaTVzaEctNEd5ck50OGZOWm9NR29JemVQVEtMUDJ2LXdXdnZ6NXBzMHhnYW1kS3FqaVZVWVhQRE0yeDl0TU82SDBwckUtdTVvSm5wS05VN191U1pabmNOSFcyMHgwOFc4c21IRHl4WXZjVEJwNFZlbndJ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

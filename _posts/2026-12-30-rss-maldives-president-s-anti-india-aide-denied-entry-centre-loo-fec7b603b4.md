@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Maldives President's 'Anti-India' Aide Denied Entry, Centre 'Looking Into It' - NDTV"
+date: 2026-12-30 08:51:06 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNGZ3UFplM1hZQ1JFTlNrQUU0Q3pjYXQ5Q1Y1ZmxIVmROOGZvUkg3LXFEYUNPUWNSMEJON01NNjI2dEhvaXV3UEdHUlAxamk0QnZoN0xZNWJWaXhGV2RqckN5T29xUi1YbnB0cXdIX1VJNnN1NGFweXJzREF2WUxzd2xnZVFNSUNGZThRbF81ekpXSXRodk5UWUFDcVFXX25HYTVScWNvX0FOcS04VlQ0akxPa2x1bDlTVHRYRHgwQnpxdlFrM3oxaFZ2TEppajVNVHhiREtB0gHeAUFVX3lxTFA2NjBuUTFOQjJYd0d0QTVrc1RoX3RYX3NjNFg5RGY4aUFkb2hqN0UtcFJSQUZWWHBIRnQwSjdxTjJvcGFaLW1hYXRXTWZZRGU5MS16UWE1ckNUTlYtd2VjX0NEY0ZJVzVJaWN0b0QtM0l5MlZBdnFwc1ZSNU5Bb2dfd1I4cUdwa2NSQS13Ul91QVZwTGxiaklGd0ZsdUQtbFdzN1M1VUNKRERaZWRDWkhQWjFMWHdzQWtEbWduSEstTE5lYVlMTkswSGE2NWRaT0hsMnNsY080MmxyVUw2QQ?oc=5"
+---
+
+Maldives President's 'Anti-India' Aide Denied Entry, Centre 'Looking Into It' NDTV
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNGZ3UFplM1hZQ1JFTlNrQUU0Q3pjYXQ5Q1Y1ZmxIVmROOGZvUkg3LXFEYUNPUWNSMEJON01NNjI2dEhvaXV3UEdHUlAxamk0QnZoN0xZNWJWaXhGV2RqckN5T29xUi1YbnB0cXdIX1VJNnN1NGFweXJzREF2WUxzd2xnZVFNSUNGZThRbF81ekpXSXRodk5UWUFDcVFXX25HYTVScWNvX0FOcS04VlQ0akxPa2x1bDlTVHRYRHgwQnpxdlFrM3oxaFZ2TEppajVNVHhiREtB0gHeAUFVX3lxTFA2NjBuUTFOQjJYd0d0QTVrc1RoX3RYX3NjNFg5RGY4aUFkb2hqN0UtcFJSQUZWWHBIRnQwSjdxTjJvcGFaLW1hYXRXTWZZRGU5MS16UWE1ckNUTlYtd2VjX0NEY0ZJVzVJaWN0b0QtM0l5MlZBdnFwc1ZSNU5Bb2dfd1I4cUdwa2NSQS13Ul91QVZwTGxiaklGd0ZsdUQtbFdzN1M1VUNKRERaZWRDWkhQWjFMWHdzQWtEbWduSEstTE5lYVlMTkswSGE2NWRaT0hsMnNsY080MmxyVUw2QQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

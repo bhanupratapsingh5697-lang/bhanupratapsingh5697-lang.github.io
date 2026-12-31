@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Indian athletes raise the bar with record medals and milestones across sports in 2026 - Telegraph India"
+date: 2026-12-31 05:31:01 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcUo1RjdPalk4ZmYxbkhQU0Q5b2xQdlBJUFBoMEFIYjhESktMOGdiWXRwQnJtQTQ1S1l4M3ExT1JuaTZYSXk1Q0oxNDVfdUVJbWxQSUZOc1RGQk14cjJMRTdyVmZGYnhuQmVJalFGVzIxUldZbkVHVXF1Z1p2dHFXaEtJVHFBWHQ0ODdWX2RRbXRzS210VTNNR2hDQXVZWGxLOGZXZGt0ZnZVcmlCX2VzOWlpUVN2UHo2dFA0X3FqNmdEMHVsZmhETEVVR1pGWklXSzU2adIB2gFBVV95cUxOV3pFUExPNUY0N2xENjBweGVVOXJVVmRTS2V3M3NhWXlPMnRlZkF0Uk9aREZFcHlndl9QcWlZSTRfZkxSX0d4ZUUzemRRTWdWbjIyczFYdEJndGFWQV9Pa21RTGdHZ2U0SzRVdENrdDJTdlJReEN3NFlpSTBpekZLaWxKLU5QQmdTVWhRSkVSal9HVm9MZnBVVENKcWQyYTlsaDBXaUQ2dGtPY3Y4dzJQeXhiajdjWF9aUTE4RDNiUkxqLUN3MG9BYmx5d05hMGxvdE5uME1fSm9TUQ?oc=5"
+---
+
+Indian athletes raise the bar with record medals and milestones across sports in 2026 Telegraph India
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcUo1RjdPalk4ZmYxbkhQU0Q5b2xQdlBJUFBoMEFIYjhESktMOGdiWXRwQnJtQTQ1S1l4M3ExT1JuaTZYSXk1Q0oxNDVfdUVJbWxQSUZOc1RGQk14cjJMRTdyVmZGYnhuQmVJalFGVzIxUldZbkVHVXF1Z1p2dHFXaEtJVHFBWHQ0ODdWX2RRbXRzS210VTNNR2hDQXVZWGxLOGZXZGt0ZnZVcmlCX2VzOWlpUVN2UHo2dFA0X3FqNmdEMHVsZmhETEVVR1pGWklXSzU2adIB2gFBVV95cUxOV3pFUExPNUY0N2xENjBweGVVOXJVVmRTS2V3M3NhWXlPMnRlZkF0Uk9aREZFcHlndl9QcWlZSTRfZkxSX0d4ZUUzemRRTWdWbjIyczFYdEJndGFWQV9Pa21RTGdHZ2U0SzRVdENrdDJTdlJReEN3NFlpSTBpekZLaWxKLU5QQmdTVWhRSkVSal9HVm9MZnBVVENKcWQyYTlsaDBXaUQ2dGtPY3Y4dzJQeXhiajdjWF9aUTE4RDNiUkxqLUN3MG9BYmx5d05hMGxvdE5uME1fSm9TUQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

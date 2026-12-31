@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Severe Cold Wave Grips Rajasthan's Fatehpur Shekhawati, Temperatures Dip Below Zero | Videos - Hindustan Times"
+date: 2026-12-30 10:42:08 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZEZ0WS1aQ3hTbXlqbk5RRHltTHpCVGNRQi13VmFuSk56OHIxdWdXTFhYUzExWGZzRlppSU12M3F3S0F2Mkp0aWhmY1ZXU2ZrczA3RFdNSWZLeE1GRVQ1MC1RNlBldlNrRWFZSi15UG5kREh2eVEwMjJMblhkc1lReF9KRUFORXpXd2FMRXRsdTdseEZBZGdvYkhQMDdxY2tnSTRjejAyeDlWX0ZrcFFVWFBoX2ttcE5SMTdCbjdsQnlHbnR6NlU4S3BxRzMyQVRZUVRvR0FNd9IB3AFBVV95cUxQSnFXaTVBN2FWVEdSRGFyaWxYZmhrTVAyanFiN2dLSzdTNHVFc2FMbnJQSy1sckdPV21Xdm9YeVUycDJXR29vY01seXByck9nNE5fTUZVYzZiLWtwblB1b0djMDg5ODFaMmNrNmhFV09nOHNmX2tIQlRsN0NMV3pPRnBPLXVaSWZRa0IxODJOVEFsUWFtVDR6Y1NNYzRiSjd1Uld5MkNMejA1Qi13Tk10RFJwM2U1ZGlMcUh2RGZtbjBqQjlSdFJfVzNGdXk5NDhhdUg4bHdvbTdKU2Zy?oc=5"
+---
+
+Severe Cold Wave Grips Rajasthan's Fatehpur Shekhawati, Temperatures Dip Below Zero | Videos Hindustan Times
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZEZ0WS1aQ3hTbXlqbk5RRHltTHpCVGNRQi13VmFuSk56OHIxdWdXTFhYUzExWGZzRlppSU12M3F3S0F2Mkp0aWhmY1ZXU2ZrczA3RFdNSWZLeE1GRVQ1MC1RNlBldlNrRWFZSi15UG5kREh2eVEwMjJMblhkc1lReF9KRUFORXpXd2FMRXRsdTdseEZBZGdvYkhQMDdxY2tnSTRjejAyeDlWX0ZrcFFVWFBoX2ttcE5SMTdCbjdsQnlHbnR6NlU4S3BxRzMyQVRZUVRvR0FNd9IB3AFBVV95cUxQSnFXaTVBN2FWVEdSRGFyaWxYZmhrTVAyanFiN2dLSzdTNHVFc2FMbnJQSy1sckdPV21Xdm9YeVUycDJXR29vY01seXByck9nNE5fTUZVYzZiLWtwblB1b0djMDg5ODFaMmNrNmhFV09nOHNmX2tIQlRsN0NMV3pPRnBPLXVaSWZRa0IxODJOVEFsUWFtVDR6Y1NNYzRiSjd1Uld5MkNMejA1Qi13Tk10RFJwM2U1ZGlMcUh2RGZtbjBqQjlSdFJfVzNGdXk5NDhhdUg4bHdvbTdKU2Zy?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

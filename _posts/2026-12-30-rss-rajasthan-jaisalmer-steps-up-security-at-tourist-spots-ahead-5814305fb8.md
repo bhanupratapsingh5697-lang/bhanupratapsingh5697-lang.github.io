@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rajasthan: Jaisalmer Steps Up Security At Tourist Spots Ahead Of New Year Celebrations | Videos - Hindustan Times"
+date: 2026-12-30 23:42:07 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRU5DRHo5dUZ4Ml96azY0aU5NekNRdlhhemtoMjBaUlFMblRERkxVa3FjRHZMa053NDJqTTNCclZaZzVuOVYwOGE1TUhWMW5UMzIyQTZxWXE1RzBNcmxTdjdNMXNZS01kazdtVWZUYUJ0MWVYaVNRQmY1S0RQWUh4YkFfNTZsb0t2U3pCNk1ydi02Zkp6SkdveExkOUJOR2xJR2ZJZTdfdElQeU1kUVJUbFF0dGdDMk5jT3VVNjhYZDFwUHBZOHRjdEFuMTNJUmliUGhhRnNsSUdIakJk0gHiAUFVX3lxTE5vbkpqNXpFRk93aURJenhJVHdhSFQ2cFl3NjMtaEowVDJsX3NINVpwcGJGWm4wV3hlVENEM0M2X3k4NW1SNkpkOEpCUDNBNENOOHdQZ1VqRmZ1ZHBEWVJDUnR0eHN5YlJVa0w2REVXS0FzZ0R3Zm50c0s4UVVCaTVXTS1HeDBmUmIxT3FBbnQ3MFlqa1cwVm1Jc0dwZEhacVZhMDc3bU9IdFFpUXgzcGd0RFBQRF9rTWpjWUE0eVQ4VURqOUVmSVdSN2Zid3ZpT2pGM3lVUXdleXVkRWVXLU1NcFE?oc=5"
+---
+
+Rajasthan: Jaisalmer Steps Up Security At Tourist Spots Ahead Of New Year Celebrations | Videos Hindustan Times
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi3AFBVV95cUxQRU5DRHo5dUZ4Ml96azY0aU5NekNRdlhhemtoMjBaUlFMblRERkxVa3FjRHZMa053NDJqTTNCclZaZzVuOVYwOGE1TUhWMW5UMzIyQTZxWXE1RzBNcmxTdjdNMXNZS01kazdtVWZUYUJ0MWVYaVNRQmY1S0RQWUh4YkFfNTZsb0t2U3pCNk1ydi02Zkp6SkdveExkOUJOR2xJR2ZJZTdfdElQeU1kUVJUbFF0dGdDMk5jT3VVNjhYZDFwUHBZOHRjdEFuMTNJUmliUGhhRnNsSUdIakJk0gHiAUFVX3lxTE5vbkpqNXpFRk93aURJenhJVHdhSFQ2cFl3NjMtaEowVDJsX3NINVpwcGJGWm4wV3hlVENEM0M2X3k4NW1SNkpkOEpCUDNBNENOOHdQZ1VqRmZ1ZHBEWVJDUnR0eHN5YlJVa0w2REVXS0FzZ0R3Zm50c0s4UVVCaTVXTS1HeDBmUmIxT3FBbnQ3MFlqa1cwVm1Jc0dwZEhacVZhMDc3bU9IdFFpUXgzcGd0RFBQRF9rTWpjWUE0eVQ4VURqOUVmSVdSN2Zid3ZpT2pGM3lVUXdleXVkRWVXLU1NcFE?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

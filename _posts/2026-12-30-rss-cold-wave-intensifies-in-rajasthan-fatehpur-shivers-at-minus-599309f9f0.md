@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Cold wave intensifies in Rajasthan Fatehpur shivers at minus 3.5 deg C - The Week"
+date: 2026-12-30 14:00:09 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMiywFBVV95cUxNY1FNYl8teUtHM2U1WFltQVpzLWg0UWZQOE9qUDhidUxEcXRJZWRxTng1S0J4YVFRbmRrd3BOTDhJcXpPMUhvcVdndFZxZlN0b3FjQkRLdzgwaUpNTGF2WVlVaDNjVUZvdlIzZXlDbDJUQWNJaG82ZEt5VUJtY09kWXNwZk02bzBPMEJXMmZnNWRwcTJjRXp5ZmVhRTdVWTRMN09MRlNUSFBQN0lwejQ3Mm9sNXVVbF8wZU4wYzNvNGJFallKdGxON0Jub9IB0AFBVV95cUxQRDdGUndXVG5zQ2EwS0tvdW5mSlAwYlQwczdoMGZvcEpSNXEzRjZxOGhNMnVFNThKMVhnTDc4TWJyTUQ4Y2p5SW5RSi15QXAyeUhXMEZ6aUhONXhneXI1YzJtY0M5VDVXUUc2U0tOb2RrQjhvUUhodjdxeHpIbGVLbUM4b2dCZXRIcXJ0RXoxOHhPVVVMTVI0YmpncDh3Z3lVVERMR1dacXBFejh2UUZncTVMem1DTEtaNGY4SHFYWW81ZWQzeFcwazlTTHlYeGoy?oc=5"
+---
+
+Cold wave intensifies in Rajasthan Fatehpur shivers at minus 3.5 deg C The Week
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiywFBVV95cUxNY1FNYl8teUtHM2U1WFltQVpzLWg0UWZQOE9qUDhidUxEcXRJZWRxTng1S0J4YVFRbmRrd3BOTDhJcXpPMUhvcVdndFZxZlN0b3FjQkRLdzgwaUpNTGF2WVlVaDNjVUZvdlIzZXlDbDJUQWNJaG82ZEt5VUJtY09kWXNwZk02bzBPMEJXMmZnNWRwcTJjRXp5ZmVhRTdVWTRMN09MRlNUSFBQN0lwejQ3Mm9sNXVVbF8wZU4wYzNvNGJFallKdGxON0Jub9IB0AFBVV95cUxQRDdGUndXVG5zQ2EwS0tvdW5mSlAwYlQwczdoMGZvcEpSNXEzRjZxOGhNMnVFNThKMVhnTDc4TWJyTUQ4Y2p5SW5RSi15QXAyeUhXMEZ6aUhONXhneXI1YzJtY0M5VDVXUUc2U0tOb2RrQjhvUUhodjdxeHpIbGVLbUM4b2dCZXRIcXJ0RXoxOHhPVVVMTVI0YmpncDh3Z3lVVERMR1dacXBFejh2UUZncTVMem1DTEtaNGY4SHFYWW81ZWQzeFcwazlTTHlYeGoy?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Major upcoming events in 2027: Indian Presidential election to Assembly polls and Cricket World Cup - The Hindu"
+date: 2026-12-31 10:58:48 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOVNWWGhBWlp1cWZwYTRIMHhMaWkzVmtqQTdNODJvckl5c3Y0ZDg0RVk3aFdfUXBDaUFGZ2FqSTJBNWdDOW13c2NuS3plOEFZTExQa3lfemk2Z2VSaVM0NFd5aUs1MUNIOUxubl82SUtKR1VkVlZaWkxFMU1UcG16NFNxbmNId2lRaVJKeC1FMVBfOHVZa083TmFFX1BqZVJqLVo4MjZJUDV1OW5ZSjJEX2ZPNlpfdnJSR3ljNEtqdEN3cUxvRjg1c2dSYXpCUjhXd1BaNTR30gHcAUFVX3lxTFBCYzNnSkltb2d6UDlzeUZRMHNpRDNoLWxnV2VZZ2pKcjZNdHhLNWx1MmJzZmFvX3ZoUGNGVFprdzg1UWlhX1p0b0FodEpaMjdRM3NQYS12T3c2bTJmZjhxRXZsVWZFcWFMYlhCbDFhUVRMTnhIdHVPb3ZCU0NUMFRWcXVDS3d6a1p1ZkI3ZDRfbTUxSzZvSVRUWGZGeGprdVJHVHJ2T3ZKRmpKaXAzZFItTXVRRFg1eks0ZEI4RjZaVXI1MnhLZk1SVlhWRWlmdzJNamJ4ekhjdXp4Sng?oc=5"
+---
+
+Major upcoming events in 2027: Indian Presidential election to Assembly polls and Cricket World Cup The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOVNWWGhBWlp1cWZwYTRIMHhMaWkzVmtqQTdNODJvckl5c3Y0ZDg0RVk3aFdfUXBDaUFGZ2FqSTJBNWdDOW13c2NuS3plOEFZTExQa3lfemk2Z2VSaVM0NFd5aUs1MUNIOUxubl82SUtKR1VkVlZaWkxFMU1UcG16NFNxbmNId2lRaVJKeC1FMVBfOHVZa083TmFFX1BqZVJqLVo4MjZJUDV1OW5ZSjJEX2ZPNlpfdnJSR3ljNEtqdEN3cUxvRjg1c2dSYXpCUjhXd1BaNTR30gHcAUFVX3lxTFBCYzNnSkltb2d6UDlzeUZRMHNpRDNoLWxnV2VZZ2pKcjZNdHhLNWx1MmJzZmFvX3ZoUGNGVFprdzg1UWlhX1p0b0FodEpaMjdRM3NQYS12T3c2bTJmZjhxRXZsVWZFcWFMYlhCbDFhUVRMTnhIdHVPb3ZCU0NUMFRWcXVDS3d6a1p1ZkI3ZDRfbTUxSzZvSVRUWGZGeGprdVJHVHJ2T3ZKRmpKaXAzZFItTXVRRFg1eks0ZEI4RjZaVXI1MnhLZk1SVlhWRWlmdzJNamJ4ekhjdXp4Sng?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
