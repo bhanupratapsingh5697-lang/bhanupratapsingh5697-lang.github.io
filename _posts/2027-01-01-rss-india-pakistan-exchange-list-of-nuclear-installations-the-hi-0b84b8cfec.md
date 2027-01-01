@@ -1,0 +1,17 @@
+---
+layout: post
+title: "India, Pakistan exchange list of nuclear installations - The Hindu"
+date: 2027-01-01 14:40:59 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaDBJbklLS3N4aGtYX0VXMTJMYVg2Zk00dlNNZDlqMm4zdVEtaHU1U1V6ZVIzdVJtS3lGNHF4aGNmcTM2Rnlyc084V0NqQ2h0T1JRSEpIdjJ6cVY2N25NY1pubWVDVXhEclJ5ZlZIZEhsbGR1N29taExTQ213a0ZYV0hEcW9qa0dpbnFPSlNwdktBSnZXMjlHWm9yb1NlcHZmSld4TkFmczlqOGdiQm9SMFRn0gG4AUFVX3lxTE5xcDdfcDV6UDdjd2FhYjZtaFhBSGZCejQxdmVtdHE5QUtKQ0VFVGFLTHpYZ1dWV0gxLU1uRlZDemhxVWoxX0RXYWhBblhXSEhKUU92cTVmSEs4TjhkTVQxd1dFU0tKQUNDVzN5TERXYmQ5VzQ4S2h4MkUwbkp5WTdUOWdYa1JwM3JjY0dxUFBtTDZ6UzNNNGlPUW1tblBzblVpR09Yd09fWG1ReWdKLW9LRHpMSXM2cDk?oc=5"
+---
+
+India, Pakistan exchange list of nuclear installations The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxPaDBJbklLS3N4aGtYX0VXMTJMYVg2Zk00dlNNZDlqMm4zdVEtaHU1U1V6ZVIzdVJtS3lGNHF4aGNmcTM2Rnlyc084V0NqQ2h0T1JRSEpIdjJ6cVY2N25NY1pubWVDVXhEclJ5ZlZIZEhsbGR1N29taExTQ213a0ZYV0hEcW9qa0dpbnFPSlNwdktBSnZXMjlHWm9yb1NlcHZmSld4TkFmczlqOGdiQm9SMFRn0gG4AUFVX3lxTE5xcDdfcDV6UDdjd2FhYjZtaFhBSGZCejQxdmVtdHE5QUtKQ0VFVGFLTHpYZ1dWV0gxLU1uRlZDemhxVWoxX0RXYWhBblhXSEhKUU92cTVmSEs4TjhkTVQxd1dFU0tKQUNDVzN5TERXYmQ5VzQ4S2h4MkUwbkp5WTdUOWdYa1JwM3JjY0dxUFBtTDZ6UzNNNGlPUW1tblBzblVpR09Yd09fWG1ReWdKLW9LRHpMSXM2cDk?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

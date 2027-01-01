@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Cold wave grips Rajasthan, Punjab and Haryana; Fatehpur shivers at minus 0.7°C, Faridkot at 1.2°C - Telegraph India"
+date: 2027-01-01 13:39:45 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZzZ5bERtczVVQ2N0NHIxUnpOWG5zZ0xaN0FfRHBWb1pNWWZtS2ZHcldjaWxiUmNqRmlZRkxPdS1yNGh4cTBFNVNXclJVMjNwLWRQcGhtOWE0SzdzSUFqa29XSTJhd1dwOXNZQ2xKWXJRQ1RoakREQnBkLXFHUGFWU3RSTzJKbVlXWVM2eFBqVWl1U2Jkb280Yk5MZHI3Z3JyTl81T3JEUUswU2pSMm1uTjRleHlFVll6TlJtQmFIcXZfVktSMEZNemE0V3NweWFfMXpKdVBlUFTSAd4BQVVfeXFMUGdyYzU2M1ZDSy10V0M3eF9yQTNZbkxGZ29xeFVsUHZfeDlndGxDWDlwRVlVNGdrT25iSFVmdkdLdlBlRlR3RWYtZVJnbUhsUzI5QWlfQjV4b1RfTHNXVzRGU0l1NXBXRmNpZHEwcmpXbFpKWmVBVzM4dTZwekJXYUV1VGRwY3Zxc0prSHdobzBENU10NWVSRDlzSk0wb0QyR3l4bVc3aXhqY2E1b2hnRDZjdnZJNXJzSmt6WE9zTFZCX183eWlJQVRDd050LTI0NVpuUnpVTVp0SV9faGlB?oc=5"
+---
+
+Cold wave grips Rajasthan, Punjab and Haryana; Fatehpur shivers at minus 0.7°C, Faridkot at 1.2°C Telegraph India
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPZzZ5bERtczVVQ2N0NHIxUnpOWG5zZ0xaN0FfRHBWb1pNWWZtS2ZHcldjaWxiUmNqRmlZRkxPdS1yNGh4cTBFNVNXclJVMjNwLWRQcGhtOWE0SzdzSUFqa29XSTJhd1dwOXNZQ2xKWXJRQ1RoakREQnBkLXFHUGFWU3RSTzJKbVlXWVM2eFBqVWl1U2Jkb280Yk5MZHI3Z3JyTl81T3JEUUswU2pSMm1uTjRleHlFVll6TlJtQmFIcXZfVktSMEZNemE0V3NweWFfMXpKdVBlUFTSAd4BQVVfeXFMUGdyYzU2M1ZDSy10V0M3eF9yQTNZbkxGZ29xeFVsUHZfeDlndGxDWDlwRVlVNGdrT25iSFVmdkdLdlBlRlR3RWYtZVJnbUhsUzI5QWlfQjV4b1RfTHNXVzRGU0l1NXBXRmNpZHEwcmpXbFpKWmVBVzM4dTZwekJXYUV1VGRwY3Zxc0prSHdobzBENU10NWVSRDlzSk0wb0QyR3l4bVc3aXhqY2E1b2hnRDZjdnZJNXJzSmt6WE9zTFZCX183eWlJQVRDd050LTI0NVpuUnpVTVp0SV9faGlB?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rajasthan HC restores criminal proceedings against BJP state chief, 27 others - The New Indian Express"
+date: 2027-01-01 20:45:57 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOUVIT0M4TExtZFhqUHdXb1N6SlZ4TVlBNURGa2dvWFN4S0dVb2pDams3dzJHaXRlTFJtVllWeDJwZzlfMnVETGVrQUJ1NGN6T3B0VTYyT0J6dmdTc3RqR3NCa0lhdGpGUERvcXdtSWdQa1BkeWdINE9uZjRycEE3RU4xdzlxVmplVVJlUDZnRmhFN1JDeV9qc09aNjNYUGNoVDd1R2dIZUs1cmc1MDhNejNTYlZMZVg3bWtOcnJ4YnhyaUZjSTZOcWVOcG9yNzA1NF9TUtIB4gFBVV95cUxQVVBCS3F0eFlON1pZYnVsYnFSampqMkVKTlEyLXc4YWxxdmROLWFxY2h0VFFiV2dIeWlkbVJwTkJUOW8wVXdOR0plLUJLUjJ6NUhkSTNFOVluZENnSTVhMUpfVElaeDdObEpVdEZSeFIxNS1aS0J0cFB6anEtRy1xMG92cTBOYVdFS1F1Z1Juc3RmXzR5bnBULVVfTjhXRS10M1lXQkZuRC02enFsNXAxNWYtQVRmWVlNLTZIcHN6Qi1yaTZiREVtVk0zWkMxSmtfYWJuRzh0Uk1XOTFqSHFwUGtn?oc=5"
+---
+
+Rajasthan HC restores criminal proceedings against BJP state chief, 27 others The New Indian Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOUVIT0M4TExtZFhqUHdXb1N6SlZ4TVlBNURGa2dvWFN4S0dVb2pDams3dzJHaXRlTFJtVllWeDJwZzlfMnVETGVrQUJ1NGN6T3B0VTYyT0J6dmdTc3RqR3NCa0lhdGpGUERvcXdtSWdQa1BkeWdINE9uZjRycEE3RU4xdzlxVmplVVJlUDZnRmhFN1JDeV9qc09aNjNYUGNoVDd1R2dIZUs1cmc1MDhNejNTYlZMZVg3bWtOcnJ4YnhyaUZjSTZOcWVOcG9yNzA1NF9TUtIB4gFBVV95cUxQVVBCS3F0eFlON1pZYnVsYnFSampqMkVKTlEyLXc4YWxxdmROLWFxY2h0VFFiV2dIeWlkbVJwTkJUOW8wVXdOR0plLUJLUjJ6NUhkSTNFOVluZENnSTVhMUpfVElaeDdObEpVdEZSeFIxNS1aS0J0cFB6anEtRy1xMG92cTBOYVdFS1F1Z1Juc3RmXzR5bnBULVVfTjhXRS10M1lXQkZuRC02enFsNXAxNWYtQVRmWVlNLTZIcHN6Qi1yaTZiREVtVk0zWkMxSmtfYWJuRzh0Uk1XOTFqSHFwUGtn?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

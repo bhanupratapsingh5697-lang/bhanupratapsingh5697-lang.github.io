@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Sports minister and Meghalaya CM review preparation for National Games - The New Indian Express"
+date: 2027-01-01 22:19:48 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMizgFBVV95cUxNLVBfcG56NEdoQVF4Wmx0MUxydEVWQmZBQ09lcUZxOWdxY3NlQm1TWUFBUHJtVlpTRWlTREFCN05HS2ZnQjhiaFdjZ1ZVYnhiRzFWeGJlODdwQW9PUG91WGlEcDVrdFNxaUpmZXlHRHRSOWFlWXdzMHd3XzF4NjJhQnpONDdjR2c0ZFhtZi0ya2NkaFJMS2ZsSXZ4Yzl2ZzdVMXR2UTAwTHVkQjV3UUhVZE5EcTI0aXIwM3U1cHlZOEh1NzQwYmZYbFNMckFBd9IB2wFBVV95cUxQN0hHRE14OEJyc2RsUGMwVXdaQ1gwcHVCb1NpXzZWMVNaMG1ULTdSUlZLVjE5QzloeG5CM25NNDhTRmE2MHlQaldCMmNpWG0teWMtaE4zRzA4UEJkUFNrUk40ZTJRMTJIcFZ6QUJycjM2WUlhblBXXzJvcmdROVdUb0JtV0FRXzVHaWhkeVpRTHNOLVNpNEhyVWFJd3JoblJmeDFTdXpGdHVQM1FqUk9teS1sc2hhbFlHeUtUTWo5aDIwUlZDSHYxUkZ4c2lfTlloRHRyTTZMTHFxcGM?oc=5"
+---
+
+Sports minister and Meghalaya CM review preparation for National Games The New Indian Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxNLVBfcG56NEdoQVF4Wmx0MUxydEVWQmZBQ09lcUZxOWdxY3NlQm1TWUFBUHJtVlpTRWlTREFCN05HS2ZnQjhiaFdjZ1ZVYnhiRzFWeGJlODdwQW9PUG91WGlEcDVrdFNxaUpmZXlHRHRSOWFlWXdzMHd3XzF4NjJhQnpONDdjR2c0ZFhtZi0ya2NkaFJMS2ZsSXZ4Yzl2ZzdVMXR2UTAwTHVkQjV3UUhVZE5EcTI0aXIwM3U1cHlZOEh1NzQwYmZYbFNMckFBd9IB2wFBVV95cUxQN0hHRE14OEJyc2RsUGMwVXdaQ1gwcHVCb1NpXzZWMVNaMG1ULTdSUlZLVjE5QzloeG5CM25NNDhTRmE2MHlQaldCMmNpWG0teWMtaE4zRzA4UEJkUFNrUk40ZTJRMTJIcFZ6QUJycjM2WUlhblBXXzJvcmdROVdUb0JtV0FRXzVHaWhkeVpRTHNOLVNpNEhyVWFJd3JoblJmeDFTdXpGdHVQM1FqUk9teS1sc2hhbFlHeUtUTWo5aDIwUlZDSHYxUkZ4c2lfTlloRHRyTTZMTHFxcGM?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

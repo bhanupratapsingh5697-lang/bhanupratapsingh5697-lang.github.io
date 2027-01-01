@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Pune pub firing: Man, wife from Rajasthan among three held; couple provided logistical support - ThePrint"
+date: 2027-01-01 08:16:04 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdkpNQmNjcVc2dUQwNkQ1OUNHdU9zTXV5TFVpXzZzR2hheWFCdFU1YTZxdE9zODVJaU5hSDdoQ3hGaEw5NjJncDlLcjVfS2JRNHRzR2lJcGFFYzgyRm1yOVZSZ1BMX1REUnRwWWV3a2dvRjJwcFZjaW5MWGpDSkk1VWFxaG9TLTZqbUVqT0hqTzgtWjQ4d2piZ09BbUlpUloxaWZRNGVhQVV3ajFKSlgzdExzUlowbGtTcW92d002cW82QURO0gHKAUFVX3lxTE1fRFpsVGdaMGVRRUoxbFNnLXdfMlpROHp2RUxRamQ3VnJtUnBGa0FscUpxTkg5ei1CdFlmanFCYjE3Rkt3M3NGeVoyNFVrWVlQaklQRmZjSzl6VGxEZFFVcWpKTzZjamE5QUdEVWdoRU4zMFBESW9GdldkM0RKY3dIazdTUEZBT25GMFdqVXB0eUhUMTBCMnVnaWpwNm4zdTlnMTJhMDBnSkxNeE10VFdSYTNnSjBmV2xFZTdMTXRiMFcwNXRSTWJJb1E?oc=5"
+---
+
+Pune pub firing: Man, wife from Rajasthan among three held; couple provided logistical support ThePrint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxNdkpNQmNjcVc2dUQwNkQ1OUNHdU9zTXV5TFVpXzZzR2hheWFCdFU1YTZxdE9zODVJaU5hSDdoQ3hGaEw5NjJncDlLcjVfS2JRNHRzR2lJcGFFYzgyRm1yOVZSZ1BMX1REUnRwWWV3a2dvRjJwcFZjaW5MWGpDSkk1VWFxaG9TLTZqbUVqT0hqTzgtWjQ4d2piZ09BbUlpUloxaWZRNGVhQVV3ajFKSlgzdExzUlowbGtTcW92d002cW82QURO0gHKAUFVX3lxTE1fRFpsVGdaMGVRRUoxbFNnLXdfMlpROHp2RUxRamQ3VnJtUnBGa0FscUpxTkg5ei1CdFlmanFCYjE3Rkt3M3NGeVoyNFVrWVlQaklQRmZjSzl6VGxEZFFVcWpKTzZjamE5QUdEVWdoRU4zMFBESW9GdldkM0RKY3dIazdTUEZBT25GMFdqVXB0eUhUMTBCMnVnaWpwNm4zdTlnMTJhMDBnSkxNeE10VFdSYTNnSjBmV2xFZTdMTXRiMFcwNXRSTWJJb1E?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

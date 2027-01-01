@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Sports Ministry steps in as power struggle paralyses Indian boxing - ThePrint"
+date: 2027-01-01 19:15:37 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaXh0bXd2bllmYmpuck5XNWZxbWZrNklaTWttT0RPdzhMVEF6VTJPUFd0N3k4QUt6LXB2dFFFRFk2VDVlemExWV9nMlIwMmg2NW1Kd1lzV1FaNmJnQUtLYm1SRjFyRU1qN3F2dDVBblJDSEJvallfNmJXRUc5ZlZUTGt1NDJCWHlzSXNkaEU5SWpiSl9YTlM1MjFpZF9tVl9iR3k00gGoAUFVX3lxTFBySVlITUVncHN6dEFCYU1QQTcxZ1RQVFFtb2I4V2YzVFMySU1tQS1yRXU1RmVQU2dqbHFTZDg3elgwRWFmYUcyRVJGZ3hERWtIS0V2c2ZQUGxPNzFBODRSUlFndTlTdUtxUml6bWJ5eTlkZUdENGdoZ2RrdGZQQkVVbGV6T3dMR2hlcm1zYU44NGxvMm05MGxSc3d3TkFXRWdmMUxveUpMdA?oc=5"
+---
+
+Sports Ministry steps in as power struggle paralyses Indian boxing ThePrint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiowFBVV95cUxOaXh0bXd2bllmYmpuck5XNWZxbWZrNklaTWttT0RPdzhMVEF6VTJPUFd0N3k4QUt6LXB2dFFFRFk2VDVlemExWV9nMlIwMmg2NW1Kd1lzV1FaNmJnQUtLYm1SRjFyRU1qN3F2dDVBblJDSEJvallfNmJXRUc5ZlZUTGt1NDJCWHlzSXNkaEU5SWpiSl9YTlM1MjFpZF9tVl9iR3k00gGoAUFVX3lxTFBySVlITUVncHN6dEFCYU1QQTcxZ1RQVFFtb2I4V2YzVFMySU1tQS1yRXU1RmVQU2dqbHFTZDg3elgwRWFmYUcyRVJGZ3hERWtIS0V2c2ZQUGxPNzFBODRSUlFndTlTdUtxUml6bWJ5eTlkZUdENGdoZ2RrdGZQQkVVbGV6T3dMR2hlcm1zYU44NGxvMm05MGxSc3d3TkFXRWdmMUxveUpMdA?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

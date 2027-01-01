@@ -1,0 +1,17 @@
+---
+layout: post
+title: "‘Change of govt can’t end trial’: Rajasthan HC reopens 1988 case against BJP state president, ex MLA | India News - Hindustan Times"
+date: 2027-01-01 23:06:31 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPVHh1YjB2R0FBcTJuV3ZYN1dRRzMxaXpOVWRSU0FXS3E3ZUpWVFdLcTlDX2I4Wk1FcjlEenktOXJQTXIxSU1ZVWw4dHBvdC1JRFc0Zk96RVFPMC0zT093WE1uamJISW9YUlAyQUxuc2RONFJ4NzJQYXNIa081NURPOWViTjdCYW9GTEs5YzVaaEdjSVpYRGpXV0VmazZEUHZ1VEJkSVVBLXV3Sk92aXYwZlZjOVVoNlRqUXVQMEpqRVFmQXJ5cEgzaElpdnZwSVNmalFzR1lUQWFXZmpmNERMZFJ3N2gwM3RXSDZQT1dtaETSAfYBQVVfeXFMTjhSSUdxNmpIOG9qV0VaQ00zelR1TTNyU040dEs2Szg2NTdpWk1POG5Ja05scDZ6SUd1ZzRoWUxMMnp5VjZNNlBYSDVyXzdEems2WDlQNFJmX1hjQm1HbW1lZktxdVpnU1Jfa1JuQWtXZGFZTjRCdnAzQ2dPT2hBX1dZTjZqU0R4SnJIa3BzZlZjU18xbXVIMVhXYVpXSldUaW1rZV9GM21QQkprOFdxLWoyd3BkZzduQlpaVlM0bGs4ck5tMktlZlRRYVJzRktrV29PNy1iWW5hbjNkTzB6UUZqUU55MVVhZEtmQVpJQ0ZUdjZqakhR?oc=5"
+---
+
+‘Change of govt can’t end trial’: Rajasthan HC reopens 1988 case against BJP state president, ex MLA | India News Hindustan Times
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPVHh1YjB2R0FBcTJuV3ZYN1dRRzMxaXpOVWRSU0FXS3E3ZUpWVFdLcTlDX2I4Wk1FcjlEenktOXJQTXIxSU1ZVWw4dHBvdC1JRFc0Zk96RVFPMC0zT093WE1uamJISW9YUlAyQUxuc2RONFJ4NzJQYXNIa081NURPOWViTjdCYW9GTEs5YzVaaEdjSVpYRGpXV0VmazZEUHZ1VEJkSVVBLXV3Sk92aXYwZlZjOVVoNlRqUXVQMEpqRVFmQXJ5cEgzaElpdnZwSVNmalFzR1lUQWFXZmpmNERMZFJ3N2gwM3RXSDZQT1dtaETSAfYBQVVfeXFMTjhSSUdxNmpIOG9qV0VaQ00zelR1TTNyU040dEs2Szg2NTdpWk1POG5Ja05scDZ6SUd1ZzRoWUxMMnp5VjZNNlBYSDVyXzdEems2WDlQNFJmX1hjQm1HbW1lZktxdVpnU1Jfa1JuQWtXZGFZTjRCdnAzQ2dPT2hBX1dZTjZqU0R4SnJIa3BzZlZjU18xbXVIMVhXYVpXSldUaW1rZV9GM21QQkprOFdxLWoyd3BkZzduQlpaVlM0bGs4ck5tMktlZlRRYVJzRktrV29PNy1iWW5hbjNkTzB6UUZqUU55MVVhZEtmQVpJQ0ZUdjZqakhR?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

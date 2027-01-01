@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Man, pregnant wife killed, 5 injured in three-vehicle collision in Rajasthan's Nagaur - Vartha Bharati"
+date: 2027-01-01 22:38:53 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWUxVeWkwcHR6aU9TNE50TENUNG41eGdVa2R0Q1lBQzQxblZ4RThmUmJFcXJOVU5TT05TVUtHY2dDWDd1N1V3MXY2cTU2b2xiSVhDNGk4ckVYcXp4T3MzLUt1Sy1YODY4WkpoclBqY3JBWHlJcjNKMF9XUFBQdWlIQkQ4b2hyWkVPd1JScWtpaUNXMXd0MUJRbi1ETGJ0VkZpanBtay1USm5vZVRBN1hGZjg0WVVLU0RudUwzX0lsem9ZblFUUW5PM9IBzgFBVV95cUxOSXZOQzg0TF8yZmZqTFNFZ2JVX00xYUlRUTd0aWM2aXllR09rSndCa3lMU0lHcEdOMkJKOWNrYXBZNTJ0N2M1cUE5cC0zYW5SQmM1eV9Fc1o4elpLdGkzdkZtZWFKMnRQQ01sbXlRUnFpSDNMV2RfYl8zN2d4WjFjOHRKaXNEMGdLUTEyRS1RRFhUTXhNUjN3V2dqMEhMa19WaVlqWFpzeGpaV0Z6bXd4Sk0yQTJ0SUNkWlZjSmt2Rl9XREo3WTZpREVuY3Vudw?oc=5"
+---
+
+Man, pregnant wife killed, 5 injured in three-vehicle collision in Rajasthan's Nagaur Vartha Bharati
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWUxVeWkwcHR6aU9TNE50TENUNG41eGdVa2R0Q1lBQzQxblZ4RThmUmJFcXJOVU5TT05TVUtHY2dDWDd1N1V3MXY2cTU2b2xiSVhDNGk4ckVYcXp4T3MzLUt1Sy1YODY4WkpoclBqY3JBWHlJcjNKMF9XUFBQdWlIQkQ4b2hyWkVPd1JScWtpaUNXMXd0MUJRbi1ETGJ0VkZpanBtay1USm5vZVRBN1hGZjg0WVVLU0RudUwzX0lsem9ZblFUUW5PM9IBzgFBVV95cUxOSXZOQzg0TF8yZmZqTFNFZ2JVX00xYUlRUTd0aWM2aXllR09rSndCa3lMU0lHcEdOMkJKOWNrYXBZNTJ0N2M1cUE5cC0zYW5SQmM1eV9Fc1o4elpLdGkzdkZtZWFKMnRQQ01sbXlRUnFpSDNMV2RfYl8zN2d4WjFjOHRKaXNEMGdLUTEyRS1RRFhUTXhNUjN3V2dqMEhMa19WaVlqWFpzeGpaV0Z6bXd4Sk0yQTJ0SUNkWlZjSmt2Rl9XREo3WTZpREVuY3Vudw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

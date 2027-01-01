@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Tarique Rahman seeks new beginning in Bangladesh-India ties amid Sheikh Hasina tensions - Telegraph India"
+date: 2027-01-01 17:16:19 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPLVBmV2t2RWJBbE1UREZTWjFrRkpPZ1F3NmdYUFpjbU11Uk41aktuUGZITzRpNm5UOXZSOFJsZ18wZGNVQTV3OUVZdjVNMktKZFh0RE9RRWlFU3prQkZnZ2VDRElfTVY3UFo3Z3l5amQtcVlpNDNCM19yTWM4QXY3aGJrSGdWSUJ5SVhFV1FPWE4xblhobnRucXVQeWY2eG5BU3RIMUhHMDdXaFVNMi0zUTJESTZBa1dXel9VRnF0WFN6RnE0LUxVdjVON3h3MklYbEhpa9IB2gFBVV95cUxNbTh6T1pfYkg3OGtqU0g3d1JFSWxhX1ZwcW5EdkhjSENYcVd0Rzl0N21QclhfWlV1X2prbzRXV2RLbm9IeTRtWFdGdGJvdnFvMTRYTzM1MFE5TzByYlFUT1lvZTFRcEFGbUREVzlrUm1kemdqWl9VWkhUaU95RDhpVkVDVE9uVW1rUjlxb1Vpd0NESkNEVVZtOXktdlhCUWdBdXdzVkZUZXdyYXBkcGZZeTVuRzc5OVR2VkQ5XzZhMVFaN3RyZEZjNDZiRnJ2aklnamkxcjhUVkVIZw?oc=5"
+---
+
+Tarique Rahman seeks new beginning in Bangladesh-India ties amid Sheikh Hasina tensions Telegraph India
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi1AFBVV95cUxPLVBmV2t2RWJBbE1UREZTWjFrRkpPZ1F3NmdYUFpjbU11Uk41aktuUGZITzRpNm5UOXZSOFJsZ18wZGNVQTV3OUVZdjVNMktKZFh0RE9RRWlFU3prQkZnZ2VDRElfTVY3UFo3Z3l5amQtcVlpNDNCM19yTWM4QXY3aGJrSGdWSUJ5SVhFV1FPWE4xblhobnRucXVQeWY2eG5BU3RIMUhHMDdXaFVNMi0zUTJESTZBa1dXel9VRnF0WFN6RnE0LUxVdjVON3h3MklYbEhpa9IB2gFBVV95cUxNbTh6T1pfYkg3OGtqU0g3d1JFSWxhX1ZwcW5EdkhjSENYcVd0Rzl0N21QclhfWlV1X2prbzRXV2RLbm9IeTRtWFdGdGJvdnFvMTRYTzM1MFE5TzByYlFUT1lvZTFRcEFGbUREVzlrUm1kemdqWl9VWkhUaU95RDhpVkVDVE9uVW1rUjlxb1Vpd0NESkNEVVZtOXktdlhCUWdBdXdzVkZUZXdyYXBkcGZZeTVuRzc5OVR2VkQ5XzZhMVFaN3RyZEZjNDZiRnJ2aklnamkxcjhUVkVIZw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

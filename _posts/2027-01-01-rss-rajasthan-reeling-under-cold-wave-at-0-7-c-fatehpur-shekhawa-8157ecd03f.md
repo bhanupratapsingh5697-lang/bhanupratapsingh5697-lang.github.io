@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Rajasthan reeling under cold wave; at 0.7 °C, Fatehpur Shekhawati remains coldest place for fourth day - The Statesman"
+date: 2027-01-01 18:29:00 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOV3dzU1lpMjd3MG5FZTlfaGhkS2M4RjZ2Nmo3TmctZ3oxb3hfRWVKM1BQOXlEQWZHVVRrWDYwR3NPSnhxZ2otSDN0ZlBfNFJQWWV5c19yNmlSaHhtTDBZZXQyUWp2WEtjLTB3MWRYOTJLMGhCZWhQTGo0Qng0NjJDVUlOZk5Xa0QzVWxHTk4wb3BOU2FYVVBmNGNTd2NyT1k5ZGlyelVCM3FaWnhkLWJESzJyUzl2eWw1QXlnVS1udXR3UHFtZGM2cGMwRk5qWTJuMTlETmN2dHdsRnZOMDA1MTJBc1rSAeoBQVVfeXFMTTEySms2dHFZUVRwUzdCSjhveGZLSTJ6d3N2MW1TUURkQ2lUVmMxbmdlQ1RJajhLazdCbklMMXIxTEk3eThLMkhWSy1GcU4xSGJKRG1fMlJVT3d6cnlvYTZNRE1LSnFtV01XTGxrSms3Y1F4QW5JdU5RbnVfNmRwQ3RVQzgxTFRvLU9JM1RURVF5dWFKb0RDbWdDSE8zTDBNX1MwZ3hHTnFKd2c2VW9PZXdUNzBXV2dWcUtmOGlteU0zM3E1aFJyZml5aklldEVENmI2SjU1dmJIYmJuZ2xpZWdhYWYyWlFhRnl3?oc=5"
+---
+
+Rajasthan reeling under cold wave; at 0.7 °C, Fatehpur Shekhawati remains coldest place for fourth day The Statesman
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi5AFBVV95cUxOV3dzU1lpMjd3MG5FZTlfaGhkS2M4RjZ2Nmo3TmctZ3oxb3hfRWVKM1BQOXlEQWZHVVRrWDYwR3NPSnhxZ2otSDN0ZlBfNFJQWWV5c19yNmlSaHhtTDBZZXQyUWp2WEtjLTB3MWRYOTJLMGhCZWhQTGo0Qng0NjJDVUlOZk5Xa0QzVWxHTk4wb3BOU2FYVVBmNGNTd2NyT1k5ZGlyelVCM3FaWnhkLWJESzJyUzl2eWw1QXlnVS1udXR3UHFtZGM2cGMwRk5qWTJuMTlETmN2dHdsRnZOMDA1MTJBc1rSAeoBQVVfeXFMTTEySms2dHFZUVRwUzdCSjhveGZLSTJ6d3N2MW1TUURkQ2lUVmMxbmdlQ1RJajhLazdCbklMMXIxTEk3eThLMkhWSy1GcU4xSGJKRG1fMlJVT3d6cnlvYTZNRE1LSnFtV01XTGxrSms3Y1F4QW5JdU5RbnVfNmRwQ3RVQzgxTFRvLU9JM1RURVF5dWFKb0RDbWdDSE8zTDBNX1MwZ3hHTnFKd2c2VW9PZXdUNzBXV2dWcUtmOGlteU0zM3E1aFJyZml5aklldEVENmI2SjU1dmJIYmJuZ2xpZWdhYWYyWlFhRnl3?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

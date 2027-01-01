@@ -1,0 +1,17 @@
+---
+layout: post
+title: "RBI seeks technology, AI and cybersecurity experts as cyber threats mount - Livemint"
+date: 2027-01-01 22:07:27 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTlNsWE55eEcwZmlTbm1tS1V5SVFPYWt4UHFTVjVFcEt3T3dDVjVXbWxxOG9aTDJZcFlUa2tHdDNIUlg3clRpXzJmMTBDM3ZIaXUweFZsZzVpWmxidHF2OGxHeXR6dHFRSEk0eE1iaFpNQTd2SGU1WTFzd0hubUE1cUk0QTVqNDFvTDBiVEFSWkpJQm56ZVJJeWJfUnBFbnNrdjNQRFoxazVVN01WZGIxNG5LaDB1N1NFTFZ2Ymp0QWo5UEtk0gHKAUFVX3lxTE5lUFJ5SzdPVTZUaUJ2emdxZnl0WlRscEM0LXQ1V05CWGFXd0VTQ1ZTamxrSGwxZVdMTTZWNVBiaFBQYzZQVGR2WUstdU02NG1seVNfVG9qMVVIQXZTVUUtTVFWOG5CLW1vaTRuLXdZMXFsbndHZ0lTTFNpSHg5UFF3UGljZUxPZWhOcVBfczVYWkc1ZE8tQkFvMS1zczlGVG1aWmVyMHAtWkk4TE1RemNuWnQ0bmpMeFA3c2RaZE9vbFlodjREWDVMaVE?oc=5"
+---
+
+RBI seeks technology, AI and cybersecurity experts as cyber threats mount Livemint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxQTlNsWE55eEcwZmlTbm1tS1V5SVFPYWt4UHFTVjVFcEt3T3dDVjVXbWxxOG9aTDJZcFlUa2tHdDNIUlg3clRpXzJmMTBDM3ZIaXUweFZsZzVpWmxidHF2OGxHeXR6dHFRSEk0eE1iaFpNQTd2SGU1WTFzd0hubUE1cUk0QTVqNDFvTDBiVEFSWkpJQm56ZVJJeWJfUnBFbnNrdjNQRFoxazVVN01WZGIxNG5LaDB1N1NFTFZ2Ymp0QWo5UEtk0gHKAUFVX3lxTE5lUFJ5SzdPVTZUaUJ2emdxZnl0WlRscEM0LXQ1V05CWGFXd0VTQ1ZTamxrSGwxZVdMTTZWNVBiaFBQYzZQVGR2WUstdU02NG1seVNfVG9qMVVIQXZTVUUtTVFWOG5CLW1vaTRuLXdZMXFsbndHZ0lTTFNpSHg5UFF3UGljZUxPZWhOcVBfczVYWkc1ZE8tQkFvMS1zczlGVG1aWmVyMHAtWkk4TE1RemNuWnQ0bmpMeFA3c2RaZE9vbFlodjREWDVMaVE?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

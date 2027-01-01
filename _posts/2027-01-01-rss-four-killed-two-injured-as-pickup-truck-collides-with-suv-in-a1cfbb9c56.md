@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Four killed, two injured as pickup truck collides with SUV in Rajasthan’s Jhunjhunu: Police | India News - Hindustan Times"
+date: 2027-01-01 16:21:33 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQnBwbVl6RU1kWEFjb2x0dWZwQVNuTWpmOHZmVlRfWUJNdldkdF9rakI2aWJhdS1aODhBbV9CTXlrVXJiR2hwLWpMM09FUklRT2pXck9xZ3VwSWZlR0FaQV84bzBudjhhOU1jMEhUUVhieEJrdEdnMVFRRnVUZlFxNFZZWC1jSXZTMGdJVnViUnQtalF3WkI5Q3VTamRUb3d6SGRZeXU0Sm5xRzRUZFlQNF9vZmxiTC1NTDhRUlhHVV9sZ29jbHNWeEltak1COEJqTHlsV3pXX0pJYTRidktJYW1fSmw2RVnSAewBQVVfeXFMT3YxaVZJTWJYUGY4dVlsOU1LVGg5WjhTSWZwWnVvWkkxWVBmLTVZTzhaeEFQcExfWGxqRzRDVy14VHBuSHVlUmJrdEdYYWRJb2NNRlFKUUx4eGJyekZvUFI3bkpJRFo4bmJyQWZxZ19GRzhqcmt6SjdQRDdaVDVxZ24ybWxpbjJwNjhwT3NVbFNNekVVaTJDUDRBOGg3NG9ZQ3NIUmd3UVFJNFpzTWZmVU4zMUFvcVY3SEkwdmhoWkFnVHR2LTlhNlpwanc1RDRqUlpwb0dfYVdhbGl6dXQ3QnZDT3lrR1F6TE9HOTc?oc=5"
+---
+
+Four killed, two injured as pickup truck collides with SUV in Rajasthan’s Jhunjhunu: Police | India News Hindustan Times
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQnBwbVl6RU1kWEFjb2x0dWZwQVNuTWpmOHZmVlRfWUJNdldkdF9rakI2aWJhdS1aODhBbV9CTXlrVXJiR2hwLWpMM09FUklRT2pXck9xZ3VwSWZlR0FaQV84bzBudjhhOU1jMEhUUVhieEJrdEdnMVFRRnVUZlFxNFZZWC1jSXZTMGdJVnViUnQtalF3WkI5Q3VTamRUb3d6SGRZeXU0Sm5xRzRUZFlQNF9vZmxiTC1NTDhRUlhHVV9sZ29jbHNWeEltak1COEJqTHlsV3pXX0pJYTRidktJYW1fSmw2RVnSAewBQVVfeXFMT3YxaVZJTWJYUGY4dVlsOU1LVGg5WjhTSWZwWnVvWkkxWVBmLTVZTzhaeEFQcExfWGxqRzRDVy14VHBuSHVlUmJrdEdYYWRJb2NNRlFKUUx4eGJyekZvUFI3bkpJRFo4bmJyQWZxZ19GRzhqcmt6SjdQRDdaVDVxZ24ybWxpbjJwNjhwT3NVbFNNekVVaTJDUDRBOGg3NG9ZQ3NIUmd3UVFJNFpzTWZmVU4zMUFvcVY3SEkwdmhoWkFnVHR2LTlhNlpwanc1RDRqUlpwb0dfYVdhbGl6dXQ3QnZDT3lrR1F6TE9HOTc?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
