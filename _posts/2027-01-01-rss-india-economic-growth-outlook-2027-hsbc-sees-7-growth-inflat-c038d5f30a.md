@@ -1,0 +1,17 @@
+---
+layout: post
+title: "India economic growth outlook 2027: HSBC sees 7% growth, inflation easing to 4.5-5% - BusinessLine"
+date: 2027-01-01 08:39:16 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTHZLNUZkRGxjUXZnQjVWSFNXVlF0RUNyb3p3LVVaaE4yendGejQwblhZb1FqZnZvZVVzZGVxWTlMSGtBWDhPdEZlcW45TzIzQUlINl9tS1lTQm0wZkNxSmtJZTRKNlJlTlRIM1hJeE1FR3lrX0pXVW03QnZOWXlMV3dwNk5mLTRKZUtwVW1TcWRBRmpwT3RFLUVNMmNURzBoaHc4UkMteHphNy1zM1NJSVVYZkhqU2xRS0phS3hIcmdPWWVYTlpLbzZGU2lnekHSAdYBQVVfeXFMT1NkUEs1ZjBMUklkRHFGcDB6Zy0wZnhZb2FRalBqMzdMRjNsTTh5U2xrMnA1Rk1yX2lLOWp4Rk1JOXlpSVJaZGppUVRKOEw0SnF5SWFESEE5TGRjS3htVGdkelUzV1NsV0VBRlR5OE9iLWdlWVVCdHFEcWg0a1lCNXYxbXFBQ0dRQVBJLXp5U0pnOW9seDNKTlhaQzdrb1NIWHJMenkwNUVmRFRpRHFyT2NqVTFWMEt3ZkNmUzNrNmF2NC1RRTdPenNwWndwbW5KejJaMXVsdw?oc=5"
+---
+
+India economic growth outlook 2027: HSBC sees 7% growth, inflation easing to 4.5-5% BusinessLine
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMizwFBVV95cUxPTHZLNUZkRGxjUXZnQjVWSFNXVlF0RUNyb3p3LVVaaE4yendGejQwblhZb1FqZnZvZVVzZGVxWTlMSGtBWDhPdEZlcW45TzIzQUlINl9tS1lTQm0wZkNxSmtJZTRKNlJlTlRIM1hJeE1FR3lrX0pXVW03QnZOWXlMV3dwNk5mLTRKZUtwVW1TcWRBRmpwT3RFLUVNMmNURzBoaHc4UkMteHphNy1zM1NJSVVYZkhqU2xRS0phS3hIcmdPWWVYTlpLbzZGU2lnekHSAdYBQVVfeXFMT1NkUEs1ZjBMUklkRHFGcDB6Zy0wZnhZb2FRalBqMzdMRjNsTTh5U2xrMnA1Rk1yX2lLOWp4Rk1JOXlpSVJaZGppUVRKOEw0SnF5SWFESEE5TGRjS3htVGdkelUzV1NsV0VBRlR5OE9iLWdlWVVCdHFEcWg0a1lCNXYxbXFBQ0dRQVBJLXp5U0pnOW9seDNKTlhaQzdrb1NIWHJMenkwNUVmRFRpRHFyT2NqVTFWMEt3ZkNmUzNrNmF2NC1RRTdPenNwWndwbW5KejJaMXVsdw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

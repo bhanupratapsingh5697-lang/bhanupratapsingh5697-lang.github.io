@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Pune pub shootout: Couple linked to Rohit Godara gang arrested from Rajasthan - The Indian Express"
+date: 2026-12-31 22:26:10 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeU9xRW54M0IxQmswMS1WNkd3T3lENW0tVi1UdGRGLXpuT3Itd1N1b2c4a25FUW80MlV4Y2VqTDNkTk82d1A4Ml9BX1ZVWko5UUx6TE81MXFVMzNRcnBFaEVpZXJ4ZUVvZ0lGdTBzNWI0UzUyU0VSeTF3TlV3ZnBKWG1qSENMd1Fmczk4cnctVC01ME92dTB4bWw1VHNYYWpCVWRveERuMWhKYnFUWk5DS3VuTlJfb2N4amlndzBCM2fSAccBQVVfeXFMUEdmTG1SS3Fxcjhfb2xENTJQY3l5NzVZZ0FUODNuSzVGX2dEU2RETHRIUEdaWDdEVjc3Y1NtVVRuajhuWjFjRUlMdEljZ24wRW9ZeWlHd18wTEo3Tlp1bDFHZVlnamJWZHhfN1hwaEdUc1JBTUg4VE84eDh6djEyVjdPbDhnZzRSamx6bXphMW13ZUQwcWNYRDdiWmtvdWMwWVl5NHNPbkF1c1U2NU1JZ3d4ZXRsb3ZtTktiNUhreDJUS3M5TWllZw?oc=5"
+---
+
+Pune pub shootout: Couple linked to Rohit Godara gang arrested from Rajasthan The Indian Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeU9xRW54M0IxQmswMS1WNkd3T3lENW0tVi1UdGRGLXpuT3Itd1N1b2c4a25FUW80MlV4Y2VqTDNkTk82d1A4Ml9BX1ZVWko5UUx6TE81MXFVMzNRcnBFaEVpZXJ4ZUVvZ0lGdTBzNWI0UzUyU0VSeTF3TlV3ZnBKWG1qSENMd1Fmczk4cnctVC01ME92dTB4bWw1VHNYYWpCVWRveERuMWhKYnFUWk5DS3VuTlJfb2N4amlndzBCM2fSAccBQVVfeXFMUEdmTG1SS3Fxcjhfb2xENTJQY3l5NzVZZ0FUODNuSzVGX2dEU2RETHRIUEdaWDdEVjc3Y1NtVVRuajhuWjFjRUlMdEljZ24wRW9ZeWlHd18wTEo3Tlp1bDFHZVlnamJWZHhfN1hwaEdUc1JBTUg4VE84eDh6djEyVjdPbDhnZzRSamx6bXphMW13ZUQwcWNYRDdiWmtvdWMwWVl5NHNPbkF1c1U2NU1JZ3d4ZXRsb3ZtTktiNUhreDJUS3M5TWllZw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

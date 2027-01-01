@@ -1,0 +1,17 @@
+---
+layout: post
+title: "AI dreams take stage at CES exhibit but fears lurk in background - The Hindu"
+date: 2027-01-01 10:18:16 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUUNqRkRHWkp5S3IteXBjQnozWFdoNVZMVmRuMlI3MTlCaWUwQWt5UXRpNVhRdUxLU3BpLVNGRGc1SDVRMWtsYVFFQ0Z3M3JDOXRFdnJxQnMwV1owTW1TOFFlYXJsS0RFVjUySnp1OTJ1OEJYbVJwd3RaWEJKTXR2OUpGVU50czFJTXdmX09qUXhEMnhScjJxcW8zb2pRVmJYSVFMekdtUUJ5NU5JTE1xRzlYaW13UG9TbUxaWWxNdGR5dE15TWllVdIBzwFBVV95cUxOdzVyNUJKbmFWWHVqaS1zcHhySWZqTmZubTNtclViZDE5MW0zYTVWSFpPQnhuVkNPczYtQVNsQl81X3ZNMU1TY3VfQkpPU1JmZS1GUDhTYWMxcUt0UnAtTEJsZUtoUG1leDlrVnhOTzVLVXdLdUdxOXFySTNVeWtZeXBlc2V5Z3RVQWRVWElQSFNKVW9EaVFUaXZ5VlFDTkZJa2E1VXowUGs4VENtOWJwaFh6TWhPZkZoeVZIWUxxLUNnMTl0S09sSEkwSUNTSmc?oc=5"
+---
+
+AI dreams take stage at CES exhibit but fears lurk in background The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUUNqRkRHWkp5S3IteXBjQnozWFdoNVZMVmRuMlI3MTlCaWUwQWt5UXRpNVhRdUxLU3BpLVNGRGc1SDVRMWtsYVFFQ0Z3M3JDOXRFdnJxQnMwV1owTW1TOFFlYXJsS0RFVjUySnp1OTJ1OEJYbVJwd3RaWEJKTXR2OUpGVU50czFJTXdmX09qUXhEMnhScjJxcW8zb2pRVmJYSVFMekdtUUJ5NU5JTE1xRzlYaW13UG9TbUxaWWxNdGR5dE15TWllVdIBzwFBVV95cUxOdzVyNUJKbmFWWHVqaS1zcHhySWZqTmZubTNtclViZDE5MW0zYTVWSFpPQnhuVkNPczYtQVNsQl81X3ZNMU1TY3VfQkpPU1JmZS1GUDhTYWMxcUt0UnAtTEJsZUtoUG1leDlrVnhOTzVLVXdLdUdxOXFySTNVeWtZeXBlc2V5Z3RVQWRVWElQSFNKVW9EaVFUaXZ5VlFDTkZJa2E1VXowUGs4VENtOWJwaFh6TWhPZkZoeVZIWUxxLUNnMTl0S09sSEkwSUNTSmc?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

@@ -1,0 +1,17 @@
+---
+layout: post
+title: "India's growth seen moderating to 7% in 2027, inflation may ease to 4.5-5% by December: HSBC MF - cfo.economictimes.indiatimes.com"
+date: 2027-01-01 11:41:15 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORFF4WnF6aFE5RnF4THFjdmVBdzJDU05WZElrOWk4TGlra3pncUtMd1Jtamp6VW4yS1NrTnNPRkFiTHo2azhxMGxldVJiMGJKSFFtNXhva05EZzhSYkVSVl8yTmxtSG5kNUtjT1dONVBCeGxhb21iQlVPeVJMbkdpamFuT0NaeDFidjVCbWhTQnU5b2ExSV8zUUE5bV8zZXNkR0QzVW9BSk9jcFRMSUpYOVpfRlR0RlFMZVlxU2t4X1lYYXpWQXd3cHNDMlR5YTNoQ1JfSkxvSmpDTE1FRmVCZ3dtb0FXei13dVHSAe8BQVVfeXFMT2Q1R3lkNjdINXFMTVJja2Z5SjhlSmIxcmR1RE1na1c3MHE3aE5tc2VkRHVfcW9yRjJWYXRPSzQ4RHVfeFBCczFSa2NZT0hnZ1duUWZQVkRLS19jb2ctLVJwdW5HNlF2Q3haaExTU3I0UkhJNThETC1RbFBSZ2h1UDJfTUVreV9KMXMwaTNpT0k5ZXRSZTFkWDVlY1ZKR3U4V1JQQWFqcEotVC0wV29iT1ZaTU03NVItcHNILUJyQUlZc05fcHg4Q2dqV011V01wTzB6SGRpX05HWHdWMWJWbFkzdEhITEVRekJWY2xLY2c?oc=5"
+---
+
+India's growth seen moderating to 7% in 2027, inflation may ease to 4.5-5% by December: HSBC MF cfo.economictimes.indiatimes.com
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi6gFBVV95cUxORFF4WnF6aFE5RnF4THFjdmVBdzJDU05WZElrOWk4TGlra3pncUtMd1Jtamp6VW4yS1NrTnNPRkFiTHo2azhxMGxldVJiMGJKSFFtNXhva05EZzhSYkVSVl8yTmxtSG5kNUtjT1dONVBCeGxhb21iQlVPeVJMbkdpamFuT0NaeDFidjVCbWhTQnU5b2ExSV8zUUE5bV8zZXNkR0QzVW9BSk9jcFRMSUpYOVpfRlR0RlFMZVlxU2t4X1lYYXpWQXd3cHNDMlR5YTNoQ1JfSkxvSmpDTE1FRmVCZ3dtb0FXei13dVHSAe8BQVVfeXFMT2Q1R3lkNjdINXFMTVJja2Z5SjhlSmIxcmR1RE1na1c3MHE3aE5tc2VkRHVfcW9yRjJWYXRPSzQ4RHVfeFBCczFSa2NZT0hnZ1duUWZQVkRLS19jb2ctLVJwdW5HNlF2Q3haaExTU3I0UkhJNThETC1RbFBSZ2h1UDJfTUVreV9KMXMwaTNpT0k5ZXRSZTFkWDVlY1ZKR3U4V1JQQWFqcEotVC0wV29iT1ZaTU03NVItcHNILUJyQUlZc05fcHg4Q2dqV011V01wTzB6SGRpX05HWHdWMWJWbFkzdEhITEVRekJWY2xLY2c?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

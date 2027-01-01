@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Couple arrested from Rajasthan in Pune pub firing case - The Times of India"
+date: 2027-01-01 05:57:00 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNXhxWWNBcTdqNkdQZ2xUOHNPQmM2Q0FLcmE1Rlc1VE91VTdsUXNTUWRHZjVHYVF3aWVGUXZ0TlQ0bVJjYmVPSEFxaFVXNnlrUWR0WXJoQWdTZFAxM2w3SzFIaFJSN0lOejlSTDRFMkhfNHpxcVp1eWVaSHo3RER2N2NaNVBuM1Jsa0tYd1lxMFhHSkZERmotaUhJa05YTTd3eHFjejM3ZUpkcGJoRlBlME53Rlh0UFlMYTI1WFNRRmMzd1I30gHKAUFVX3lxTE5uTXQzbGUwQlJNTWVTejRpVzZmekVfcHZ1c092aXZpUV94bEJ5ZDR2VXQxaU5xU2J0dmtDVDZqOVdOVENUZTVrS3J2VWZZdDhQR1BBQndyZDNVbjVtRERCM1NUc09tak9CMk5sS0ZBRVF5UmllVHpLZUlHblgtRTkzSjc2a3JXemVJdHRpbDVlbW4yRE1tczB2ZWN3eWZmcXBTRUpOTUFVQjB0NXJWbDlJVGNYUU5QTWZ0c21PMk0wQ0dKQlU5UlRXdGc?oc=5"
+---
+
+Couple arrested from Rajasthan in Pune pub firing case The Times of India
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMixAFBVV95cUxNNXhxWWNBcTdqNkdQZ2xUOHNPQmM2Q0FLcmE1Rlc1VE91VTdsUXNTUWRHZjVHYVF3aWVGUXZ0TlQ0bVJjYmVPSEFxaFVXNnlrUWR0WXJoQWdTZFAxM2w3SzFIaFJSN0lOejlSTDRFMkhfNHpxcVp1eWVaSHo3RER2N2NaNVBuM1Jsa0tYd1lxMFhHSkZERmotaUhJa05YTTd3eHFjejM3ZUpkcGJoRlBlME53Rlh0UFlMYTI1WFNRRmMzd1I30gHKAUFVX3lxTE5uTXQzbGUwQlJNTWVTejRpVzZmekVfcHZ1c092aXZpUV94bEJ5ZDR2VXQxaU5xU2J0dmtDVDZqOVdOVENUZTVrS3J2VWZZdDhQR1BBQndyZDNVbjVtRERCM1NUc09tak9CMk5sS0ZBRVF5UmllVHpLZUlHblgtRTkzSjc2a3JXemVJdHRpbDVlbW4yRE1tczB2ZWN3eWZmcXBTRUpOTUFVQjB0NXJWbDlJVGNYUU5QTWZ0c21PMk0wQ0dKQlU5UlRXdGc?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

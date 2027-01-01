@@ -1,0 +1,17 @@
+---
+layout: post
+title: "IND vs ZIM: Kolkata pitch curator promises sporting wicket, keeps eye on dew - India Today"
+date: 2027-01-01 09:11:45 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaE5NTTNMNkowaUxReDZNU043SzE4UFBlRVhwOUswX0VsclVLQk9Qa3FPc2huWFNwdmlaTXd6VmUtYm0wclJ5MkFFV3JiaUtqamVhYWREanhGeW1rVnFoOHFXUExQSFFmYmE1ZmdGZ1hKMEtNcFl4dUFZdGNFZHh2QTU2cW5ZZURiTnNHTF9nSjlURF90U3hVMVdSSFhudndKMkw1WkdNVU56em9fSW5SS1l3QjlXYUs1YllpUzFTSlRMT1lYZVQwRkt4Z9IB0AFBVV95cUxNSlJ1QU13QlRaY25OTDFyZV9laUhibW1XZkN1eXlXVGlFcjJtMzFQamxMbk9VOFhkMWYtQklXejE5MXpfdU9aYWNmTWNIOVlnaE1JX20xeXNpR1p0S2w5ODdFeDV5X09mZGdfYzhYbkZoUE1wRzNUc1lWS2lEUzFFYXNrWFhmYWtlY19zSzN3RXFhMkpQZy1NWTF5T0JYVVUtWTNHb212YWZXdm9QcVUxREh6TEZGSUJ3dWRqUmQ3Sll6WkxqWlZNUnlwTmJuRlFH?oc=5"
+---
+
+IND vs ZIM: Kolkata pitch curator promises sporting wicket, keeps eye on dew India Today
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiywFBVV95cUxPaE5NTTNMNkowaUxReDZNU043SzE4UFBlRVhwOUswX0VsclVLQk9Qa3FPc2huWFNwdmlaTXd6VmUtYm0wclJ5MkFFV3JiaUtqamVhYWREanhGeW1rVnFoOHFXUExQSFFmYmE1ZmdGZ1hKMEtNcFl4dUFZdGNFZHh2QTU2cW5ZZURiTnNHTF9nSjlURF90U3hVMVdSSFhudndKMkw1WkdNVU56em9fSW5SS1l3QjlXYUs1YllpUzFTSlRMT1lYZVQwRkt4Z9IB0AFBVV95cUxNSlJ1QU13QlRaY25OTDFyZV9laUhibW1XZkN1eXlXVGlFcjJtMzFQamxMbk9VOFhkMWYtQklXejE5MXpfdU9aYWNmTWNIOVlnaE1JX20xeXNpR1p0S2w5ODdFeDV5X09mZGdfYzhYbkZoUE1wRzNUc1lWS2lEUzFFYXNrWFhmYWtlY19zSzN3RXFhMkpQZy1NWTF5T0JYVVUtWTNHb212YWZXdm9QcVUxREh6TEZGSUJ3dWRqUmQ3Sll6WkxqWlZNUnlwTmJuRlFH?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

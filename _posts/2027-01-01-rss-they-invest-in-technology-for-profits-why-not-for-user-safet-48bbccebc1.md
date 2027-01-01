@@ -1,0 +1,17 @@
+---
+layout: post
+title: "'They invest in technology for profits; why not for user safety?' Vaishnaw says new law must come in 2027 - The New Indian Express"
+date: 2027-01-01 11:42:20 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbFdhRHhkVzdiR1NKeF9PZlV1UXh6ajlPQ1N2SUFtc3k3UWFmRndLNzJUSUlRdUhBcnBQbGEtSDZ6azIwRE8yWnFJYlNqMkJiV3o2elhycWVPck9FNFR4enJDNk9oR2VfVTlsQVpUeGJDT3FCQ2hsSzJnU1VUUWJnTU8yMHZuc0dNYVBIOF9aRlRHTkg2V2hrZFVuZTZjaDRLMjhtRkhXZGFGOXUyTGtzZGgwRFNiM3ZLa0JKejNnWERIV1FkMHBpa1plTzZXYjdhaE9jMVo5ME5BdFJQdUlwU19OUlYyVXPSAfQBQVVfeXFMTWhIbDIwbmVPeWY4WnlLdFFHMlQxNHk5NTNSZnRNTWJROWZnWTVQLXNlZGg2WHZXWDVLWTBadHBXT2FvbzJFby1ZVnRYQnVxQ1FPRF9pSTNVQ2RaQ0NiRk1FN0N4OGRUQUQweDYzcWF3bHlfb1AybTVqZk9QXzkwVVN6MWlPZ0hVa1RoVlFjR2FPNTV3c0tJWW5nSElXbndmS2M4d1FQQm0yZEtXWjlpb3Z2MzN0WFVSN2hMbEVsM2lLXzIwT3NvdjBQb1pldGZCaVNWaGZNMC1SZ3hmRjlCNXBLSHR3NjlfWEoxbnNfVklrZ3JDUQ?oc=5"
+---
+
+'They invest in technology for profits; why not for user safety?' Vaishnaw says new law must come in 2027 The New Indian Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi5wFBVV95cUxNbFdhRHhkVzdiR1NKeF9PZlV1UXh6ajlPQ1N2SUFtc3k3UWFmRndLNzJUSUlRdUhBcnBQbGEtSDZ6azIwRE8yWnFJYlNqMkJiV3o2elhycWVPck9FNFR4enJDNk9oR2VfVTlsQVpUeGJDT3FCQ2hsSzJnU1VUUWJnTU8yMHZuc0dNYVBIOF9aRlRHTkg2V2hrZFVuZTZjaDRLMjhtRkhXZGFGOXUyTGtzZGgwRFNiM3ZLa0JKejNnWERIV1FkMHBpa1plTzZXYjdhaE9jMVo5ME5BdFJQdUlwU19OUlYyVXPSAfQBQVVfeXFMTWhIbDIwbmVPeWY4WnlLdFFHMlQxNHk5NTNSZnRNTWJROWZnWTVQLXNlZGg2WHZXWDVLWTBadHBXT2FvbzJFby1ZVnRYQnVxQ1FPRF9pSTNVQ2RaQ0NiRk1FN0N4OGRUQUQweDYzcWF3bHlfb1AybTVqZk9QXzkwVVN6MWlPZ0hVa1RoVlFjR2FPNTV3c0tJWW5nSElXbndmS2M4d1FQQm0yZEtXWjlpb3Z2MzN0WFVSN2hMbEVsM2lLXzIwT3NvdjBQb1pldGZCaVNWaGZNMC1SZ3hmRjlCNXBLSHR3NjlfWEoxbnNfVklrZ3JDUQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

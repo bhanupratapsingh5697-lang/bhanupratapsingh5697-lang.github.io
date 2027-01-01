@@ -1,0 +1,17 @@
+---
+layout: post
+title: "India poised for 7% growth in 2027 on demand, policies, trade deal benefits - Business Standard"
+date: 2027-01-01 11:45:53 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMldydEdZa2pycnAzMmRFaGdMWFdsZEtOLXJTYl9DMmVPYzJncWpwS1k0M1Ztbm1JVU5nZ1YwWWQ4N3RpYTNoNksyTEd6bFRvNnpYMEhYLVFvcERXNG9lQmhvZVV5aUdCYU5KQzY5QTEtNWxycklhVW9GLUJoaFBDemx0WFNTUWlDa3NvblBfZXB0QTh5TG1vS05Yb1NFUXBzMkNxc3Y5Si1LY2hReGczZHA4WDdLU041ZmxiUE85YmVJNm5xZGxiNDhJd3c4Y3RKbVFIWDZB0gHbAUFVX3lxTFBOeUFwWkk4dDU5cFQwYk8zTnVzRnNKM3BQcExVMGlCcDRwZ3dDWXhsYzl0OFRsaHJFWFlzQ2VnU2VPRE9JNS1WaXNmbnN1SzhSdnRzVWFfSjZ0M0VvSW5NbE1jWjBWTXpSS2FGV01BaTJhVmFBc3RSLWNQSnNManUxeTQzS0pWTGJ1Z0tBcTlfdUFkZmhjUWtwenk1R05rdTJBd1MxREM0enZLeFA5TUZsZ0hzTm84XzNjd0ExbUlzNFp2SWQ0anZQWW0xTmtMTmw4LWNySVlIbWpyYw?oc=5"
+---
+
+India poised for 7% growth in 2027 on demand, policies, trade deal benefits Business Standard
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMldydEdZa2pycnAzMmRFaGdMWFdsZEtOLXJTYl9DMmVPYzJncWpwS1k0M1Ztbm1JVU5nZ1YwWWQ4N3RpYTNoNksyTEd6bFRvNnpYMEhYLVFvcERXNG9lQmhvZVV5aUdCYU5KQzY5QTEtNWxycklhVW9GLUJoaFBDemx0WFNTUWlDa3NvblBfZXB0QTh5TG1vS05Yb1NFUXBzMkNxc3Y5Si1LY2hReGczZHA4WDdLU041ZmxiUE85YmVJNm5xZGxiNDhJd3c4Y3RKbVFIWDZB0gHbAUFVX3lxTFBOeUFwWkk4dDU5cFQwYk8zTnVzRnNKM3BQcExVMGlCcDRwZ3dDWXhsYzl0OFRsaHJFWFlzQ2VnU2VPRE9JNS1WaXNmbnN1SzhSdnRzVWFfSjZ0M0VvSW5NbE1jWjBWTXpSS2FGV01BaTJhVmFBc3RSLWNQSnNManUxeTQzS0pWTGJ1Z0tBcTlfdUFkZmhjUWtwenk1R05rdTJBd1MxREM0enZLeFA5TUZsZ0hzTm84XzNjd0ExbUlzNFp2SWQ0anZQWW0xTmtMTmw4LWNySVlIbWpyYw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

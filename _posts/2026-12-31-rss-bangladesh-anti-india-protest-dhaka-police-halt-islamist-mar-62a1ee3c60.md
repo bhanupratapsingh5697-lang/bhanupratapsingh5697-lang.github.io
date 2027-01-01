@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Bangladesh anti-India protest: Dhaka Police halt Islamist march toward Indian mission - The Hindu"
+date: 2026-12-31 22:15:37 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSlN6cWdReE1lWTVlanprZGdsbFQxY0RoSnNITHpJRnE4NVQ4VVp6eEFUMXFKanIwaVZIM1pvemVKZkJSWjllcFpZcmg0YjZzaVJYSTBwNjBpeW51T01qdnhxcG9nZmxhclJWQjlRbXZwVzZTNTJ1Y0lYb3lvT0VvZDdMNk5fbXdMb3F5QWtxZHZRLTkwak9fZm9JVjh1ZUMza2xWR0VYeTJhR1pQdVN4Qk1JWDJDQm4xSUJHTzhrU205RktON002SnNpNDnSAdMBQVVfeXFMTmhXUDZPU0R4VUkybFh2QjJpQmFXS01lQjV2WHJHRVNuRDl2MERDTjdBTy1EVU1GeE5ET3QzOG1KbEt3b3lXVGtGTHMyZ3pjRDJQWE1TaXkwTjFqY2xuX2ZKWVVEVjFLajlIR1M5ZnNJUXpBS2xUSnF3TlJScWU4eVdaZEdBaEJFWVh2cHF1d3kzSUJPblVEc0lHSHE5ZURVMkpWYUg1Yk9ZTFdwLV91TTZ1Z0pvaUpQXy1BVnc3MDAyUE5pRDl5NEJ0VjFnWWpMZTg3cw?oc=5"
+---
+
+Bangladesh anti-India protest: Dhaka Police halt Islamist march toward Indian mission The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMizAFBVV95cUxQSlN6cWdReE1lWTVlanprZGdsbFQxY0RoSnNITHpJRnE4NVQ4VVp6eEFUMXFKanIwaVZIM1pvemVKZkJSWjllcFpZcmg0YjZzaVJYSTBwNjBpeW51T01qdnhxcG9nZmxhclJWQjlRbXZwVzZTNTJ1Y0lYb3lvT0VvZDdMNk5fbXdMb3F5QWtxZHZRLTkwak9fZm9JVjh1ZUMza2xWR0VYeTJhR1pQdVN4Qk1JWDJDQm4xSUJHTzhrU205RktON002SnNpNDnSAdMBQVVfeXFMTmhXUDZPU0R4VUkybFh2QjJpQmFXS01lQjV2WHJHRVNuRDl2MERDTjdBTy1EVU1GeE5ET3QzOG1KbEt3b3lXVGtGTHMyZ3pjRDJQWE1TaXkwTjFqY2xuX2ZKWVVEVjFLajlIR1M5ZnNJUXpBS2xUSnF3TlJScWU4eVdaZEdBaEJFWVh2cHF1d3kzSUJPblVEc0lHSHE5ZURVMkpWYUg1Yk9ZTFdwLV91TTZ1Z0pvaUpQXy1BVnc3MDAyUE5pRDl5NEJ0VjFnWWpMZTg3cw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

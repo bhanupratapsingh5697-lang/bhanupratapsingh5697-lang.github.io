@@ -1,0 +1,17 @@
+---
+layout: post
+title: "BFI, IGU suspended by Sports Ministry over governance issues, infighting - ThePrint"
+date: 2027-01-01 10:16:29 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOUowaktpdXRnVG5iaE9vSXc2Uk54Ny1uV01rODhzZl9uMnlxc3BWUUUtMy1jWlNVWW8taXNIaHRFRWJlLThYcXdnZVhPRTVkMGFkaGpVLTVvX2IzZGx3UWZiaXV1U3l4ZDJsMjIzcFVkV2V0QTcyZWtpdmRuWHR0TWs3UVhxTmhUQkxDNHNDQ2lSS3RzMFFvdlVLM2EzTUxfTnhXaThaWV_SAa4BQVVfeXFMTzlDdk83Q1lkY3hJSFRqQk8tbHMzb3NXRDZJQnVrNVFTR0lPVXlhcFZyd1FYRjNOT1dBOGIyQ0NQLU5nTkxfRGI0a3JQY245SUhqbEthTW4tR05ENHVLZjE3MDJoUDYydjh2ZkNObmpfRVpudVg2ZkpCdlBMN1lUOEFudDVMZFV3bU4yOHFyakZYc0FVMjY2blNaang2MlVZTWd1YmNid0xlbW1kZ3dB?oc=5"
+---
+
+BFI, IGU suspended by Sports Ministry over governance issues, infighting ThePrint
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiqAFBVV95cUxPOUowaktpdXRnVG5iaE9vSXc2Uk54Ny1uV01rODhzZl9uMnlxc3BWUUUtMy1jWlNVWW8taXNIaHRFRWJlLThYcXdnZVhPRTVkMGFkaGpVLTVvX2IzZGx3UWZiaXV1U3l4ZDJsMjIzcFVkV2V0QTcyZWtpdmRuWHR0TWs3UVhxTmhUQkxDNHNDQ2lSS3RzMFFvdlVLM2EzTUxfTnhXaThaWV_SAa4BQVVfeXFMTzlDdk83Q1lkY3hJSFRqQk8tbHMzb3NXRDZJQnVrNVFTR0lPVXlhcFZyd1FYRjNOT1dBOGIyQ0NQLU5nTkxfRGI0a3JQY245SUhqbEthTW4tR05ENHVLZjE3MDJoUDYydjh2ZkNObmpfRVpudVg2ZkpCdlBMN1lUOEFudDVMZFV3bU4yOHFyakZYc0FVMjY2blNaang2MlVZTWd1YmNid0xlbW1kZ3dB?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

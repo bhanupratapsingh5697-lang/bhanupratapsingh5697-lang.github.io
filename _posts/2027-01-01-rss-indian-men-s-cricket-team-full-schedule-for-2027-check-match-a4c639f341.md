@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Indian men's cricket team full schedule for 2027: Check matches, series, dates, and opposition | Cricket - Hindustan Times"
+date: 2027-01-01 08:00:30 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOcVktYlJuU055U1Y5TG9uY1FfZms3ZEdrMmVvZUVfb0NyZG5KTFVZdF9ZMTVUOHh1dGN2THV5RVJNdHdrMVhiY3hDelk1OC00NmxrYS1jMWhacV8zZjMxRXNxbU41Nkt4TERDaVFaSTRyX19sM1ZORl9TV195ek1FQ1pMbGo1QXRkNFJKWG1TSkxjSEtaZzZZLUZrUkZjc3FhbW5DMkxIMEVuYVVxSnNUMTVFN002aXJOb3p6NWREazdFWkVueGh1R0tnRms2R01PMHUtQVZ6Q2V2UUsycGx1MkxOY9IB6AFBVV95cUxQSjhyT3VDQzJkLWgzUzdPcmVEQk9kR0dnVGpQb21kVV9iT2xLcXljaTdyWGd2QVkwWDk2VWVMOFVJZnkwSkdUV2Jvb0JxQ1VCNWcwN1c4dkNsSjR3d3g4SnZaZGFUeHlETEpLU09IekhieUZyRDNVX2JBWHAtWlZ2Z1ZTOXI4RjlnbUZUTkNvN0ZHOTdLT3ZjTmxpVVd0VWoxSVVSS3BBYVF2TEx1b2RLS0tiTmhGMU1JNFJDZ3NTY3FhRlNHR0NCUFJ1OGltVVFLd1F2REhHMGdoSVBrX0NpNkN0aUpueURO?oc=5"
+---
+
+Indian men's cricket team full schedule for 2027: Check matches, series, dates, and opposition | Cricket Hindustan Times
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi4wFBVV95cUxOcVktYlJuU055U1Y5TG9uY1FfZms3ZEdrMmVvZUVfb0NyZG5KTFVZdF9ZMTVUOHh1dGN2THV5RVJNdHdrMVhiY3hDelk1OC00NmxrYS1jMWhacV8zZjMxRXNxbU41Nkt4TERDaVFaSTRyX19sM1ZORl9TV195ek1FQ1pMbGo1QXRkNFJKWG1TSkxjSEtaZzZZLUZrUkZjc3FhbW5DMkxIMEVuYVVxSnNUMTVFN002aXJOb3p6NWREazdFWkVueGh1R0tnRms2R01PMHUtQVZ6Q2V2UUsycGx1MkxOY9IB6AFBVV95cUxQSjhyT3VDQzJkLWgzUzdPcmVEQk9kR0dnVGpQb21kVV9iT2xLcXljaTdyWGd2QVkwWDk2VWVMOFVJZnkwSkdUV2Jvb0JxQ1VCNWcwN1c4dkNsSjR3d3g4SnZaZGFUeHlETEpLU09IekhieUZyRDNVX2JBWHAtWlZ2Z1ZTOXI4RjlnbUZUTkNvN0ZHOTdLT3ZjTmxpVVd0VWoxSVVSS3BBYVF2TEx1b2RLS0tiTmhGMU1JNFJDZ3NTY3FhRlNHR0NCUFJ1OGltVVFLd1F2REhHMGdoSVBrX0NpNkN0aUpueURO?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
