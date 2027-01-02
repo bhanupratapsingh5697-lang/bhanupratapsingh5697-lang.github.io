@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Tech outlook for 2027: As AI agents go mainstream, you’ll need to prove you are human - The Indian Express"
+date: 2027-01-02 06:00:06 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUVA3YTVwTUV6NWNXeGZ0anRMaVFoVTdoMGllbzE2Ukl6cnVsOWlHQmllelZoMUM5YVpVanZ6ZVlKU0pSMUtHdTFMVUNwbTVMR2RwTmNvd2NjUUtWNEFaMENUTkVpNVV6R3NnXzYxdXZiU2tWTEtaY0NBcnpIbDVBY1lZOGt0eklaamY1bktmWDZ2WGZuamh4UUx6SW1vYVZxVm85NTRCLWtlSzVYalh4bDc4bzZFdW53bWU5bnRYWmxJQdIByAFBVV95cUxOMGVPOWQ5S2hkclZxTUlNNDhmczRQV0FhbEotU2xER3NiVDl1Y25SM2ZrT3dSeUo1dS1HRVNtVGRuYm9CTXl4SFBuOVJhbW9GSzA5ZFZiSG1keGdzeWVKbFUtMFNDTzlYT2dMTmU2d3Q4MW5vMEJJNmphSzgzM1pBN1ZkNGRxMDBSV0ktalZEOXZFNUd4WndwYXZzdWdFY0pjSGVEc2FxMUJWRW9pa1RmZERCZ1VLT2ZGZkEtbE81QzlKUGptbzNvSw?oc=5"
+---
+
+Tech outlook for 2027: As AI agents go mainstream, you’ll need to prove you are human The Indian Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUVA3YTVwTUV6NWNXeGZ0anRMaVFoVTdoMGllbzE2Ukl6cnVsOWlHQmllelZoMUM5YVpVanZ6ZVlKU0pSMUtHdTFMVUNwbTVMR2RwTmNvd2NjUUtWNEFaMENUTkVpNVV6R3NnXzYxdXZiU2tWTEtaY0NBcnpIbDVBY1lZOGt0eklaamY1bktmWDZ2WGZuamh4UUx6SW1vYVZxVm85NTRCLWtlSzVYalh4bDc4bzZFdW53bWU5bnRYWmxJQdIByAFBVV95cUxOMGVPOWQ5S2hkclZxTUlNNDhmczRQV0FhbEotU2xER3NiVDl1Y25SM2ZrT3dSeUo1dS1HRVNtVGRuYm9CTXl4SFBuOVJhbW9GSzA5ZFZiSG1keGdzeWVKbFUtMFNDTzlYT2dMTmU2d3Q4MW5vMEJJNmphSzgzM1pBN1ZkNGRxMDBSV0ktalZEOXZFNUd4WndwYXZzdWdFY0pjSGVEc2FxMUJWRW9pa1RmZERCZ1VLT2ZGZkEtbE81QzlKUGptbzNvSw?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

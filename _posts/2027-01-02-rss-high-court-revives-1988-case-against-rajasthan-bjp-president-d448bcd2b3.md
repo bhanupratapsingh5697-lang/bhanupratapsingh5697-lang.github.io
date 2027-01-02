@@ -1,0 +1,17 @@
+---
+layout: post
+title: "High Court revives 1988 case against Rajasthan BJP president, 28 others - The Hindu"
+date: 2027-01-02 02:18:13 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMmduOWdhMXd2b1l5N2hOeVBBelFWOGxqQ2lXaWlTUFNrXzNFaFQ0WkpXWlM5SlZwT2VYOU96X2xmRldzVF9LTnpEekh3aXVqRjRvbGtkb1NBLUE5aTRWbWxoTmdPdkZuZW1OMUpjYlpZclYtWUxyTF90UXVpaWx3V0hpTXNvVkFFRUVMYUUyZWNkNEZYbEswQll2STREaTU4dnZiTWk2R1ZLWDdIMWtVdDFXaDJ0QlFJc0N1d0JnU21wd25KcFFJTXFfZWE0MU9tMTRsaFBB0gHcAUFVX3lxTE1nWXdKUzE1NmlIVldvcTlUbkhCRXlwUktmSjRsa21WNEVLMVF0NnJVM0hXdEV6WmJTQzVTejhlSDUxdkY1TUVHeXlGN1pzVDRpNGZQWF9WS1gzVHNXVERrZnhKaEI4WHlKWEFKc19rMjQ0WjFvWHlVYWJaNjU5TVBFUGVXNlFTbFJMNWpLOUc1cU5QMkdCN2FMbWExRWxqQ294WUFMRDY0Y3N3TzNLck5aczhkaDFfUEc4czlzX0ZyX01SNmI5RVR5bVpudTh1Uk9KaXZ1aXVjVGp6bjc?oc=5"
+---
+
+High Court revives 1988 case against Rajasthan BJP president, 28 others The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPMmduOWdhMXd2b1l5N2hOeVBBelFWOGxqQ2lXaWlTUFNrXzNFaFQ0WkpXWlM5SlZwT2VYOU96X2xmRldzVF9LTnpEekh3aXVqRjRvbGtkb1NBLUE5aTRWbWxoTmdPdkZuZW1OMUpjYlpZclYtWUxyTF90UXVpaWx3V0hpTXNvVkFFRUVMYUUyZWNkNEZYbEswQll2STREaTU4dnZiTWk2R1ZLWDdIMWtVdDFXaDJ0QlFJc0N1d0JnU21wd25KcFFJTXFfZWE0MU9tMTRsaFBB0gHcAUFVX3lxTE1nWXdKUzE1NmlIVldvcTlUbkhCRXlwUktmSjRsa21WNEVLMVF0NnJVM0hXdEV6WmJTQzVTejhlSDUxdkY1TUVHeXlGN1pzVDRpNGZQWF9WS1gzVHNXVERrZnhKaEI4WHlKWEFKc19rMjQ0WjFvWHlVYWJaNjU5TVBFUGVXNlFTbFJMNWpLOUc1cU5QMkdCN2FMbWExRWxqQ294WUFMRDY0Y3N3TzNLck5aczhkaDFfUEc4czlzX0ZyX01SNmI5RVR5bVpudTh1Uk9KaXZ1aXVjVGp6bjc?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

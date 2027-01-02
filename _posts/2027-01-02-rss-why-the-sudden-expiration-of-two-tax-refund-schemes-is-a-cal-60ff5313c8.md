@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Why the Sudden Expiration of Two Tax Refund Schemes is a Calamity for Indian Exports - TheWire.in"
+date: 2027-01-02 11:20:57 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdm54WllrLWNhUzA2STkwZ09kVVlLV2xpdTVPVm5na20xblJfcFZfSVRUN2NoZlV3S2JNelFYbTFnVmhDZThyVFc5ZjNVZ043MzJCNUNZZ29EUEtZU3YySkhOWUZoR1lDMjByVThReEhlenYyOTA0SjdVYkdaX2VZbVFvbFJQVHNxVWxQS0YwdVVIRGd4THlxTFpId05NT2ZKX0hGOGdyUEhYME9Kd3hxNUZ4NEVKSmZIU0FGLW5MVdIBxAFBVV95cUxPTGhkWXdLMW96LW5XX1UzMUF6MjNRclMxTUJUUnFuelk2RDF4WldWd0Nkd1hjQ3dIN3ZsY3NuY3ExNTlHclFfWnl3Ym9GVnM3VFdralBqQkt6RVp3MFBGdHpadGtyc3J6SjZPSk9HaWtlR2xFTXRfcF8yQ3E5cnNTRmJYWkh3TmNBM2oya1lONFQ2cUlwVTVYZnNEZFMzSVI5X0FaSndHM3dGSUR2d1Q3ejM3dVdhWmlLS1NvV19pUmRxZnZq?oc=5"
+---
+
+Why the Sudden Expiration of Two Tax Refund Schemes is a Calamity for Indian Exports TheWire.in
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMivwFBVV95cUxNdm54WllrLWNhUzA2STkwZ09kVVlLV2xpdTVPVm5na20xblJfcFZfSVRUN2NoZlV3S2JNelFYbTFnVmhDZThyVFc5ZjNVZ043MzJCNUNZZ29EUEtZU3YySkhOWUZoR1lDMjByVThReEhlenYyOTA0SjdVYkdaX2VZbVFvbFJQVHNxVWxQS0YwdVVIRGd4THlxTFpId05NT2ZKX0hGOGdyUEhYME9Kd3hxNUZ4NEVKSmZIU0FGLW5MVdIBxAFBVV95cUxPTGhkWXdLMW96LW5XX1UzMUF6MjNRclMxTUJUUnFuelk2RDF4WldWd0Nkd1hjQ3dIN3ZsY3NuY3ExNTlHclFfWnl3Ym9GVnM3VFdralBqQkt6RVp3MFBGdHpadGtyc3J6SjZPSk9HaWtlR2xFTXRfcF8yQ3E5cnNTRmJYWkh3TmNBM2oya1lONFQ2cUlwVTVYZnNEZFMzSVI5X0FaSndHM3dGSUR2d1Q3ejM3dVdhWmlLS1NvV19pUmRxZnZq?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

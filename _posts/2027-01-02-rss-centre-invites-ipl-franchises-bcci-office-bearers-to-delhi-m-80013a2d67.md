@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Centre invites IPL franchises, BCCI office-bearers to Delhi meet for 'growth' - Telegraph India"
+date: 2027-01-02 09:33:54 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMi2AFBVV95cUxObEdVa0hBWFA1T1VhWFhCOThOSHpVU21obzVqX3lzZFRGd1RfdnNvUm9VTjFXUS10SHJTaGZyV0oyVy1aRmZ0Q1hMVUlqYkd5bEZGUkJlR0w2VWdxU0ZNTFY2djh4dFlyNGtoS0lBWWY2UmNVTlJEMlE1ZURCLWhEY0Q3VFlxaDFKWlhjWXFGMWRtS043eDZuTFI0R0djMzY0WWFmYzRRaGF5RTVJdmhId0JYMm9Ua1RGNzVjb0MzZno5NXQyblQtb0pwRngwWnVCVmVfUGg0VTPSAd4BQVVfeXFMT3ZHRDFLb0NxMWRKbVo3cHRWOWJZRFdicFlvTWdTN1poeDJpQzdBX0E1NVA5X0g4eTlyYkFjVTl5TzlFYlVCTndkYkFKTnQtUTdIOTB3YUVrRXRDMzBUZmQ1S3R1eEJOQnN6OFdBYm1BT3ZVWUtobU9MTzVsTmZzalE2NFdKVHFYVE03WExRYTMxRmFKNU12YWFMZ2Q3dl9qYmhBYkJfT0g4RlVtM3daeUZsV0hGdlVoTmo2S093ZDl4dllyaktYUDUyc3JyYkNNb2dXQWdFYnlQZ3pVbkt3?oc=5"
+---
+
+Centre invites IPL franchises, BCCI office-bearers to Delhi meet for 'growth' Telegraph India
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi2AFBVV95cUxObEdVa0hBWFA1T1VhWFhCOThOSHpVU21obzVqX3lzZFRGd1RfdnNvUm9VTjFXUS10SHJTaGZyV0oyVy1aRmZ0Q1hMVUlqYkd5bEZGUkJlR0w2VWdxU0ZNTFY2djh4dFlyNGtoS0lBWWY2UmNVTlJEMlE1ZURCLWhEY0Q3VFlxaDFKWlhjWXFGMWRtS043eDZuTFI0R0djMzY0WWFmYzRRaGF5RTVJdmhId0JYMm9Ua1RGNzVjb0MzZno5NXQyblQtb0pwRngwWnVCVmVfUGg0VTPSAd4BQVVfeXFMT3ZHRDFLb0NxMWRKbVo3cHRWOWJZRFdicFlvTWdTN1poeDJpQzdBX0E1NVA5X0g4eTlyYkFjVTl5TzlFYlVCTndkYkFKTnQtUTdIOTB3YUVrRXRDMzBUZmQ1S3R1eEJOQnN6OFdBYm1BT3ZVWUtobU9MTzVsTmZzalE2NFdKVHFYVE03WExRYTMxRmFKNU12YWFMZ2Q3dl9qYmhBYkJfT0g4RlVtM3daeUZsV0hGdlVoTmo2S093ZDl4dllyaktYUDUyc3JyYkNNb2dXQWdFYnlQZ3pVbkt3?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

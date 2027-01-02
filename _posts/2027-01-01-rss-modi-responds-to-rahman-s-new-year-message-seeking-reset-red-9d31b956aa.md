@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Modi responds to Rahman's new year message seeking 'reset' - Rediff.com"
+date: 2027-01-01 20:29:37 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUjE0WUNxRDBRTHkxOTY0Y3pqZUtSZ1YxbnRMZzA4TFFUWGFiMmM2RlNKN2pKajZnOHNXaDZqc1BtWFFpWmdjaFlfekVON294WC1hV29PU0hRR1I5ekptTTZSdy1RdXBKMERyaVo4ZC10ZlRUMUhTZDhEbFRnc0UzNGdiMGtROVpjeVVRUzlQaE1HbFIwMEdab1EzX0JOWTdwRVViSTcwMDRvd2U5UW4wa3pQOV84d9IBuAFBVV95cUxPZFl0MVNnbm8wdUdtU1dnUVdnOHdzVmUwb1l5M0diOHpkYU9CbTNiWXhMS1V5VEc4REFRbXZleDhXMFY5M0Q1RjVPcmFTemNxS3pJOEVaNmZMY1ROY1dUUXk1QUdMY2Rpb3RmYzlpbU9abDFhRlhkTE1Sc0R2eXpnSVNoRFFOS0tUNXg3VV8yYkV0NzBVN0Z4STI1QVd0aHJjbHcyOXljeVlKSG9WRmJGbHFRRzJDUDcx?oc=5"
+---
+
+Modi responds to Rahman's new year message seeking 'reset' Rediff.com
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMitgFBVV95cUxQUjE0WUNxRDBRTHkxOTY0Y3pqZUtSZ1YxbnRMZzA4TFFUWGFiMmM2RlNKN2pKajZnOHNXaDZqc1BtWFFpWmdjaFlfekVON294WC1hV29PU0hRR1I5ekptTTZSdy1RdXBKMERyaVo4ZC10ZlRUMUhTZDhEbFRnc0UzNGdiMGtROVpjeVVRUzlQaE1HbFIwMEdab1EzX0JOWTdwRVViSTcwMDRvd2U5UW4wa3pQOV84d9IBuAFBVV95cUxPZFl0MVNnbm8wdUdtU1dnUVdnOHdzVmUwb1l5M0diOHpkYU9CbTNiWXhMS1V5VEc4REFRbXZleDhXMFY5M0Q1RjVPcmFTemNxS3pJOEVaNmZMY1ROY1dUUXk1QUdMY2Rpb3RmYzlpbU9abDFhRlhkTE1Sc0R2eXpnSVNoRFFOS0tUNXg3VV8yYkV0NzBVN0Z4STI1QVd0aHJjbHcyOXljeVlKSG9WRmJGbHFRRzJDUDcx?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

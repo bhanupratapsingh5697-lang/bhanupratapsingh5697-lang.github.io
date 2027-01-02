@@ -1,0 +1,17 @@
+---
+layout: post
+title: "NHAI cancels Rajasthan highway maintenance tender over 39% below-cost bid | Hindustan Times - Hindustan Times"
+date: 2027-01-02 07:23:25 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMiywFBVV95cUxQd2h3Ukk4Vno3QjFTNjRkOEs2R0FTU052V01rSGI2RTZZcFpUcExRYUxDcWdBVEhIckhiUHRhYWpNRTVHV29rSEV2NXBtQUxfc2hRTFdPeWJJZk9pdUNudWNsOWxJMHByZER5V0Z2RW5BZkY3Y2M1Ul8xeG9CMzRaY0U1TFhpcDZxRTdHQkpreWg4UUswU0NfM1ZVa24xY0NkSlpHMUFXZUJiLVcteklZZ2hRT0xtS3FhaUpHZnR4a1FiV294VVBWV2tvNNIB0AFBVV95cUxNY2xSdDYya3F1bnFkaTd0akVRN1ZQM2xya0YzNl9TZnVXTHBYSVBuWl93LVlxdUZNMGNPQ2U0UVFFNWhwblRXTjZNc2lxV1VHaW16aGRneVZaMVhkY1pad2xTV1JEUnBLZVRqNUFyYXhCLU1zeFFMTGtjYTI3NVZvNHduWmtPanY1UWZJVHF5anBfbXcxaHJlT3U5RkNFNXQ5RUMyVExxVkRGdVBDajhvT2FOUnVBTEZFaVpuckVDWnFscERnNWNjblJfVTNqWjRC?oc=5"
+---
+
+NHAI cancels Rajasthan highway maintenance tender over 39% below-cost bid | Hindustan Times Hindustan Times
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMiywFBVV95cUxQd2h3Ukk4Vno3QjFTNjRkOEs2R0FTU052V01rSGI2RTZZcFpUcExRYUxDcWdBVEhIckhiUHRhYWpNRTVHV29rSEV2NXBtQUxfc2hRTFdPeWJJZk9pdUNudWNsOWxJMHByZER5V0Z2RW5BZkY3Y2M1Ul8xeG9CMzRaY0U1TFhpcDZxRTdHQkpreWg4UUswU0NfM1ZVa24xY0NkSlpHMUFXZUJiLVcteklZZ2hRT0xtS3FhaUpHZnR4a1FiV294VVBWV2tvNNIB0AFBVV95cUxNY2xSdDYya3F1bnFkaTd0akVRN1ZQM2xya0YzNl9TZnVXTHBYSVBuWl93LVlxdUZNMGNPQ2U0UVFFNWhwblRXTjZNc2lxV1VHaW16aGRneVZaMVhkY1pad2xTV1JEUnBLZVRqNUFyYXhCLU1zeFFMTGtjYTI3NVZvNHduWmtPanY1UWZJVHF5anBfbXcxaHJlT3U5RkNFNXQ5RUMyVExxVkRGdVBDajhvT2FOUnVBTEZFaVpuckVDWnFscERnNWNjblJfVTNqWjRC?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

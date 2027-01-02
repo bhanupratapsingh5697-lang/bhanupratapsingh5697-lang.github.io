@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Sports Ministry calls first-ever meeting with all 10 IPL franchises - The Times of India"
+date: 2027-01-02 08:23:00 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMizwFBVV95cUxPOTlwZnlmc3B0d2FIWW1vOGJ0MkNQSHExeWM4VkRDdE5QVVRzSVRLV0U3WXJUMkxKODVsMHZORnBicHZoUkZ5cm03dDBiUXUxSS12Z2pRZmk0RWl0Wi1RUEwtT2F3bmVUY0M4VE1HRnBUdHhmVnNJSVRnQ0Noajg3WHJVM0w3ZVdCcExlMkpHM21ncnJvam5ZQjdOekE1U0E3bWY2ZWJ5LWkxLWppU2lhOTBpMnRTTmpUck83WWlRbHZlSG1aM2s2ZGpqellobWfSAdQBQVVfeXFMUFJRWTdnRFM3dTlHRTdQVkdOUDFRcmxQeEdlWXVTR1pBS19zcVVKTlhtclJjbFhQVUd1QzRXXzk1bllMNmliaDU1R2ZQSDk3ZzRxaUJwNTRMR0pGNDBHUFM1LWpVSW1XS0Q0cHR6X19lajMzR2dWRnJiYm1wTGpBLU9IRG9pRUZ5b01VSC1BaDJBNjBVRlV2S0RqNEtJcVpQUFpVOWRNR1RnM0lmU21HZ1JLVU05UkFmSUhjS2tmbFpNR2FhNW9zcmRScnFPTDlBLWZZVTc?oc=5"
+---
+
+Sports Ministry calls first-ever meeting with all 10 IPL franchises The Times of India
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMizwFBVV95cUxPOTlwZnlmc3B0d2FIWW1vOGJ0MkNQSHExeWM4VkRDdE5QVVRzSVRLV0U3WXJUMkxKODVsMHZORnBicHZoUkZ5cm03dDBiUXUxSS12Z2pRZmk0RWl0Wi1RUEwtT2F3bmVUY0M4VE1HRnBUdHhmVnNJSVRnQ0Noajg3WHJVM0w3ZVdCcExlMkpHM21ncnJvam5ZQjdOekE1U0E3bWY2ZWJ5LWkxLWppU2lhOTBpMnRTTmpUck83WWlRbHZlSG1aM2s2ZGpqellobWfSAdQBQVVfeXFMUFJRWTdnRFM3dTlHRTdQVkdOUDFRcmxQeEdlWXVTR1pBS19zcVVKTlhtclJjbFhQVUd1QzRXXzk1bllMNmliaDU1R2ZQSDk3ZzRxaUJwNTRMR0pGNDBHUFM1LWpVSW1XS0Q0cHR6X19lajMzR2dWRnJiYm1wTGpBLU9IRG9pRUZ5b01VSC1BaDJBNjBVRlV2S0RqNEtJcVpQUFpVOWRNR1RnM0lmU21HZ1JLVU05UkFmSUhjS2tmbFpNR2FhNW9zcmRScnFPTDlBLWZZVTc?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

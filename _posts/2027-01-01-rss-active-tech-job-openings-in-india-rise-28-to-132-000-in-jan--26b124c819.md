@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Active tech job openings in India rise 28% to 132,000 in Jan: Xpheno - Business Standard"
+date: 2027-01-01 22:42:03 +0530
+category: "Technology"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Technology"
+source_url: "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbEVLSkEyU0k3M2phQ0hpY2piRmhUSWRMMENEb0dyNWFoLVNGOFJxWlRhV3BuNElWZmNSbnk2Q185cFBWZkxGeHlMajVlMkhieG1SbHdlSTMwdFVEekQwYzFIZjhmemQzdEtNUElEQnp4WXRlYUVrd29yVlNtZkRNWE9vczNQRjJXWGMtajNpZl90bnNId3JSX2RwdzRVWVZRSFN2Tjhtek8yVDY0aDVtUkNGZW4tVV9VN3FvdU1nMjAwQ2FXeUlrSDJ4ODYyczFBeDlfclNyRGzSAd4BQVVfeXFMTzdEWVc5Yl9JVUg2Z0JIcER6WlNfN3hOcndRYmgzZkx4ZW9NcEpTTFM1VVZWMnZCRzlWclRFaWV6UTIybWQ1c1Y5MDJrQ0hKbkxXT2pYVnRnWFNsRUp3a1FlOVRPTjlRRzJCVXpLV2ZKaU1lWS1CcE9tZWFFR3VkVFVCeUZVaFh0Z0pZclBVT0FNSTJmcGQ0LVAyQXJNWnUwbjBza2tqdTk1bUFFQnREWVVmMnNJamotT1hfVDhJWVlxOWhEODdPT3F1ZjRnd05WS012R1ZJNHVUM0Q4Z0hR?oc=5"
+---
+
+Active tech job openings in India rise 28% to 132,000 in Jan: Xpheno Business Standard
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbEVLSkEyU0k3M2phQ0hpY2piRmhUSWRMMENEb0dyNWFoLVNGOFJxWlRhV3BuNElWZmNSbnk2Q185cFBWZkxGeHlMajVlMkhieG1SbHdlSTMwdFVEekQwYzFIZjhmemQzdEtNUElEQnp4WXRlYUVrd29yVlNtZkRNWE9vczNQRjJXWGMtajNpZl90bnNId3JSX2RwdzRVWVZRSFN2Tjhtek8yVDY0aDVtUkNGZW4tVV9VN3FvdU1nMjAwQ2FXeUlrSDJ4ODYyczFBeDlfclNyRGzSAd4BQVVfeXFMTzdEWVc5Yl9JVUg2Z0JIcER6WlNfN3hOcndRYmgzZkx4ZW9NcEpTTFM1VVZWMnZCRzlWclRFaWV6UTIybWQ1c1Y5MDJrQ0hKbkxXT2pYVnRnWFNsRUp3a1FlOVRPTjlRRzJCVXpLV2ZKaU1lWS1CcE9tZWFFR3VkVFVCeUZVaFh0Z0pZclBVT0FNSTJmcGQ0LVAyQXJNWnUwbjBza2tqdTk1bUFFQnREWVVmMnNJamotT1hfVDhJWVlxOWhEODdPT3F1ZjRnd05WS012R1ZJNHVUM0Q4Z0hR?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

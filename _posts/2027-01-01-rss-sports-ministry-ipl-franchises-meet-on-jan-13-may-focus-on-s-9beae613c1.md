@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Sports ministry-IPL franchises meet on Jan 13 may focus on sports development, leagues - The New Indian Express"
+date: 2027-01-01 22:33:23 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWXZQUG9UNGZoSXJROEhKbDF3WEFCYkRDeVBWbWN5Q1ZkVlRZOU5zcW5naFVuYjJCUWotSFN3VzJUVi0yYkR5MmMtOG13OXpqcHhIaExEd3MtS2lrMWYzeThuUm83eWRzMXgxRlN0QTUxRGR5dDdLUDlSeGpiLXN4Z19lMDlkZEM3b0ViTVJhdmFmTVI5SjNwTUw3Y1JOTlV1a0phUmRtaV9JaEZDMlNjTVNrUWlwWEJ5dWFWWHEwQWpOcVlCUUhRcmtnZ2o5WVlFSF9GOGZkSdIB5AFBVV95cUxQRnRtbEN0UzljNlRScTczbGdXWi15dmNwR01EU3Azb0FnTWFKZmZQS0tDbDlKY2phMVRVWjljNVVjQUpybEhzM3I0bi1HeHNkQ3o1bkdmTmVzTGxVVG05b2plQ3JNZkczdnVEQ3o3SnNPcjZTc09DVFFkX1BBblluV2UxR01KbEJ3dGxNcHVBVWhVZUdFd2JZSVN0S0dZMzVUNEhvZXhnbkNTVkJMRWNxSG1nN05WX0lGdEZnSHEyRXhJdXFpWXIwTWxrMEJGb19ocW14ZWV3ZXNaV1Z1bXFfOWE1Y2U?oc=5"
+---
+
+Sports ministry-IPL franchises meet on Jan 13 may focus on sports development, leagues The New Indian Express
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi1wFBVV95cUxPWXZQUG9UNGZoSXJROEhKbDF3WEFCYkRDeVBWbWN5Q1ZkVlRZOU5zcW5naFVuYjJCUWotSFN3VzJUVi0yYkR5MmMtOG13OXpqcHhIaExEd3MtS2lrMWYzeThuUm83eWRzMXgxRlN0QTUxRGR5dDdLUDlSeGpiLXN4Z19lMDlkZEM3b0ViTVJhdmFmTVI5SjNwTUw3Y1JOTlV1a0phUmRtaV9JaEZDMlNjTVNrUWlwWEJ5dWFWWHEwQWpOcVlCUUhRcmtnZ2o5WVlFSF9GOGZkSdIB5AFBVV95cUxQRnRtbEN0UzljNlRScTczbGdXWi15dmNwR01EU3Azb0FnTWFKZmZQS0tDbDlKY2phMVRVWjljNVVjQUpybEhzM3I0bi1HeHNkQ3o1bkdmTmVzTGxVVG05b2plQ3JNZkczdnVEQ3o3SnNPcjZTc09DVFFkX1BBblluV2UxR01KbEJ3dGxNcHVBVWhVZUdFd2JZSVN0S0dZMzVUNEhvZXhnbkNTVkJMRWNxSG1nN05WX0lGdEZnSHEyRXhJdXFpWXIwTWxrMEJGb19ocW14ZWV3ZXNaV1Z1bXFfOWE1Y2U?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

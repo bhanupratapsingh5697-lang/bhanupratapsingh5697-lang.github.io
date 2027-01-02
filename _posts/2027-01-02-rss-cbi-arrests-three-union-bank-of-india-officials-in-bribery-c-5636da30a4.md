@@ -1,0 +1,17 @@
+---
+layout: post
+title: "CBI arrests three Union Bank of India officials in bribery case - The Hindu"
+date: 2027-01-02 02:07:00 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOUo1aUZDMTlodS1HUTNxemN3NlZGVDhqanVudlo2VHA5WWJuUDdBU0N2Q3hmTE5BdlAwWTM3VXNxUGxpM2dqWkE2akNfZVhYMTJQcXlGMkR6MHJoU2U0czBKNU41S1QzSUlURkthNVdUOHZTNDV6d2FtY2RBTHpFdFZCSTNrczZOUGhpMU1jd213U21neUt3V2FzRHllTE1xa0lfdUJ5ZkpycU4xRFFuMTJBWE1XeWZmakJROWIwc3NKbUlCTGfSAcwBQVVfeXFMTktIZGJmNktvaldhdFIyX3pZSjRrTXMzSmFiUkdmTDh5ZXhjRmxBUkQ3dmYyRmNmeUREdktyN2JHSzN6LWhiY2JDR1dHSUJ0ZU9qMUdsbDVzdlF1UUlnUXFHTmNHR2FhOVF0X0xxVmUxdWhoY1JWQVBaNW10bXA0WmdIcFpUTG9pR0lmU3JQSXoxWHRXakdHSWtHdnByYWdiRG9VU3c0Q25adDFHMHk3dUNVRFh3VFNpcXBRRXdvUmtfVER1NUpYQ29oSmZ0?oc=5"
+---
+
+CBI arrests three Union Bank of India officials in bribery case The Hindu
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMixgFBVV95cUxQOUo1aUZDMTlodS1HUTNxemN3NlZGVDhqanVudlo2VHA5WWJuUDdBU0N2Q3hmTE5BdlAwWTM3VXNxUGxpM2dqWkE2akNfZVhYMTJQcXlGMkR6MHJoU2U0czBKNU41S1QzSUlURkthNVdUOHZTNDV6d2FtY2RBTHpFdFZCSTNrczZOUGhpMU1jd213U21neUt3V2FzRHllTE1xa0lfdUJ5ZkpycU4xRFFuMTJBWE1XeWZmakJROWIwc3NKbUlCTGfSAcwBQVVfeXFMTktIZGJmNktvaldhdFIyX3pZSjRrTXMzSmFiUkdmTDh5ZXhjRmxBUkQ3dmYyRmNmeUREdktyN2JHSzN6LWhiY2JDR1dHSUJ0ZU9qMUdsbDVzdlF1UUlnUXFHTmNHR2FhOVF0X0xxVmUxdWhoY1JWQVBaNW10bXA0WmdIcFpUTG9pR0lmU3JQSXoxWHRXakdHSWtHdnByYWdiRG9VU3c0Q25adDFHMHk3dUNVRFh3VFNpcXBRRXdvUmtfVER1NUpYQ29oSmZ0?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

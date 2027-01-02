@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Amid Sheikh Hasina row, PM Modi and Tarique Rahman hit reset - The Times of India"
+date: 2027-01-02 02:10:00 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVmFyNVNXbUowRkU1QllCelNhUGhFcGJZckZXaWkwdEtkV2pQZnRRanRkLUZIaG5tX3Q3RkxQZXpKZHZ0dVFRdGczbmo4TVk1d2xmVDc3UGFIdTNmbDRuMjhPa3N6NHItSl9hRnZEUHJHS1QzTmdxTkpzeXl2Q0wyaXlJQlR3Z2lZN2NxLWJCVjlBaVJGN0NFd1o2c3VvMjV0U1JqWGstS2VnNG9zVklZMUk2Zi1BaFhVZ19WTdIBwgFBVV95cUxNNjQ0a3BfQmx4TXVEMnFkQnR5X0NxVmczZTB0WEUtMDZMSGozdE92TVBpRlhYdnRLcHJCM0VIck5WRWdqelpPbUpQdEF4c09iUk1kOHNOR3BFbXRkT1gwQjVaTnNTUHZxS2Nibkg0b0pLdFFPVHYwV1czc2p1SWM1Rk9PaUw1Tlp5UUFqUElyNTBrTnZQVVFfR0M2LU1MRnlsVUdlSDFlQl9kOThyLU9UQnRlTTZ5ZjFMX0w3M0hTX3J3UQ?oc=5"
+---
+
+Amid Sheikh Hasina row, PM Modi and Tarique Rahman hit reset The Times of India
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMivAFBVV95cUxPVmFyNVNXbUowRkU1QllCelNhUGhFcGJZckZXaWkwdEtkV2pQZnRRanRkLUZIaG5tX3Q3RkxQZXpKZHZ0dVFRdGczbmo4TVk1d2xmVDc3UGFIdTNmbDRuMjhPa3N6NHItSl9hRnZEUHJHS1QzTmdxTkpzeXl2Q0wyaXlJQlR3Z2lZN2NxLWJCVjlBaVJGN0NFd1o2c3VvMjV0U1JqWGstS2VnNG9zVklZMUk2Zi1BaFhVZ19WTdIBwgFBVV95cUxNNjQ0a3BfQmx4TXVEMnFkQnR5X0NxVmczZTB0WEUtMDZMSGozdE92TVBpRlhYdnRLcHJCM0VIck5WRWdqelpPbUpQdEF4c09iUk1kOHNOR3BFbXRkT1gwQjVaTnNTUHZxS2Nibkg0b0pLdFFPVHYwV1czc2p1SWM1Rk9PaUw1Tlp5UUFqUElyNTBrTnZQVVFfR0M2LU1MRnlsVUdlSDFlQl9kOThyLU9UQnRlTTZ5ZjFMX0w3M0hTX3J3UQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

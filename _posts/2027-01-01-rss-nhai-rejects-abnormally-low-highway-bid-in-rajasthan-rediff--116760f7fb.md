@@ -1,0 +1,17 @@
+---
+layout: post
+title: "NHAI Rejects 'Abnormally Low' Highway Bid in Rajasthan - Rediff MoneyWiz"
+date: 2027-01-01 17:10:37 +0530
+category: "Rajasthan"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Rajasthan"
+source_url: "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUTRkNU43YjA5V2RkcGdDNUwtMjlkaXRiRTAwOHN0U3NkZjRERkdxMF9TQkltMDhpRVlJSDhrdHFYZGEtOGc0WTZBMWlORUhGMjAzQ3V5X082SGlHSjFJMkMzaUNGM3ViQlg0QUIxYk1BY2JLRkFzdDhBUVUxUXN1enNkcjZENnVqdkRKUGlVR3FLVzdlLTdDa3NjYXNkVGNOMnpWdTR3SdIBrAFBVV95cUxNYmpyU2Z2eVAweDFILWtDTEVSYXUyNjBkRnZMeGFvVnBVZ1BfUGxfZFloclp2VHBEQk5vMzRRSGhOTFRaanlzVFVkd29MTW80a25DWXVjb1ZnZzk1eklURWdvclFQLU5xMFBaUDhqMjdvcmVyVldaeEpkU0pERGl1NEg4Ul9wRDV0bWxYbXlkZlhHclIyUm9XSmxMeGN5MVI1YTUwNFl5VjVFRHFW?oc=5"
+---
+
+NHAI Rejects 'Abnormally Low' Highway Bid in Rajasthan Rediff MoneyWiz
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMipwFBVV95cUxQUTRkNU43YjA5V2RkcGdDNUwtMjlkaXRiRTAwOHN0U3NkZjRERkdxMF9TQkltMDhpRVlJSDhrdHFYZGEtOGc0WTZBMWlORUhGMjAzQ3V5X082SGlHSjFJMkMzaUNGM3ViQlg0QUIxYk1BY2JLRkFzdDhBUVUxUXN1enNkcjZENnVqdkRKUGlVR3FLVzdlLTdDa3NjYXNkVGNOMnpWdTR3SdIBrAFBVV95cUxNYmpyU2Z2eVAweDFILWtDTEVSYXUyNjBkRnZMeGFvVnBVZ1BfUGxfZFloclp2VHBEQk5vMzRRSGhOTFRaanlzVFVkd29MTW80a25DWXVjb1ZnZzk1eklURWdvclFQLU5xMFBaUDhqMjdvcmVyVldaeEpkU0pERGl1NEg4Ul9wRDV0bWxYbXlkZlhHclIyUm9XSmxMeGN5MVI1YTUwNFl5VjVFRHFW?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
