@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Sports Ministry seeks IPL leadership's inputs to build India's sports league ecosystem - Rediff.com"
+date: 2027-01-01 19:02:12 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSmtxT2JNZ01leFE3QmlzLXFTUUwyQk8xWTFzdzVYbTZYNzVZbFNfVXZuOU1hZk1jNjZsTW1ONEJfMEFHRjhEcjJ6OUN1ZmxrUHZiaGpYYlNTZGprV2t4QmdpLU9rMlBiQ3NNTVdiU2FIYWM4UmpoSTE2TUJlTk84WUpRSG55dUFzelZxeVhDN05pczJKZTgxXzNDT182WVZnMkNvZlZBaVFTU3J6Q0E3MzI2M21lUVVPajJvb0xxWdIBwgFBVV95cUxPbjYtTjRXV3BrdEJYMWtBRFZLVnQ5STJEYzg1aFBsWE9KY25kWUEtOGh2OWZjckVvRFpmUzZkN2FmNjZXeGxYM0xmWDFzblIwcHd0bG1FTmtUNXRTaGFiWjBWbHd6eVpzNnZSbUF4aU1rZkNkWnVsMFJNSC02SUUxanUyZjJVTUFLUFFwZUwyR1hNejZJQ3hnMlk4YThWQUM0Q1BWTlhTbWg5My1RelUtdHZwUGpfWHcwanJhQVdrZE1KUQ?oc=5"
+---
+
+Sports Ministry seeks IPL leadership's inputs to build India's sports league ecosystem Rediff.com
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMivwFBVV95cUxPSmtxT2JNZ01leFE3QmlzLXFTUUwyQk8xWTFzdzVYbTZYNzVZbFNfVXZuOU1hZk1jNjZsTW1ONEJfMEFHRjhEcjJ6OUN1ZmxrUHZiaGpYYlNTZGprV2t4QmdpLU9rMlBiQ3NNTVdiU2FIYWM4UmpoSTE2TUJlTk84WUpRSG55dUFzelZxeVhDN05pczJKZTgxXzNDT182WVZnMkNvZlZBaVFTU3J6Q0E3MzI2M21lUVVPajJvb0xxWdIBwgFBVV95cUxPbjYtTjRXV3BrdEJYMWtBRFZLVnQ5STJEYzg1aFBsWE9KY25kWUEtOGh2OWZjckVvRFpmUzZkN2FmNjZXeGxYM0xmWDFzblIwcHd0bG1FTmtUNXRTaGFiWjBWbHd6eVpzNnZSbUF4aU1rZkNkWnVsMFJNSC02SUUxanUyZjJVTUFLUFFwZUwyR1hNejZJQ3hnMlk4YThWQUM0Q1BWTlhTbWg5My1RelUtdHZwUGpfWHcwanJhQVdrZE1KUQ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

@@ -1,0 +1,17 @@
+---
+layout: post
+title: "BFI President Ajay Singh Expresses Disappointment Over Sports Ministry Suspenion - Rediff.com"
+date: 2027-01-02 11:58:59 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVmdqS2R2aTRmY1ZDckp1bk15cGtTbERPTm1kcy1HVFFjMmE2dTBNcFBWQlRmcS1tQVB4VmJ0Q0g3X2h5dUJXRDVEOHhEWDlrZ2w0R0toUVR4ck1MM19DcGdsemV1aHd5djRCenIta0c0TXhLWE4yb2lBUkVBWFVRalY1aENQZjU3Q1lpX3hMOWdzclhzS3B6eGlINm9hZEtDU2ZSTVl30gGoAUFVX3lxTE9ickJQd2FBVVd2X1BoTG52RUEwUkVvY25XMEs0ZHQzQzZQcWFjdm93bzVCZTJ4XzBoVTFhZWExZU5ac0ZEVkJncW85UjhoNFNrUFloYVpnWXhrY0xLQ2VxOU5JNmgwLXNtZVJ0NTExYk5wbUxaY3Nnb1hXY1lUb1FxU1FqQ2FpSWREMDF4TFhzWkZZTVQ3bEZmWU52RC1WamxXaGJuUS1ZSg?oc=5"
+---
+
+BFI President Ajay Singh Expresses Disappointment Over Sports Ministry Suspenion Rediff.com
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMipgFBVV95cUxQVmdqS2R2aTRmY1ZDckp1bk15cGtTbERPTm1kcy1HVFFjMmE2dTBNcFBWQlRmcS1tQVB4VmJ0Q0g3X2h5dUJXRDVEOHhEWDlrZ2w0R0toUVR4ck1MM19DcGdsemV1aHd5djRCenIta0c0TXhLWE4yb2lBUkVBWFVRalY1aENQZjU3Q1lpX3hMOWdzclhzS3B6eGlINm9hZEtDU2ZSTVl30gGoAUFVX3lxTE9ickJQd2FBVVd2X1BoTG52RUEwUkVvY25XMEs0ZHQzQzZQcWFjdm93bzVCZTJ4XzBoVTFhZWExZU5ac0ZEVkJncW85UjhoNFNrUFloYVpnWXhrY0xLQ2VxOU5JNmgwLXNtZVJ0NTExYk5wbUxaY3Nnb1hXY1lUb1FxU1FqQ2FpSWREMDF4TFhzWkZZTVQ3bEZmWU52RC1WamxXaGJuUS1ZSg?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

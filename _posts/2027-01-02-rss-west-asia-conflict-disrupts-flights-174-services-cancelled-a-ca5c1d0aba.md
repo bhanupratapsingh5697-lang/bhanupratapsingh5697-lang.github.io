@@ -1,0 +1,17 @@
+---
+layout: post
+title: "West Asia conflict disrupts flights: 174 services cancelled, Air India diverts 19 flights - Telegraph India"
+date: 2027-01-02 14:18:27 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSEU0c05MYWdNUnhHZVlpWXlCUWNTaEFOd0NDRUFvOU15MVFJbmlQLUxjM0dpaXhUeXlxb1luVUpjdzl6cTlXUWVaLTQ4TGktQkpFSy1fMnk4UDFOdEdCajdfSTZjbklBaGJYdFlyZ3FLYkFIUHN1bWljSGJpcVF3bGMtQUNEU2x1el9GMnlqQzRkS2tkZHFZeWdFSVFiWDhBSDlCMnJhVXYzTkpPMmNyem8zMHR4MEg0OVRFZVg0LWZqNTloOVlIRTdva2RLV0VWaERYVE1YZGV4d9IB3wFBVV95cUxOYVhTZzlmd2VjTWZBYS1YT3dSajFXdnhJT2Qyd0VyQVVpREJrMWl0eWtVUVJnOFRNbllYOVVwT2M5V0laY1dmaXB5cVViSm40TFRZbWUwRWdIN1pwZ2VIOEtGYmxxU1pmNHpFTzhsUFY1bVZWeFN3RWhSRmlDc2lVNy1SaXVVYkNodTlXelJqcFl4T0dVTXRIbmM5QmNKcUJkMzYwUkcyX3ppVmlrdzdVSlJjTVRmcC11TEMwRzV0dFhwTjVhXzlMTWdkZ3duQmZnRGFlOV9aT1JXbXFLMmFv?oc=5"
+---
+
+West Asia conflict disrupts flights: 174 services cancelled, Air India diverts 19 flights Telegraph India
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSEU0c05MYWdNUnhHZVlpWXlCUWNTaEFOd0NDRUFvOU15MVFJbmlQLUxjM0dpaXhUeXlxb1luVUpjdzl6cTlXUWVaLTQ4TGktQkpFSy1fMnk4UDFOdEdCajdfSTZjbklBaGJYdFlyZ3FLYkFIUHN1bWljSGJpcVF3bGMtQUNEU2x1el9GMnlqQzRkS2tkZHFZeWdFSVFiWDhBSDlCMnJhVXYzTkpPMmNyem8zMHR4MEg0OVRFZVg0LWZqNTloOVlIRTdva2RLV0VWaERYVE1YZGV4d9IB3wFBVV95cUxOYVhTZzlmd2VjTWZBYS1YT3dSajFXdnhJT2Qyd0VyQVVpREJrMWl0eWtVUVJnOFRNbllYOVVwT2M5V0laY1dmaXB5cVViSm40TFRZbWUwRWdIN1pwZ2VIOEtGYmxxU1pmNHpFTzhsUFY1bVZWeFN3RWhSRmlDc2lVNy1SaXVVYkNodTlXelJqcFl4T0dVTXRIbmM5QmNKcUJkMzYwUkcyX3ppVmlrdzdVSlJjTVRmcC11TEMwRzV0dFhwTjVhXzlMTWdkZ3duQmZnRGFlOV9aT1JXbXFLMmFv?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

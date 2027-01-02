@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Supreme Court To See 3 New CJIs In 2027, Including India's First Woman CJI; 8 Judges To Retire - Live Law"
+date: 2027-01-02 12:45:09 +0530
+category: "India"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News India"
+source_url: "https://news.google.com/rss/articles/CBMizgFBVV95cUxNckZZSjRlRTJlTnUxYzlUcTJ6ZFJNd01GaGdxQmNtX1ZsU0FNZ1NrWTRsYkFkZm5xQ3VpRTh1NWRIdmZoSDhfVFRVdFdOeXRjTWdHek12YkVCSmxDMExnMTc4SklvckYyZ2tnTEFVYm5mMGVUSUZWd2tPZFc5VVNlWW1DbXh5LXpOUno4RmhqejFINnJBRzZ5MElOdy1lTzkxQW9ZR3BIejVOOGtEYW9CVzNHWG55ME54Z0RKakxUUkJmbUxLbVZZN1ExQjlNZ9IB0wFBVV95cUxOaFY0RGtHb0RQeGVlMmd6WGpJc1lodnFUMTd4dS1ZTjN5VTlVNVc0SEYtMmlvQWRkYTZOdUdIaFBUQ3dmeE9neTlpVTVSNzZGdC1YLWJrMzFWYVBaWFR2RkdFV0FEWXlnLVFtNGREZGZNUXJGWlpEYTl6RG0xVWJGODNPMDl6blhLZnU0ZUxmZ3JaSlN5Mk1hNjJzbnFLODJlV2o2WU1yQXRkYlAxT0N4bGJoQW5SdGlJd1pQOW9VdWxKakRoTi1lUjZadHdoZ0tkMktJ?oc=5"
+---
+
+Supreme Court To See 3 New CJIs In 2027, Including India's First Woman CJI; 8 Judges To Retire Live Law
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMizgFBVV95cUxNckZZSjRlRTJlTnUxYzlUcTJ6ZFJNd01GaGdxQmNtX1ZsU0FNZ1NrWTRsYkFkZm5xQ3VpRTh1NWRIdmZoSDhfVFRVdFdOeXRjTWdHek12YkVCSmxDMExnMTc4SklvckYyZ2tnTEFVYm5mMGVUSUZWd2tPZFc5VVNlWW1DbXh5LXpOUno4RmhqejFINnJBRzZ5MElOdy1lTzkxQW9ZR3BIejVOOGtEYW9CVzNHWG55ME54Z0RKakxUUkJmbUxLbVZZN1ExQjlNZ9IB0wFBVV95cUxOaFY0RGtHb0RQeGVlMmd6WGpJc1lodnFUMTd4dS1ZTjN5VTlVNVc0SEYtMmlvQWRkYTZOdUdIaFBUQ3dmeE9neTlpVTVSNzZGdC1YLWJrMzFWYVBaWFR2RkdFV0FEWXlnLVFtNGREZGZNUXJGWlpEYTl6RG0xVWJGODNPMDl6blhLZnU0ZUxmZ3JaSlN5Mk1hNjJzbnFLODJlV2o2WU1yQXRkYlAxT0N4bGJoQW5SdGlJd1pQOW9VdWxKakRoTi1lUjZadHdoZ0tkMktJ?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.

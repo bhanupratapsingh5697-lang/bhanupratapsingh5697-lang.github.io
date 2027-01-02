@@ -1,0 +1,17 @@
+---
+layout: post
+title: "Private Academies Gave Bengaluru's Children A Sports Season. Could The Army Give The Rest Of India One? - Swarajya"
+date: 2027-01-02 10:10:46 +0530
+category: "Sports"
+lang: "en"
+author: "Today News Desk (RSS summary)"
+image: "/assets/images/news-default.svg"
+source_name: "Google News Sports"
+source_url: "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOVFaa29OLU1fY3VUN050MV9kbEFhbmZkQkliVDhXV1luTEFWQmRQcTFiYXVSdlFCUTV6UUp1RnQyblpXbE1qSFRZNzVBQVA0djJaWE9kdHAwS2ZwbGdoNUpPNmxqWXRfMnd4aHJMbjdkYmc3QXRXY25ySlZVdUI3RXg3SW50Rl9PdGRPaExlbTZFYjJvbUNEQXZ4T0g0ZlZfanVPbzVPa1NFVXpaSVdXM1JlYlcwU2VwOEtIS1p6VEtkS1RYOHFoLUxVbjhWT2J10gHgAUFVX3lxTE85dlVQNGNXYXBEazFoZHFfd0pROTg2NG1tXzVYZzFNNlpHR2syR2lBWE4zOVp3UGVXQ3RBY3VZUlBienBWRS1NT3g5Ujg4MktPcGNxZkQtTThlTjhoUmI0c29nUWM2bTBWVjFIN2NrVnNSYzd0S2pGTlItTDNUVDNsaGliU2xfSEtPXzd4RmxXSmlQMlcxZkpCR0EzTDU1c2ZWLTg4Zm1wdVl4dlZIaVh3TmdfejR3YVd2eUZqNlJ0WWNNTWNhM3ZKdHFDU2VVbV9XRUw0MnNwUnNPX19PbHph?oc=5"
+---
+
+Private Academies Gave Bengaluru's Children A Sports Season. Could The Army Give The Rest Of India One? Swarajya
+
+**Original report:** [news.google.com](https://news.google.com/rss/articles/CBMi0AFBVV95cUxOOVFaa29OLU1fY3VUN050MV9kbEFhbmZkQkliVDhXV1luTEFWQmRQcTFiYXVSdlFCUTV6UUp1RnQyblpXbE1qSFRZNzVBQVA0djJaWE9kdHAwS2ZwbGdoNUpPNmxqWXRfMnd4aHJMbjdkYmc3QXRXY25ySlZVdUI3RXg3SW50Rl9PdGRPaExlbTZFYjJvbUNEQXZ4T0g0ZlZfanVPbzVPa1NFVXpaSVdXM1JlYlcwU2VwOEtIS1p6VEtkS1RYOHFoLUxVbjhWT2J10gHgAUFVX3lxTE85dlVQNGNXYXBEazFoZHFfd0pROTg2NG1tXzVYZzFNNlpHR2syR2lBWE4zOVp3UGVXQ3RBY3VZUlBienBWRS1NT3g5Ujg4MktPcGNxZkQtTThlTjhoUmI0c29nUWM2bTBWVjFIN2NrVnNSYzd0S2pGTlItTDNUVDNsaGliU2xfSEtPXzd4RmxXSmlQMlcxZkpCR0EzTDU1c2ZWLTg4Zm1wdVl4dlZIaVh3TmdfejR3YVd2eUZqNlJ0WWNNTWNhM3ZKdHFDU2VVbV9XRUw0MnNwUnNPX19PbHph?oc=5)
+
+> Short automatically generated RSS summary. The original publisher owns the source reporting. Visit the source for full context and updates.
